@@ -6,7 +6,7 @@ If a specific issue is keeping you back, Some details about it might be helpful.
 
 I used a kubernetes cluster to succesfully run the base saleor project in the cloud with public IP address and postgres running in Google Cloud as well.
 
-* Build your docker image ''[[locally|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#option_b_use_command-line_tools_locally]]'', and ''[[publish|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#step_2_upload_the_container_image]]'' to Google Cloud Container Registry
+* Build your ''[[docker|https://docs.docker.com/docker-for-windows/install/]]'' image ''[[locally|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#option_b_use_command-line_tools_locally]]'', and ''[[publish|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#step_2_upload_the_container_image]]'' to Google Cloud Container Registry
 * Follow a guide to setup "generic" ''[[Kubernetes|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#step_4_create_a_container_cluster]]'' cluster and remember to set environment variables when creating your workload based on the uploaded image.
 * Go to your workload and pick ''[[Expose|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#step_6_expose_your_application_to_the_internet]]'' in the top to create a public IP pointing to your application.
 * Setup ''[[Postgres|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#installation]]'' in cloud. Many options, I went with their "Cloud SQL" solution, which was quite straightforward.
