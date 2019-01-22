@@ -16,3 +16,5 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList .
 * Edit  the registry value to rename it to your new user profile.
 
 Done 
+
+See Also: [[How to Rename a Windows 7 User Account and Related Profile Folder|https://social.technet.microsoft.com/wiki/contents/articles/19834.how-to-rename-a-windows-7-user-account-and-related-profile-folder.aspx]]
