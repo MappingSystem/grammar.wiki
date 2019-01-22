@@ -6,7 +6,7 @@ If a specific issue is keeping you back, Some details about it might be helpful.
 
 I used a kubernetes cluster to succesfully run the base saleor project in the cloud with public IP address and postgres running in Google Cloud as well.
 
-Build your docker image locally, and publish to Google Cloud Container Registry
-Follow a guide to setup "generic" Kubernetes cluster and remember to set environment variables when creating your workload based on the uploaded image.
-Go to your workload and pick EXPOSE in the top to create a public IP pointing to your application.
-Setup Postgres in cloud. Many options, I went with their "Cloud SQL" solution, which was quite straightforward.
+* Build your docker image locally, and publish to Google Cloud Container Registry
+* Follow a guide to setup "generic" Kubernetes cluster and remember to set environment variables when creating your workload based on the uploaded image.
+* Go to your workload and pick EXPOSE in the top to create a public IP pointing to your application.
+* Setup Postgres in cloud. Many options, I went with their "Cloud SQL" solution, which was quite straightforward.
