@@ -16,3 +16,11 @@ Run on Powershell
 
 Output:
 * docker-machine.exe version 0.16.0, build 702c267f
+
+Docker tools:
+* Docker Machine for running docker-machine commands
+* Docker Engine for running the docker commands
+* Docker Compose for running the docker-compose commands
+* Kitematic, the Docker GUI
+* a shell preconfigured for a Docker command-line environment
+* Oracle VirtualBox
