@@ -13,5 +13,6 @@ Run on Powershell
 * docker-machine env | Invoke-Expression
 * docker-machine version
 
+
 Output:
-docker-machine.exe version 0.16.0, build 702c267f
+* docker-machine.exe version 0.16.0, build 702c267f
