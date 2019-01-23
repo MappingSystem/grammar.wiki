@@ -17,7 +17,7 @@ SET DOCKER_TLS_VERIFY=1<br>
 SET DOCKER_HOST=tcp://192.168.99.100:2376<br>
 SET DOCKER_CERT_PATH=C:\Users\Chetabahana\.docker\machine\machines\default<br>
 SET DOCKER_MACHINE_NAME=default<br>
-SET COMPOSE_CONVERT_WINDOWS_PATHS=true<br>
+SET COMPOSE_CONVERT_WINDOWS_PATHS=true<br><br>
 
 * docker-machine version
 
