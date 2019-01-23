@@ -6,7 +6,7 @@ Install
 * Windows Management Framework 4.0 > [[Windows6.1-KB2819745-x86-MultiPkg|https://www.microsoft.com/en-us/download/details.aspx?id=40855]]
 * Installing PowerShell Core on Windows > [[PowerShell-6.1.2-win-x86|https://docs.microsoft.com/en-us/powershell/scripting/install/installing-windows-powershell?view=powershell-6]]
 
-Run on Powershell
+Run on Powershell 'As Administrator'
 * iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))
 * choco install docker-machine -y
 * docker-machine create --driver virtualbox default
