@@ -9,6 +9,7 @@ Install
 Run on Powershell 'As Administrator'
 * iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))
 * choco install docker-machine -y
+* docker-machine rm default
 * docker-machine create --driver virtualbox default
 * docker-machine env | Invoke-Expression
 * docker-machine version
