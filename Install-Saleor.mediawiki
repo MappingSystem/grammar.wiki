@@ -1,6 +1,6 @@
 __TOC__
 
-==Persiapan==
+==Langkah Awal==
 ==Package your app into a Docker image==
 ```python
 gcloud config set project [PROJECT_ID]
