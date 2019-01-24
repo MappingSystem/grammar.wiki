@@ -14,13 +14,13 @@ Jika Anda mempunyai akun lebih dari satu maka sebaiknya Anda keluar atau logout 
 Hal ini penting dilakukan karena Google akan memilih untuk menampilkan salah satu akun Anda yang paling pertama masuk. 
 
 Setelah Anda login dengan akun yang Anda pilih maka Anda bisa masuk kembali ke akun Anda lainnya di Google.
-==Package your app into a Docker image==
+===Mendaftarkan Project===
 Setelah memperoleh ID dari projek ini kita setel ''PROJECT_ID'' sebagai berikut:
 ```python
 gcloud config set project [PROJECT_ID]
 gcloud config set compute/zone us-central1-b
 ```
-==Upload the image to a registry==
+==Package your app into a Docker image==
 Langkah selanjutnya kita siapkan image untuk kita upload ke Google Kubernetes Engine (GKE). GKE ini dapat menerima image dari docker, untuk itu kita clone projek kita di GitHub sebagai berikut:
 ```python
 git clone https://github.com/MarketLeader/Tutorial-Buka-Toko
@@ -37,6 +37,12 @@ Langkah ini akan menginstruksikan Google Cloud untuk mencari file yg bernama ''[
 REPOSITORY                              TAG   IMAGE ID       CREATED          SIZE
 gcr.io/my-project/Tutorial-Buka-Toko    v1    25cfadb1bf28   10 seconds ago   54 MB
 ```
+==Upload image ke registry==
+Kemudian kita upload image ini ke GCR sehingga dapat dijalankan oleh GKE:
+```bash
+gcloud auth configure-docker
+docker push gcr.io/${PROJECT_ID}/Tutorial-Buka-Toko:v1
+``
 ==Create a container cluster==
 ==Deploy your app to the cluster==
 ==Expose your app to the Internet==
