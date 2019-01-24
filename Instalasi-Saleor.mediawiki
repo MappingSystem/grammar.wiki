@@ -34,8 +34,8 @@ docker images
 ```
 Langkah ini akan menginstruksikan Google Cloud untuk mencari file yg bernama ''[[Dockerfile|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/Dockerfile]]'' kemudian membuat dan periksa hasil image sesuai configurasi di file tsb.
 ```bash
-REPOSITORY                     TAG   IMAGE ID       CREATED          SIZE
-gcr.io/my-project/hello-app    v1    25cfadb1bf28   10 seconds ago   54 MB
+REPOSITORY                              TAG   IMAGE ID       CREATED          SIZE
+gcr.io/my-project/Tutorial-Buka-Toko    v1    25cfadb1bf28   10 seconds ago   54 MB
 ```
 ==Create a container cluster==
 ==Deploy your app to the cluster==
