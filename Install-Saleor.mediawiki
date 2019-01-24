@@ -4,7 +4,9 @@ __TOC__
 ===Akun Google===
 Jika Anda belum mempunyai akun di Google maka sebelum kita memulai langkah mengelola sebuah proyek di Google kita perlu mendapatkan sebuah akun dengan cara mendaftar salah satu service di Google. 
 
-Cara yang paling umum dilakukan di Google adalah dengan mendaptar akun GMail. Setelah Anda mendapatkan Akun maka dengan Akun tersebut Anda bisa menggunakan semua fasilitas yang tersedia di layanan Google.
+Setelah Anda mendapatkan Akun maka dengan Akun tersebut Anda bisa menggunakan semua fasilitas yang tersedia di layanan Google.
+
+Cara yang paling umum dilakukan di Google adalah dengan mendaptar akun email via GMail. 
 ==Package your app into a Docker image==
 ```python
 gcloud config set project [PROJECT_ID]
