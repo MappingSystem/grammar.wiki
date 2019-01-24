@@ -42,7 +42,7 @@ Kemudian kita upload image ini ke GCR sehingga dapat dijalankan oleh GKE:
 ```bash
 gcloud auth configure-docker
 docker push gcr.io/${PROJECT_ID}/Tutorial-Buka-Toko:v1
-``
+```
 ==Create a container cluster==
 ==Deploy your app to the cluster==
 ==Expose your app to the Internet==
