@@ -44,11 +44,10 @@ gcloud auth configure-docker
 docker push gcr.io/${PROJECT_ID}/Tutorial-Buka-Toko:v1
 ```
 ==Menyiapkan Kluster==
-Setelah image yang ditempatkan di GCR dapat dijalankan oleh GKE maka kita perlu membuat ''kluster''. Kluster ini menampung ''Instances'' yang menjalankan ''Mesin Kubernetes'' terdiri dari 1 Master dan beberapa Cabang (default=3 Nodes).
-
 Jika akun Google Cloude Anda belum membuat Kluster silahkan klik gambar berikut kemudian tekan ''Buat Kluster'' pada Projek sesuai PROJECT_ID.
 [[<img src=https://chetabahana.files.wordpress.com/2019/01/kluster-kubernetes.png>|https://console.cloud.google.com/kubernetes/list?authuser=1&project=&folder&organizationId]]
-Setelah itu jalankan Nodes dari Kluster dengan perintah sebagai berikut:
+Setelah image yang ditempatkan di GCR dapat dijalankan oleh GKE maka kita perlu membuat ''kluster''. Kluster ini menampung ''Instances'' yang menjalankan ''Mesin Kubernetes'' terdiri dari 1 Master dan beberapa Cabang (default=3 Nodes).
+
 ```bash
 gcloud container clusters create tutorial-cluster --num-nodes=3
 ```
