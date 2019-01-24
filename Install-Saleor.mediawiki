@@ -5,12 +5,6 @@
 * https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html
 * https://github.com/stephenmoloney/saleor-helm/tree/master/deployment/helm#prerequisites
 
-* https://www.mediawiki.org/wiki/Help:Formatting
-
 ```python
 gcloud config set project [PROJECT_ID]
 ```
-
-
-
-* This is how to {{Font color||yellow|highlight part of a sentence}}.
