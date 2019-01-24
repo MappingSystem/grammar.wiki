@@ -1,0 +1,1 @@
+[[Getting Started|https://docs.getsaleor.com/en/latest/gettingstarted.html#getting-started]]
