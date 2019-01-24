@@ -10,6 +10,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
 * [Konsep Dasar](https://github.com/MarketLeader/marketleader.github.io/wiki)
 * [Project Tutorial](https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki)
 * [Google Sites API](https://github.com/MarketLeader/Google-Sites-API/wiki)
+* [Google Trends API]https://github.com/MarketLeader/Google-Trends-API/wiki)
 * [Google Content API](https://github.com/MarketLeader/Google-Content-API/wiki)
 * [Google AdWords API](https://github.com/MarketLeader/Google-AdWords-API/wiki)
 * [Tata Kelola Chetabahana](https://github.com/MarketLeader/Toko-Chetabahana/wiki)
