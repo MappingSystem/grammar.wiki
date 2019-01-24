@@ -35,7 +35,7 @@ docker images
 Langkah ini akan menginstruksikan Google Cloud untuk mencari file yg bernama ''[[Dockerfile|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/Dockerfile]]'' kemudian membuat image sesuai konfigurasi di file tsb dan test hasil seperti berikut:
 ```bash
 REPOSITORY                              TAG   IMAGE ID       CREATED          SIZE
-gcr.io/my-project/Tutorial-Buka-Toko    v1    25cfadb1bf28   10 seconds ago   54 MB
+gcr.io/my-project/tutorial-image        v1    25cfadb1bf28   10 seconds ago   54 MB
 ```
 ==Upload image ke registry==
 Kemudian kita upload image ini ke GCR sehingga dapat dijalankan oleh GKE:
