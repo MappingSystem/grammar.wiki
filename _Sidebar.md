@@ -12,7 +12,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
 * [Google Sites API](https://github.com/MarketLeader/Google-Sites-API/wiki)
 * [Google Content API](https://github.com/MarketLeader/Google-Content-API/wiki)
 * [Google AdWords API](https://github.com/MarketLeader/Google-AdWords-API/wiki)
-* [Project Implementasi](https://github.com/MarketLeader/Toko-Chetabahana/wiki)
+* [Implementasi Chetabahana](https://github.com/MarketLeader/Toko-Chetabahana/wiki)
 
 ### Daftar Isi
 * [[Beranda|Home]]
