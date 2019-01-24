@@ -5,7 +5,7 @@ Jadi untuk tutorial eCommerce kita bisa cari projek di GitHub yg sedang trend de
 
 https://github.com/search?o=desc&q=eCommerce+Django&s=stars&type=Repositories
 
-Dengan hasil pencaharian di atas maka kita dapatkan projek yg akan kita pakai yang bernama ''[[saleor|Apa Itu Saleor]]'' dari [[Mirumee Software|http://mirumee.com/]] kemudian kita fork kedalam organisasi.
+Dengan hasil pencaharian di atas maka kita dapatkan projek yg akan kita pakai yaitu yg bernama ''[[Apa Itu Saleor|Saleor|]]'' dari [[Mirumee Software|http://mirumee.com/]] kemudian kita fork kedalam organisasi.
 
 [[<img src=https://user-images.githubusercontent.com/5421321/47800694-19bec680-dd2d-11e8-8625-2ed7c690bc13.jpg>|https://github.com/MarketLeader/saleor]]
 
