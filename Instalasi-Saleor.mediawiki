@@ -44,6 +44,7 @@ gcloud auth configure-docker
 docker push gcr.io/${PROJECT_ID}/Tutorial-Buka-Toko:v1
 ```
 ==Create a container cluster==
+[[<img src=https://chetabahana.files.wordpress.com/2019/01/kluster-kubernetes.png|https://console.cloud.google.com/kubernetes/list?authuser=1&project=&folder&organizationId]]
 ==Deploy your app to the cluster==
 ==Expose your app to the Internet==
 ==Scale up your deployment==
