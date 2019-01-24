@@ -8,7 +8,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
 * [Pratinjau](https://github.com/chetabahana/chetabahana.github.io/wiki)
 * [Skema Kerja](https://marketleader.github.io/)
 * [Konsep Dasar](https://github.com/MarketLeader/marketleader.github.io/wiki)
-* [Tutorial Buka Toko](https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki)
+* [Project Tutorial](https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki)
 * [Google Sites API](https://github.com/MarketLeader/Google-Sites-API/wiki)
 * [Google Content API](https://github.com/MarketLeader/Google-Content-API/wiki)
 * [Google AdWords API](https://github.com/MarketLeader/Google-AdWords-API/wiki)
