@@ -11,11 +11,9 @@ Dengan hasil pencaharian di atas maka kita dapatkan projek yg akan kita pakai ya
 
 [[<img src=https://user-images.githubusercontent.com/5421321/47800694-19bec680-dd2d-11e8-8625-2ed7c690bc13.jpg>|https://github.com/MarketLeader/saleor]]
 
-[[Getting Started|https://docs.getsaleor.com/en/latest/gettingstarted.html#getting-started]]
-
+==Cara Instalasi==
 [[<img src=https://chetabahana.files.wordpress.com/2019/01/deploy-saleor.png>|https://github.com/mirumee/saleor/issues/3613]]
 
-==Issues==
 If a specific issue is keeping you back, Some details about it might be helpful.
 
 I used a kubernetes cluster to succesfully run the base saleor project in the cloud with public IP address and postgres running in Google Cloud as well.
