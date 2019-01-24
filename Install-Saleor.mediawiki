@@ -7,5 +7,9 @@
 
 * https://www.mediawiki.org/wiki/Help:Formatting
 
-
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
 gcloud config set project [PROJECT_ID]
