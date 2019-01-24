@@ -31,8 +31,9 @@ Kemudian dengan menggunakan PROJECT_ID kita buat image docker yang akan ditempat
 ```bash
 export PROJECT_ID="$(gcloud config get-value project -q)"
 docker build -t gcr.io/${PROJECT_ID}/Tutorial-Buka-Toko:v1 .
+docker images
 ```
-Langkah ini akan menginstruksikan Google Cloud untuk mencari file yg bernama ''[[Dockerfile|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/Dockerfile]]'' kemudian membuat image docker sesuai configurasi di file tsb.
+Langkah ini akan menginstruksikan Google Cloud untuk mencari file yg bernama ''[[Dockerfile|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/Dockerfile]]'' kemudian membuat dan periksa hasil image sesuai configurasi di file tsb.
 
 ==Create a container cluster==
 ==Deploy your app to the cluster==
