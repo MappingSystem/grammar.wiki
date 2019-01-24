@@ -99,7 +99,7 @@ gcloud container clusters delete tutorial-cluster
 * https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app
 * https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html
 * https://github.com/stephenmoloney/saleor-helm/tree/master/deployment/helm
-
+* https://stackoverflow.com/questions/49780218/docker-credential-gcloud-not-in-system-path
 
 
 
