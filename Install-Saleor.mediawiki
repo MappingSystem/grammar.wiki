@@ -1,11 +1,11 @@
 __TOC__
 
+==Persiapan==
 ==Package your app into a Docker image==
 ```python
 gcloud config set project [PROJECT_ID]
 ```
 
-==Run the container locally on your machine (optional)==
 ==Upload the image to a registry==
 ==Create a container cluster==
 ==Deploy your app to the cluster==
