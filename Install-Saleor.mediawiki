@@ -5,6 +5,16 @@
 * https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html
 * https://github.com/stephenmoloney/saleor-helm/tree/master/deployment/helm#prerequisites
 
+Package your app into a Docker image
+Run the container locally on your machine (optional)
+Upload the image to a registry
+Create a container cluster
+Deploy your app to the cluster
+Expose your app to the Internet
+Scale up your deployment
+Deploy a new version of your app
+
+
 ```python
 gcloud config set project [PROJECT_ID]
 ```
