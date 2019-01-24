@@ -67,7 +67,7 @@ NAME                                             ZONE           MACHINE_TYPE   P
 gke-tutorial-cluster-default-pool-f933fac2-23ww  us-central1-b  n1-standard-1               10.128.0.2   35.193.111.238  RUNNING
 gke-tutorial-cluster-default-pool-f933fac2-8mt4  us-central1-b  n1-standard-1               10.128.0.3   35.188.118.200  RUNNING
 gke-tutorial-cluster-default-pool-f933fac2-m2qn  us-central1-b  n1-standard-1               10.128.0.4   35.188.221.100  RUNNING
-```bash
+```
 ==Deploy your app to the cluster==
 ==Expose your app to the Internet==
 ==Scale up your deployment==
