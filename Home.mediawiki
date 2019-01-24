@@ -1,3 +1,5 @@
+__TOC__
+
 ==Kenapa Saleor==
 Dari penjelasan sebelumnya kita sudah tentukan pilihan untuk menggunakan bahasa pemrograman yg perkembangannya paling menjanjikan yaitu ''[[Phyton]]'' dengan frameworks ''[[Django]]''. 
 
