@@ -43,8 +43,31 @@ Kemudian kita upload image ini ke GCR sehingga dapat dijalankan oleh GKE:
 gcloud auth configure-docker
 docker push gcr.io/${PROJECT_ID}/Tutorial-Buka-Toko:v1
 ```
-==Create a container cluster==
+==Menyiapkan Kluster==
+Setelah image yang ditempatkan di GCR dapat dijalankan oleh GKE maka kita perlu membuat ''kluster''. Kluster ini menampung ''Instances'' yang menjalankan ''Mesin Kubernetes'' terdiri dari 1 Master dan beberapa Cabang (default=3 Nodes).
+
+Jika akun Google Cloude Anda belum membuat Kluster silahkan klik gambar berikut kemudian tekan ''Buat Kluster'' pada Projek sesuai PROJECT_ID.
 [[<img src=https://chetabahana.files.wordpress.com/2019/01/kluster-kubernetes.png>|https://console.cloud.google.com/kubernetes/list?authuser=1&project=&folder&organizationId]]
+Setelah itu jalankan Nodes dari Kluster dengan perintah sebagai berikut:
+```bash
+gcloud container clusters create tutorial-cluster --num-nodes=3
+```
+Output
+```bash
+NAME              LOCATION       MASTER_VERSION  MASTER_IP      MACHINE_TYPE   NODE_VERSION   NUM_NODES  STATUS
+tutorial-cluster  us-central1-b  1.10.11-gke.1   35.202.195.36  n1-standard-1  1.10.11-gke.1  3          RUNNING
+```
+Untuk melihat detil
+```bash
+gcloud compute instances list
+```
+Output
+```bash
+NAME                                             ZONE           MACHINE_TYPE   PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP     STATUS
+gke-tutorial-cluster-default-pool-f933fac2-23ww  us-central1-b  n1-standard-1               10.128.0.2   35.193.111.238  RUNNING
+gke-tutorial-cluster-default-pool-f933fac2-8mt4  us-central1-b  n1-standard-1               10.128.0.3   35.188.118.200  RUNNING
+gke-tutorial-cluster-default-pool-f933fac2-m2qn  us-central1-b  n1-standard-1               10.128.0.4   35.188.221.100  RUNNING
+```bash
 ==Deploy your app to the cluster==
 ==Expose your app to the Internet==
 ==Scale up your deployment==
