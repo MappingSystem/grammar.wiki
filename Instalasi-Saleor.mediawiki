@@ -37,7 +37,7 @@ Langkah ini akan menginstruksikan Google Cloud untuk mencari file yg bernama ''[
 REPOSITORY                              TAG   IMAGE ID       CREATED          SIZE
 gcr.io/my-project/tutorial-app        v1    25cfadb1bf28   10 seconds ago   54 MB
 ```
-==Upload image ke registry==
+===Upload ke registry===
 Kemudian kita upload image ini ke GCR sehingga dapat dijalankan oleh GKE:
 ```bash
 gcloud auth configure-docker
