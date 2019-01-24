@@ -7,6 +7,13 @@ Jika Anda belum mempunyai akun di Google maka sebelum kita memulai langkah menge
 Setelah Anda mendapatkan Akun maka dengan Akun tersebut Anda bisa menggunakan semua fasilitas yang tersedia di layanan Google.
 
 Cara yang paling umum dilakukan di Google adalah dengan mendaptar akun email via GMail. 
+===Banyak Akun===
+
+Jika Anda mempunyai akun lebih dari satu maka sebaiknya Anda keluar atau logout dari semua Akun.  Kemudian masuk atau login kembali di salah satu Akun yang akan Anda gunakan dalam proyek yang akan Anda buat di Google. 
+
+Hal ini penting dilakukan karena Google akan memilih untuk menampilkan salah satu akun Anda yang paling pertama masuk. 
+
+Setelah Anda login dengan akun yang Anda pilih maka Anda bisa masuk kembali ke akun Anda lainnya di Google.
 ==Package your app into a Docker image==
 ```python
 gcloud config set project [PROJECT_ID]
