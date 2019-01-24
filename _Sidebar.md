@@ -19,4 +19,4 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
     * [[Apa Itu Saleor]]
     * [[Apa itu Docker]]
     * [[Apa Itu Kubernetes]]
-* Instalasi Saleor di Google Cloud]]
+* [[Instalasi Saleor]]
