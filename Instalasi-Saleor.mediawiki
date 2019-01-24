@@ -17,6 +17,7 @@ Setelah Anda login dengan akun yang Anda pilih maka Anda bisa masuk kembali ke a
 ==Package your app into a Docker image==
 ```python
 gcloud config set project [PROJECT_ID]
+gcloud config set compute/zone us-central1-b
 ```
 
 ==Upload the image to a registry==
