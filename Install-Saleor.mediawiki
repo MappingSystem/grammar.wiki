@@ -1,3 +1,4 @@
+__TOC__
 
 * https://github.com/mirumee/saleor/issues/3613
 * https://saleor.readthedocs.io/en/latest/deployment/docker.html
@@ -5,7 +6,7 @@
 * https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html
 * https://github.com/stephenmoloney/saleor-helm/tree/master/deployment/helm#prerequisites
 
-Package your app into a Docker image
+==Package your app into a Docker image==
 Run the container locally on your machine (optional)
 Upload the image to a registry
 Create a container cluster
