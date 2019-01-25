@@ -1,0 +1,82 @@
+==Membuat Aplikasi==
+Langkah selanjutnya kita siapkan image untuk kita upload ke Google Kubernetes Engine (GKE). GKE ini dapat menerima image dari docker, untuk itu kita clone projek kita di GitHub sebagai berikut:
+```python
+git clone https://github.com/MarketLeader/Tutorial-Buka-Toko
+cd Tutorial-Buka-Toko
+```
+Kemudian dengan menggunakan PROJECT_ID kita buat image docker yang akan ditempatkan di ''[[Google Container Registry|https://cloud.google.com/container-registry]]'' (GCR) sebagai berikut:
+```bash
+export PROJECT_ID="$(gcloud config get-value project -q)"
+docker build -t gcr.io/${PROJECT_ID}/tutorial-app:v1 .
+docker images
+```
+Langkah ini akan menginstruksikan Google Cloud untuk mencari file yg bernama ''[[Dockerfile|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/Dockerfile]]'' kemudian membuat image sesuai konfigurasi di file tsb dan test hasil seperti berikut:
+```bash
+REPOSITORY                              TAG   IMAGE ID       CREATED          SIZE
+gcr.io/my-project/tutorial-app        v1    25cfadb1bf28   10 seconds ago   54 MB
+```
+===Upload ke registry===
+Kemudian kita upload image ini ke GCR sehingga dapat dijalankan oleh GKE:
+```bash
+gcloud auth configure-docker
+docker push gcr.io/${PROJECT_ID}/tutorial-app:v1
+```
+===Menyiapkan Kluster===
+Jika akun Google Cloude Anda belum membuat Kluster silahkan klik gambar berikut kemudian tekan ''Buat Kluster'' pada Projek sesuai PROJECT_ID.
+[[<img src=https://chetabahana.files.wordpress.com/2019/01/kluster-kubernetes.png>|https://console.cloud.google.com/kubernetes/list?authuser=1&project=&folder&organizationId]]
+
+Setelah image yang ditempatkan di GCR dapat dijalankan oleh GKE maka kita perlu membuat ''[[Kluster|https://cloud.google.com/kubernetes-engine/docs/concepts/cluster-architecture]]''. Kluster ini menampung ''[[Instances|https://cloud.google.com/compute]]'' yang menjalankan ''[[Mesin Kubernetes|https://kubernetes.io/]]'' terdiri dari 1 Master dan beberapa Cabang ''[[(default=3 Nodes)|https://cloud.google.com/sdk/gcloud/reference/container/clusters/create#--num-nodes]]''.
+
+```bash
+gcloud container clusters create tutorial-cluster --num-nodes=3
+```
+Output
+```bash
+NAME              LOCATION       MASTER_VERSION  MASTER_IP      MACHINE_TYPE   NODE_VERSION   NUM_NODES  STATUS
+tutorial-cluster  us-central1-b  1.10.11-gke.1   35.202.195.36  n1-standard-1  1.10.11-gke.1  3          RUNNING
+```
+Untuk melihat detil
+```bash
+gcloud compute instances list
+```
+Output
+```bash
+NAME                                             ZONE           MACHINE_TYPE   PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP     STATUS
+gke-tutorial-cluster-default-pool-f933fac2-23ww  us-central1-b  n1-standard-1               10.128.0.2   35.193.111.238  RUNNING
+gke-tutorial-cluster-default-pool-f933fac2-8mt4  us-central1-b  n1-standard-1               10.128.0.3   35.188.118.200  RUNNING
+gke-tutorial-cluster-default-pool-f933fac2-m2qn  us-central1-b  n1-standard-1               10.128.0.4   35.188.221.100  RUNNING
+```
+===Deploy ke kluster===
+```bash
+kubectl run tutorial-web --image=gcr.io/${PROJECT_ID}/tutorial-app:v1 --port 8080
+kubectl get pods
+```
+==Expose ke Internet==
+```bash
+kubectl expose deployment tutorial-web --type=LoadBalancer --port 80 --target-port 8080
+kubectl get service
+```
+===Scale up===
+kubectl scale deployment tutorial-web  --replicas=3
+kubectl get deployment tutorial-web
+```
+===Deploy versi terbaru===
+```bash
+docker build -t gcr.io/${PROJECT_ID}/tutorial-app:v2 .
+docker push gcr.io/${PROJECT_ID}/tutorial-app:v2
+kubectl set image deployment/tutorial-web tutorial-web=gcr.io/${PROJECT_ID}/tutorial-app:v2
+```
+===Unistall===
+```bash
+kubectl delete service tutorial-web
+gcloud container clusters delete tutorial-cluster
+```
+==Referensi==
+* https://github.com/mirumee/saleor/issues/3613
+* https://saleor.readthedocs.io/en/latest/deployment/docker.html
+* https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app
+* https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html
+* https://github.com/stephenmoloney/saleor-helm/tree/master/deployment/helm
+
+
+
