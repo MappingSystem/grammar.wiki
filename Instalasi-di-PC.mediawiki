@@ -1,24 +1,27 @@
 ```bash
 choco install docker --version 1.13.1
 ```
-
-```bash
+```phyton
 C:\Program Files\Google\Cloud SDK>docker version
+```
+Output
+```bash
 Client:
- Version:      1.10.2
- API version:  1.22
- Go version:   go1.5.3
- Git commit:   c3959b1
- Built:        Mon Feb 22 22:37:33 2016
+ Version:      1.13.1
+ API version:  1.26
+ Go version:   go1.7.5
+ Git commit:   092cba3
+ Built:        Wed Feb  8 08:47:51 2017
  OS/Arch:      windows/386
 
 Server:
  Version:      18.09.1
- API version:  1.39
+ API version:  1.39 (minimum version 1.12)
  Go version:   go1.10.6
  Git commit:   4c52b90
  Built:        Wed Jan  9 19:41:57 2019
  OS/Arch:      linux/amd64
+ Experimental: false
 ```
 
 ```phyton
