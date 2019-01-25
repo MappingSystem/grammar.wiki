@@ -9,3 +9,4 @@ Anda dapat menggunakan salah satu project untuk mengelola semua aplikasi, atau A
 * https://cloud.google.com/dns/docs/quickstart
 * https://console.cloud.google.com/flows/enableapi?apiid=dns
 * https://cloud.google.com/docs/authentication/production?hl=in
+* https://www.onepagezen.com/transfer-domain-google-cloud-platform/
