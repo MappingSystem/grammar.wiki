@@ -21,4 +21,4 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
     * [[Apa itu Docker]]
     * [[Apa Itu Kubernetes]]
 * [[Instalasi Saleor]]
-    * [[Instalasi di PC]]
+    * [[Instalasi di PC Win32]]
