@@ -1,0 +1,18 @@
+```bash
+C:\Program Files\Google\Cloud SDK>docker version
+Client:
+ Version:      1.10.2
+ API version:  1.22
+ Go version:   go1.5.3
+ Git commit:   c3959b1
+ Built:        Mon Feb 22 22:37:33 2016
+ OS/Arch:      windows/386
+
+Server:
+ Version:      18.09.1
+ API version:  1.39
+ Go version:   go1.10.6
+ Git commit:   4c52b90
+ Built:        Wed Jan  9 19:41:57 2019
+ OS/Arch:      linux/amd64
+```
