@@ -20,7 +20,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
     * [[Apa Itu Saleor]]
     * [[Apa itu Docker]]
     * [[Apa Itu Kubernetes]]
-* [[Instalasi Saleor]]
+* [[Menyiapkan Aplikasi]]
     * [[Instalasi di Cloud]]
     * [[Instalasi di PC Win32]]
     * [[Setel Database]]
