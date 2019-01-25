@@ -35,5 +35,5 @@ C:\Users\Chetabahana\.docker\config.json configured to use this credential helpe
 
 ==Referensi==
 * ''[[Installing and Running Docker on 32-bit Windows|https://medium.com/@chrispatten/installing-and-running-docker-on-32-bit-windows-d18b95ee1fc3]]''
-* ''[[chocolatey: Docker 1.13.1 for 32 bit|https://chocolatey.org/packages/docker/1.13.1]]''
+* ''[[Chocolatey: Docker 1.13.1 for 32 bit|https://chocolatey.org/packages/docker/1.13.1]]''
 * ''[[docker-credential-gcloud not in system PATH|https://stackoverflow.com/questions/49780218/docker-credential-gcloud-not-in-system-path]]''
