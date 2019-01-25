@@ -25,4 +25,4 @@ I used a kubernetes cluster to succesfully run the base saleor project in the cl
 
 Note if you use windows 32 bit see 
 * ''[[Installing and Running Docker on 32-bit Windows|https://medium.com/@chrispatten/installing-and-running-docker-on-32-bit-windows-d18b95ee1fc3]]''
-* ''[[Docker 1.9.1 for 32 bit|https://chocolatey.org/packages/docker/1.9.1]]''
+* ''[[Docker 1.13.1 for 32 bit|https://chocolatey.org/packages/docker/1.13.1]]''
