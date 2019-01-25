@@ -1,10 +1,30 @@
 On PowerShell
 ```bash
+iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))
 choco install docker --version 1.13.1
+choco install docker-machine
+docker-machine start default
+docker-machine env
+```
+
+Output
+```bash
+SET DOCKER_TLS_VERIFY=1
+SET DOCKER_HOST=tcp://192.168.99.100:2376
+SET DOCKER_CERT_PATH=C:\Users\Chetabahana\.docker\machine\machines\default
+SET DOCKER_MACHINE_NAME=default
+SET COMPOSE_CONVERT_WINDOWS_PATHS=true
+REM Run this command to configure your shell:
+REM     @FOR /f "tokens=*" %i IN ('"C:\ProgramData\chocolatey\lib\docker-machine\bin\docker-machine.exe" env') DO @%i
 ```
 
 On Google Cloud
 ```phyton
+SET DOCKER_TLS_VERIFY=1
+SET DOCKER_HOST=tcp://192.168.99.100:2376
+SET DOCKER_CERT_PATH=C:\Users\Chetabahana\.docker\machine\machines\default
+SET DOCKER_MACHINE_NAME=default
+SET COMPOSE_CONVERT_WINDOWS_PATHS=true
 docker version
 ```
 Output
@@ -45,6 +65,6 @@ docker push gcr.io/${PROJECT_ID}/tutorial-app:v1
 
 ==Referensi==
 * ''[[Installing GitHub Dekstop on win32|https://central.github.com/deployments/desktop/desktop/latest/win32]]''
-* ''[[Installing Docker on 32-bit Windows|https://medium.com/@chrispatten/installing-and-running-docker-on-32-bit-windows-d18b95ee1fc3]]''
+* ''[[Installing Docker on 32-bit Windows|Installing the Docker Client CLI on 32-bit Windows]]''
 * ''[[Chocolatey: Docker 1.13.1 for 32 bit|https://chocolatey.org/packages/docker/1.13.1]]''
 * ''[[docker-credential-gcloud not in system PATH|https://stackoverflow.com/questions/49780218/docker-credential-gcloud-not-in-system-path]]''
