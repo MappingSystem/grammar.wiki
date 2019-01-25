@@ -1,1 +1,8 @@
+Daftarkan aplikasi Anda untuk Google Cloud DNS API di Google Cloud Platform
+Google Cloud Platform memungkinkan Anda untuk mengelola aplikasi dan memantau penggunaan API.
+
+Pilih sebuah project di mana aplikasi Anda akan didaftarkan
+Anda dapat menggunakan salah satu project untuk mengelola semua aplikasi, atau Anda dapat membuat project berbeda untuk setiap aplikasi.
+
+
 https://cloud.google.com/dns/docs/quickstart
