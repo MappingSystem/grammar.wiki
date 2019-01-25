@@ -23,5 +23,5 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
 * [[Menyiapkan Aplikasi]]
     * [[Instalasi di Cloud]]
     * [[Instalasi di PC Win32]]
-    * [[Setel Database]]
+    * [[Instalasi Database]]
     * [[Setel Domain]]
