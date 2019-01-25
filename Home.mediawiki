@@ -23,6 +23,3 @@ I used a kubernetes cluster to succesfully run the base saleor project in the cl
 * Go to your workload and pick ''[[Expose|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#step_6_expose_your_application_to_the_internet]]'' in the top to create a public IP pointing to your application.
 * Setup ''[[Postgres|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#installation]]'' in cloud. Many options, I went with their "Cloud SQL" solution, which was quite straightforward.
 
-Note if you use windows 32 bit see 
-* ''[[Installing and Running Docker on 32-bit Windows|https://medium.com/@chrispatten/installing-and-running-docker-on-32-bit-windows-d18b95ee1fc3]]''
-* ''[[Docker 1.13.1 for 32 bit|https://chocolatey.org/packages/docker/1.13.1]]''
