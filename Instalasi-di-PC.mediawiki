@@ -1,4 +1,4 @@
-```dos
+```bash
 choco install docker --version 1.13.1
 ```
 
