@@ -71,6 +71,52 @@ kubectl set image deployment/tutorial-web tutorial-web=gcr.io/${PROJECT_ID}/tuto
 kubectl delete service tutorial-web
 gcloud container clusters delete tutorial-cluster
 ```
+===Reistall===
+```bash
+SET PROJECT_ID="$(gcloud config get-value project -q)"
+
+kubectl delete service tutorial-web 
+gcloud container clusters delete cluster-zone-a --zone=asia-southeast1-a
+gcloud container clusters delete cluster-zone-b --zone=asia-southeast1-b
+gcloud container clusters delete cluster-zone-c --zone=asia-southeast1-c
+
+gcloud config set compute/region asia-southeast1
+export REGION="asia-southeast1"
+
+export CLUSTER="cluster-zone-a"
+gcloud config set compute/zone asia-southeast1-a
+export ZONE="asia-southeast1-a"
+
+gcloud config list
+gcloud container clusters create $CLUSTER \
+--zone=${ZONE} --num-nodes=1 --preemptible \
+--enable-autoscaling --min-nodes=1 --max-nodes=2 \
+--enable-autorepair --enable-autoupgrade --enable-basic-auth \
+--issue-client-certificate
+
+export CLUSTER="cluster-zone-b"
+gcloud config set compute/zone asia-southeast1-b
+export ZONE="asia-southeast1-b"
+
+gcloud config list
+gcloud container clusters create $CLUSTER \
+--zone=${ZONE} --num-nodes=1 --preemptible \
+--enable-autoscaling --min-nodes=1 --max-nodes=2 \
+--enable-autorepair --enable-autoupgrade --enable-basic-auth \
+--issue-client-certificate
+
+export CLUSTER="cluster-zone-c"
+gcloud config set compute/zone asia-southeast1-c
+export ZONE="asia-southeast1-c"
+
+gcloud config list
+gcloud container clusters create $CLUSTER \
+--zone=${ZONE} --num-nodes=1 --preemptible \
+--enable-autoscaling --min-nodes=1 --max-nodes=2 \
+--enable-autorepair --enable-autoupgrade --enable-basic-auth \
+--issue-client-certificate
+```
+
 ==Referensi==
 * https://github.com/mirumee/saleor/issues/3613
 * https://saleor.readthedocs.io/en/latest/deployment/docker.html
