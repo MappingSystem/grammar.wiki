@@ -5,7 +5,7 @@ Google Cloud Platform memungkinkan Anda untuk mengelola aplikasi dan memantau pe
 Pilih sebuah project di mana aplikasi Anda akan didaftarkan
 Anda dapat menggunakan salah satu project untuk mengelola semua aplikasi, atau Anda dapat membuat project berbeda untuk setiap aplikasi.
 
-
+* https://cloud.google.com/dns/zones/?hl=in
 * https://cloud.google.com/dns/docs/quickstart
 * https://console.cloud.google.com/flows/enableapi?apiid=dns
 * https://cloud.google.com/docs/authentication/production?hl=in
