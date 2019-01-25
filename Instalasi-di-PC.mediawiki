@@ -32,3 +32,6 @@ Output
 ```bash
 C:\Users\Chetabahana\.docker\config.json configured to use this credential helper for GCR registries
 ```
+
+==Referensi==
+* https://stackoverflow.com/questions/49780218/docker-credential-gcloud-not-in-system-path
