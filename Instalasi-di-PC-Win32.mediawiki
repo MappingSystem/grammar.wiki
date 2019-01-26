@@ -88,6 +88,7 @@ docker-machine env
 @FOR /f "tokens=*" %i IN ('"C:\ProgramData\chocolatey\lib\docker-machine\bin\docker-machine.exe" env') DO @%i
 
 docker version
+docker system prune -f
 docker build -t gcr.io/%PROJECT_ID%/chetabahana-app:v1.0.0 .
 
 docker images
