@@ -25,3 +25,5 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
     * [[Instalasi di PC Win32]]
     * [[Instalasi Database]]
     * [[Setel Domain]]
+* [[Menyetel Aplikasi]]
+    * [[Belakang Layar]]
