@@ -116,7 +116,19 @@ gcloud container clusters create $CLUSTER \
 --enable-autorepair --enable-autoupgrade --enable-basic-auth \
 --issue-client-certificate
 ```
-
+Jalankan
+```bash
+gcloud compute instances list
+```
+Output
+```bash
+NAME                                           ZONE               MACHINE_TYPE   PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP     STATUS
+gke-cluster-zone-a-default-pool-6d271c23-2kn8  asia-southeast1-a  n1-standard-1  true         10.148.0.6   35.187.254.63   RUNNING
+gke-cluster-zone-b-default-pool-c91eed2b-1sq1  asia-southeast1-b  n1-standard-1  true         10.148.0.8   35.187.249.45   RUNNING
+gke-cluster-zone-b-default-pool-c91eed2b-lj4v  asia-southeast1-b  n1-standard-1  true         10.148.0.7   35.247.167.36   RUNNING
+gke-cluster-zone-c-default-pool-76541e4a-bs06  asia-southeast1-c  n1-standard-1  true         10.148.0.9   35.247.189.230  RUNNING
+gke-cluster-zone-c-default-pool-76541e4a-dgv2  asia-southeast1-c  n1-standard-1  true         10.148.0.10  35.198.221.75   RUNNING
+```
 ==Referensi==
 * https://github.com/mirumee/saleor/issues/3613
 * https://saleor.readthedocs.io/en/latest/deployment/docker.html
