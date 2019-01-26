@@ -64,7 +64,7 @@ docker push gcr.io/${PROJECT_ID}/tutorial-app:v1
 ```
 
 ==''Summary''==
-```bash
+```dos
 gcloud components update
 
 gcloud config set compute/region asia-southeast1
