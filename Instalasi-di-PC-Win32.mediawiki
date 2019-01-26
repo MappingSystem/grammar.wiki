@@ -63,7 +63,8 @@ docker push gcr.io/${PROJECT_ID}/tutorial-app:v1
 ```
 
 
-==Referensi==
+==''Referensi''==
+* [[How To Set Windoes Environment Variables|https://www.twilio.com/blog/2017/01/how-to-set-environment-variables.html]]
 * ''[[Option B: Use command-line tools locally|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#option_b_use_command-line_tools_locally]]''
 * ''[[Installing GitHub Dekstop on win32|https://central.github.com/deployments/desktop/desktop/latest/win32]]''
 * ''[[Installing Docker on 32-bit Windows|https://thesocietea.org/2016/04/installing-the-docker-client-cli-on-32-bit-windows/]]''
