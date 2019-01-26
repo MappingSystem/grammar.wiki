@@ -91,6 +91,9 @@ docker version
 docker build -t gcr.io/%PROJECT_ID%/chetabahana-app:v1.0.0 .
 
 docker images
+docker run --rm -p 8080:8080 gcr.io/%PROJECT_ID%/chetabahana-app:v1.0.0
+
+curl http://localhost:8080
 docker push gcr.io/%PROJECT_ID%/chetabahana-app:v1.0.0
 ```
 ===Di Cloud Shell===
