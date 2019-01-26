@@ -101,7 +101,9 @@ gcloud config list
 
 export PROJECT_ID="$(gcloud config get-value project -q)"
 
+kubectl get deployments --all-namespaces
 kubectl delete deployment chetabahana-web
+
 kubectl run chetabahana-web --image=gcr.io/${PROJECT_ID}/chetabahana-app:v1.0.0 --port 8080
 kubectl get pods
 
