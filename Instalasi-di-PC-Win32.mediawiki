@@ -101,7 +101,7 @@ gcloud config list
 
 export PROJECT_ID="$(gcloud config get-value project -q)"
 
-kubectl run tutorial-web --image=gcr.io/${PROJECT_ID}/tutorial-app:v1 --port 8080
+kubectl run chetabahana-web --image=gcr.io/${PROJECT_ID}/chetabahana-app:v1.0.0 --port 8080
 kubectl get pods
 
 kubectl expose deployment chetabahana-web --type=LoadBalancer --port 80 --target-port 8080
