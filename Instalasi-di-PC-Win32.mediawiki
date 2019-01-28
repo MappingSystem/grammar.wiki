@@ -77,7 +77,7 @@ gcloud config list
 echo %PROJECT_ID%
 echo %SECRET_KEY%
 
-cd C:\Users\Chetabahana\GitHub
+cd C:\Users\Chetabahana\Development\GitHub
 if exist Tutorial-Buka-Toko ( rmdir /s /q Tutorial-Buka-Toko )
 git clone https://github.com/MarketLeader/Tutorial-Buka-Toko --branch Chetabahana --single-branch     
 
