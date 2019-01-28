@@ -1,4 +1,4 @@
-Dengan mendaftar di layanan spt ''[[Codefresh|https://g.codefresh.io/signup?ref=ByhLQyoQ4]]'' ada dapat melakukan otomatisasi robot (Built»Test»Deploy) dalam membuat aplikasi Anda dengan ''[[Docker|https://www.docker.com/]]'' dan menjalankannya di ''[[Google Cloud|https://cloud.google.com/]]''.
+Dengan mendaftar layanan spt ''[[Codefresh|https://g.codefresh.io/signup?ref=ByhLQyoQ4]]'' kita bisa otomatisasi robot (Built»Test»Deploy) dalam membuat aplikasi Anda dengan ''[[Docker|https://www.docker.com/]]'' dan menjalankannya di ''[[Google Cloud|https://cloud.google.com/]]''.
 
 __TOC__
 
