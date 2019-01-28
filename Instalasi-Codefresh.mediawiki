@@ -1,3 +1,8 @@
 Dengan mendaftar di layanan ''[[Codefresh|https://g.codefresh.io/signup?ref=ByhLQyoQ4]]'' ada dapat melakukan otomatisasi robot (Built»Test»Deploy) dalam membuat aplikasi Anda dengan ''[[Docker|https://www.docker.com/]]'' dan menyimpannya di ''[[Google Registry (GCR)|https://cloud.google.com/container-registry/]]''.
 
 __TOC__
+
+==Integrasi==
+Untuk membuat akun Anda bisa masuk dengan akun Gpogle Anda di ataupun akun Anda GitHub, GirLab, BitBicket, dan Azure. Karena kita menyiapkan aplikasi kita di Google maka saya anjurkan untuk menggunakan Akun Google Anda yang Anda gunakan di Google Cloud. 
+
+Setelah Anda mendapatkan akun Codefresh maka langkah pertama adalah integrasikan semua akun Git Anda kedalam Akun Codefresh. Langkah ini bisa kita integrasikan Git, Docker Registry, Kubernetes, Helm, Slack, dan Cloud Storage.
