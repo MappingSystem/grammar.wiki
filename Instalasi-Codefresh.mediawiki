@@ -3,6 +3,6 @@ Dengan mendaftar di layanan ''[[Codefresh|https://g.codefresh.io/signup?ref=ByhL
 __TOC__
 
 ==Integrasi==
-Untuk membuat akun Anda bisa masuk dengan akun Gpogle Anda di ataupun akun Anda GitHub, GirLab, BitBicket, dan Azure. Karena kita menyiapkan aplikasi kita di Google maka saya anjurkan untuk menggunakan Akun Google Anda yang Anda gunakan di Google Cloud. 
+Untuk membuat akun Anda bisa masuk dengan akun Google Anda di ataupun akun project Anda di ''GitHub, GitLab, BitBucket, dan Azure''. Karena kita menyiapkan aplikasi kita di Google maka saya anjurkan untuk menggunakan Akun Google Anda yang Anda gunakan di Google Cloud. 
 
-Setelah Anda mendapatkan akun Codefresh maka langkah pertama adalah integrasikan semua akun Git Anda kedalam Akun Codefresh. Langkah ini bisa kita integrasikan Git, Docker Registry, Kubernetes, Helm, Slack, dan Cloud Storage.
+Setelah Anda mendapatkan akun Codefresh maka langkah pertama adalah menyambungkan semua akun Git Anda kedalam Akun Codefresh. Langkah ini bisa kita ''[[integrasikan|https://g.codefresh.io/account-admin/account-conf/integration]]'' kan ''Git, Docker Registry, Kubernetes, Helm, Slack, dan Cloud Storage''.
