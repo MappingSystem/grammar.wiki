@@ -2,7 +2,7 @@
 Langkah selanjutnya kita siapkan image untuk kita upload ke Google Kubernetes Engine (GKE). GKE ini dapat menerima image dari docker, untuk itu kita clone projek kita di GitHub sebagai berikut:
 ```python
 export PROJECT_ID="$(gcloud config get-value project -q)"
-echo ${PROJECT_ID}
+echo "${PROJECT_ID}"
 
 git clone https://github.com/MarketLeader/Tutorial-Buka-Toko
 cd Tutorial-Buka-Toko
