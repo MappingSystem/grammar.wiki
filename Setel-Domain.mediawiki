@@ -5,9 +5,10 @@ Google Cloud Platform memungkinkan Anda untuk mengelola aplikasi dan memantau pe
 Pilih sebuah project di mana aplikasi Anda akan didaftarkan
 Anda dapat menggunakan salah satu project untuk mengelola semua aplikasi, atau Anda dapat membuat project berbeda untuk setiap aplikasi.
 
+* [[Domain Google|https://domains.google.com/]]
+* [[Meneruskan domain Google Anda|https://support.google.com/domains/answer/4522141?hl=id#301-302]]
 * https://cloud.google.com/dns/zones/?hl=in
 * https://cloud.google.com/dns/docs/quickstart
 * https://console.cloud.google.com/flows/enableapi?apiid=dns
 * https://cloud.google.com/docs/authentication/production?hl=in
 * https://www.onepagezen.com/transfer-domain-google-cloud-platform/
-* [[Meneruskan domain Google Anda|https://support.google.com/domains/answer/4522141?hl=id#301-302]]
