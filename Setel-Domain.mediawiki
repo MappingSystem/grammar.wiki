@@ -10,4 +10,4 @@ Anda dapat menggunakan salah satu project untuk mengelola semua aplikasi, atau A
 * https://console.cloud.google.com/flows/enableapi?apiid=dns
 * https://cloud.google.com/docs/authentication/production?hl=in
 * https://www.onepagezen.com/transfer-domain-google-cloud-platform/
-* [[|Meneruskan domain Google Anda|https://support.google.com/domains/answer/4522141?hl=id#301-302]]
+* [[Meneruskan domain Google Anda|https://support.google.com/domains/answer/4522141?hl=id#301-302]]
