@@ -1,3 +1,3 @@
-Dengan mendaftar di layanan ''[[Codefresh|ttps://g.codefresh.io]]'' ada dapat melakukan otomatisasi robot (Built»Test»Deploy) dalam membuat aplikasi Anda dengan ''[[Docker|https://www.docker.com/]]'' dan menyimpannya di ''[[Google Registry (GCR)|https://cloud.google.com/container-registry/]]''.
+Dengan mendaftar di layanan ''[[Codefresh|https://g.codefresh.io]]'' ada dapat melakukan otomatisasi robot (Built»Test»Deploy) dalam membuat aplikasi Anda dengan ''[[Docker|https://www.docker.com/]]'' dan menyimpannya di ''[[Google Registry (GCR)|https://cloud.google.com/container-registry/]]''.
 
 __TOC__
