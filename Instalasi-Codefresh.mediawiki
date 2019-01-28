@@ -1,0 +1,3 @@
+Dengan mendaftar di layanan Codefresh ada dapat melakukan otomatisasi dalam membuat aplikasi Anda dengan Docker dan menyimpannya di Google Registry (GCR).
+
+__TOC__
