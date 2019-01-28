@@ -12,3 +12,4 @@ Anda dapat menggunakan salah satu project untuk mengelola semua aplikasi, atau A
 * https://console.cloud.google.com/flows/enableapi?apiid=dns
 * https://cloud.google.com/docs/authentication/production?hl=in
 * https://www.onepagezen.com/transfer-domain-google-cloud-platform/
+* https://cloud.google.com/kubernetes-engine/docs/tutorials/configuring-domain-name-static-ip
