@@ -19,3 +19,5 @@ Halaman statik ini akan kita buat di belakang layar via beberapa API di GAE yang
 Jadi keuntungannya selain halaman akan tampil lebih cepat dan murah karena statik tapi juga akan mengalami perubahan dengan menggunakan hasil analisa data yang diproses di belakang layar sedemikian rupa agar tampil efektif sebagai layanan layaknya halaman dinamik. 
 
 Kita sebaiknya konsentrasikan branding bisnis maupun optimasi tampilan hanya di domain utama. Jikapun Anda ingin optimalkan subdomain untuk meningkatkan brand Anda maka Anda bisa arahkan ke konten Anda di Google Site maupun ke Blogspot secara gratis.
+
+Kedepan jika bisnis Anda berjalan baik maka Anda pun bisa membayar beban tagihan lebih tinggi untuk tingkatkan layanan kepada langganan. Anda bisa meningkatkan konfigurasi web provider dengan mengbil level layanan yang lebih tinggi sesuai peningkatan omset bisnis yang Anda jalankan.
