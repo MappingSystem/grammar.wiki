@@ -10,6 +10,7 @@ Alasan utama dari skema ini adalah faktor biaya, karena selain penagihan dalam m
 
 Alasan lain selain faktor biaya adalah faktor keamanan data, dengan tanpa arahkan domain maka keamanan di dapur bisnis kita akan lebih tinggi. 
 
+===Domain Utama===
 Untuk domain utama akan kita arahkan ke (Cloud Storage GCS) yang biaya nya paling murah karena halaman yang ditampilkan adalah halaman statik. 
 
 Halaman statik justeru akan mengoptimalkan web karena pantauan mesin pencaharian akan mendapatkan kecepatan tampilan dan keamanan data yang lebih tinggi dibanding halaman dinamik yang memerlukan pengoperasian bahasa pemrograman di server. 
@@ -18,6 +19,7 @@ Halaman statik ini akan kita buat di belakang layar via beberapa API di GAE yang
 
 Jadi keuntungannya selain halaman akan tampil lebih cepat dan murah karena statik tapi juga akan mengalami perubahan dengan menggunakan hasil analisa data yang diproses di belakang layar sedemikian rupa agar tampil efektif sebagai layanan layaknya halaman dinamik. 
 
+===Optimasi Branding===
 Kita sebaiknya konsentrasikan branding bisnis maupun optimasi tampilan hanya di domain utama. Jikapun Anda ingin optimalkan subdomain untuk meningkatkan brand Anda maka Anda bisa arahkan ke konten Anda di Google Site maupun ke Blogspot secara gratis.
 
 Konfigurasi ini memang akan perlu setelan yang lebih rumit namun setidaknya bisa saya tawarkan kepada Anda yang perlu menekan biaya operasi karena baru mulai berbisnis online.
