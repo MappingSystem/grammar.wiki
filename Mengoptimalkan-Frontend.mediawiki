@@ -16,6 +16,6 @@ Halaman statik justeru akan mengoptimalkan web karena pantauan mesin pencaharian
 
 Halaman statik ini akan kita buat di belakang layar via beberapa API di GAE yang dioperasikan secara terjadwal menggunakan hasil perhitungan komputer yang diolah di GCE. 
 
-Jadi keuntungannya selain halaman akan tampil lebih cepat dan murah karena statik tapi juga akan mengalami perubahan dengan menggunakan hasil analisa data yang diproses di belakang layar agar tampil optimal layaknya halaman dinamik. 
+Jadi keuntungannya selain halaman akan tampil lebih cepat dan murah karena statik tapi juga akan mengalami perubahan dengan menggunakan hasil analisa data yang diproses di belakang layar agar tampil optimal sebagai layanan layaknya halaman dinamik. 
 
 Kita sebaiknya konsentrasikan branding bisnis maupun optimasi tampilan hanya di domain utama. Jikapun Anda ingin optimalkan subdomain untuk meningkatkan brand Anda via maka bisa Anda arahkan ke konten Anda di Google Site maupun ke Blogspot secara gratis.
