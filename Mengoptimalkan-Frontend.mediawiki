@@ -12,6 +12,6 @@ Alasan lain selain faktor biaya adalah faktor keamanan data, dengan tanpa arahka
 
 Untuk domain utama akan kita arahkan ke (Cloud Storage GCS) yang biaya nya paling murah  karena halaman yang ditampilkan adalah halaman statik. Halaman statik justeru akan mengoptimalkan web karena pantauan mesin pencaharian akan mendapatkan kecepatan yang lebih tinggi dibanding halaman dinamik yang memerlukan pengoperasian bahasa pemrograman di server. 
 
-Halaman statik ini akan kita buat di belakang layar via GAE menggunakan hasil yang diolah di GCE. Jadi keuntungannya halaman lebih optimal karena statik tapi juga akan mengalami perubahan secara dinamik di belakang layar. 
+Halaman statik ini akan kita buat di belakang layar via beberps API di GAE yang dioprasikan menggunakan hasil yang diolah di GCE. Jadi keuntungannya halaman lebih optimal karena statik tapi juga akan mengalami perubahan yang optimal secara dinamik di belakang layar. 
 
 Kita sebaiknya konsentrasikan branding bisnis maupun optimasi web hanya di domain utama. Jikapun Anda ingin optimasi brand Anda via subdomain maka bisa Anda arahkan ke konten Anda di Google Site maupun ke Blogspot secara gratis.
