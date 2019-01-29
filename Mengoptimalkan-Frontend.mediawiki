@@ -6,7 +6,7 @@ __TOC__
 
 Baik GAE maupun GCE adalah dapur utama dari projek ini. Namun keduanya akan bekerja dibelakang layar secara paruh waktu agar biaya tagihannya semurah mungkin. Dengan demikian keduanya tidak memerlukan domain Anda untuk diarahkan pada keduanya.
 
-Alasan utama dari skema ini adalah faktor biaya, karena selain penagihan dalam menjalankan GAE dan GCE untuk mengelola domain kedalam GCE Anda juga harus mengaktifkan Cloud DNS API yang akan ditagihkan biaya untuk mengoperasikannya. 
+Alasan utama dari skema ini adalah faktor biaya, karena selain penagihan dalam menjalankan GAE dan GCE maka untuk mengelola domain kedalam GCE Anda juga harus mengaktifkan Cloud DNS API yang akan ditagihkan biaya untuk mengoperasikannya. 
 
 Alasan lain selain faktor biaya adalah faktor keamanan data, dengan tanpa arahkan domain maka keamanan di dapur bisnis kita akan lebih tinggi. 
 
