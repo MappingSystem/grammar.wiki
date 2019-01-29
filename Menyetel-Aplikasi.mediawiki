@@ -1,3 +1,3 @@
-Setelah Anda berhasil menjalankan aplikasi di Google Cloud maka tahap berikutnya adalah mengatur supaya dapat dijalankan sebagai layanan.
+Setelah Anda berhasil menjalankan image menjadi aplikasi di Google Cloud maka tahap berikutnya adalah mengatur fitur dari aplikasi supaya dapat dijalankan sebagai layanan.
 
 __TOC__
