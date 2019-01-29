@@ -1,3 +1,3 @@
-Jika Anda berhasil membuat image docker baik di Google Cloud, di PC atau via Codefresh maka tahap berikutnya adalah mengatur aplikasi supaya dapat dijalankan sebagai layanan.
+Setelah Anda berhasil menjalankan aplikasi di Google Cloud maka tahap berikutnya adalah mengatur supaya dapat dijalankan sebagai layanan.
 
 __TOC__
