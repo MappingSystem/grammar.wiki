@@ -13,7 +13,7 @@ Alasan lain selain faktor biaya adalah faktor keamanan data, dengan tanpa arahka
 ===Domain Utama===
 Untuk domain utama akan kita ''[[arahkan|https://cloud.google.com/storage/docs/website-configuration#tips]]'' ke (Cloud Storage GCS) yang ''[[biaya bulanan|https://cloud.google.com/storage/pricing]]'' nya paling murah karena halaman yang ditampilkan adalah halaman statik. Biayanya bahkan ''[[free|https://cloud.google.com/storage/pricing#cloud-storage-always-free]]'' untuk penyimpanan di ''[[Regional Storage|https://cloud.google.com/storage/docs/locations#location-r]]'' dibawah 5GB/bulan.
 
-Halaman statik justeru akan mengoptimalkan web karena pantauan mesin pencaharian akan mendapatkan kecepatan tampilan dan keamanan data yang lebih tinggi dibanding halaman dinamik yang memerlukan pengoperasian bahasa pemrograman di server. 
+Halaman statik justeru akan mengoptimalkan web karena pantauan dari sisi mesin pencaharian akan mendapatkan kecepatan tampilan dan ''[[retensi data|https://cloud.google.com/storage/docs/bucket-lock]]'' yang lebih tinggi dibanding halaman dinamik yang memerlukan pengoperasian bahasa pemrograman di server. 
 
 Halaman statik ini akan kita buat di belakang layar via beberapa API di GAE yang dioperasikan dengan ''[[akses|https://stackoverflow.com/a/29395746/4058484]]'' secara terjadwal ke GCS menggunakan hasil perhitungan yang diolah di GCE. 
 
