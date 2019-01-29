@@ -4,7 +4,7 @@ __TOC__
 
 ==Dasar Pertimbangan==
 
-Baik GAE maupun GCE adalah dapur utama dari projek ini. Keduanya akan bekerja dibelakang layar secara paruh waktu agar biaya tagihannya semurah mungkin. Dengan demikian keduanya tidak memerlukan domain Anda untuk diarahkan pada keduanya.
+GCE dan GAE adalah dapur dan kurir utama dari projek ini. Keduanya akan bekerja dibelakang layar secara paruh waktu agar biaya tagihannya semurah mungkin. Dengan demikian keduanya tidak memerlukan domain Anda untuk diarahkan pada keduanya.
 
 Alasan utama dari skema ini adalah faktor biaya, karena selain penagihan dalam menjalankan ''[[GAE|https://cloud.google.com/appengine/pricing]]'' dan ''[[GCE|https://cloud.google.com/compute/pricing]]'' maka untuk mengelola domain kedalam GCE Anda juga harus mengaktifkan Cloud DNS API yang akan ditagihkan ''[[biaya zone|https://cloud.google.com/dns/pricing]]'' untuk mengoperasikannya. 
 
