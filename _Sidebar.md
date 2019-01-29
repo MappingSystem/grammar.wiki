@@ -27,7 +27,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
 * [[Menyetel Aplikasi]]
    * [[Setel Domain]]
    * [[Setel Database]]
-   * [[Setel Web Template]]
+   * [[Setel Web Theme]]
 * [[Konfigurasi Landing Page]]
    * [[Google MyBusines]]
    * [[Google MyWebSite]]
