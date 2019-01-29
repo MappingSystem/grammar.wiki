@@ -30,7 +30,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Setel Web Template]]
 * [[Konfigurasi Landing Page]]
    * [[Google MyBusines]]
-   * [[Google MyWebSites]]
+   * [[Google MyWebSite]]
    * [[Google App Engine]]
    * [[Google Cloud Storage]]
    * [[Google Compute Engine]]
