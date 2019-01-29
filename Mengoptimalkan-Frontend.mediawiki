@@ -8,7 +8,7 @@ Baik GAE maupun GCE adalah dapur utama dari projek ini. Keduanya akan bekerja di
 
 Alasan utama dari skema ini adalah faktor biaya, karena selain penagihan dalam menjalankan ''[[GAE|https://cloud.google.com/appengine/pricing]]'' dan ''[[GCE|https://cloud.google.com/compute/pricing]]'' maka untuk mengelola domain kedalam GCE Anda juga harus mengaktifkan Cloud DNS API yang akan ditagihkan ''[[biaya zone|https://cloud.google.com/dns/pricing]]'' untuk mengoperasikannya. 
 
-Alasan lain selain faktor biaya adalah faktor keamanan data, tanpa arahkan domain maka dengan firewall keamanan di dapur bisnis kita akan lebih tinggi. 
+Alasan lain selain faktor biaya adalah faktor keamanan data, tanpa arahkan domain disertai dengan firewall maka keamanan di dapur bisnis kita akan lebih tinggi. 
 
 ===Domain Utama===
 Untuk domain utama akan kita ''[[arahkan|https://cloud.google.com/storage/docs/website-configuration#tips]]'' ke (Cloud Storage GCS) yang ''[[biaya bulanan|https://cloud.google.com/storage/pricing]]'' nya paling murah karena halaman yang ditampilkan adalah halaman statik. Biayanya bahkan ''[[free|https://cloud.google.com/storage/pricing#cloud-storage-always-free]]'' untuk penyimpanan di ''[[Regional Storage|https://cloud.google.com/storage/docs/locations#location-r]]'' dibawah 5GB/bulan + operasi 5000/50.000(''[[Class A/B|https://cloud.google.com/storage/pricing#operations-by-class]]'').
