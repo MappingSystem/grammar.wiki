@@ -1,3 +1,17 @@
 Begitu Anda sudah menjalankan aplikasi sehingga dapat berfungsi sebagai layanan publik maka tahap berikutnya adalah mengatur optimasi dari landing page dan detil produk sehingga dapat meningkatkan branding dari bisnis Anda secara efektif.
 
 __TOC__
+
+==Dasar Pertimbangan==
+
+Baik GAE maupun GCE akan bekerja dibelakang layar dengan demikian keduanya tidak memerlukan domain Anda untuk diarahkan pada keduanya.
+
+Alasan utama dari skema ini adalah faktor biaya karena untuk mengelola domain kedalam GCE Anda harus mengaktifkan Cloud DNS API yang akan ditagihkan biaya untuk mengoperasikannya. 
+
+Alasan lain selain faktor biaya adalah faktor keamanan data, dengan tanpa arahkan domain maka keamanan di dapur bisnis kita akan lebih tinggi. 
+
+Untuk domain utama akan kita arahkan ke (Cloud Storage GCS) yang biaya nya paling murah  karena halaman yang ditampilkan adalah halaman statik. Halaman statik justeru akan mengoptimalkan web karena pantauan mesin pencaharian akan mendapatkan kecepatan yang lebih tinggi dibanding halaman dinamik yang memerlukan pengoperasian bahasa pemrograman di server. 
+
+Halaman statik ini akan kita buat di belakang layar via GAE menggunakan hasil yang diolah di GCE. Jadi keuntungannya halaman lebih optimal karena statik tapi juga akan mengalami perubahan secara dinamik di belakang layar. 
+
+Kita sebaiknya konsentrasikan branding bisnis maupun optimasi web hanya di domain utama. Jikapun Anda ingin optimasi brand Anda via subdomain maka bisa Anda arahkan ke Google Site maupun ke Blogspot secara gratis.
