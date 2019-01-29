@@ -11,7 +11,7 @@ Alasan utama dari skema ini adalah faktor biaya, karena selain penagihan dalam m
 Alasan lain selain faktor biaya adalah faktor keamanan data, dengan tanpa arahkan domain maka keamanan di dapur bisnis kita akan lebih tinggi. 
 
 ===Domain Utama===
-Untuk domain utama akan kita ''[[arahkan|https://cloud.google.com/storage/docs/website-configuration#tips]]'' ke (Cloud Storage GCS) yang ''[[biaya bulanan|https://cloud.google.com/storage/pricing]]'' nya paling murah karena halaman yang ditampilkan adalah halaman statik. 
+Untuk domain utama akan kita ''[[arahkan|https://cloud.google.com/storage/docs/website-configuration#tips]]'' ke (Cloud Storage GCS) yang ''[[biaya bulanan|https://cloud.google.com/storage/pricing]]'' nya paling murah karena halaman yang ditampilkan adalah halaman statik. Biayanya bahkan ''[[free|https://cloud.google.com/storage/pricing#cloud-storage-always-free]]'' untuk penyimpanan di ''[[Regional Storage|https://cloud.google.com/storage/docs/locations#location-r]]'' dibawah 5GB/bulan.
 
 Halaman statik justeru akan mengoptimalkan web karena pantauan mesin pencaharian akan mendapatkan kecepatan tampilan dan keamanan data yang lebih tinggi dibanding halaman dinamik yang memerlukan pengoperasian bahasa pemrograman di server. 
 
