@@ -14,8 +14,8 @@ Untuk domain utama akan kita arahkan ke (Cloud Storage GCS) yang biaya nya palin
 
 Halaman statik justeru akan mengoptimalkan web karena pantauan mesin pencaharian akan mendapatkan kecepatan tampilan dan keamanan data yang lebih tinggi dibanding halaman dinamik yang memerlukan pengoperasian bahasa pemrograman di server. 
 
-Halaman statik ini akan kita buat di belakang layar via beberpa API di GAE yang dioprasikan menggunakan hasil perhitungan komputer yang diolah di GCE. 
+Halaman statik ini akan kita buat di belakang layar via beberapa API di GAE yang dioperasikan secara terjadwal menggunakan hasil perhitungan komputer yang diolah di GCE. 
 
-Jadi keuntungannya halaman lebih cepat karena statik tapi juga akan mengalami perubahan yang secara optimal di belakang layar agar tampil layaknya halaman dinamik. 
+Jadi keuntungannya selain halaman akan tampil lebih cepat dan murah karena statik tapi juga akan mengalami perubahan dengan menggunakan hasil analisa data yang diproses di belakang layar agar tampil optimal layaknya halaman dinamik. 
 
 Kita sebaiknya konsentrasikan branding bisnis maupun optimasi web hanya di domain utama. Jikapun Anda ingin optimasi brand Anda via subdomain maka bisa Anda arahkan ke konten Anda di Google Site maupun ke Blogspot secara gratis.
