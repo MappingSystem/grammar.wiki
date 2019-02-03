@@ -1,3 +1,5 @@
 https://cloud.google.com/storage/docs/gsutil/commands/web
 
 https://stackoverflow.com/a/38866924
+
+https://cloud.google.com/storage/docs/gsutil/addlhelp/WorkingWithObjectMetadata
