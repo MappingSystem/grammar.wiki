@@ -15,3 +15,5 @@ https://cloud.google.com/load-balancing/docs/https/setting-up-https?hl=in
 https://cloud.google.com/load-balancing/docs/https/url-map?hl=in
 
 https://cloud.google.com/cdn/docs/
+
+https://geekflare.com/google-cloud-cdn-test/
