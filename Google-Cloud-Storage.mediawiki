@@ -22,3 +22,4 @@ https://geekflare.com/google-cloud-cdn-test/
 
 https://blog.realkinetic.com/http-to-https-using-google-cloud-load-balancer-dda57ac97c
 
+https://cloud.google.com/pricing/list
