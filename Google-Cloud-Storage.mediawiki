@@ -20,3 +20,5 @@ https://cloud.google.com/cdn/docs/
 
 https://geekflare.com/google-cloud-cdn-test/
 
+https://blog.realkinetic.com/http-to-https-using-google-cloud-load-balancer-dda57ac97c
+
