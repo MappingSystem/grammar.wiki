@@ -5,3 +5,5 @@ https://stackoverflow.com/a/38866924
 https://cloud.google.com/storage/docs/gsutil/addlhelp/WorkingWithObjectMetadata
 
 https://support.google.com/domains/answer/7630973?hl=en&ref_topic=9018335
+
+https://geekflare.com/gcs-site-over-https/
