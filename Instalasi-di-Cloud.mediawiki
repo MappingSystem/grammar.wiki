@@ -5,8 +5,31 @@ export PROJECT_ID="$(gcloud config get-value project -q)"
 echo "${PROJECT_ID}"
 
 git clone https://github.com/MarketLeader/Tutorial-Buka-Toko
-cd Tutorial-Buka-Toko
 ```
+===Siapkan Python & pip===
+https://linuxbrew.sh/
+```python
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/Linuxbrew/install/master/install.sh)"
+test -d ~/.linuxbrew && eval $(~/.linuxbrew/bin/brew shellenv)
+test -d /home/linuxbrew/.linuxbrew && eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
+test -r ~/.bash_profile && echo "eval \$($(brew --prefix)/bin/brew shellenv)" >>~/.bash_profile
+echo "eval \$($(brew --prefix)/bin/brew shellenv)" >>~/.profile
+```
+
+https://docs.getsaleor.com/en/latest/customization/backend.html#managing-dependencies
+```python
+brew install pipenv
+pip install --user --upgrade pipenv
+```
+
+https://docs.getsaleor.com/en/latest/customization/backend.html#managing-dependencies
+```python
+ Tutorial-Buka-Toko
+pipenv lock -r > requirements.txt
+pipenv lock -r --dev > requirements_dev.txt
+```
+
+===Upload ke registry===
 Kemudian dengan menggunakan PROJECT_ID kita buat image docker yang akan ditempatkan di ''[[Google Container Registry|https://cloud.google.com/container-registry]]'' (GCR) sebagai berikut:
 ```bash
 sudo usermod -a -G docker ${USER}
