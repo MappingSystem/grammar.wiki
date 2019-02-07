@@ -53,6 +53,8 @@ gcloud container images delete gcr.io/${PROJECT_ID}/chetabahana-app:latest --for
 docker tag chetabahana-app ${PROJECT_ID}/chetabahana-app:latest
 docker push gcr.io/${PROJECT_ID}/chetabahana-app:latest
 ```
+
+==Kubernetes==
 ===Menyiapkan Kluster===
 Jika akun Google Cloude Anda belum membuat Kluster silahkan klik gambar berikut kemudian tekan ''Buat Kluster'' pada Projek sesuai PROJECT_ID.
 [[<img src=https://chetabahana.files.wordpress.com/2019/01/kluster-kubernetes.png>|https://console.cloud.google.com/kubernetes/list?authuser=1&project=&folder&organizationId]]
