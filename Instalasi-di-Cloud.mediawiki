@@ -20,6 +20,7 @@ https://docs.getsaleor.com/en/latest/customization/backend.html#managing-depende
 ```bash
 brew install pipenv
 pip install --user --upgrade pipenv
+export PATH=$PATH:/home/chetabahana/.local/bin
 ```
 
 https://docs.getsaleor.com/en/latest/customization/backend.html#managing-dependencies
