@@ -91,6 +91,7 @@ kubectl expose deployment tutorial-web --type=LoadBalancer --port 80 --target-po
 kubectl get service
 ```
 ===Scale up===
+```bash
 kubectl scale deployment tutorial-web  --replicas=3
 kubectl get deployment tutorial-web
 ```
