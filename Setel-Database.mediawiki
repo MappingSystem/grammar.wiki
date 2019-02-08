@@ -1,5 +1,10 @@
 
 __TOC__
+==Directory==
+```bash
+~$ ls
+cloud_sql_proxy  key.json  Pipfile  Pipfile.lock  Tutorial-Buka-Toko
+```
 ==SQL Proxy==
 ```bash
 https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#5
@@ -15,11 +20,6 @@ export INSTANCE_CONNECTION_NAME="marketstore:asia-southeast1:cloud-sql-postgres-
 ./cloud_sql_proxy -instances=$INSTANCE_CONNECTION_NAME -credential_file=key.json &
 ```
 
-==Directory==
-```bash
-~$ ls
-cloud_sql_proxy  key.json  Pipfile  Pipfile.lock  Tutorial-Buka-Toko
-```
 ==Generic==
 ```bash
 cd Tutorial-Buka-Toko
