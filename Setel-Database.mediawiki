@@ -35,6 +35,10 @@ kubectl create secret generic cloudsql-db-credentials \
 Nama: saleor_deployment.yaml<br>
 Sumber: [[gmemegen_deployment.yaml|https://github.com/GoogleCloudPlatform/gmemegen/blob/master/gmemegen_deployment.yaml]]
 ```bash
+wget https://raw.githubusercontent.com/GoogleCloudPlatform/gmemegen/master/gmemegen_deployment.yaml
+```
+Hasil modifikasi
+```bash
 # Copyright 2018 Google LLC
 # 
 # Licensed under the Apache License, Version 2.0 (the "License");
