@@ -36,6 +36,7 @@ Nama: saleor_deployment.yaml<br>
 Sumber: [[gmemegen_deployment.yaml|https://github.com/GoogleCloudPlatform/gmemegen/blob/master/gmemegen_deployment.yaml]]
 ```bash
 wget https://raw.githubusercontent.com/GoogleCloudPlatform/gmemegen/master/gmemegen_deployment.yaml
+mv gmemegen_deployment.yaml saleor_deployment.yaml
 ```
 Hasil modifikasi
 ```bash
