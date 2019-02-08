@@ -31,7 +31,7 @@ kubectl create secret generic cloudsql-db-credentials \
     --from-literal=password=[DB_PASS] \
     --from-literal=dbname=[DB_NAME]
 ```
-==deployment.yaml==
+==File yaml==
 https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#7  
 https://github.com/GoogleCloudPlatform/gmemegen/blob/master/gmemegen_deployment.yaml
 ```bash
