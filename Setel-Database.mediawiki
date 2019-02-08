@@ -41,7 +41,7 @@ kubectl create secret generic cloudsql-instance-credentials \
 kubectl create secret generic cloudsql-db-credentials \
     --from-literal=secretKey=[SECRET_KEY] \
     --from-literal=allowedHosts=shop.chetabahana.com \
-    --from-literal=dburl=postgresql://postgres:admin@/postgres?host=127.0.0.1
+    --from-literal=currency=Rp
 ```
 ==File yaml==
 Nama: saleor_deployment.yaml<br>
