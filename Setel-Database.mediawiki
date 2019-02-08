@@ -27,9 +27,8 @@ killall cloud_sql_proxy
 ```
 ==Generic==
 ```bash
-cd Tutorial-Buka-Toko
 kubectl create secret generic cloudsql-instance-credentials \
---from-file=credentials.json=../key.json
+--from-file=credentials.json=key.json
 
 kubectl create secret generic cloudsql-db-credentials \
     --from-literal=username=[DB_USER] \
