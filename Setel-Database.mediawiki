@@ -98,13 +98,13 @@ kubectl create secret generic cloudsql-db-credentials \
 ```
 ==Deploy==
 ```bash
-kubectl delete deployment backend-saleor
+kubectl delete deployment saleor
 kubectl get deployments --all-namespaces
 
-kubectl delete service backend-saleor
+kubectl delete service saleor
 kubectl get service
 
 kubectl create -f saleor_deployment.yaml
 kubectl get pods
-kubectl expose deployment backend-saleor --type=LoadBalancer --port 80 --target-port 8000
+kubectl expose deployment saleor --type=LoadBalancer --port 80 --target-port 8000
 ```
