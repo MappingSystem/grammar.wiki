@@ -59,7 +59,7 @@ spec:
         - name: cloudsql-proxy
           image: gcr.io/cloudsql-docker/gce-proxy:1.11
           command: ["/cloud_sql_proxy",
-                    "-instances=$INSTANCE_CONNECTION_NAME=tcp:5432",
+                    "-instances=marketstore:asia-southeast1:cloud-sql-postgres-instance=tcp:5432",
                     "-credential_file=/secrets/cloudsql/credentials.json"]
           volumeMounts:
             - name: my-secrets-volume
@@ -87,6 +87,13 @@ kubectl create secret generic cloudsql-db-credentials \
 ```
 ==Deploy==
 ```bash
+kubectl delete deployment backend-saleor
+kubectl get deployments --all-namespaces
+
+kubectl delete service backend-saleor
+kubectl get service
+
 kubectl create -f saleor_deployment.yaml
 kubectl get pods
+kubectl expose deployment backend-saleor --type=LoadBalancer --port 80 --target-port 8000
 ```
