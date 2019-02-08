@@ -96,6 +96,11 @@ kubectl create secret generic cloudsql-db-credentials \
     --from-literal=password=[DB_PASS] \
     --from-literal=dbname=[DB_NAME]
 ```
+==Directory==
+```bash
+~$ ls
+cloud_sql_proxy  gmemegen  key.json  Pipfile  Pipfile.lock  README-cloudshell.txt  Tutorial-Buka-Toko
+```
 ==Deploy==
 ```bash
 kubectl delete deployment saleor
