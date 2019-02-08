@@ -32,7 +32,7 @@ kubectl create secret generic cloudsql-db-credentials \
     --from-literal=dbname=[DB_NAME]
 ```
 ==File yaml==
-Nama: saleor_deployment.yaml  
+Nama: saleor_deployment.yaml<br>
 Sumber: [[gmemegen_deployment.yaml|https://github.com/GoogleCloudPlatform/gmemegen/blob/master/gmemegen_deployment.yaml]]
 ```bash
 # Copyright 2018 Google LLC
