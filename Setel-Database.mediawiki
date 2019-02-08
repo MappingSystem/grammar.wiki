@@ -71,8 +71,10 @@ spec:
             secretName: cloudsql-instance-credentials
 ```
 ==SQL Proxy==
+```bash
 export INSTANCE_CONNECTION_NAME="marketstore:asia-southeast1:cloud-sql-postgres-instance=tcp:5432"
 ./cloud_sql_proxy -instances=$INSTANCE_CONNECTION_NAME -credential_file=key.json &
+```
 
 ==Generic==
 ```bash
