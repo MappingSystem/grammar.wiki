@@ -37,8 +37,8 @@ Sumber: [[gmemegen_deployment.yaml|https://github.com/GoogleCloudPlatform/gmemeg
 ```bash
 wget https://raw.githubusercontent.com/GoogleCloudPlatform/gmemegen/master/gmemegen_deployment.yaml
 mv gmemegen_deployment.yaml saleor_deployment.yaml
+sed -i 's/gcr.io\/[PROJECT_ID]\/gmemegen/gcr.io\/marketstore\/chetabahana-app/g' saleor_deployment.yaml
 sed -i 's/gmemegen/saleor/g' saleor_deployment.yaml
-sed -i 's/PROJECT_ID/marketstore/g' saleor_deployment.yaml
 sed -i 's/8080/8000/g' saleor_deployment.yaml
 sed -i 's/INSTANCE_CONNECTION_NAME=tcp:5432/marketstore:asia-southeast1:cloud-sql-postgres-instance=tcp:5432/g' saleor_deployment.yaml
 
