@@ -70,10 +70,19 @@ spec:
           secret:
             secretName: cloudsql-instance-credentials
 ```
-
-==Deploy==
+--Generic==
 ```bash
 cd Tutorial-Buka-Toko
+kubectl create secret generic cloudsql-instance-credentials \
+--from-file=credentials.json=../key.json
+
+kubectl create secret generic cloudsql-db-credentials \
+    --from-literal=username=[DB_USER] \
+    --from-literal=password=[DB_PASS] \
+    --from-literal=dbname=[DB_NAME]
+```
+==Deploy==
+```bash
 kubectl create -f saleor_deployment.yaml
 kubectl get pods
 ```
