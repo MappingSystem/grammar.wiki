@@ -136,5 +136,6 @@ kubectl get pods
 kubectl expose deployment saleor --type=LoadBalancer --port 80 --target-port 8000
 ```
 ==Referensi==
+* https://docs.getsaleor.com/en/latest/gettingstarted/configuration.html
 * https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#7  
 * https://codeburst.io/beginners-guide-to-deploying-a-django-postgresql-project-on-google-cloud-s-flexible-app-engine-e3357b601b91
