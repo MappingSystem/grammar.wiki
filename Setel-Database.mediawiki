@@ -32,8 +32,8 @@ kubectl create secret generic cloudsql-db-credentials \
     --from-literal=dbname=[DB_NAME]
 ```
 ==File yaml==
-https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#7  
-https://github.com/GoogleCloudPlatform/gmemegen/blob/master/gmemegen_deployment.yaml
+Nama: saleor_deployment.yaml
+Sumber: [[gmemegen_deployment.yaml|https://github.com/GoogleCloudPlatform/gmemegen/blob/master/gmemegen_deployment.yaml]]
 ```bash
 # Copyright 2018 Google LLC
 # 
@@ -113,3 +113,5 @@ kubectl create -f saleor_deployment.yaml
 kubectl get pods
 kubectl expose deployment saleor --type=LoadBalancer --port 80 --target-port 8000
 ```
+==Referensi==
+https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#7  
