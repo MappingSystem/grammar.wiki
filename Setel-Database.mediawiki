@@ -33,6 +33,7 @@ psql "host=127.0.0.1 sslmode=disable dbname=<DB_NAME> user=<USER_NAME>"
 killall cloud_sql_proxy
 ```
 ==Generic==
+Follow a guide to setup "generic" ''[[Kubernetes cluster|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#step_4_create_a_container_cluster]]'' and remember to '''''[[set environment variables|https://docs.getsaleor.com/en/latest/gettingstarted/configuration.html]]''''' when creating your ''[[workload|https://kubernetes.io/docs/tasks/inject-data-application/define-environment-variable-container/]]'' based on the uploaded image.
 ```bash
 kubectl create secret generic cloudsql-instance-credentials \
 --from-file=credentials.json=key.json
