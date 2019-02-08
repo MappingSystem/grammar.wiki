@@ -40,9 +40,7 @@ mv gmemegen_deployment.yaml saleor_deployment.yaml
 sed -i 's/gmemegen/saleor/g' saleor_deployment.yaml
 sed -i 's/PROJECT_ID/marketstore/g' saleor_deployment.yaml
 sed -i 's/8080/8000/g' saleor_deployment.yaml
-sed -i 's/INSTANCE_CONNECTION_NAME/saleor/g' saleor_deployment.yaml
-
-
+sed -i 's/INSTANCE_CONNECTION_NAME=tcp:5432/marketstore:asia-southeast1:cloud-sql-postgres-instance=tcp:5432/g' saleor_deployment.yaml
 
 ```
 Hasil modifikasi
