@@ -99,7 +99,7 @@ kubectl create secret generic cloudsql-db-credentials \
 ==Directory==
 ```bash
 ~$ ls
-cloud_sql_proxy  gmemegen  key.json  Pipfile  Pipfile.lock  README-cloudshell.txt  Tutorial-Buka-Toko
+cloud_sql_proxy  gmemegen  key.json  Pipfile  Pipfile.lock  Tutorial-Buka-Toko
 ```
 ==Deploy==
 ```bash
