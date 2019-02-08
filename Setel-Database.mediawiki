@@ -85,6 +85,11 @@ export INSTANCE_CONNECTION_NAME="marketstore:asia-southeast1:cloud-sql-postgres-
 ./cloud_sql_proxy -instances=$INSTANCE_CONNECTION_NAME -credential_file=key.json &
 ```
 
+==Directory==
+```bash
+~$ ls
+cloud_sql_proxy  gmemegen  key.json  Pipfile  Pipfile.lock  Tutorial-Buka-Toko
+```
 ==Generic==
 ```bash
 cd Tutorial-Buka-Toko
@@ -95,11 +100,6 @@ kubectl create secret generic cloudsql-db-credentials \
     --from-literal=username=[DB_USER] \
     --from-literal=password=[DB_PASS] \
     --from-literal=dbname=[DB_NAME]
-```
-==Directory==
-```bash
-~$ ls
-cloud_sql_proxy  gmemegen  key.json  Pipfile  Pipfile.lock  Tutorial-Buka-Toko
 ```
 ==Deploy==
 ```bash
