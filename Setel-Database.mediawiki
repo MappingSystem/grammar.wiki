@@ -1,5 +1,8 @@
+
+__TOC__
 https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#7  
 https://github.com/GoogleCloudPlatform/gmemegen/blob/master/gmemegen_deployment.yaml
+==deployment.yaml==
 ```bash
 # Copyright 2018 Google LLC
 # 
@@ -66,4 +69,11 @@ spec:
         - name: my-secrets-volume
           secret:
             secretName: cloudsql-instance-credentials
+```
+
+==Deploy==
+```bash
+cd Tutorial-Buka-Toko
+kubectl create -f saleor_deployment.yaml
+kubectl get pods
 ```
