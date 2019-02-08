@@ -1,9 +1,14 @@
 
 __TOC__
+
 ==Directory==
 ```bash
 ~$ ls
 cloud_sql_proxy  key.json  Pipfile  Pipfile.lock  Tutorial-Buka-Toko
+```
+==Check SQL==
+```bash
+gcloud sql connect cloud-sql-postgres-instance --user=postgres
 ```
 ==SQL Proxy==
 ```bash
