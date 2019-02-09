@@ -3,7 +3,7 @@ Setelah Anda mendapat gambaran tentang ''[[Konsep Dasar|https://github.com/Marke
 __TOC__
 
 ==Kenapa Saleor==
-Dari penjelasan di [[chetabahana.github.io/wiki/Situs-Online#bahasa-web|sesi sebelumnya]] kita sudah tentukan pilihan untuk menggunakan bahasa pemrograman yg perkembangannya paling menjanjikan yaitu ''[[Phyton]]'' dengan frameworks ''[[Django]]''. 
+Dari penjelasan di [[sesi sebelumnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Situs-Online#bahasa-web]] kita sudah tentukan pilihan untuk menggunakan bahasa pemrograman yg perkembangannya paling menjanjikan yaitu ''[[Phyton]]'' dengan frameworks ''[[Django]]''. 
 
 Jadi untuk tutorial eCommerce kita bisa cari projek di GitHub yg sedang trend dengan pencaharian seperti berikut ini:
 
