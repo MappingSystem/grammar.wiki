@@ -32,10 +32,9 @@ Masukan password ''saleor'' tekan ''Enter''. Outputnya spt berikut:
 psql (9.6.10)
 SSL connection (protocol: TLSv1.2, cipher: ECDHE-RSA-AES128-GCM-SHA256, bits: 128, compression: off)
 Type "help" for help.
-
 saleor=>
 ```
-
+Tekan ''Ctrl+C'' untuk keluar..
 ==Local Proxy==
 ===Ijin Admin===
 [[<img src="https://chetabahana.files.wordpress.com/2019/02/using-the-cloudsql-proxy-to-talk-to-mysql-from-your-gke-rails-application.jpeg">|https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#5]]
