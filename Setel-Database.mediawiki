@@ -18,10 +18,21 @@ If absent it defaults to saleor.
 Buat user ''saleor'' dengan password ''saleor'' di ''[[PENGGUNA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/users]]'' dan database ''saleor'' di ''[[BASIS DATA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/databases]]''
 
 ===CloudShell===
+Matikan dahulu SSL dengan cara ''Izinkan koneksi yang tidak aman'' di ''[[KONEKSI DATA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/connections]]''
 ```bash
 gcloud sql connect cloud-sql-postgres-instance --user=saleor
-
 ```
+Output
+```bash
+Whitelisting your IP for incoming connection for 5 minutes...done.
+Connecting to database with SQL user [saleor].Password for user saleor:
+psql (9.6.10)
+SSL connection (protocol: TLSv1.2, cipher: ECDHE-RSA-AES128-GCM-SHA256, bits: 128, compression: off)
+Type "help" for help.
+
+saleor=>
+```
+
 ==Local Proxy==
 ===Ijin Admin===
 [[<img src="https://chetabahana.files.wordpress.com/2019/02/using-the-cloudsql-proxy-to-talk-to-mysql-from-your-gke-rails-application.jpeg">|https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#5]]
