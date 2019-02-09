@@ -77,16 +77,17 @@ Jadi untuk tes kita gunakan ''[[TCP Socket|https://cloud.google.com/sql/docs/pos
 ```bash
 psql "host=127.0.0.1 sslmode=disable dbname=saleor user=saleor"
 ```
-masukkan password: ''saleor'' <br>
-
-Output
+masukkan password: ''saleor'' <br>. Outputnya spt berikut:
 ```bash
 psql (9.6.10)
 Type "help" for help.
 
 saleor=>
 ```
-
+Di ''CloudShell'' sebelumnya akan didapat output sbb:
+```bash
+New connection for "marketstore:asia-southeast1:cloud-sql-postgres-instance"
+```
 ===Stop Proxy===
 ```bash
 killall cloud_sql_proxy
