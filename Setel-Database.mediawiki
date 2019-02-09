@@ -40,8 +40,9 @@ Output
 2019/02/09 09:59:47 Ready for new connections
 ```
 ===Tes Proxy===
-Gunakan [[TCP Socket|https://cloud.google.com/sql/docs/postgres/connect-admin-proxy]]
-Buka CloudShell baru..
+Buka CloudShell baru..<br>
+Proxy dibuka menggunakan ```tcptcp:5432```<br>
+Jadi untuk tes kita gunakan [[TCP Socket|https://cloud.google.com/sql/docs/postgres/connect-admin-proxy]] (bukan Unix Socket) sbb:
 ```bash
 psql "host=127.0.0.1 sslmode=disable dbname=saleor user=saleor"
 ```
