@@ -1,3 +1,4 @@
+Sesi ini kita akan kupas tentang cara mempersiapkan [[Instalasi Saleor di GKE|https://github.com/stephenmoloney/saleor-helm/tree/master/deployment/helm#prerequisites]]
 ==Membuat Aplikasi==
 Langkah selanjutnya kita siapkan image untuk kita upload ke Google Kubernetes Engine (GKE). GKE ini dapat menerima image dari docker, untuk itu kita clone projek kita di GitHub sebagai berikut:
 ```python
