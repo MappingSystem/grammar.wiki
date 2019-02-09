@@ -18,7 +18,7 @@ If absent it defaults to saleor.
 Buat user ''saleor'' dengan password ''saleor'' di ''[[PENGGUNA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/users]]'' dan database ''saleor'' di ''[[BASIS DATA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/databases]]''
 
 ===CloudShell===
-Matikan dahulu SSL dengan cara ''Izinkan koneksi yang tidak aman'' di ''[[KONEKSI DATA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/connections]]''
+Matikan dahulu SSL dengan cara ''Izinkan koneksi yang tidak aman'' di ''[[KONEKSI|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/connections]]''
 ```bash
 gcloud sql connect cloud-sql-postgres-instance --user=saleor
 ```
