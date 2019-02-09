@@ -1,6 +1,18 @@
 
 __TOC__
 ==SQL==
+Untuk amannya kita tidak setel '''DATABASE_URL'''<br>
+Jadi kita bisa spt dijelaskan di ''[[dokumentasi|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html]]'' sbb:
+```
+Note (5. Create a PostgreSQL user)
+You need to create the user to use within your project. 
+Username and password are extracted from the DATABASE_URL environmental variable. 
+If absent they both default to saleor.
+
+Note (6. Create a PostgreSQL database)
+Database name is extracted from the DATABASE_URL environment variable. 
+If absent it defaults to saleor.
+```
 ===Console===
 Buat user ''saleor'' dengan password ''saleor'' di ''[[PENGGUNA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/users]]'' dan database ''saleor'' di ''[[BASIS DATA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/databases]]''
 
@@ -51,18 +63,8 @@ Jadi untuk tes kita gunakan ''[[TCP Socket|https://cloud.google.com/sql/docs/pos
 ```bash
 psql "host=127.0.0.1 sslmode=disable dbname=saleor user=saleor"
 ```
-Untuk amannya kita tidak setel '''DATABASE_URL'''<br>
-Jadi kita bisa masukkan password: ''saleor'' spt dijelaskan di ''[[dokumentasi|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html]]'' sbb:
-```
-Note (5. Create a PostgreSQL user)
-You need to create the user to use within your project. 
-Username and password are extracted from the DATABASE_URL environmental variable. 
-If absent they both default to saleor.
+masukkan password: ''saleor'' <br>
 
-Note (6. Create a PostgreSQL database)
-Database name is extracted from the DATABASE_URL environment variable. 
-If absent it defaults to saleor.
-```
 Output
 ```bash
 psql (9.6.10)
