@@ -2,9 +2,9 @@
 __TOC__
 ==SQL==
 ===Console===
-''[[PENGGUNA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/users]]'' dan [[BASIS DATA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/databases]]
+Buat user ''saleor'' dengan password ''saleor'' di ''[[PENGGUNA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/users]]'' dan database ''saleor'' di ''[[BASIS DATA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/databases]]''
 
-===Clud===
+===CloudShell===
 ```bash
 gcloud sql connect cloud-sql-postgres-instance --user=postgres
 
