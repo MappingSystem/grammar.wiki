@@ -10,7 +10,7 @@ cloud_sql_proxy  key.json  Pipfile  Pipfile.lock  Tutorial-Buka-Toko
 ```bash
 gcloud sql connect cloud-sql-postgres-instance --user=postgres
 ```
-===SQL Proxy===
+===Ijin Admin===
 [[<img src="https://chetabahana.files.wordpress.com/2019/02/using-the-cloudsql-proxy-to-talk-to-mysql-from-your-gke-rails-application.jpeg">|https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#7]]
 
 ```bash
@@ -22,7 +22,7 @@ serviceAccount:proxy-user@marketstore.iam.gserviceaccount.com --role roles/cloud
 
 gcloud iam service-accounts keys create key.json --iam-account proxy-user@marketstore.iam.gserviceaccount.com
 gcloud sql instances describe cloud-sql-postgres-instance | grep connectionName
-
+===Tes Proxy===
 export INSTANCE_CONNECTION_NAME="marketstore:asia-southeast1:cloud-sql-postgres-instance=tcp:5432"
 ./cloud_sql_proxy -instances=$INSTANCE_CONNECTION_NAME -credential_file=key.json &
 ```
