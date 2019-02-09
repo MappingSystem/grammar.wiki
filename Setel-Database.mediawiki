@@ -156,26 +156,26 @@ spec:
       # This section describes the containers that make up the deployment
       containers:
         - name: saleor
-          image: gcr.io/marketstore/chetabahana-app
+          image: gcr.io/marketstore/saleor
           ports:
             - containerPort: 8000
           # Set env variables used for Postgres Connection
           env:
-            - name: DB_USER
+            - name: SECRET_KEY
               valueFrom:
                 secretKeyRef:
                   name: cloudsql-db-credentials
-                  key: username
-            - name: DB_PASS
+                  key: secretKey
+            - name: ALLOWED_HOSTS
               valueFrom:
                 secretKeyRef:
                   name: cloudsql-db-credentials
-                  key: password
-            - name: DB_NAME
+                  key: allowedHosts
+            - name: DEFAULT_CURRENCY
               valueFrom:
                 secretKeyRef:
                   name: cloudsql-db-credentials
-                  key: dbname
+                  key: currency
         # Change <INSTANCE_CONNECTION_NAME> here to include your GCP
         # project, the region of your Cloud SQL instance and the name
         # of your Cloud SQL instance. The format is $PROJECT:$REGION:$INSTANCE
