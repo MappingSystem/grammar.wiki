@@ -46,7 +46,8 @@ Jadi untuk tes kita gunakan [[TCP Socket|https://cloud.google.com/sql/docs/postg
 ```bash
 psql "host=127.0.0.1 sslmode=disable dbname=saleor user=saleor"
 ```
-Masukkan password: ''saleor'' spt dijelaskan di ''[[dokumentasi|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html]]'' sbb:
+Untuk amannya kita tidak setel '''DATABASE_URL'''<br>
+Jadi kita bisa masukkan password: ''saleor'' spt dijelaskan di ''[[dokumentasi|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html]]'' sbb:
 ```
 Note (5. Create a PostgreSQL user)
 You need to create the user to use within your project. 
