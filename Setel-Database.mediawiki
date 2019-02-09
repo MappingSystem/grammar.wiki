@@ -19,7 +19,7 @@ Buat user ''saleor'' dengan password ''saleor'' di ''[[PENGGUNA|https://console.
 
 ===CloudShell===
 ```bash
-gcloud sql connect cloud-sql-postgres-instance --user=postgres
+gcloud sql connect cloud-sql-postgres-instance --user=saleor
 
 ```
 ==Local Proxy==
