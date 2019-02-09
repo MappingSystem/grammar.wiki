@@ -27,7 +27,7 @@ Output
 Whitelisting your IP for incoming connection for 5 minutes...done.
 Connecting to database with SQL user [saleor].Password for user saleor:
 ```
-Masukan password ''saleor'' tekan ```<Enter>```. Outputnya spt berikut:
+Masukan password ''saleor'' tekan ''<Enter>''. Outputnya spt berikut:
 ```bash
 psql (9.6.10)
 SSL connection (protocol: TLSv1.2, cipher: ECDHE-RSA-AES128-GCM-SHA256, bits: 128, compression: off)
