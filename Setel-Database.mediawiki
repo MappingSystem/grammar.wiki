@@ -112,7 +112,7 @@ You can customize your environment to permanently include this package by
 updating your environment at https://cloud.google.com/console/cloudshell/environment/view.
 ********************************************************************************
 ```
-
+Solusinya kita harus buat lingkungan ''[[terpisah dari sistem|https://stackoverflow.com/a/23885252/4058484]]''
 ==Setel Proxy==
 ===Generic===
 Follow a guide to setup "generic" ''[[Kubernetes cluster|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#step_4_create_a_container_cluster]]'' and remember to '''''[[set environment variables|https://docs.getsaleor.com/en/latest/gettingstarted/configuration.html]]''''' when creating your ''[[workload|https://kubernetes.io/docs/tasks/inject-data-application/define-environment-variable-container/]]'' based on the uploaded image.
