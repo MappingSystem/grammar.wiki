@@ -13,3 +13,4 @@ Anda dapat menggunakan salah satu project untuk mengelola semua aplikasi, atau A
 * https://cloud.google.com/docs/authentication/production?hl=in
 * https://www.onepagezen.com/transfer-domain-google-cloud-platform/
 * https://cloud.google.com/kubernetes-engine/docs/tutorials/configuring-domain-name-static-ip
+* https://estl.tech/configuring-https-to-a-web-service-on-google-kubernetes-engine-2d71849520d
