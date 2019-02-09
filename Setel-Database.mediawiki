@@ -1,6 +1,8 @@
 
 __TOC__
 ==SQL==
+Lihat panduan ''[[set environment variables|https://docs.getsaleor.com/en/latest/gettingstarted/configuration.html]]''
+
 Untuk tes koneksi amannya kita tidak setel '''DATABASE_URL'''<br> spt dijelaskan di ''[[dokumentasi|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html]]'' sbb:
 ```
 Note (5. Create a PostgreSQL user)
