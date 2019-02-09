@@ -1,12 +1,15 @@
 
 __TOC__
-==Local Proxy==
-===Check SQL===
+==SQL==
+===Console===
+''[[PENGGUNA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/users]]'' dan [[BASIS DATA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/databases]]
+
+===Clud===
 ```bash
 gcloud sql connect cloud-sql-postgres-instance --user=postgres
 
 ```
-''[[PENGGUNA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/users]]'' dan [[BASIS DATA|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/databases]]
+==Local Proxy==
 ===Ijin Admin===
 [[<img src="https://chetabahana.files.wordpress.com/2019/02/using-the-cloudsql-proxy-to-talk-to-mysql-from-your-gke-rails-application.jpeg">|https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#5]]
 https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#5
