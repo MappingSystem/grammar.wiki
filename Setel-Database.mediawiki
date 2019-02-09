@@ -50,7 +50,9 @@ Masukkan password: ''saleor'' spt dijelaskan di ''[[dokumentasi|https://docs.get
 ```
 Note
 
-You need to create the user to use within your project. Username and password are extracted from the DATABASE_URL environmental variable. If absent they both default to saleor.
+You need to create the user to use within your project. 
+Username and password are extracted from the DATABASE_URL environmental variable. 
+If absent they both default to saleor.
 ```
 ===Stop Proxy===
 ```bash
