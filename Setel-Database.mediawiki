@@ -84,9 +84,13 @@ Type "help" for help.
 
 saleor=>
 ```
+Masukkan ''/q'' dan tekan ''Enter'' untuk keluar..
+
 Di ''CloudShell'' sebelumnya akan didapat output sbb:
 ```bash
-New connection for "marketstore:asia-southeast1:cloud-sql-postgres-instance"
+2019/02/09 10:08:20 New connection for "marketstore:asia-southeast1:cloud-sql-postgres-instance"
+2019/02/09 10:08:21 Client closed local connection on 127.0.0.1:5432
+2019/02/09 09:59:47 Ready for new connections
 ```
 ===Stop Proxy===
 ```bash
