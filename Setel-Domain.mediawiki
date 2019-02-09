@@ -12,5 +12,5 @@ Anda dapat menggunakan salah satu project untuk mengelola semua aplikasi, atau A
 * https://console.cloud.google.com/flows/enableapi?apiid=dns
 * https://cloud.google.com/docs/authentication/production?hl=in
 * https://www.onepagezen.com/transfer-domain-google-cloud-platform/
-* https://cloud.google.com/kubernetes-engine/docs/tutorials/configuring-domain-name-static-ip
+* [[Configuring Domain Names with Static IP Addresses|https://cloud.google.com/kubernetes-engine/docs/tutorials/configuring-domain-name-static-ip]]
 * [[Configuring HTTPS to a Web Service on Google Kubernetes Engine|https://estl.tech/configuring-https-to-a-web-service-on-google-kubernetes-engine-2d71849520d]]
