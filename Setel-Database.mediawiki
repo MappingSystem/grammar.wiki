@@ -46,6 +46,7 @@ Jadi untuk tes kita gunakan [[TCP Socket|https://cloud.google.com/sql/docs/postg
 ```bash
 psql "host=127.0.0.1 sslmode=disable dbname=saleor user=saleor"
 ```
+Masukkan password: ''saleor'' spt dijelaskan di dokumentasi
 ===Stop Proxy===
 ```bash
 killall cloud_sql_proxy
