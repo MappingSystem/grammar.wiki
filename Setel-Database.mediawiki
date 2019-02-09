@@ -28,10 +28,7 @@ cloud_sql_proxy  key.json  Pipfile  Pipfile.lock  Tutorial-Buka-Toko
 
 ===Run Proxy===
 ```bash
-export INSTANCE_ID="cloud-sql-postgres-instance"
-export DESCRIBE_ID="gcloud sql instances describe $INSTANCE_ID"
-export INSTANCE_CONNECTION_NAME="$($DESCRIBE_ID | grep connectionName)"
-echo $INSTANCE_CONNECTION_NAME
+export INSTANCE_CONNECTION_NAME="marketstore:asia-southeast1:cloud-sql-postgres-instance"
 ./cloud_sql_proxy -instances=$INSTANCE_CONNECTION_NAME -credential_file=key.json &
 ```
 2019/02/09 09:25:02 Ready for new connections<br>
