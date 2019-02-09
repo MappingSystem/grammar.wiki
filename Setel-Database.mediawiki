@@ -57,8 +57,15 @@ If absent they both default to saleor.
 Note (6. Create a PostgreSQL database)
 Database name is extracted from the DATABASE_URL environment variable. 
 If absent it defaults to saleor.
-
 ```
+Output
+```bash
+psql (9.6.10)
+Type "help" for help.
+
+saleor=>
+```
+
 ===Stop Proxy===
 ```bash
 killall cloud_sql_proxy
