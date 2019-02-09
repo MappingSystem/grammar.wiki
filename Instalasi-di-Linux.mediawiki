@@ -1,4 +1,4 @@
-Sesi ini kita akan kupas tentang cara mempersiapkan [[Instalasi Saleor|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#installation]]
+Sesi ini kita akan kupas tentang cara mempersiapkan [[Instalasi Saleor di Linus|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#installation]]
 __TOC__
 ==Lingkungan==
 * [[requirements.txt|https://github.com/mirumee/saleor/blob/master/requirements.txt]]
