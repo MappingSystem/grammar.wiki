@@ -21,6 +21,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
     * [[Apa itu Docker]]
     * [[Apa Itu Kubernetes]]
 * [[Menyiapkan Aplikasi]]
+    * [[Instalasi Modul]]
     * [[Instalasi di Cloud]]
     * [[Instalasi di PC Win32]]
     * [[Instalasi Codefresh]]
