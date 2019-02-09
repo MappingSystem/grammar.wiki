@@ -102,9 +102,17 @@ killall cloud_sql_proxy
 ```
 
 ==Lingkungn==
+* [[requirements.txt|https://github.com/mirumee/saleor/blob/master/requirements.txt]]
+* [[requirements_dev.txt|https://github.com/mirumee/saleor/blob/master/requirements_dev.txt]]
+
 ```bash
 pip install -r requirements.txt
-
+```
+```bash
+DEPRECATION: Python 2.7 will reach the end of its life on January 1st, 2020. Please upgrade your Python as Python 2.7 won't be maintained after that date. A future version of pip will drop support for Python 2.7.
+```
+atau seperti ini
+```bash
 ********************************************************************************
 You are running pip as root. Note that that your Cloud Shell machine is ephemeral
 and no system-wide change will persist beyond session end.
