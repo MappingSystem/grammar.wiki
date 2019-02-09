@@ -1,6 +1,6 @@
 
 __TOC__
-==Proxy==
+==Local Proxy==
 ===Directory===
 ```bash
 ~$ ls
@@ -32,6 +32,7 @@ Gunakan [[TCP Socket|https://cloud.google.com/sql/docs/postgres/connect-admin-pr
 psql "host=127.0.0.1 sslmode=disable dbname=saleor user=saleor"
 killall cloud_sql_proxy
 ```
+==Setel Proxy==
 ===Generic===
 Follow a guide to setup "generic" ''[[Kubernetes cluster|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#step_4_create_a_container_cluster]]'' and remember to '''''[[set environment variables|https://docs.getsaleor.com/en/latest/gettingstarted/configuration.html]]''''' when creating your ''[[workload|https://kubernetes.io/docs/tasks/inject-data-application/define-environment-variable-container/]]'' based on the uploaded image.
 ```bash
