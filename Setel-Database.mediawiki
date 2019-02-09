@@ -109,12 +109,12 @@ killall cloud_sql_proxy
 pip install -r requirements.txt
 pip install -r requirements_dev.txt
 ```
-===Daftar Modu[===
+===Daftar Modul===
 ```bash
 python
 >>>help('modules')
 ```
-===Kasus===
+===Kasus Depresiasi===
 ```bash
 DEPRECATION: Python 2.7 will reach the end of its life on January 1st, 2020. 
 Please upgrade your Python as Python 2.7 won't be maintained after that date. 
