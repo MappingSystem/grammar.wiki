@@ -1,4 +1,4 @@
-Sesi ini kita akan kupas tentang Instalasi [[Apa Itu Saleor|Saleor]] dari [[Apa Itu Docker|Docker]] ke [[Apa Itu Kubernetes|GKE]] via [[HELM Charts|https://github.com/stephenmoloney/saleor-helm/tree/master/deployment/helm#prerequisites]].
+Sesi ini kita akan kupas tentang Instalasi [[Apa Itu Saleor|Saleor]] dari [[Apa Itu Docker|Docker]] ke [[Apa Itu Kubernetes|GKE]] via [[Apa Itu HELM Charts|HELM Charts]].
 ==Membuat Aplikasi==
 Langkah selanjutnya kita siapkan image untuk kita upload ke Google Kubernetes Engine (GKE). GKE ini dapat menerima image dari docker, untuk itu kita clone projek kita di GitHub sebagai berikut:
 ```python
