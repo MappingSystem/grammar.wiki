@@ -28,3 +28,7 @@ updating your environment at https://cloud.google.com/console/cloudshell/environ
 ********************************************************************************
 ```
 Solusinya kita harus buat lingkungan ''[[terpisah dari sistem|https://stackoverflow.com/a/23885252/4058484]]''
+
+
+==Referensi==
+* https://stackoverflow.com/q/14013728/4058484
