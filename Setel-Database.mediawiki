@@ -22,10 +22,14 @@ Matikan dahulu SSL dengan cara ''Izinkan koneksi yang tidak aman'' di ''[[KONEKS
 ```bash
 gcloud sql connect cloud-sql-postgres-instance --user=saleor
 ```
+Masukan password ''saleor''<br>
 Output
 ```bash
 Whitelisting your IP for incoming connection for 5 minutes...done.
 Connecting to database with SQL user [saleor].Password for user saleor:
+```
+Output
+```bash
 psql (9.6.10)
 SSL connection (protocol: TLSv1.2, cipher: ECDHE-RSA-AES128-GCM-SHA256, bits: 128, compression: off)
 Type "help" for help.
