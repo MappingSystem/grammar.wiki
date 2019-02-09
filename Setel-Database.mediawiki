@@ -12,10 +12,13 @@ gcloud sql connect cloud-sql-postgres-instance --user=postgres
 https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#5
 gcloud iam service-accounts list
 gcloud iam service-accounts create proxy-user --display-name "proxy-user"
+
 gcloud projects add-iam-policy-binding marketstore --member \
 serviceAccount:proxy-user@marketstore.iam.gserviceaccount.com --role roles/cloudsql.client
 
-gcloud iam service-accounts keys create key.json --iam-account proxy-user@marketstore.iam.gserviceaccount.com
+gcloud iam service-accounts keys create key.json --iam-account \
+proxy-user@marketstore.iam.gserviceaccount.com
+
 gcloud sql instances describe cloud-sql-postgres-instance | grep connectionName
 ```
 ===Directory===
