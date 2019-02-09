@@ -48,11 +48,15 @@ psql "host=127.0.0.1 sslmode=disable dbname=saleor user=saleor"
 ```
 Masukkan password: ''saleor'' spt dijelaskan di ''[[dokumentasi|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html]]'' sbb:
 ```
-Note
-
+Note (5. Create a PostgreSQL user)
 You need to create the user to use within your project. 
 Username and password are extracted from the DATABASE_URL environmental variable. 
 If absent they both default to saleor.
+
+Note (6. Create a PostgreSQL database)
+Database name is extracted from the DATABASE_URL environment variable. 
+If absent it defaults to saleor.
+
 ```
 ===Stop Proxy===
 ```bash
