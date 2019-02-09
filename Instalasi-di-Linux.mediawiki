@@ -29,7 +29,18 @@ updating your environment at https://cloud.google.com/console/cloudshell/environ
 ********************************************************************************
 ```
 Solusinya kita harus buat lingkungan ''[[terpisah dari sistem|https://stackoverflow.com/a/23885252/4058484]]''
-
+```bash
+virtualenv -p /usr/bin/python3 tutorial_env
+source tutorial_env/bin/activate
+(tutorial_env)$ pip install -r requirements.txt
+(tutorial_env)$ pip list
+(tutorial_env)$ export SECRET_KEY='xxxxxxxx'
+(tutorial_env)$ python manage.py migrate
+(tutorial_env)$ npm install
+(tutorial_env)$ run build-assets
+(tutorial_env)$ npm run build-emails
+(tutorial_env)$ python manage.py runserver
+```
 
 ==Referensi==
 * https://stackoverflow.com/q/14013728/4058484
