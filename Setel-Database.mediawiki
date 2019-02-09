@@ -1,6 +1,6 @@
 
 __TOC__
-==SQL==
+==Uji Koneksi==
 Lihat panduan ''[[set environment variables|https://docs.getsaleor.com/en/latest/gettingstarted/configuration.html]]''.<br>
 
 Untuk tes koneksi SQL di saleor amannya kita tidak setel '''DATABASE_URL''' spt dijelaskan di sbb:
