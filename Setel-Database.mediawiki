@@ -116,16 +116,7 @@ kubectl create secret generic cloudsql-db-credentials \
 ===File yaml===
 Nama: saleor_deployment.yaml<br>
 Sumber: [[gmemegen_deployment.yaml|https://github.com/GoogleCloudPlatform/gmemegen/blob/master/gmemegen_deployment.yaml]]
-```bash
-wget https://raw.githubusercontent.com/GoogleCloudPlatform/gmemegen/master/gmemegen_deployment.yaml
-mv gmemegen_deployment.yaml saleor_deployment.yaml
-sed -i 's!gcr.io/[PROJECT_ID]/gmemegen!gcr.io/marketstore/chetabahana-app!g' saleor_deployment.yaml
-sed -i 's/gmemegen/saleor/g' saleor_deployment.yaml
-sed -i 's/8080/8000/g' saleor_deployment.yaml
-sed -i 's/-instances=<INSTANCE_CONNECTION_NAME>=tcp:5432/marketstore:asia-southeast1:cloud-sql-postgres-instance=tcp:5432/g' saleor_deployment.yaml
-
-```
-Hasil modifikasi
+Ikuti [[Pedoman Kubernetes|https://kubernetes.io/docs/tasks/access-application-cluster/connecting-frontend-backend/]]. Hasil modifikasi:
 ```bash
 # Copyright 2018 Google LLC
 # 
@@ -148,10 +139,17 @@ metadata:
   labels:
     app: saleor
 spec:
+  selector:
+    matchLabels:
+      app: saleor
+      tier: backend
+      track: stable
   template:
     metadata:
       labels:
         app: saleor
+        tier: backend
+        track: stable
     spec:
       # This section describes the containers that make up the deployment
       containers:
