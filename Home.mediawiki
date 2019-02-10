@@ -29,7 +29,9 @@ Dari berbagai tempat penginangan server yang menyediakan ''[[sumber daya cloud|h
 
 Di tag populer tersebut kita masukan kata ''<code>cloud</code>'' maka akan terlihat bahwa ''[[google-cloud-platform|https://stackoverflow.com/questions/tagged/google-cloud-platform]]'' mempunyai rating tertinggi dibanding provider lain spt amazon, azure, cloudflare, ibm, alibaba dll.
 
-Kemudian kita cek apakah Google Cloud support untuk ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]''. Dari situ didapat bahwa tempat terbaik untuk penempatan ''[[Image Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' adalah di cluster dari ''[[Apa Itu Kubernetes|Kubernetes]]''.
+Kemudian kita cek apakah Google Cloud support untuk ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]''. Di layanan Google Cloud terdapat 4 jenis komputasi yaitu App Engine,  Compute Engine, Kubernetes Engine dan Cloud Function.
+
+Dari keempat jenis layanan ini didapat bahwa tempat terbaik untuk penempatan ''[[Image Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' adalah di cluster dari ''[[Apa Itu Kubernetes|Kubernetes]]''.
 
 === Kenapa HELM Charts===
 Sebelum kita melangkah lebih jauh kita perlu simak bagaimana kondisi Aplikasi Saleor jika ditempatkan di Kubernetes.
