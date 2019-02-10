@@ -113,10 +113,10 @@ kubectl create secret generic cloudsql-db-credentials \
     --from-literal=allowedHosts=shop.chetabahana.com \
     --from-literal=currency=Rp
 ```
-===File yaml===
+===Deployment yaml===
 Nama: saleor_deployment.yaml<br>
 Sumber: [[gmemegen_deployment.yaml|https://github.com/GoogleCloudPlatform/gmemegen/blob/master/gmemegen_deployment.yaml]]<br>
-Ikuti [[Pedoman Kubernetes|https://kubernetes.io/docs/tasks/access-application-cluster/connecting-frontend-backend/]]. Hasil modifikasi:
+Ikuti [[Pedoman Kubernetes|https://kubernetes.io/docs/tasks/access-application-cluster/connecting-frontend-backend/#creating-the-backend-using-a-deployment]]. Hasil modifikasi:
 ```bash
 # Copyright 2018 Google LLC
 # 
@@ -191,6 +191,24 @@ spec:
           secret:
             secretName: cloudsql-instance-credentials
 ```
+===Backend yaml===
+Nama: saleor_backend_tier.yaml<br>
+Ikuti [[Pedoman Backend Kubernetes|https://kubernetes.io/docs/tasks/access-application-cluster/connecting-frontend-backend/#creating-the-backend-service-object]]. Hasil modifikasi:
+```bash
+kind: Service
+apiVersion: v1
+metadata:
+  name: web-map-backend-tier-saleor
+spec:
+  selector:
+    app: saleor
+    tier: backend
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: http
+```
+
 ===Deploy===
 ```bash
 kubectl delete deployment saleor
@@ -200,6 +218,7 @@ kubectl delete service saleor
 kubectl get service
 
 kubectl create -f saleor_deployment.yaml
+kubectl create -f saleor_backend_tier.yaml
 kubectl get pods
 kubectl expose deployment saleor --type=LoadBalancer --port 80 --target-port 8000
 ```
