@@ -7,7 +7,7 @@ Dari penjelasan di sesi sebelumnya kita sudah mendapatkan data [[bahasa pemrogra
 
 Jadi untuk tutorial eCommerce kita bisa cari projek apa di GitHub yang paling trend dapat bintang (''[[Most Starts|https://help.github.com/articles/about-stars/]]'') dengan cara penelusuran seperti berikut ini:
 
-'''''https://github.com/search?o=desc&q=python+ecommerce&type=Repositories&s=stars'''''
+'''''https://github.com/search?type=Repositories&s=stars&q=python+ecommerce'''''
 
 Dengan hasil pencaharian di atas maka kita dapatkan projek yg akan kita pakai yaitu yg bernama ''[[Apa Itu Saleor|Saleor|]]'' dari [[Mirumee Software|http://mirumee.com/]] kemudian kita fork kedalam organisasi.
 
