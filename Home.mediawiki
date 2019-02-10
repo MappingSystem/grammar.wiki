@@ -55,7 +55,7 @@ I used a kubernetes cluster to succesfully run the base saleor project in the cl
 * Go to your workload and pick ''[[Expose|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#step_6_expose_your_application_to_the_internet]]'' in the top to create a public IP pointing to your application.
 * Setup ''[[Postgres|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#installation]]'' in ''[[cloud|https://cloud.google.com/sql/docs/postgres/connect-kubernetes-engine]]''. Many options, I went with their ''[[Cloud SQL|https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#5]]'' solution, which was quite straightforward.
 ===Metoda Codefresh===
-Untuk mengembangkan aplikasi maka kita dapat melakukan sistem otomasi dengan layanan Codefresh.
+Untuk mengembangkan aplikasi maka kita dapat melakukan sistem otomasi dengan layanan Codefresh dengan integrasikan semua akun yang digunakan.
 
 Dengan menggunakan layanan ini kita bisa otomatisasi pembuatan aplikasi supaya menyederhanakan rutinitas pemasangan setiap ada perubahan yang dilakukan.
 ===Metoda HELM Charts===
