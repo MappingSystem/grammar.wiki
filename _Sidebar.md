@@ -5,8 +5,8 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
 ## Navigasi
 * [Site](https://chetabahana.github.io)
 * [Project](https://github.com/MarketLeader)
-* [Pratinjau](https://github.com/chetabahana/chetabahana.github.io/wiki)
-* [Skema Kerja](https://marketleader.github.io/)
+* [Pratinjau](https://marketleader.github.io/)
+* [Skema Kerja](https://github.com/chetabahana/chetabahana.github.io/wiki)
 * [Konsep Dasar](https://github.com/MarketLeader/marketleader.github.io/wiki)
 * [Project Tutorial](https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki)
 * [Google Sites API](https://github.com/MarketLeader/Google-Sites-API/wiki)
