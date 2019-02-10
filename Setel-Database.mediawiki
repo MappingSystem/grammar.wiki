@@ -205,7 +205,7 @@ spec:
     tier: backend
   ports:
   - protocol: TCP
-    port: 80
+    port: 8000
     targetPort: http
 ```
 
