@@ -38,7 +38,7 @@ Sebelum kita melangkah lebih jauh kita perlu simak bagaimana kondisi Aplikasi Sa
 
 Dari sumber yang didapat ternyata Saleor belum dikonfigurasi sepenuhnya untuk Lingkungan Google Cloud. 
 
-Dengan hal tersebut maka kita perlu metoda yang untuk menyempurnakan kinerja yang dinamakan HELM Charts.
+Dengan hal tersebut maka kita perlu metoda yang untuk menyempurnakan kinerja yang dinamakan ''[[Apa Itu HELM Charts|HELM Charts]]''.
 ==Cara Instalasi==
 Ada begitu banyak cara yang diuraikan untuk memasang Saleor ke dalam kontainer ke Kebernetes. 
 
