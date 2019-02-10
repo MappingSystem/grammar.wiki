@@ -15,7 +15,9 @@ Dengan hasil pencaharian di atas maka kita dapatkan projek yg akan kita pakai ya
 
 ===Kenapa Docker===
 Cara terbaik Untuk menjalankan aplikasi di web adalah menempatkannya di suatu kontainer yang bisa dijalankan di server.
-Dengan membundel aplikasi di kontainer ini maka kita dapat mengelola dan membagi suatu aplikasi dengan konfigurasi yang sepenuhnya sama.
+Umumnya pada server kita akan membangun Virtual Machines (VM) yang menjadi pijakan aplikasi kita untuk dapat berjalan. Beberapa tahun terakhir muncul sebuah pendekatan baru yaitu teknologi Containerization. 
+
+Dengan membundel aplikasi di kontainer ini maka kita dapat mengelola dan membagi suatu aplikasi dengan konfigurasi yang sepenuhnya sama. Sebenarnya teknologi ini sudah lama ada, namun baru menjadi hype ketika Docker memperkenalkan produk mereka kepada dunia.
 
 ===Kenapa Kubernetes===
 Dari [[jenis server|https://en.wikipedia.org/wiki/Server_(computing)]] ada jenis yang konten nya bisa kita tempatkan suatu aplikasi yang sudah dikonfigurasi dalam kontainer, Istilah populernya ''[[CLOUD|https://en.wikipedia.org/wiki/Cloud_computing]]''.
