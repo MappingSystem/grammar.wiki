@@ -63,8 +63,6 @@ Setelah kita berhasil menampilkan Saleor maka kita perlu menyetel komponen yang 
 
 Untuk itu kita sempurnakan jalannya aplikasi dengan memasang HELM seperti yang akan diuraikan di detil instalasi. Metoda ini juga bisa di masukkan dalam otomatisasi pembuatan aplikasi di layanan Codefresh.
 ===Metoda BackEnd Domain===
-Metoda Backend adalah tahap terakhir dari cara Instalasi.
+Metoda Backend adalah tahap terakhir dari cara Instalasi. Detilnya akan meliputi cara yang ditempuh untuk memasang aplikasi ke domain.
 
-Detilnya akan meliputi cara yang ditempuh untuk memasang apalikasi ke domain.
-
-Berikutnya kita akan ulas tentang bagaimana mengoptimalkan database, penampilan tema, cara pembayaran, konfigurasi web, dan memanfaatkan API untuk menunjang kulaitas sistem di bisnis kita.
+Berikutnya kita akan ulas tentang bagaimana mengoptimalkan database, penampilan tema, cara pembayaran, konfigurasi web, dan memanfaatkan API untuk menunjang kinerja sistem.
