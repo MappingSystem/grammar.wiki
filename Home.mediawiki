@@ -14,10 +14,11 @@ Dengan hasil pencaharian di atas maka kita dapatkan projek yg akan kita pakai ya
 [[<img src=https://user-images.githubusercontent.com/5421321/47800694-19bec680-dd2d-11e8-8625-2ed7c690bc13.jpg>|https://github.com/MarketLeader/saleor]]
 
 ===Kenapa Docker===
-Cara terbaik Untuk menjalankan aplikasi di web adalah menempatkannya di suatu kontainer yang bisa dijalankan di server. Dengan membundel aplikasi di kontainer ini maka kita dapat mengelola sepenuhnya.
+Cara terbaik Untuk menjalankan aplikasi di web adalah menempatkannya di suatu kontainer yang bisa dijalankan di server.
+Dengan membundel aplikasi di kontainer ini maka kita dapat mengelola dan membagi suatu aplikasi dengan konfigurasi yang sepenuhnya sama.
 
 ===Kenapa Kubernetes===
-Dari [[jenis server|https://en.wikipedia.org/wiki/Server_(computing)]] yang seluruh konten nya bisa kita kelola sendiri. Istilah populernya ''[[CLOUD|https://en.wikipedia.org/wiki/Cloud_computing]]''.
+Dari [[jenis server|https://en.wikipedia.org/wiki/Server_(computing)]] ada jenis yang konten nya bisa kita tempatkan suatu aplikasi yang sudah dikonfigurasi dalam kontainer, Istilah populernya ''[[CLOUD|https://en.wikipedia.org/wiki/Cloud_computing]]''.
 
 ==Cara Instalasi==
 [[<img src=https://chetabahana.files.wordpress.com/2019/01/deploy-saleor.png>|https://github.com/mirumee/saleor/issues/3613]]
