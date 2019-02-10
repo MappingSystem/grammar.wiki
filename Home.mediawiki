@@ -13,6 +13,9 @@ Dengan hasil pencaharian di atas maka kita dapatkan projek yg akan kita pakai ya
 
 [[<img src=https://user-images.githubusercontent.com/5421321/47800694-19bec680-dd2d-11e8-8625-2ed7c690bc13.jpg>|https://github.com/MarketLeader/saleor]]
 
+===Kenapa Docker===
+Untuk menjalankan aplikasi di web cara terbaik adalah menempatkannya di server yang seluruh kontennya bisa kita kelola sendiri sebagai user. Istilah populernya adalah root. Untuk bisa berlaku sebagai root maka [[jenis server+https://en.wikipedia.org/wiki/Server_(computing)]] yang dipakai adalah server jenis ''[[CLOUD|https://en.wikipedia.org/wiki/Cloud_computing]]''.
+
 ==Cara Instalasi==
 [[<img src=https://chetabahana.files.wordpress.com/2019/01/deploy-saleor.png>|https://github.com/mirumee/saleor/issues/3613]]
 
