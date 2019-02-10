@@ -1,4 +1,4 @@
-Setelah Anda mendapat gambaran tentang ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' dari projek ini maka kita akan mulai masuk ke tahapan untuk mewujudkannya kedalam bentuk ril. Sesuai dengan ''[[Skema Kerja|https://marketleader.github.io/]]'' maka sebagai tahap awal kita perlu membuat website untuk dapat menjalankan bisnis secara online.
+Setelah Anda mendapat gambaran tentang ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' dari projek ini maka kita akan mulai masuk ke tahapan untuk mewujudkannya kedalam bentuk ril. Sesuai dengan ''[[Skema Kerja|https://marketleader.github.io/]]'' maka sebagai tahap awal kita perlu membuat website eCommerce untuk dapat menjalankan bisnis secara online.
 
 __TOC__
 ==Metoda Pemilihan==
@@ -14,7 +14,7 @@ Dengan hasil pencaharian di atas maka kita dapatkan projek yg akan kita pakai ya
 [[<img src=https://user-images.githubusercontent.com/5421321/47800694-19bec680-dd2d-11e8-8625-2ed7c690bc13.jpg>|https://github.com/MarketLeader/saleor]]
 
 ===Kenapa Docker===
-Cara terbaik Untuk menjalankan aplikasi di web adalah menempatkannya di server.
+Cara terbaik untuk menjalankan aplikasi di web adalah menempatkannya di server.
 
 Umumnya pada server orang akan membuat Virtual Machines (VM) yang menjadi pijakan aplikasi. Beberapa tahun terakhir muncul pendekatan baru yaitu ''[[Teknologi Containerization|http://blog.nostratech.com/2017/03/mengenal-teknologi-containerization.html?m=1]]''. 
 
