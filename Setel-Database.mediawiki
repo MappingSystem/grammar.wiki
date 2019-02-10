@@ -156,7 +156,8 @@ spec:
         - name: saleor
           image: gcr.io/marketstore/saleor
           ports:
-            - containerPort: 8000
+            - name: http
+              containerPort: 8000
           # Set env variables used for Postgres Connection
           env:
             - name: SECRET_KEY
