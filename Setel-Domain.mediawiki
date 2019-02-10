@@ -5,6 +5,8 @@ Google Cloud Platform memungkinkan Anda untuk mengelola aplikasi dan memantau pe
 Pilih sebuah project di mana aplikasi Anda akan didaftarkan
 Anda dapat menggunakan salah satu project untuk mengelola semua aplikasi, atau Anda dapat membuat project berbeda untuk setiap aplikasi.
 
+[[<img src="https://cloud.google.com/load-balancing/images/basic-http-load-balancer.svg?hl=in">|https://cloud.google.com/load-balancing/docs/backend-service?hl=in]]
+
 * [[Domain Google|https://domains.google.com/]]
 * [[Meneruskan domain Google Anda|https://support.google.com/domains/answer/4522141?hl=id#301-302]]
 * https://cloud.google.com/dns/zones/?hl=in
