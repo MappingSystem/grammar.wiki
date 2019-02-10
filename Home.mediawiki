@@ -1,10 +1,10 @@
 Setelah Anda mendapat gambaran tentang ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' dari projek ini maka kita akan mulai masuk ke tahapan untuk mewujudkannya kedalam bentuk ril. Sesuai dengan ''[[Skema Kerja|https://marketleader.github.io/]]'' maka sebagai tahap awal kita perlu membuat website untuk dapat menjalankan bisnis secara online.
 
 __TOC__
-
-==Kenapa Saleor==
+==Metoda Pemilihan==
 Dari penjelasan di sesi sebelumnya kita sudah mendapatkan data [[bahasa pemrogranan web|https://github.com/chetabahana/chetabahana.github.io/wiki/Situs-Online#bahasa-web]] yang perkembangannya paling menjanjikan yaitu ''[[Phyton|https://stackoverflow.blog/2017/09/06/incredible-growth-python/]]''. 
 
+===Kenapa Saleor===
 Jadi untuk tutorial eCommerce kita bisa cari projek apa di GitHub yang paling trend dapat bintang (''[[Most Starts|https://help.github.com/articles/about-stars/]]'') dengan cara penelusuran seperti berikut ini:
 
 '''''https://github.com/search?type=Repositories&s=stars&q=python+ecommerce'''''
