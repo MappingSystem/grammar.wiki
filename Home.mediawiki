@@ -11,7 +11,7 @@ Jadi untuk tutorial eCommerce kita bisa cari projek apa di GitHub yang paling tr
 
 Dengan hasil pencaharian di atas maka kita dapatkan projek yg akan kita pakai yaitu yg bernama ''[[Apa Itu Saleor|Saleor|]]'' dari [[Mirumee Software|http://mirumee.com/]] kemudian kita fork kedalam organisasi.
 
-[[<img src=https://user-images.githubusercontent.com/5421321/47800694-19bec680-dd2d-11e8-8625-2ed7c690bc13.jpg>|https://github.com/MarketLeader/saleor]]
+[[<img src=https://user-images.githubusercontent.com/5421321/47800694-19bec680-dd2d-11e8-8625-2ed7c690bc13.jpg>|Apa Itu Saleor]]
 
 ===Kenapa Docker===
 Cara terbaik untuk menjalankan aplikasi di web adalah menempatkannya di server.
