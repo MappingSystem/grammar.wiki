@@ -9,7 +9,7 @@ Jadi untuk tutorial eCommerce kita bisa cari projek apa di GitHub yang paling tr
 
 '''''https://github.com/search?type=Repositories&s=stars&q=python+ecommerce'''''
 
-Dengan hasil pencaharian di atas maka kita dapatkan projek yg akan kita pakai yaitu yg bernama ''[[Apa Itu Saleor|Saleor|]]'' dari [[Mirumee Software|http://mirumee.com/]] kemudian kita fork kedalam organisasi.
+Dengan hasil pencaharian di atas maka kita dapatkan projek bernama ''[[Apa Itu Saleor|Saleor|]]'' dari [[Mirumee Software|http://mirumee.com/]]. Projek ini kita pakai dengan cara ''[[fork|https://help.github.com/articles/fork-a-repo/]]'' kedalam organisasi.
 
 [[Apa Itu Saleor|<img src=https://user-images.githubusercontent.com/5421321/47800694-19bec680-dd2d-11e8-8625-2ed7c690bc13.jpg>]]
 
