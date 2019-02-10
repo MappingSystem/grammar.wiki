@@ -31,7 +31,19 @@ Di tag populer tersebut kita masukan kata ''<code>cloud</code>'' maka akan terli
 
 Kemudian kita cek apakah Google Cloud support untuk ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]''. Dari situ didapat bahwa tempat terbaik untuk penempatan ''[[Image Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' adalah di cluster dari ''[[Apa Itu Kubernetes|Kubernetes]]''.
 
+==HELM Charts==
+Sebelum kita melangkah lebih jauh kita perlu simak bagaimana kondisi Aplikasi Saleor jika ditempatkan di Kubernetes.
+
+Dari sumber yang didapat ternyata Saleor belum dikonfigurasi sepenuhnya untuk Lingkungan Google Cloud. 
+
+Dengan hal tersebut maka kita perlu metoda yang untuk menyempurnakan kinerja yang dinamakan HELM Charts.
 ==Cara Instalasi==
+Ada begitu banyak cara yang diuraikan untuk memasang Saleor ke dalam kontainer ke Kebernetes. 
+
+===Pemilihan Metoda===
+Berikut ini adalah cara instalasi yang diuraikan secara garis besar saja. Detilnya bisa Anda ikuti di halaman² selanjutnya
+
+===Metoda FrontEnd===
 [[<img src=https://chetabahana.files.wordpress.com/2019/01/deploy-saleor.png>|https://github.com/mirumee/saleor/issues/3613]]
 
 If a specific issue is keeping you back, Some details about it might be helpful.
@@ -42,4 +54,5 @@ I used a kubernetes cluster to succesfully run the base saleor project in the cl
 * Follow a guide to setup "generic" ''[[Kubernetes cluster|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#step_4_create_a_container_cluster]]'' and remember to '''''[[set environment variables|https://docs.getsaleor.com/en/latest/gettingstarted/configuration.html]]''''' when creating your ''[[workload|https://kubernetes.io/docs/tasks/inject-data-application/define-environment-variable-container/]]'' based on the uploaded image.
 * Go to your workload and pick ''[[Expose|https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#step_6_expose_your_application_to_the_internet]]'' in the top to create a public IP pointing to your application.
 * Setup ''[[Postgres|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#installation]]'' in ''[[cloud|https://cloud.google.com/sql/docs/postgres/connect-kubernetes-engine]]''. Many options, I went with their ''[[Cloud SQL|https://codelabs.developers.google.com/codelabs/cloud-postgresql-gke-memegen/#5]]'' solution, which was quite straightforward.
-
+===Metoda HELM Charts===
+===Metoda BackEnd===
