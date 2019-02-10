@@ -3,11 +3,11 @@ Setelah Anda mendapat gambaran tentang ''[[Konsep Dasar|https://github.com/Marke
 __TOC__
 
 ==Kenapa Saleor==
-Dari penjelasan di sesi sebelumnyakita sudah tentukan pilihan untuk menggunakan [[bahasa web|https://github.com/chetabahana/chetabahana.github.io/wiki/Situs-Online#bahasa-web]] yg perkembangannya paling menjanjikan yaitu ''[[Phyton]]'' dengan frameworks ''[[Django]]''. 
+Dari penjelasan di sesi sebelumnyakita sudah tentukan pilihan untuk menggunakan [[bahasa web|https://github.com/chetabahana/chetabahana.github.io/wiki/Situs-Online#bahasa-web]] yg perkembangannya paling menjanjikan yaitu ''[[Phyton]]''. 
 
 Jadi untuk tutorial eCommerce kita bisa cari projek di GitHub yg sedang trend dengan pencaharian seperti berikut ini:
 
-https://github.com/search?o=desc&q=eCommerce+Django&s=stars&type=Repositories
+https://github.com/search?o=desc&q=python+ecommerce&type=Repositories&s=stars
 
 Dengan hasil pencaharian di atas maka kita dapatkan projek yg akan kita pakai yaitu yg bernama ''[[Apa Itu Saleor|Saleor|]]'' dari [[Mirumee Software|http://mirumee.com/]] kemudian kita fork kedalam organisasi.
 
