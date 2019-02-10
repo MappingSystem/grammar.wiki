@@ -16,9 +16,9 @@ Dengan hasil pencaharian di atas maka kita dapatkan projek yg akan kita pakai ya
 ===Kenapa Docker===
 Cara terbaik Untuk menjalankan aplikasi di web adalah menempatkannya di server.
 
-Umumnya pada server orang akan membangun Virtual Machines (VM) yang menjadi pijakan aplikasi. Beberapa tahun terakhir muncul sebuah pendekatan baru yaitu ''[[Teknologi Containerization|http://blog.nostratech.com/2017/03/mengenal-teknologi-containerization.html?m=1]]''. 
+Umumnya pada server orang akan membuat Virtual Machines (VM) yang menjadi pijakan aplikasi. Beberapa tahun terakhir muncul pendekatan baru yaitu ''[[Teknologi Containerization|http://blog.nostratech.com/2017/03/mengenal-teknologi-containerization.html?m=1]]''. 
 
-Dengan teknologi ini maka kita dapat mengelola dan membagi suatu aplikasi dan menjalankannya di berbagai sistem operasi komputer namun bisa berjalan dengan konfigurasi yang sepenuhnya sama. 
+Dengan teknologi ini maka kita dapat mengelola dan membagi suatu aplikasi dan menjalankannya di berbagai sistem operasi komputer namun semuanya bisa berjalan dengan konfigurasi yang sepenuhnya sama. 
 
 Sebenarnya teknologi ini sudah lama ada, namun baru menjadi hype ketika ''[[Apa Itu Docker|Docker'']] memperkenalkan produk mereka kepada dunia.
 
