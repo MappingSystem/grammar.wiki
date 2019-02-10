@@ -61,7 +61,7 @@ Dengan menggunakan layanan ini kita bisa otomatisasi pembuatan aplikasi supaya m
 ===Metoda HELM Charts===
 Setelah kita berhasil menampilkan Saleor maka kita perlu menyetel bagian² yang penting dari Saleor. 
 
-Untuk itu kita sempurnakan jalannya aplikasi dengan memasang HELM seperti yang akan diuraikan di detil instalasi.
+Untuk itu kita sempurnakan jalannya aplikasi dengan memasang HELM seperti yang akan diuraikan di detil instalasi. Metoda ini juga bisa di masukkan dalam otomatisasi pembuatan aplikasi di layanan Codefresh.
 ===Metoda BackEnd Domain===
 Metoda Backend adalah tahap terakhir dari cara Instalasi.
 
