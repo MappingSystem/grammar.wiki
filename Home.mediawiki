@@ -67,4 +67,4 @@ Metoda Backend adalah tahap terakhir dari cara Instalasi.
 
 Detilnya akan meliputi cara yang ditempuh untuk memasang apalikasi ke domain.
 
-Berikutnya kita akan ulas tentang bagaimana memanfaatkan API untuk menunjang kulaitas sistem di bisnis kita.
+Berikutnya kita akan ulas tentang bagaimana mengoptimalkan database, penampilan tema, cara pembayaran, konfigurasi web, dan memanfaatkan API untuk menunjang kulaitas sistem di bisnis kita.
