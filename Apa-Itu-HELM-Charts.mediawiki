@@ -1,4 +1,4 @@
 __TOC__
-Referensi:
-* https://github.com/helm/helm/blob/master/docs/charts.md
-* https://github.com/stephenmoloney/saleor-helm/tree/master/deployment/helm#prerequisites
+==Referensi==
+* [[HELM Charts - Dokumentasi|https://github.com/helm/helm/blob/master/docs/charts.md]]
+* [[HELM Charts - Quickstart for Saleor|https://github.com/stephenmoloney/saleor-helm/tree/master/deployment/helm#quickstart]]
