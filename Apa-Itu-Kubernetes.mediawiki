@@ -2,6 +2,7 @@ __TOC__
 ==Load balancing==
 ===Network End Point (NEG)===
 [[<img src="https://cloud.google.com/load-balancing/images/neg-container.svg?hl=in">|https://cloud.google.com/load-balancing/docs/negs/#load_balancing_with_containers]]
+''[[Dokumentasi|https://cloud.google.com/load-balancing/docs/negs/#load_balancing_with_containers]]'' dan ''[[Tutorial|https://cloud.google.com/load-balancing/docs/negs/setting-up-negs#negs-example]]''
 
 ==Referensi==
 * [[Kubernetes-Engine - Dokumentasi|https://cloud.google.com/kubernetes-engine/]]
