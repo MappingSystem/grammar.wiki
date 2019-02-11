@@ -29,6 +29,17 @@ Contoh di ''[[Dokumentasi|https://cloud.google.com/load-balancing/docs/negs/#loa
 
 Lihat ''[[Tutorial|https://cloud.google.com/load-balancing/docs/negs/setting-up-negs#negs-example]]''
 
+===Pemecahan Masalah===
+
+Setelah layanan dikonfigurasi, titik akhir baru umumnya menjadi dapat dijangkau setelah melampirkannya ke NEG, asalkan mereka menanggapi pemeriksaan kesehatan.
+
+Jika lalu lintas tidak dapat mencapai titik akhir, yang menghasilkan kode kesalahan 502 untuk HTTP atau koneksi yang ditolak untuk penyeimbang beban TCP / SSL, periksa hal berikut:
+
+*  Verifikasi bahwa aturan firewall mengizinkan lalu lintas TCP yang masuk ke titik akhir Anda dari rentang berikut: 130.211.0.0/22 dan 35.191.0.0/16.
+*  Verifikasi bahwa titik akhir Anda sehat dengan menggunakan gcloud, seperti yang ditunjukkan di bawah ini, atau dengan memanggil getHealth API pada sumber daya layanan backend atau API listEndpoints pada NEG dengan parameter showHealth diatur ke SHOW. Perintah gcloud berikut menunjukkan informasi kesehatan berdasarkan titik akhir jaringan:
+```bash
+gcloud beta compute network-endpoint-groups list-network-endpoints --zone=ZONE
+```
 ==Referensi==
 * [[Kubernetes-Engine - Dokumentasi|https://cloud.google.com/kubernetes-engine/]]
 * [[Extend-Kubernetes - Service-Catalog|https://kubernetes.io/docs/concepts/extend-kubernetes/service-catalog/]]
