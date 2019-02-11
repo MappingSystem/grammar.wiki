@@ -35,8 +35,8 @@ Setelah layanan dikonfigurasi, titik akhir baru umumnya menjadi dapat dijangkau 
 
 Jika lalu lintas tidak dapat mencapai titik akhir, yang menghasilkan kode kesalahan 502 untuk HTTP atau koneksi yang ditolak untuk penyeimbang beban TCP / SSL, periksa hal berikut:
 
-*  Verifikasi bahwa aturan firewall mengizinkan lalu lintas TCP yang masuk ke titik akhir Anda dari rentang berikut: 130.211.0.0/22 dan 35.191.0.0/16.
-*  Verifikasi bahwa titik akhir Anda sehat dengan menggunakan gcloud, seperti yang ditunjukkan di bawah ini, atau dengan memanggil getHealth API pada sumber daya layanan backend atau API listEndpoints pada NEG dengan parameter showHealth diatur ke SHOW. Perintah gcloud berikut menunjukkan informasi kesehatan berdasarkan titik akhir jaringan:
+*  Verifikasi bahwa [[aturan firewall|https://cloud.google.com/vpc/docs/firewalls]] mengizinkan lalu lintas TCP yang masuk ke titik akhir Anda dari rentang berikut: <code>130.211.0.0/22</code> dan <code>35.191.0.0/16</code>.
+*  Verifikasi bahwa titik akhir Anda sehat dengan menggunakan gcloud, seperti yang ditunjukkan di bawah ini, atau dengan memanggil getHealth API pada sumber daya layanan backend atau API <code>listEndpoints</code> pada NEG dengan parameter <code>showHealth</code> diatur ke SHOW. Perintah gcloud berikut menunjukkan informasi kesehatan berdasarkan titik akhir jaringan:
 ```bash
 gcloud beta compute network-endpoint-groups list-network-endpoints --zone=ZONE
 ```
