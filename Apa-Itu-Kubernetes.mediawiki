@@ -1,6 +1,7 @@
 __TOC__
 ==Load balancing==
 ===Network End Point (NEG)===
+Contoh berikut menunjukkan bagaimana mendistribusikan lalu lintas di antara layanan microser yang berjalan dalam wadah di VM Anda. VM dikonfigurasikan untuk menggunakan rentang IP alias dari subnetnya, dan rentang tersebut adalah alamat yang digunakan oleh kontainer. Baik HTTP (S), Proxy TCP, atau SSL Proxy load balancing digunakan.
 [[<img src="https://cloud.google.com/load-balancing/images/neg-container.svg?hl=in">|https://cloud.google.com/load-balancing/docs/negs/#load_balancing_with_containers]]
 ''[[Dokumentasi|https://cloud.google.com/load-balancing/docs/negs/#load_balancing_with_containers]]'' dan ''[[Tutorial|https://cloud.google.com/load-balancing/docs/negs/setting-up-negs#negs-example]]''
 
