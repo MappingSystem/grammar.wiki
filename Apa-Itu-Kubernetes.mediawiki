@@ -18,14 +18,14 @@ VM dikonfigurasikan untuk menggunakan rentang IP alias dari subnetnya, dan renta
 ===Contoh Kasus===
 Contoh di ''[[Dokumentasi|https://cloud.google.com/load-balancing/docs/negs/#load_balancing_with_containers]]'' ini dapat diatur sebagai berikut:
 
-#  Konfigurasikan wadah atau layanan di VM. Jika beberapa wadah harus dijalankan pada setiap VM atau jika Anda memerlukan alamat IP untuk wadah tersebut, konfigurasikan alias alamat IP untuk VM tersebut. Jika Anda mengkonfigurasi layanan, Anda memerlukan dua atau lebih layanan yang berjalan pada VM yang sama sehingga setidaknya nomor port berbeda.
+#  Konfigurasikan wadah atau layanan di VM. Jika beberapa wadah harus dijalankan pada setiap VM atau jika Anda memerlukan alamat IP untuk wadah tersebut, konfigurasikan [[alias alamat IP|https://cloud.google.com/vpc/docs/alias-ip]] untuk VM tersebut. Jika Anda mengkonfigurasi layanan, Anda memerlukan dua atau lebih layanan yang berjalan pada VM yang sama sehingga setidaknya nomor port berbeda.
 #  Buat grup titik akhir jaringan. Jika Anda menggunakan Kubernetes atau Google Kubernetes Engine, langkah ini tidak diperlukan karena pengontrol Ingress membuat NEG.
 #  Tambahkan titik akhir jaringan ke grup titik akhir jaringan.
 #  Buat pemeriksaan kesehatan.
-#  Buat layanan backend.
-#  Untuk Penyeimbangan Beban HTTP (S), buat peta URL dan hubungkan layanan backend ke sana.
-#  Buat jenis proksi target yang sesuai, seperti proksi HTTP target, proksi HTTPS target, proksi SSL target, atau proksi - TCP target. Tautkan proksi target ke peta URL (untuk penyeimbangan beban HTTP (S)) atau layanan backend (untuk Proxy TCP dan penyeimbangan beban Proxy SSL).
-#  Buat aturan penerusan global dan tautkan ke proksi target.
+#  Buat [[layanan backend|https://cloud.google.com/load-balancing/docs/backend-service]].
+#  Untuk Penyeimbangan Beban HTTP (S), buat [[peta URL|https://cloud.google.com/load-balancing/docs/https/url-map]] dan hubungkan layanan backend ke sana.
+#  Buat jenis [[proksi target|https://cloud.google.com/load-balancing/docs/target-proxies]] yang sesuai, seperti proksi HTTP target, proksi HTTPS target, proksi SSL target, atau proksi - TCP target. Tautkan proksi target ke peta URL (untuk penyeimbangan beban HTTP (S)) atau layanan backend (untuk Proxy TCP dan penyeimbangan beban Proxy SSL).
+#  Buat [[aturan penerusan global|https://cloud.google.com/load-balancing/docs/https/global-forwarding-rules]] dan tautkan ke proksi target.
 
 Lihat ''[[Tutorial|https://cloud.google.com/load-balancing/docs/negs/setting-up-negs#negs-example]]''
 
