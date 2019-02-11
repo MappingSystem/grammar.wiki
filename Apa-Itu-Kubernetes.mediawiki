@@ -14,6 +14,8 @@ Contoh berikut menunjukkan bagaimana mendistribusikan lalu lintas di antara laya
 VM dikonfigurasikan untuk menggunakan rentang IP alias dari subnetnya, dan rentang tersebut adalah alamat yang digunakan oleh kontainer. Baik HTTP (S), Proxy TCP, atau SSL Proxy load balancing digunakan.
 [[<img src="https://cloud.google.com/load-balancing/images/neg-container.svg?hl=in">|https://cloud.google.com/load-balancing/docs/negs/#load_balancing_with_containers]]
 
+
+===Contoh Kasus===
 Contoh di ''[[Dokumentasi|https://cloud.google.com/load-balancing/docs/negs/#load_balancing_with_containers]]'' ini dapat diatur sebagai berikut:
 
 #  Konfigurasikan wadah atau layanan di VM. Jika beberapa wadah harus dijalankan pada setiap VM atau jika Anda memerlukan alamat IP untuk wadah tersebut, konfigurasikan alias alamat IP untuk VM tersebut. Jika Anda mengkonfigurasi layanan, Anda memerlukan dua atau lebih layanan yang berjalan pada VM yang sama sehingga setidaknya nomor port berbeda.
