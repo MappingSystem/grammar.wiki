@@ -4,7 +4,7 @@ Selain grup instance, Anda dapat menggunakan grup titik akhir jaringan (NEG) seb
 
 NEG dapat digunakan sebagai backend untuk layanan backend di load balancer. Ketika Anda menggunakan NEG sebagai backend untuk layanan backend, semua backend lain dalam layanan backend juga harus NEG. Anda tidak dapat menggunakan grup instan dan NEG sebagai backend dalam layanan backend yang sama.
 
-Anda dapat menambahkan titik akhir jaringan yang sama (kombinasi alamat IP dan port) ke lebih dari satu NEG. Anda dapat menggunakan NEG yang sama sebagai backend untuk lebih dari satu layanan backend.
+Anda dapat menambahkan titik akhir jaringan yang sama (kombinasi [[alamat IP|https://id.wikipedia.org/wiki/Alamat_IP]] dan port) ke lebih dari satu NEG. Anda dapat menggunakan NEG yang sama sebagai backend untuk lebih dari satu layanan backend.
 
 Layanan backend menggunakan NEG untuk backend hanya dapat menggunakan mode penyeimbangan RATE atau CONNECTION. Anda tidak dapat menggunakan mode penyeimbang dari UTILIZATION untuk layanan backend yang menggunakan NEG sebagai backends.
 
