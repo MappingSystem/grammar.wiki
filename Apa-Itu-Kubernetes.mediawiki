@@ -21,9 +21,9 @@ Contoh di ''[[Dokumentasi|https://cloud.google.com/load-balancing/docs/negs/#loa
 #  Konfigurasikan wadah atau layanan di VM. Jika beberapa wadah harus dijalankan pada setiap VM atau jika Anda memerlukan alamat IP untuk wadah tersebut, konfigurasikan [[alias alamat IP|https://cloud.google.com/vpc/docs/alias-ip]] untuk VM tersebut. Jika Anda mengkonfigurasi layanan, Anda memerlukan dua atau lebih layanan yang berjalan pada VM yang sama sehingga setidaknya nomor port berbeda.
 #  Buat grup titik akhir jaringan. Jika Anda menggunakan Kubernetes atau Google Kubernetes Engine, langkah ini tidak diperlukan karena pengontrol Ingress membuat NEG.
 #  Tambahkan titik akhir jaringan ke grup titik akhir jaringan.
-#  Buat pemeriksaan kesehatan.
+#  Buat [[pemeriksaan kesehatan|https://cloud.google.com/load-balancing/docs/health-checks#legacy-health-checks]].
 #  Buat [[layanan backend|https://cloud.google.com/load-balancing/docs/backend-service]].
-#  Untuk Penyeimbangan Beban HTTP (S), buat [[peta URL|https://cloud.google.com/load-balancing/docs/https/url-map]] dan hubungkan layanan backend ke sana.
+#  Untuk Penyeimbangan HTTP (S), buat [[peta URL|https://cloud.google.com/load-balancing/docs/https/url-map]] dan hubungkan layanan backend.
 #  Buat jenis [[proksi target|https://cloud.google.com/load-balancing/docs/target-proxies]] yang sesuai, seperti proksi HTTP target, proksi HTTPS target, proksi SSL target, atau proksi - TCP target. Tautkan proksi target ke peta URL (untuk penyeimbangan beban HTTP (S)) atau layanan backend (untuk Proxy TCP dan penyeimbangan beban Proxy SSL).
 #  Buat [[aturan penerusan global|https://cloud.google.com/load-balancing/docs/https/global-forwarding-rules]] dan tautkan ke proksi target.
 #  Periksa input di [[Pul Target|https://cloud.google.com/load-balancing/docs/target-pools?hl=in]].
