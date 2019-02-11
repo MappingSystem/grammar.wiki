@@ -11,7 +11,7 @@ Layanan backend menggunakan NEG untuk backend hanya dapat menggunakan mode penye
 ===Network End Point (NEG)===
 Contoh berikut menunjukkan bagaimana mendistribusikan lalu lintas di antara layanan microser yang berjalan dalam wadah di VM Anda. 
 
-VM dikonfigurasikan untuk menggunakan rentang IP alias dari subnetnya, dan rentang tersebut adalah alamat yang digunakan oleh kontainer. Baik HTTP (S), Proxy TCP, atau SSL Proxy load balancing digunakan.
+VM dikonfigurasikan untuk menggunakan ''[[Rentang IP alias dari subnetnya|https://www.academia.edu/9206902/Valid_Range_IP_address_dan_Total_IP_Valid]]'', dan rentang tersebut adalah alamat yang digunakan oleh kontainer. Baik HTTP (S), Proxy TCP, atau SSL Proxy load balancing digunakan.
 [[<img src="https://cloud.google.com/load-balancing/images/neg-container.svg?hl=in">|https://cloud.google.com/load-balancing/docs/negs/#load_balancing_with_containers]]
 
 
