@@ -26,6 +26,7 @@ Contoh di ''[[Dokumentasi|https://cloud.google.com/load-balancing/docs/negs/#loa
 #  Untuk Penyeimbangan Beban HTTP (S), buat [[peta URL|https://cloud.google.com/load-balancing/docs/https/url-map]] dan hubungkan layanan backend ke sana.
 #  Buat jenis [[proksi target|https://cloud.google.com/load-balancing/docs/target-proxies]] yang sesuai, seperti proksi HTTP target, proksi HTTPS target, proksi SSL target, atau proksi - TCP target. Tautkan proksi target ke peta URL (untuk penyeimbangan beban HTTP (S)) atau layanan backend (untuk Proxy TCP dan penyeimbangan beban Proxy SSL).
 #  Buat [[aturan penerusan global|https://cloud.google.com/load-balancing/docs/https/global-forwarding-rules]] dan tautkan ke proksi target.
+#  Periksa input di [[Pul Target|https://cloud.google.com/load-balancing/docs/target-pools?hl=in]].
 
 Lihat ''[[Tutorial|https://cloud.google.com/load-balancing/docs/negs/setting-up-negs#negs-example]]''
 
