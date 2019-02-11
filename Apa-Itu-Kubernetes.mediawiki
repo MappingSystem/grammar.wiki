@@ -1,6 +1,6 @@
 __TOC__
-
-=Network End Point (NEG)==
+==Load balancing==
+===Network End Point (NEG)===
 [[<img src="https://cloud.google.com/load-balancing/images/neg-container.svg?hl=in">|https://cloud.google.com/load-balancing/docs/negs/#https_tcp_proxy_and_ssl_proxy_load_balancing?hl=in]]
 
 ==Referensi==
