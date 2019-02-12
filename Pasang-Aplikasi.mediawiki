@@ -3,6 +3,10 @@ __TOC__
 ==Estimasi Biaya==
 ===Always Free===
 ===Kebutuhan Minimum===
+==Estimasi Kedepan==
+===Analisa Biaya===
+===Perjalanan Waktu===
+===Kebutuhan Tenaga===
 
 ==Langkah Awal==
 ===Akun Google===
@@ -25,7 +29,4 @@ gcloud config set project [PROJECT_ID]
 gcloud config set compute/zone us-central1-b
 ```
 ==Langkah Kedepan==
-===Analisa Biaya===
-===Perjalanan Waktu===
-===Kebutuhan Tenaga===
 
