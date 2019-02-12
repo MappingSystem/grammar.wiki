@@ -31,5 +31,5 @@ gcloud config set compute/zone us-central1-b
 ==Langkah Kedepan==
 ===Jenis Layanan===
 ===Pemasangan Web===
-===Pemasangan Cloud===
+===Pemasangan Cloud SQL===
 ===Otomatisasi Pemasangan===
