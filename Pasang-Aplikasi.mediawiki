@@ -34,12 +34,12 @@ Tahap awal sebaiknya belajar atau kerjasama dengan yang sudah berpengalaman.
 Cek bila ada seminar² yang berhubungan dengan pengetahuan yang Anda perlukan untuk jalankan bisnis. Diaitu Anda bisa mendapat kolega yang sejalan dan cocok untuk bekerjasama.
 ==Langkah Awal==
 
-===Mendaftar Akun===
 Jika Anda belum mempunyai akun di Google maka sebelum kita memulai langkah mengelola sebuah proyek di Google kita perlu mendapatkan sebuah akun dengan cara mendaftar salah satu service di Google. 
-
-Setelah Anda mendapatkan Akun maka dengan Akun tersebut Anda bisa menggunakan semua fasilitas yang tersedia di layanan Google.
+===Mendaftar Akun===
 
 Cara yang paling umum dilakukan di Google adalah dengan mendaptar akun email via GMail. 
+
+Setelah Anda mendapatkan Akun maka dengan Akun tersebut Anda bisa menggunakan semua fasilitas yang tersedia di layanan Google.
 ===Banyak Akun Google===
 
 Jika Anda mempunyai akun lebih dari satu maka sebaiknya Anda keluar atau logout dari semua Akun.  Kemudian masuk atau login kembali di salah satu Akun yang akan Anda gunakan dalam proyek yang akan Anda buat di Google. 
