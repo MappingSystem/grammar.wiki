@@ -3,7 +3,7 @@ __TOC__
 ==Estimasi Awal==
 ===Always Free===
 ===Biaya Pasang===
-==Estimasi Kedepan==
+==Estimasi Pasang==
 ===Analisa Biaya===
 ===Perjalanan Waktu===
 ===Kebutuhan Tenaga===
@@ -28,7 +28,7 @@ Setelah memperoleh ID dari projek ini kita setel ''PROJECT_ID'' sebagai berikut:
 gcloud config set project [PROJECT_ID]
 gcloud config set compute/zone us-central1-b
 ```
-==Langkah Kedepan==
+==Langkah Pasang==
 ===Jenis Layanan===
 ===Pemasangan Web===
 ===Pemasangan Cloud SQL===
