@@ -9,7 +9,7 @@ __TOC__
 ===Kebutuhan Tenaga===
 
 ==Langkah Awal==
-===Akun Google===
+===Mendaftarkan Akun===
 Jika Anda belum mempunyai akun di Google maka sebelum kita memulai langkah mengelola sebuah proyek di Google kita perlu mendapatkan sebuah akun dengan cara mendaftar salah satu service di Google. 
 
 Setelah Anda mendapatkan Akun maka dengan Akun tersebut Anda bisa menggunakan semua fasilitas yang tersedia di layanan Google.
