@@ -1,6 +1,8 @@
+Pada sesi ini kita akan bahas tentang bagaimana memasang dan mengelola aplikasi yang kita perlukan untuk menjalankan bisnis eCommerce.
 __TOC__
 
 ==Tahap Awal==
+Setelah kita memdapatkan gambaran tentang aplikasi yang akan kita pasang maka tahap selanjutnya adalah mempertimbangkan apakah kita akan memasang aplikasi ini.
 ===Always Free===
 ===Analisa Biaya===
 ==Tahap Pasang==
