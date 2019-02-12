@@ -1,6 +1,6 @@
 __TOC__
 
-==Estimasi Biaya==
+==Estimasi Awal==
 ===Always Free===
 ===Biaya Pasang===
 ==Estimasi Kedepan==
