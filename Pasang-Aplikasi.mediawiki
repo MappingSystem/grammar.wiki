@@ -11,7 +11,7 @@ Pertimbangan yang paling pertama diperlukan tentu saja adalah masalah pembiayaan
 ===Analisa Pasang===
 Dari kebutuhan minimum Aplikasi kita bisa analisa apalah kita bisa pasang dengan fitur gratis. Setelah dianalisa dari berbagai fitur gratis hanya satu fitur yang tidak gratis yaitu ''[[Postgress|https://cloud.google.com/sql/pricing#pg-examples]]''.
 
-Fitur ini adalah dari Cloud SQL. Untuk fitur berbayar kita harus mendaftar dengan kartu kredit. Jenis termurah adalah ''Stopped Test Instance'' ongkosnya sekitar US$ 3 per bulan, jika Anda memutuskan untuk ambil Anda bisa lanjut ke tahap pasang.
+Fitur ini adalah dari Cloud SQL. Untuk fitur berbayar kita harus mendaftar dengan kartu kredit. Jenis termurah adalah ''Test instance, stopped when not in use'', ongkosnya sekitar US$ 3 per bulan, jika Anda memutuskan untuk ambil Anda bisa lanjut ke tahap pasang.
 ==Tahap Pasang==
 ===Estimasi Biaya===
 ===Perjalanan Waktu===
