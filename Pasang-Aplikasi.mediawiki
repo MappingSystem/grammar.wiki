@@ -7,7 +7,7 @@ Setelah kita mendapatkan gambaran tentang aplikasi yang akan kita pasang maka ta
 
 Pada sesi sebelumnya kita sudah mempertimbangkan untuk pasang aplikasi di Google Cloud Platform (GCP).
 
-Pertimbangan yang paling pertama diperlukan tentu saja adalah masalah pembiayaan. Untuk pasang di GCP kita perlu ketahui terlebih dahulu penawaran dari Google tentang ''[[GCP Free Tier|https://cloud.google.com/free/]]'' yang membahas Always Free (tanpa biaya selamanya) dan Free Extended Trial (masa gratis 1 tahun). 
+Pertimbangan yang paling pertama diperlukan tentu saja adalah masalah pembiayaan. Untuk itu kita perlu ketahui terlebih dahulu penawaran dari Google tentang ''[[GCP Free Tier|https://cloud.google.com/free/]]'' yang membahas Always Free (tanpa biaya selamanya) dan Free Extended Trial (masa gratis 1 tahun). 
 ===Analisa Pasang===
 ==Tahap Pasang==
 ===Estimasi Biaya===
