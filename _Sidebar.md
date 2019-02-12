@@ -31,7 +31,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Setel Database]]
    * [[Setel Tema Halaman]]
    * [[Setel Cara Pembayaran]]
-* [[Mengoptimalkan Frontend]]
+* [[Menyiapkan Frontend]]
    * [[Google MyBusines]]
    * [[Google MyWebSite]]
    * [[Google App Engine]]
