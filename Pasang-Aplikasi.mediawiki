@@ -29,4 +29,7 @@ gcloud config set project [PROJECT_ID]
 gcloud config set compute/zone us-central1-b
 ```
 ==Langkah Kedepan==
-
+===Jenis Layanan===
+===Pemasangan Web===
+===Pemasangan Cloud===
+===Otomatisasi Pemasangan===
