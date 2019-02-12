@@ -1,10 +1,10 @@
 __TOC__
 
-==Estimasi Awal==
+==Tahap Awal==
 ===Always Free===
-===Biaya Pasang===
-==Estimasi Pasang==
 ===Analisa Biaya===
+==Tahap Pasang==
+===Estimasi Biaya===
 ===Perjalanan Waktu===
 ===Kebutuhan Tenaga===
 
