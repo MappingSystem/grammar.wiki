@@ -25,6 +25,6 @@ gcloud config set compute/zone us-central1-b
 ===Kebutuhan Minimum===
 ==Langkah Kedepan==
 ===Analisa Biaya===
-===Kebutuhan Tenaga===
 ===Perjalanan Waktu===
+===Kebutuhan Tenaga===
 
