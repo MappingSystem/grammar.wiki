@@ -4,11 +4,10 @@ __TOC__
 ==Tahap Awal==
 Setelah kita mendapatkan gambaran tentang aplikasi yang akan kita pasang maka tahap selanjutnya adalah mempertimbangkan apakah kita akan memasang aplikasi ini.
 ===Always Free===
-Pertimbangan yang paling pertama diperlukan tentu saja adalah masalah pembiayaan.
 
 Pada sesi sebelumnya kita sudah mempertimbangkan untuk pasang aplikasi di Google Cloud Platform (GCP).
 
-Untuk pasang di GCP kita perlu ketahui terlebih dahulu penawaran dari Google tentang Always Free (tanpa biaya selamanya). 
+Pertimbangan yang paling pertama diperlukan tentu saja adalah masalah pembiayaan. Untuk pasang di GCP kita perlu ketahui terlebih dahulu penawaran dari Google tentang Always Free (tanpa biaya selamanya). 
 ===Analisa Pasang===
 ==Tahap Pasang==
 ===Estimasi Biaya===
