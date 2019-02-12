@@ -1,5 +1,9 @@
 __TOC__
 
+==Estimasi Biaya==
+===Always Free===
+===Kebutuhan Minimum===
+
 ==Langkah Awal==
 ===Akun Google===
 Jika Anda belum mempunyai akun di Google maka sebelum kita memulai langkah mengelola sebuah proyek di Google kita perlu mendapatkan sebuah akun dengan cara mendaftar salah satu service di Google. 
@@ -20,9 +24,6 @@ Setelah memperoleh ID dari projek ini kita setel ''PROJECT_ID'' sebagai berikut:
 gcloud config set project [PROJECT_ID]
 gcloud config set compute/zone us-central1-b
 ```
-==Estimasi Biaya==
-===Always Free===
-===Kebutuhan Minimum===
 ==Langkah Kedepan==
 ===Analisa Biaya===
 ===Perjalanan Waktu===
