@@ -15,7 +15,7 @@ Dari kebutuhan minimum Aplikasi kita bisa analisa apalah kita bisa pasang dengan
 ==Tahap Pasang==
 Sebelum mendaftar sebaiknya Anda coba dahulu jalankan [[Instalasi di PC|aplikasi di komputer]], setelah yakin aplkasinya sesuai maka kita bisa bisa pasang di GCP. 
 
-Setelah siap untuk mengetes jalannya aplikasi di GCP Anda daftarkan terlebih dahulu kartu kredit Anda di Akun Penagihan. Jika belum siap maka Anda bisa pasang terlebih dahulu komponen lain dari eCommerce seperti [[Menyiapkan Frontend|website]], tempat penyimpanan dll di fitur gratis. 
+Setelah siap untuk mengetes jalannya aplikasi di GCP Anda daftarkan terlebih dahulu kartu kredit Anda di Akun Penagihan. Jika belum siap maka Anda bisa pasang terlebih dahulu komponen lain dari eCommerce seperti [[Menyiapkan Frontend|website]], [[Menjalankan Backend API|program bantu]] dll di fitur gratis. 
 ===Estimasi Biaya===
 ===Perjalanan Waktu===
 ===Kebutuhan Tenaga===
