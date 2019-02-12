@@ -17,10 +17,23 @@ Sebelum mendaftar sebaiknya Anda coba dahulu jalankan [[Instalasi di PC|aplikasi
 
 Setelah siap untuk mengetes jalannya aplikasi di GCP Anda daftarkan terlebih dahulu kartu kredit Anda di Akun Penagihan. Jika belum siap maka Anda bisa pasang terlebih dahulu komponen lain dari eCommerce seperti [[Menyiapkan Frontend|website]] dan [[Menjalankan Backend API|program bantu]] di fitur gratis. 
 ===Estimasi Biaya===
-===Perjalanan Waktu===
-===Kebutuhan Tenaga===
+Dalam tahap mengetes aplikasi Anda bisa memperkirakan biaya jalannya Aplikasi di server. 
 
+Tahun pertama Anda bisa menjalankan dengan kredit gratis sebesar US $300 selama satu tahun tergantung mana yang lebih dahulu tercapai.
+===Perjalanan Waktu===
+Dengan berjalannya waktu Anda bisa mempersiapkan segala sesuatu yang berhubungan dengan aplikasi.
+
+Jika Anda siap maka Anda bisa segera promosikan bisnis Anda. 
+
+Jikapun belum siap maka setelah kredit gratis berakhir Anda setel disesuaikan konfigurasi jalannya aplikasi dengan kondisi bisnisnya.
+===Kebutuhan Tenaga===
+Saat berjalannya bisnis maka Anda perlu juga mempersiapkan tim Anda.  
+
+Tahap awal sebaiknya belajar atau kerjasama dengan yang sudah berpengalaman. 
+
+Cek bila ada seminar² yang berhubungan dengan pengetahuan yang Anda perlukan untuk jalankan bisnis. Diaitu Anda bisa mendapat kolega yang sejalan dan cocok untuk bekerjasama.
 ==Langkah Awal==
+
 ===Mendaftar Akun===
 Jika Anda belum mempunyai akun di Google maka sebelum kita memulai langkah mengelola sebuah proyek di Google kita perlu mendapatkan sebuah akun dengan cara mendaftar salah satu service di Google. 
 
