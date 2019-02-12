@@ -13,7 +13,9 @@ Dari kebutuhan minimum Aplikasi kita bisa analisa apalah kita bisa pasang dengan
 
 ''Postgress'' termasuk di fitur ini. Untuk fitur berbayar kita harus mendaftar dengan kartu kredit. Jenis termurah adalah ''[[Test instance, stopped when not in use|https://cloud.google.com/sql/pricing#pg-examples]]'', ongkosnya sekitar US$ 3 per bulan, jika Anda memutuskan untuk ambil Anda bisa lanjut ke tahap pasang.
 ==Tahap Pasang==
-Sebelum mendaftar sebaiknya Anda coba dahulu jalankan [[Instalasi di PC|aplikasi di komputer]], setelah yakin aplkasinya sesuai maka kita bisa bisa pasang di GCP.
+Sebelum mendaftar sebaiknya Anda coba dahulu jalankan [[Instalasi di PC|aplikasi di komputer]], setelah yakin aplkasinya sesuai maka kita bisa bisa pasang di GCP. Setelah siap untuk mengetes jalannya aplikasi di GCP Anda daftarkan terlebih dahulu kartu kredit Anda di Akun Penagihan.
+
+Jika belum siap maka Anda bisa pasang terlebih dahulu komponen lain dari eCommerce seperti website, tempat penyimpanan dll di fitur gratis. 
 ===Estimasi Biaya===
 ===Perjalanan Waktu===
 ===Kebutuhan Tenaga===
