@@ -26,7 +26,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
     * [[Instalasi di GAE]]
     * [[Instalasi di Cloud]]
     * [[Instalasi di Codefresh]]
-* [[Menyetel Aplikasi]]
+* [[Penyetelan Aplikasi]]
    * [[Setel Domain]]
    * [[Setel Database]]
    * [[Setel Tema Halaman]]
