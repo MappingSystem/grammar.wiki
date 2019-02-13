@@ -60,6 +60,6 @@ Ada sekian banyak solusi yang ditawarkan oleh ''[[Google Cloud|https://cloud.goo
 
 Namun untuk tahap awal kita akan konsentrasi di pemasangan Web dan Cloud SQL merupakan inti dari Aplikasi eCommerce dari ''[[Apa Itu Saleor|Saleor]]''.
 ===Pemasangan Web===
-Untuk pemasangan Web yang memerlukan halaman dinamis bisa dilihat di jenis ''[[Compute|https://cloud.google.com/products/compute/]]''. Ada 4 jenis produk utama yaitu ''[[Google Application Engine (GAE)|https://cloud.google.com/appengine/]]'', ''[[Google Compute Engine (GCE)|https://cloud.google.com/compute/]]'', dan Google Kubernetes Engine (GKE)|https://cloud.google.com/kubernetes-engine/]]''.
+Untuk pemasangan Web yang memerlukan halaman dinamis bisa dilihat di jenis ''[[Compute|https://cloud.google.com/products/compute/]]''. Ada 3 jenis produk utama yaitu ''[[Google Application Engine (GAE)|https://cloud.google.com/appengine/]]'', kemudian ''[[Google Compute Engine (GCE)|https://cloud.google.com/compute/]]'', dan terakhir ''[[Google Kubernetes Engine (GKE)|https://cloud.google.com/kubernetes-engine/]]''.
 ===Pemasangan Cloud SQL===
 ===Otomatisasi Pemasangan===
