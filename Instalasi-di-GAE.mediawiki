@@ -1,4 +1,4 @@
-Sesi ini kita akan kupas tentang cara mempersiapkan [[Instalasi Saleor -Linux|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#installation]] di GAE 
+Sesi ini kita akan kupas tentang cara mempersiapkan [[Instalasi Saleor - Linux|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#installation]] di GAE 
 __TOC__
 ==Lingkungan==
 * [[requirements.txt|https://github.com/mirumee/saleor/blob/master/requirements.txt]]
