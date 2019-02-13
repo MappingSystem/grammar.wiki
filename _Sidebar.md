@@ -24,7 +24,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
 * [[Pasang Aplikasi]]
     * [[Instalasi di PC]]
     * [[Instalasi di GAE]]
-    * [[Instalasi di Cloud]]
+    * [[Instalasi di Compute]]
     * [[Instalasi di Codefresh]]
 * [[Penyetelan Aplikasi]]
    * [[Setel Domain]]
