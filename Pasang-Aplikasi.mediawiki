@@ -70,6 +70,6 @@ Ada 3 jenis produk utama yaitu ''[[Google Application Engine (GAE)|https://cloud
 
 Jika Anda sulit paham membedakan antara ketiga jenis tersebut, dapat disederhanakan sbb:<br> Taruhlah kita berperan sebagai penyewa, maka GAE adalah seperti sewa kamar dengan jenis ikut aturan empunya rumah, GCE adalah seperti sewa rumah atau apartemen sehingga penyewa bisa atur kamar² dan ruang lainnya sesukanya, dan GKE adalah seperti sewa kompleks dengan rumah² atau gedung dengan apartemen² yang semuanya bisa dikelola dengan satu aturan.
 
-Untuk tahap awal ''Apa itu Saleor|Aplikasi Saleor'''' bisa kita jalankan di GAE karena tidak perlu akses root. Namun jika harus bekerja dengan skala yang lebih tinggi maka dia akan memerlukan platform lain untuk meningkatkan kinerja sebagai sebuah server yang mandiri sehingga harus ditempatkan di GCE atau bahkan di GKE bila bekerja dengan skala yang sangat besar.
+Untuk tahap awal ''Apa itu Saleor|Aplikasi Saleor]]'' bisa kita jalankan di GAE karena tidak perlu akses root. Namun jika harus bekerja dengan skala yang lebih tinggi maka dia akan memerlukan platform lain untuk meningkatkan kinerja sebagai sebuah server yang mandiri sehingga harus ditempatkan di GCE atau bahkan di GKE bila bekerja dengan skala yang sangat besar.
 ===Pemasangan Cloud SQL===
 ===Otomatisasi Pemasangan===
