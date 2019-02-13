@@ -74,6 +74,6 @@ Untuk tahap awal ''[[Apa itu Saleor|Aplikasi Saleor]]'' bisa kita ''[[Instalasi 
 ===Pemasangan Cloud SQL===
 ''[[Cloud SQL|https://cloud.google.com/sql/]]'' menawarkan dua jenis Database dengan ''[[Model Relasional (RDBMS)|https://id.wikipedia.org/wiki/Sistem_manajemen_basis_data_relasional]]'' yang populer yaitu ''[[PostgreSQL|https://id.wikipedia.org/wiki/PostgreSQL]]'' dan ''[[MySQL|https://id.wikipedia.org/wiki/MySQL]]''. Diantara ''[[kedua jenis ini|https://www.i-3.co.id/2017/05/03/postgresql-vs-mysql-mana-yang-terbaik-dan-cocok-untuk-infrastruktur-anda/]]'' pengembang ''[[Apa itu Saleor|Aplikasi Saleor]]'' memilih [[Postgress|https://github.com/mirumee/saleor/issues/633]]''.
 
-Tidak seperti halnya GAE maka Untuk menjalankan Postsgres tidak ada [[Free Daily Quota|https://cloud.google.com/appengine/quotas#Instances]] untuk setel penghentian secara otomatis bila sudah melebihi [[quota|https://cloud.google.com/appengine/quotas]].
+Tidak seperti halnya GAE maka Untuk menjalankan Postsgres tidak ada [[Free Daily Quota|https://cloud.google.com/appengine/quotas#Instances]] untuk setel penghentian secara otomatis dalam rangka [[kelola quota|https://stackoverflow.com/a/26654430/4058484]]''.
 
 Dengan demikian jika hanya bertujuan untuk mengetes jalannya aplikasi Anda perlu ketahui ''[[cara stop manual|https://cloud.google.com/sql/docs/postgres/start-stop-restart-instance#stop]]'' untuk menghentikannya saat tidak diperlukan.
