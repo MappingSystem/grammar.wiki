@@ -72,5 +72,5 @@ Jika Anda sulit paham ''[[membedakan antara ketiga jenis|https://cloud.google.co
 
 Untuk tahap awal ''[[Apa itu Saleor|Aplikasi Saleor]]'' bisa kita ''[[Instalasi di GAE|jalankan di GAE]]'' karena tidak perlu akses root. Namun jika harus bekerja dengan skala lebih tinggi maka akan memerlukan platform bantu untuk meningkatkan kinerja sebagai sebuah server yang mandiri sehingga harus  ''[[Instalasi di Compute|ditempatkan di GCE]]'' atau bahkan perlu dibuat ''[[Instalasi di Codefresh|Otomatisasi di GKE]]'' bila bekerja dengan skala bisnis lebih besar yang perlu banyak server.
 ===Pemasangan Cloud SQL===
-Cloud SQL menawarkan dua jenis Database dengan relational model yang populer yaitu PostgreSQL vs MySQL.
+Cloud SQL menawarkan dua jenis Database dengan ''[[Model Relasi (RDBMS)|https://id.wikipedia.org/wiki/Sistem_manajemen_basis_data_relasional]]'' yang populer yaitu ''[[PostgreSQL & MySQL|https://www.i-3.co.id/2017/05/03/postgresql-vs-mysql-mana-yang-terbaik-dan-cocok-untuk-infrastruktur-anda/]]''.
 ===Otomatisasi Pemasangan===
