@@ -29,7 +29,7 @@ C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python --versi
 Python 3.7.2
 C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python -m venv tutorial-env
 C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>tutorial-env\Scripts\activate.bat
-(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python -m pip install –upgrade pip
+(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python -m pip install --upgrade pip
 (tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python -m pip install -r requirements.txt
 ```
 ===Database===
