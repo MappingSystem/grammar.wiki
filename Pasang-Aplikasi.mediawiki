@@ -60,10 +60,10 @@ Ada sekian banyak solusi yang ditawarkan oleh ''[[Google Cloud|https://cloud.goo
 
 Namun untuk tahap awal kita akan konsentrasi di Pemasangan [[Pasang-Aplikasi#pemasangan-web|Web]] dan [[Pasang-Aplikasi#pemasangan-cloud-sql|Database]] merupakan komponen utama dari Aplikasi eCommerce dari ''[[Apa Itu Saleor|Saleor]]''.
 
-Untuk pemasangan Web & Database bisa disimak di jenis ''[[Compute|https://cloud.google.com/products/compute/]]''. 
+===Pemasangan Web===
+Untuk pemasangan Web baik halaman statis maupun dinamis bisa disimak di jenis ''[[Compute|https://cloud.google.com/products/compute/]]''. 
 
 [[<img src=https://cloud.google.com/images/05_ContentMgmt_ArchDiagram.png>|https://cloud.google.com/solutions/web-serving-overview#building_content_management_systems]]
-===Pemasangan Web===
 Ada 3 jenis produk utama yaitu ''[[Google Application Engine (GAE)|https://cloud.google.com/appengine/]]'', kemudian ''[[Google Compute Engine (GCE)|https://cloud.google.com/compute/]]'', dan terakhir ''[[Google Kubernetes Engine (GKE)|https://cloud.google.com/kubernetes-engine/]]''.
 
 * GAE adalah jenis untuk aplikasi yang tidak memerlukan akses root server. Bekerja berdasarkan hanya satu ''[[platform bahasa program|https://cloud.google.com/appengine/docs/]]'' dari python, java, php, go, node.js, ruby dll yang dipilih oleh pengguna.
