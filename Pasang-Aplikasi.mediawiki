@@ -59,7 +59,7 @@ Berikut kita akan bahas tentang cara pemasangan instalasi di Google Cloud.
 Ada sekian banyak solusi yang ditawarkan oleh ''[[Google Cloud|https://cloud.google.com/docs/tutorials]]''. Tak berlebihan kalo bisa dikatakan hampir ''[[semua produk|https://cloud.google.com/products/]]'' akan diperlukan jika aplikasi kita suatu saat bekerja dengan skala besar.  
 
 Namun untuk tahap awal kita akan konsentrasi di Pemasangan [[Pasang-Aplikasi#pemasangan-web|Web]] dan [[Pasang-Aplikasi#pemasangan-cloud-sql|Database]] merupakan komponen utama dari Aplikasi eCommerce dari ''[[Apa Itu Saleor|Saleor]]''.
-[[<img src=https://cloud.google.com/images/05_ContentMgmt_ArchDiagram.png>|https://cloud.google.com/solutions/web-serving-overview]]
+[[<img src=https://cloud.google.com/images/05_ContentMgmt_ArchDiagram.png>|https://cloud.google.com/solutions/web-serving-overview#building_content_management_systems]]
 ===Pemasangan Web===
 Untuk pemasangan Web yang memerlukan halaman dinamis bisa disimak di jenis ''[[Compute|https://cloud.google.com/products/compute/]]''. 
 
@@ -72,7 +72,7 @@ Ada 3 jenis produk utama yaitu ''[[Google Application Engine (GAE)|https://cloud
 Jika Anda sulit paham ''[[membedakan antara ketiga jenis|https://cloud.google.com/docs/choosing-a-compute-option]]'' tersebut, dapat disederhanakan sbb:<br> Taruhlah kita berperan sebagai penyewa, maka GAE adalah seperti sewa kamar dengan jenis ikut aturan empunya rumah, GCE adalah seperti sewa rumah atau apartemen sehingga penyewa bisa atur kamar² dan ruang lainnya sesukanya, dan GKE adalah seperti sewa kompleks dengan rumah² atau gedung dengan apartemen² yang semuanya bisa dikelola dengan satu aturan.<br><br>
 
 Untuk tahap awal ''[[Apa itu Saleor|Aplikasi Saleor]]'' bisa kita [[Instalasi di GAE|jalankan di GAE]] dalam ''[[Kontainer Docker|https://cloud.google.com/appengine/docs/the-appengine-environments]]''. Namun jika harus bekerja dengan skala lebih tinggi maka akan memerlukan platform bantu untuk meningkatkan kinerja sebagai sebuah server yang mandiri sehingga harus  ''[[Instalasi di Compute|ditempatkan di GCE]]'' atau bahkan perlu dibuat ''[[Instalasi di Codefresh|Otomatisasi di GKE]]'' bila bekerja dengan skala bisnis lebih besar yang perlu banyak server.
-[[<img src=https://cloud.google.com/images/05_ContentMgmt_ArchDiagram.png>|https://cloud.google.com/solutions/web-serving-overview]]
+[[<img src=https://cloud.google.com/images/01_WebApp_ArchDiagram.png>|https://cloud.google.com/solutions/web-serving-overview#app-engine]]
 
 ===Pemasangan Cloud SQL===
 ''[[Cloud SQL|https://cloud.google.com/sql/]]'' menawarkan dua jenis Database dengan ''[[Model Relasional (RDBMS)|https://id.wikipedia.org/wiki/Sistem_manajemen_basis_data_relasional]]'' yang populer yaitu ''[[PostgreSQL|https://id.wikipedia.org/wiki/PostgreSQL]]'' dan ''[[MySQL|https://id.wikipedia.org/wiki/MySQL]]''. Diantara ''[[kedua jenis ini|https://www.i-3.co.id/2017/05/03/postgresql-vs-mysql-mana-yang-terbaik-dan-cocok-untuk-infrastruktur-anda/]]'' pengembang ''[[Apa itu Saleor|Aplikasi Saleor]]'' memilih [[Postgress|https://github.com/mirumee/saleor/issues/633]]''.
