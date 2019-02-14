@@ -25,10 +25,11 @@ C:\Users\Chetabahana\Project\GitHub\MarketLeader>Tutorial-Buka-Toko>
 ===Lingkungan Virtual===
 https://docs.python.org/3/tutorial/venv.html
 ```bash
-C:\Users\Chetabahana\Project\GitHub\MarketLeader>Tutorial-Buka-Toko>cd saleor/
-C:\Users\Chetabahana\Project\GitHub\MarketLeader>Tutorial-Buka-Toko>python3 -m venv tutorial-env
+C:\Users\Chetabahana\Project\GitHub\MarketLeader\Tutorial-Buka-Toko>python --version
+Python 3.7.2
+C:\Users\Chetabahana\Project\GitHub\MarketLeader>Tutorial-Buka-Toko>python -m venv tutorial-env
 C:\Users\Chetabahana\Project\GitHub\MarketLeader>Tutorial-Buka-Toko>tutorial-env\Scripts\activate.bat
-C:\Users\Chetabahana\Project\GitHub\MarketLeader>Tutorial-Buka-Toko>python -m pip install -r requirements.txt
+(tutorial-env) C:\Users\Chetabahana\Project\GitHub\MarketLeader>Tutorial-Buka-Toko>python -m pip install -r requirements.txt
 ```
 ===Database===
 Create a PostgreSQL user<br>
