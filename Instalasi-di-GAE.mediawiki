@@ -34,7 +34,7 @@ Alih-alih, identifikasi bagian-bagian aplikasi Anda yang membutuhkan lebih banya
 
 Setelah Anda mengidentifikasi bagian-bagian ini dari aplikasi Anda, buat layanan App Engine kecil yang menggunakan lingkungan fleksibel untuk menangani hanya bagian-bagian itu. Layanan Anda yang ada yang berjalan di lingkungan standar dapat memanggil layanan lain menggunakan HTTP, Cloud Tasks (beta), atau Cloud Pub / Sub.
 
-Untuk detilnya bis disimak ''[[disini|https://cloud.google.com/appengine/docs/flexible/python/flexible-for-standard-users]]''.
+Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/docs/flexible/python/flexible-for-standard-users]]''.
 ==Lingkungan==
 * [[requirements.txt|https://github.com/mirumee/saleor/blob/master/requirements.txt]]
 * [[requirements_dev.txt|https://github.com/mirumee/saleor/blob/master/requirements_dev.txt]]
