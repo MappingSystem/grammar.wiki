@@ -15,6 +15,10 @@ GAE memberikan dua jenis layanan yaitu ''[[Standard|https://cloud.google.com/app
 
 Perbedaan utama dari dua layanan ini terletak pada tujuan dari pengguna.
 ===Standard GAE===
+App Engine menyediakan lingkungan standar, yang memungkinkan Anda menjalankan aplikasi di lingkungan yang aman dan  mendistribusikan permintaan di beberapa server, dan mengukur server untuk memenuhi permintaan lalu lintas. 
+
+Aplikasi Anda berjalan di lingkungannya sendiri yang aman dan andal yang tidak tergantung pada perangkat keras, sistem operasi, atau lokasi fisik server. 
+
 Jenis standard terdiri dari ''[[dua generasi|https://cloud.google.com/appengine/docs/standard/runtimes]]'' dimana generasi kedua banyak dilakukan peningkatan layanan.
 
 ===Flexibel GAE===
