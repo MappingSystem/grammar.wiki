@@ -1,12 +1,6 @@
 __TOC__
 ===Setel Directory===
-```bash
-C:\Program Files\Google\Cloud SDK>cd %HOMEPATH%
-C:\Users\Chetabahana>mklink /j Project D:\
-Set PROJECT="C:\Users\Chetabahana\Project\GitHub\MarketLeader"
-```
-
-C:\Program Files\Google\Cloud SDK\cloud_env.bat
+File <code>C:\Program Files\Google\Cloud SDK\cloud_env.bat</code>
 ```dos
 ECHO OFF
 CLS
@@ -16,6 +10,18 @@ ECHO Welcome to the Google Cloud SDK! Run "gcloud -h" to get the list of availab
 ECHO ---
 ECHO ON
 ```
+
+Shell Cloud SDK
+```bash
+C:\Program Files\Google\Cloud SDK>cd %HOMEPATH%
+C:\Users\Chetabahana>mklink /j Project D:\
+Set PROJECT="C:\Users\Chetabahana\Project\GitHub\MarketLeader"
+git clone https://github.com/MarketLeader/Tutorial-Buka-Toko.git
+cd saleor/
+
+```
+
+
 ===Pasang Docker===
 On PowerShell
 ```bash
