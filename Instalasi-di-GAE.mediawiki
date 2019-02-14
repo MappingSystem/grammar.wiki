@@ -5,7 +5,7 @@ GAE memberikan dua jenis layanan yaitu ''[[Standard|https://cloud.google.com/app
 
 Perbedaan utama dari dua layanan ini terletak pada tujuan dari pengguna.
 ===Standard GAE===
-
+Jenis standard terdiri dari ''[[dua generasi|https://cloud.google.com/appengine/docs/standard/runtimes]]'' dimana generasi kedua banyak dilakukan peningkatan layanan.
 
 ===Flexibel GAE===
 https://cloud.google.com/appengine/docs/flexible/python/flexible-for-standard-users
