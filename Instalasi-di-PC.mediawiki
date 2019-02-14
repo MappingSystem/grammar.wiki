@@ -37,10 +37,10 @@ Create a PostgreSQL user<br>
 Create a PostgreSQL database
 ===Front End===
 ```bash
-npm install
-npm run build-assets
-npm run build-emails
-python manage.py runserver
+(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>npm install
+(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>npm run build-assets
+(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>npm run build-emails
+(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python manage.py runserver
 ```
 ==Flexible GAE==
 ===Pasang Docker===
