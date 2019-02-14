@@ -59,6 +59,7 @@ Berikut kita akan bahas tentang cara pemasangan instalasi di Google Cloud.
 Ada sekian banyak solusi yang ditawarkan oleh ''[[Google Cloud|https://cloud.google.com/docs/tutorials]]''. Tak berlebihan kalo bisa dikatakan hampir ''[[semua produk|https://cloud.google.com/products/]]'' akan diperlukan jika aplikasi kita suatu saat bekerja dengan skala besar.  
 
 Namun untuk tahap awal kita akan konsentrasi di Pemasangan [[Pasang-Aplikasi#pemasangan-web|Web]] dan [[Pasang-Aplikasi#pemasangan-cloud-sql|Database]] merupakan komponen utama dari Aplikasi eCommerce dari ''[[Apa Itu Saleor|Saleor]]''.
+[[<img src=https://cloud.google.com/images/05_ContentMgmt_ArchDiagram.png>|https://cloud.google.com/solutions/web-serving-overview]]
 ===Pemasangan Web===
 Untuk pemasangan Web yang memerlukan halaman dinamis bisa disimak di jenis ''[[Compute|https://cloud.google.com/products/compute/]]''. 
 
