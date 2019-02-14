@@ -1,4 +1,5 @@
 __TOC__
+==Standard GAE==
 ===Setel Directory===
 File <code>C:\Program Files\Google\Cloud SDK\cloud_env.bat</code>
 ```dos
@@ -38,6 +39,8 @@ npm install
 npm run build-assets
 npm run build-emails
 python manage.py runserver
+```
+==Flexible GAE==
 ===Pasang Docker===
 On PowerShell
 ```bash
