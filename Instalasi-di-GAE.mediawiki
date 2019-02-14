@@ -1,9 +1,9 @@
 Sesi ini kita akan kupas tentang cara mempersiapkan [[Instalasi Saleor - Linux|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#installation]] di [[GAE|https://en.wikipedia.org/wiki/Google_App_Engine]]
 __TOC__
 ==Apa Itu GAE==
-==Sebagai Fungsi Web==
+===Sebagai Fungsi Web===
 [[<img src=https://cloud.google.com/images/appengine/modern-web-applications.svg>|https://cloud.google.com/solutions/web-serving-overview#app-engine]]
-==Sebagai Fungsi Mobile Backend==
+===Sebagai Fungsi Mobile Backend===
 [[<img src=https://cloud.google.com/images/appengine/modern-web-applications.svg>|https://cloud.google.com/appengine/]]
 [[<https://cloud.google.com/images/appengine/scalable-mobile-backends.svg>|https://cloud.google.com/solutions/mobile/mobile-app-backend-services/]]
 
