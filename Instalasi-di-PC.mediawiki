@@ -15,13 +15,29 @@ Shell Cloud SDK
 ```bash
 C:\Program Files\Google\Cloud SDK>cd %HOMEPATH%
 C:\Users\Chetabahana>mklink /j Project D:\
-Set PROJECT="C:\Users\Chetabahana\Project\GitHub\MarketLeader"
-git clone https://github.com/MarketLeader/Tutorial-Buka-Toko.git
-cd saleor/
-
+C:\Users\Chetabahana>Set PROJECT="C:\Users\Chetabahana\Project\GitHub\MarketLeader"
+C:\Users\Chetabahana>cd %PROJECT%
+C:\Users\Chetabahana\Project\GitHub\MarketLeader>git clone https://github.com/MarketLeader/Tutorial-Buka-Toko.git
+C:\Users\Chetabahana\Project\GitHub\MarketLeader>cd Tutorial-Buka-Toko
+C:\Users\Chetabahana\Project\GitHub\MarketLeader>Tutorial-Buka-Toko>
 ```
-
-
+===Lingkungan Virtual===
+https://docs.python.org/3/tutorial/venv.html
+```bash
+cd cd saleor/
+python3 -m venv tutorial-env
+tutorial-env\Scripts\activate.bat
+python -m pip install -r requirements.txt
+```
+===Database===
+Create a PostgreSQL user<br>
+Create a PostgreSQL database
+===Front End===
+```bash
+npm install
+npm run build-assets
+npm run build-emails
+python manage.py runserver
 ===Pasang Docker===
 On PowerShell
 ```bash
