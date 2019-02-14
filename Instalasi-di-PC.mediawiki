@@ -25,12 +25,12 @@ ECHO ON
 ===Lingkungan Virtual===
 https://docs.python.org/3/tutorial/venv.html
 ```bash
-C:\Users\Chetabahana\Project\GitHub\MarketLeader\Tutorial-Buka-Toko>python --version
+C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python --version
 Python 3.7.2
-C:\Users\Chetabahana\Project\GitHub\MarketLeader>Tutorial-Buka-Toko>python -m venv tutorial-env
-C:\Users\Chetabahana\Project\GitHub\MarketLeader>Tutorial-Buka-Toko>tutorial-env\Scripts\activate.bat
-C:\Users\Chetabahana\Project\GitHub\MarketLeader>Tutorial-Buka-Toko>python -m pip install –upgrade pip
-(tutorial-env) C:\Users\Chetabahana\Project\GitHub\MarketLeader>Tutorial-Buka-Toko>python -m pip install -r requirements.txt
+C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python -m venv tutorial-env
+C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>tutorial-env\Scripts\activate.bat
+(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python -m pip install –upgrade pip
+(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python -m pip install -r requirements.txt
 ```
 ===Database===
 Create a PostgreSQL user<br>
