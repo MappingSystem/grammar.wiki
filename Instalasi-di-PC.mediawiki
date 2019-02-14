@@ -45,6 +45,7 @@ Create a PostgreSQL database
 ===Issue===
 * jika ada ditemukan ''vulnerabilities'' jalankan: <code>npm audit fix</code>
 * [[npm istall stack di extract core=js|https://github.com/npm/npm/issues/18448]]
+* konflik [[path sistem di nodejs|https://docs.npmjs.com/try-the-latest-stable-version-of-npm]]
 
 ==Flexible GAE==
 ===Pasang Docker===
