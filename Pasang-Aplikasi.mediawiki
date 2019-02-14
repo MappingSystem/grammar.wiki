@@ -48,7 +48,7 @@ Hal ini penting dilakukan karena Google akan memilih untuk menampilkan salah sat
 
 Setelah Anda login dengan akun yang Anda pilih maka Anda bisa masuk kembali ke akun Anda lainnya di Google.
 ===Mendaftarkan Project===
-Setelah memperoleh ID dari projek ini kita setel ''PROJECT_ID'' sebagai berikut:
+Untuk mulai project kita bisa setel di ''[[Console|https://console.cloud.google.com/]]'' atau Via ''[[GCloud SDK|https://cloud.google.com/sdk/docs/quickstart-windows?hl=in]]'' dengan perintah <code>gcloud init</code>. Setelah memperoleh ID dari projek ini kita setel ''PROJECT_ID'' sebagai berikut:
 ```python
 gcloud config set project [PROJECT_ID]
 gcloud config set compute/zone us-central1-b
