@@ -1,4 +1,22 @@
 __TOC__
+===Setel Directory===
+'''bash
+C:\Program Files\Google\Cloud SDK>cd %HOMEPATH%
+C:\Users\Chetabahana>mklink /j Project D:\
+Set PROJECT="C:\Users\Chetabahana\Project\GitHub\MarketLeader"
+'''
+
+C:\Program Files\Google\Cloud SDK\cloud_env.bat
+'''dos
+ECHO OFF
+CLS
+SET PATH=C:\Program Files\Google\Cloud SDK\google-cloud-sdk\bin;%PATH%;
+cd %PROJECT%
+ECHO Welcome to the Google Cloud SDK! Run "gcloud -h" to get the list of available commands.
+ECHO ---
+ECHO ON
+'''
+===Pasang Docker===
 On PowerShell
 ```bash
 iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))
