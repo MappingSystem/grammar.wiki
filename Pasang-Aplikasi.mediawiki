@@ -86,5 +86,5 @@ Dengan demikian jika hanya bertujuan untuk mengetes jalannya aplikasi Anda perlu
 ===Skenario Pemasangan===
 # [[Memasang|https://cloud.google.com/appengine/docs/flexible/python/testing-and-deploying-your-app]] halaman ''[[static|https://teknojurnal.com/menggunakan-google-app-engine-sebagai-content-delivery-network-cdn-pembuatan-aplikasi/]]'' dengan konfigurasi ''[[ssl untuk akses https|https://cloud.google.com/appengine/docs/standard/python/securing-custom-domains-with-ssl]]''.
 # Memasang halaman dinamis Saleor dari ''[[Kontainer Saleor|https://stackoverflow.com/questions/45389919/how-to-auto-deploy-google-app-engine-flexible-using-container-registry-with-buil]]'' yang ditempatlan pada domain/subdomain yang sama dengan halaman static.
-# Memasang Database dengan instance yang diaktifkan oleh akses ke halaman dinamis, dan dinonaktifkan oleh idle time.
+# Memasang Database dengan instance yang diaktifkan oleh akses ke halaman dinamis, dan ''[[dinonaktifkan|https://cloud.google.com/sql/docs/postgres/start-stop-restart-instance#stop]]'' oleh idle time.
 # [[Riview|https://blog.stephanbehnke.com/3-years-on-google-app-engine-an-epic-review/]] pemasangan
