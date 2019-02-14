@@ -1,7 +1,7 @@
 Sesi ini kita akan kupas tentang cara mempersiapkan [[Instalasi Saleor - Linux|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#installation]] di [[GAE|https://en.wikipedia.org/wiki/Google_App_Engine]]
 __TOC__
 ==Apa Itu GAE==
-membangun dan menggunakan aplikasi shingga dapat fokus hanya pada penulisan kode, menggunakan banyak bahasa populer seperti Java, PHP, Node.js, Python, C #, .Net, Ruby dan Go tanpa khawatir mengelola infrastruktur yang mendasarinya.
+Prinsipnya GAE adalah layanan untuk membangun dan menggunakan aplikasi sehingga dapat fokus hanya pada penulisan kode, menggunakan banyak bahasa populer seperti Java, PHP, Node.js, Python, C #, .Net, Ruby dan Go tanpa khawatir mengelola infrastruktur yang mendasarinya.
 
 App Engine secara otomatis berskala tergantung pada lalu lintas aplikasi Anda dan hanya menghabiskan sumber daya saat kode Anda berjalan.
 ===Sebagai Fungsi Web===
