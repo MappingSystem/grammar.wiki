@@ -43,7 +43,9 @@ Create a PostgreSQL database
 (tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python manage.py runserver
 ```
 ===Issue===
+* jika ada ditemukan ''vulnerabilities'' jalankan: <code>npm audit fix</code>
 * [[npm istall stack di extract core=js|https://github.com/npm/npm/issues/18448]]
+
 ==Flexible GAE==
 ===Pasang Docker===
 On PowerShell
