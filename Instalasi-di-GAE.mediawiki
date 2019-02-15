@@ -188,8 +188,7 @@ Setting up postgresql (9.6+181+deb9u2) ...
 ~/MYAPP$ psql --version
 psql (PostgreSQL) 9.6.10
 ```
-Buat PostgreSQL di [[Cloud SQL|https://cloud.google.com/sql/docs/postgres/quickstart]]<br>
-Buat user/password: ''saleor'' di [[create-manage-users|https://cloud.google.com/sql/docs/postgres/create-manage-users]]<br>
+Aktifkan PostgreSQL di [[Cloud SQL|https://cloud.google.com/sql/docs/postgres/quickstart]], buat user/password/database: ''saleor''
 ```bash
 gcloud sql connect myinstance --user=saleor
 ```
