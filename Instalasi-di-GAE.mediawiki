@@ -126,6 +126,11 @@ default -> 10.15.1 (-> v10.15.1)
 node -> stable (-> v10.15.1) (default)
 stable -> 10.15 (-> v10.15.1) (default)
 iojs -> N/A (default)
+$git clone https://github.com/mirumee/saleor.git MYAPP && cd MYAPP
+~/MYAPP$ python3 -m venv .venv
+~/MYAPP$ source .venv/bin/activate
+(.venv) ~/MYAPP$ pip install pip --upgrade
+(.venv) ~/MYAPP$ pip install -r requirements.txt
 ```
 
 ==Lingkungan==
