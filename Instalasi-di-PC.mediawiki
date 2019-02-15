@@ -53,8 +53,8 @@ DATABASES = {
 (tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python manage.py runserver
 ```
 ===Issue===
-* jika [[npm ERR! code ELIFECYCLE|https://stackoverflow.com/questions/42308879/npm-err-code-elifecycle]] delete * jika ada ditemukan ''vulnerabilities'' jalankan: <code>npm audit fix</code>
-<code>node_modules</code> dan <code>package-lock.json</code>
+* jika [[npm ERR! code ELIFECYCLE|https://stackoverflow.com/questions/42308879/npm-err-code-elifecycle]] delete <code>node_modules</code> dan <code>package-lock.json</code>
+* jika ada ditemukan ''vulnerabilities'' jalankan: <code>npm audit fix</code>
 * jika [[npm istall stack di extract core=js|https://github.com/npm/npm/issues/18448]]
 * konflik [[path sistem di nodejs|https://docs.npmjs.com/try-the-latest-stable-version-of-npm]]
 
