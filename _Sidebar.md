@@ -24,7 +24,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
 * [[Pasang Aplikasi]]
     * [[Instalasi di PC]]
     * [[Instalasi di GAE]]
-    * [[Instalasi di Compute]]
+    * [[Instalasi via Docker]]
     * [[Instalasi via HELM Charts]]
 * [[Penyetelan Aplikasi]]
    * [[Setel Domain]]
