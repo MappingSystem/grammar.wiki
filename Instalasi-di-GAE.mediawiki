@@ -190,11 +190,10 @@ psql (PostgreSQL) 9.6.10
 ```
 Buat PostgreSQL di [[Cloud SQL|https://cloud.google.com/sql/docs/postgres/quickstart]]<br>
 Buat user/database/password: ''saleor'' di [[create-manage-users|https://cloud.google.com/sql/docs/postgres/create-manage-users]]<br>
-Lihat [[proxy-test|https://cloud.google.com/sql/docs/postgres/quickstart-proxy-test]]
 ```bash
-gcloud sql connect myinstance --user=postgres
-pip install -r requirements_dev.txt
+gcloud sql connect myinstance --user=saleor
 ```
+Lihat [[proxy-test|https://cloud.google.com/sql/docs/postgres/quickstart-proxy-test]]
 
 
 
