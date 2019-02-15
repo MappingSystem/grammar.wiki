@@ -174,7 +174,11 @@ Setting up postgresql (9.6+181+deb9u2) ...
 ~/MYAPP$ psql --version
 psql (PostgreSQL) 9.6.10
 ```
-
+Lihat [[Cloud SQL for PostgreSQL|https://cloud.google.com/sql/docs/postgres/quickstart]] & [[proxy-test|https://cloud.google.com/sql/docs/postgres/quickstart-proxy-test]]
+```bash
+pip install -r requirements.txt
+pip install -r requirements_dev.txt
+```
 
 
 
