@@ -1,4 +1,4 @@
- via [[Apa Itu HELM Charts|HELM Charts]]
+Sesi ini kita akan kupas tentang cara mempersiapkan [[Instalasi Saleor - HELM Charts|HELM Charts]]
 __TOC__
 
 ==Integrasi==
