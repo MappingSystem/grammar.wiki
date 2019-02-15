@@ -33,8 +33,11 @@ Lingkungan yang fleksibel dimaksudkan untuk melengkapi lingkungan standar. Jika 
 Alih-alih, identifikasi bagian-bagian aplikasi Anda yang membutuhkan lebih banyak CPU, lebih banyak RAM, perpustakaan atau program pihak ketiga khusus, atau yang perlu melakukan tindakan yang tidak mungkin dilakukan dalam lingkungan standar. 
 
 Setelah Anda mengidentifikasi bagian-bagian ini dari aplikasi Anda, buat layanan App Engine kecil yang menggunakan lingkungan fleksibel untuk menangani hanya bagian-bagian itu. Layanan Anda yang ada yang berjalan di lingkungan standar dapat memanggil layanan lain menggunakan HTTP, Cloud Tasks (beta), atau Cloud Pub / Sub.
-===Install NVM===
+Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/docs/flexible/python/flexible-for-standard-users]]''.
+==Instal Aplikasi==
 http://toguko.com/blog/install-saleor-e-commerce.html
+
+===Install NVM===
 ```bash
 ~$ bash install_nvm.sh
 => Downloading nvm from git to '/home/chetabahana/.nvm'
@@ -87,7 +90,6 @@ Resolving deltas: 100% (4634/4634), done.
 
 ```
 
-Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/docs/flexible/python/flexible-for-standard-users]]''.
 ==Lingkungan==
 * [[requirements.txt|https://github.com/mirumee/saleor/blob/master/requirements.txt]]
 * [[requirements_dev.txt|https://github.com/mirumee/saleor/blob/master/requirements_dev.txt]]
