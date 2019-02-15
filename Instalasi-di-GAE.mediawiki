@@ -43,6 +43,9 @@ Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/in
 ===Install NVM===
 http://toguko.com/blog/install-saleor-e-commerce.html
 ```bash
+gcloud init
+gcloud auth login
+
 ~$ curl -sL https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh -o install_nvm.sh
 ~$ bash install_nvm.sh
 => Downloading nvm from git to '/home/chetabahana/.nvm'
@@ -201,6 +204,10 @@ saleor=> ^C
 (.venv) ~/MYAPP$
 ```
 Lihat [[proxy-test|https://cloud.google.com/sql/docs/postgres/quickstart-proxy-test]]
+```bash
+wget https://dl.google.com/cloudsql/cloud_sql_proxy.linux.amd64 -O cloud_sql_proxy
+chmod +x cloud_sql_proxy
+```
 
 
 
