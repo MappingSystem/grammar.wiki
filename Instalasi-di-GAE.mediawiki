@@ -89,7 +89,7 @@ Resolving deltas: 100% (4634/4634), done.
 
 => Close and reopen your terminal to start using nvm
 ```
-Problem
+Problem NVM
 ```bash
 ~$ nvm ls-remote
 -bash: nvm: command not found
