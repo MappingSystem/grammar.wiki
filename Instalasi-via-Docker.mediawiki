@@ -36,7 +36,7 @@ cd Tutorial-Buka-Toko
 pipenv lock -r > requirements.txt
 pipenv lock -r --dev > requirements_dev.txt
 ```
-
+==Registry==
 ===Upload ke registry===
 Kemudian dengan menggunakan PROJECT_ID kita buat image docker yang akan ditempatkan di ''[[Google Container Registry|https://cloud.google.com/container-registry]]'' (GCR) sebagai berikut:
 ```bash
