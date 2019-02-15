@@ -98,7 +98,6 @@ kubectl get deployment tutorial-web
 ```
 
 ==Compose==
-https://docs.getsaleor.com/en/latest/customization/docker.html
 Build the containers using docker-compose
 ```bash
 $ docker-compose build
