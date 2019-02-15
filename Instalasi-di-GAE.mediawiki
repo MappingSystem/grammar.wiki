@@ -138,9 +138,40 @@ $git clone https://github.com/mirumee/saleor.git MYAPP && cd MYAPP
 ```
 ===Install PostgreSQL===
 ```bash
+(.venv) ~/MYAPP$ sudo apt-get update
+(.venv) ~/MYAPP$ sudo apt-get install postgresql postgresql-contrib
+********************************************************************************
+You are running apt-get inside of Cloud Shell. Note that your Cloud Shell
+machine is ephemeral and no system-wide change will persist beyond session end.
+
+You can customize your environment to permanently include this package by
+updating your environment at https://cloud.google.com/console/cloudshell/environment/view.
+********************************************************************************
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+Suggested packages:
+  postgresql-doc
+The following NEW packages will be installed:
+  postgresql postgresql-contrib
+0 upgraded, 2 newly installed, 0 to remove and 13 not upgraded.
+Need to get 112 kB of archives.
+After this operation, 123 kB of additional disk space will be used.
+Get:1 http://deb.debian.org/debian stretch/main amd64 postgresql all 9.6+181+deb9u2 [55.8 kB]
+Get:2 http://deb.debian.org/debian stretch/main amd64 postgresql-contrib all 9.6+181+deb9u2 [55.8 kB]
+Fetched 112 kB in 0s (5,494 kB/s)        
+debconf: delaying package configuration, since apt-utils is not installed
+Selecting previously unselected package postgresql.
+(Reading database ... 46505 files and directories currently installed.)
+Preparing to unpack .../postgresql_9.6+181+deb9u2_all.deb ...
+Unpacking postgresql (9.6+181+deb9u2) ...
+Selecting previously unselected package postgresql-contrib.
+Preparing to unpack .../postgresql-contrib_9.6+181+deb9u2_all.deb ...
+Unpacking postgresql-contrib (9.6+181+deb9u2) ...
+Setting up postgresql-contrib (9.6+181+deb9u2) ...
+Setting up postgresql (9.6+181+deb9u2) ...
 ~/MYAPP$ psql --version
 psql (PostgreSQL) 9.6.10
-
 ```
 
 
