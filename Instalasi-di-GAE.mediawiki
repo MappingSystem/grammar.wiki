@@ -135,7 +135,7 @@ stable -> 10.15 (-> v10.15.1) (default)
 iojs -> N/A (default)
 ```
 
-===Kasus Depresiasi===
+===Instal venv===
 ```bash
 ********************************************************************************
 You are running pip as root. Note that that your Cloud Shell machine is ephemeral
