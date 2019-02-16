@@ -9,7 +9,8 @@ Anda dapat menggunakan salah satu project untuk mengelola semua aplikasi, atau A
 
 * [[Domain Google|https://domains.google.com/]]
 * [[Meneruskan domain Google Anda|https://support.google.com/domains/answer/4522141?hl=id#301-302]]
-* [[GAE Standard - How Requests are Routed | https://cloud.google.com/appengine/docs/standard/python/how-requests-are-routed?hl=in]]
+* [[GAE Standard - How Requests are Routed| https://cloud.google.com/appengine/docs/standard/python/how-requests-are-routed?hl=in]]
+* [[GAE Standard - Securing Custom Domains with SSL|https://cloud.google.com/appengine/docs/standard/python/securing-custom-domains-with-ssl]]
 * https://cloud.google.com/dns/zones/?hl=in
 * https://cloud.google.com/dns/docs/quickstart
 * https://console.cloud.google.com/flows/enableapi?apiid=dns
