@@ -307,4 +307,4 @@ Using 1 worker with 2048MB memory limit
 (.venv) ~/MYAPP$  python manage.py runserver
 ```
 ==Referensi==
-* https://stackoverflow.com/q/14013728/4058484
+* [[GAE app.yaml Reference|https://cloud.google.com/appengine/docs/standard/python3/config/appref]]
