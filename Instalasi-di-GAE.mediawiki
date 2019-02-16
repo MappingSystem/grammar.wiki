@@ -205,11 +205,23 @@ saleor=> ^C
 ```
 Lihat [[proxy-test|https://cloud.google.com/sql/docs/postgres/quickstart-proxy-test]]
 ```bash
-wget https://dl.google.com/cloudsql/cloud_sql_proxy.linux.amd64 -O cloud_sql_proxy
-chmod +x cloud_sql_proxy
+(.venv) ~/MYAPP$ wget https://dl.google.com/cloudsql/cloud_sql_proxy.linux.amd64 -O cloud_sql_proxy
+(.venv) ~/MYAPP$ chmod +x cloud_sql_proxy
+(.venv) ~/MYAPP$ ./cloud_sql_proxy -instances=marketstore:us-central1:myinstance=tcp:5432
+2019/02/16 06:59:03 Rlimits for file descriptors set to {&{8500 1048576}}
+2019/02/16 06:59:04 Listening on 127.0.0.1:5432 for marketstore:us-central1:myinstance
+2019/02/16 06:59:04 Ready for new connections
 ```
+Buka Cloud Shell baru
+```bash
+~$ psql "host=127.0.0.1 port=5432 sslmode=disable dbname=saleor user=saleor"
+Password:
+psql (9.6.10)
+Type "help" for help.
 
+saleor=> ^D
+~$
 
-
+```
 ==Referensi==
 * https://stackoverflow.com/q/14013728/4058484
