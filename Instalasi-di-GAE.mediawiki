@@ -240,7 +240,16 @@ Running migrations:
   Applying auth.0003_alter_user_email_max_length... OK
   ...
   ...
-
+  Applying shipping.0014_auto_20180920_0956... OK
+  Applying site.0019_sitesettings_default_weight_unit... OK
+  Applying social_django.0001_initial... OK
+  Applying social_django.0002_add_related_name... OK
+  Applying social_django.0003_alter_email_max_length... OK
+  Applying social_django.0004_auto_20160423_0400... OK
+  Applying social_django.0005_auto_20160727_2333... OK
+  Applying social_django.0006_partial... OK
+  Applying social_django.0007_code_timestamp... OK
+  Applying social_django.0008_partial_timestamp... OK
 ```
 
 ===Instal Frontend===
