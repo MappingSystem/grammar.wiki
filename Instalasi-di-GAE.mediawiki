@@ -287,6 +287,7 @@ warning " > react-moment@0.7.9" has unmet peer dependency "moment@^2.19.1".
 [5/5] Building fresh packages...
 success Saved lockfile.
 Done in 314.79s.
+
 (.venv) ~/MYAPP$  yarn run build-assets
 yarn run v1.13.0
 $ webpack -p
@@ -294,6 +295,9 @@ Starting type checking and linting service...
 Using 1 worker with 2048MB memory limit
 (node:14325) DeprecationWarning: Tapable.plugin is deprecated. Use new API on `.hooks` instead
 
+(.venv) ~/MYAPP$  yarn run build-emails
+(.venv) ~/MYAPP$  python manage.py populatedb
+(.venv) ~/MYAPP$  python manage.py runserver
 ```
 ==Referensi==
 * https://stackoverflow.com/q/14013728/4058484
