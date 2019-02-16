@@ -222,7 +222,7 @@ Type "help" for help.
 saleor=> ^D
 ~$
 ~$ cd MYAPP && source .venv/bin/activate
-(.venv) ~/MYAPP$ export SECRET_KEY = 'PUT_SOME_BIG_AND_COMPLICATED_SECRET_KEY'
+(.venv) ~/MYAPP$ export SECRET_KEY='PUT_SOME_BIG_AND_COMPLICATED_SECRET_KEY'
 (.venv) ~/MYAPP$ python manage.py makemigrations
 (.venv) ~/MYAPP$ python manage.py migrate
 
