@@ -98,4 +98,4 @@ Skenario pemasangan akan diprioritaskan untuk dapat menjalankan ''Aplikasi Saleo
 # [[Review|https://blog.stephanbehnke.com/3-years-on-google-app-engine-an-epic-review/]] pemasangan GCE/GKE, otomasi ''[[Cloud Build|https://cloud.google.com/cloud-build/]]'', Load Balancing, Redis, dan Graph SQL. 
 
 ==Referensi==
-* [[Google Codelab|https://codelabs.developers.google.com/]]
+* [[Google Developers - Codelab|https://codelabs.developers.google.com/]]
