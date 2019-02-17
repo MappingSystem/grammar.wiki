@@ -37,7 +37,7 @@ Alih-alih, identifikasi bagian-bagian aplikasi Anda yang membutuhkan lebih banya
 
 Setelah Anda mengidentifikasi bagian-bagian ini dari aplikasi Anda, buat layanan App Engine kecil yang menggunakan lingkungan fleksibel untuk menangani hanya bagian-bagian itu. Layanan Anda yang ada yang berjalan di lingkungan standar dapat memanggil layanan lain menggunakan HTTP, Cloud Tasks (beta), atau Cloud Pub / Sub.
 Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/docs/flexible/python/flexible-for-standard-users]]''.
-==Memasang Saleor Via Sumber Code==
+==Via Sumber Code==
 Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#prerequisites]]
 * Python 3.5 or later
 * Version 10 or later
@@ -310,7 +310,7 @@ Using 1 worker with 2048MB memory limit
 (.venv) ~/MYAPP$  python manage.py runserver
 ```
 
-==Memasang Saleor Via Kontainer Image==
+==Via Hasil Image==
 ==Referensi==
 * [[GAE app.yaml Reference|https://cloud.google.com/appengine/docs/standard/python3/config/appref]]
 * [[Testing and deploying your application|https://cloud.google.com/appengine/docs/standard/python3/testing-and-deploying-your-app]]
