@@ -102,4 +102,3 @@ Skenario pemasangan akan diprioritaskan untuk dapat menjalankan ''Aplikasi Saleo
 
 ==Referensi==
 * [[Google Developers - Codelab|https://codelabs.developers.google.com/]]
-* [[Google Cloud Container Builder|https://gweb-cloudblog-publish.appspot.com/products/gcp/google-cloud-container-builder-a-fast-and-flexible-way-to-package-your-software/amp/]]
