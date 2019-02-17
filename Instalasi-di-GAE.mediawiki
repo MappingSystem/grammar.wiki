@@ -329,6 +329,7 @@ manual_scaling:
 #  memory_gb: 0.18
 #  disk_size_gb: 10
 ```
+
 ===Database===
 Lihat ''[[|]]''
 ```bash
@@ -338,7 +339,8 @@ Lihat ''[[|]]''
 ===Deploy===
 Lihat ''[[|]]''
 ```bash
-
+$ gcloud app deploy --version dev
+$ gcloud app versions stop dev
 ```
 
 ===Dispatch yaml===
