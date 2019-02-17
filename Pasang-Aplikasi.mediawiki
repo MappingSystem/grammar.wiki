@@ -9,7 +9,7 @@ Pada sesi sebelumnya kita sudah mempertimbangkan untuk pasang aplikasi eCommerce
 
 Pertimbangan yang paling pertama diperlukan tentu saja adalah masalah pembiayaan. Untuk itu kita perlu ketahui terlebih dahulu penawaran ''[[GCP Free Tier|https://cloud.google.com/free/]]'' tentang ''Always Free'' (fitur gratis selamanya) dan Free Extended Trial (fitur berbayar dengan masa gratis 1 tahun). 
 ===Analisa Pasang===
-Dari kebutuhan minimum Aplikasi kita bisa analisa apalah kita bisa pasang dengan fitur gratis. Setelah dianalisa dari ''[[limit fitur gratis|https://cloud.google.com/free/docs/gcp-free-tier#always-free-usage-limits]] hanya satu fitur yang tidak gratis yaitu ''Cloud SQL''.
+Dari kebutuhan minimum Aplikasi kita bisa analisa apalah kita bisa pasang dengan fitur gratis. Setelah dianalisa dari ''[[limit fitur gratis|https://cloud.google.com/free/docs/gcp-free-tier#always-free-usage-limits]]'' hanya satu fitur yang tidak gratis yaitu ''[[Cloud SQL|https://cloud.google.com/sql/]]''.
 
 ''Postgress'' termasuk di fitur ini. Untuk fitur berbayar kita harus mendaftar dengan ''[[kartu kredit|https://cloud.google.com/free/docs/gcp-free-tier#credit_card_verification]]'' atau ''[[akun bank|https://cloud.google.com/free/docs/gcp-free-tier#no_credit_card]]''. Jenis termurah adalah ''[[Test instance, stopped when not in use|https://cloud.google.com/sql/pricing#pg-examples]]'', ongkosnya sekitar US$ 3 per bulan, jika Anda memutuskan untuk ambil Anda bisa lanjut ke tahap pasang.
 ==Tahap Pasang==
