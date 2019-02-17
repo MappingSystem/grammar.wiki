@@ -1,9 +1,9 @@
 Sesi ini kita akan kupas tentang cara mempersiapkan [[Instalasi Saleor - Linux|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#installation]] di [[GAE|https://en.wikipedia.org/wiki/Google_App_Engine]]
 __TOC__
 ==Apa Itu GAE==
-Prinsipnya GAE adalah layanan untuk membangun dan menggunakan aplikasi sehingga dapat fokus hanya pada penulisan kode.
+Prinsipnya GAE adalah layanan untuk membangun dan menggunakan aplikasi sehingga dapat fokus hanya pada penulisan kode tanpa khawatir mengelola infrastruktur yang mendasarinya.
 
-App Engine secara otomatis berskala tergantung pada lalu lintas aplikasi Anda dan hanya menghabiskan sumber daya saat kode Anda berjalan tanpa khawatir mengelola infrastruktur yang mendasarinya.
+App Engine secara otomatis berskala tergantung pada lalu lintas aplikasi Anda dan hanya gunakan sumber daya saat kode Anda berjalan.
 
 Si GAE tersedia bahasa populer seperti Java, PHP, Node.js, Python, C #, .Net, Ruby dan Go. Di GAE ini kita akan pilih dengan bahasa Python, untuk kenal lebih jauh Anda bisa simak ''[[GAE Python - Tutorial|https://codelabs.developers.google.com/codelabs/cloud-app-engine-python/]]''.
 
