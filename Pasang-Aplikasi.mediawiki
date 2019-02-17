@@ -97,4 +97,3 @@ Skenario pemasangan akan diprioritaskan untuk dapat menjalankan ''Aplikasi Saleo
 #  [[Memasang|https://cloud.google.com/appengine/docs/flexible/python/testing-and-deploying-your-app]] Saleor dalam ''[[Kontainer Docker|https://stackoverflow.com/questions/45389919/how-to-auto-deploy-google-app-engine-flexible-using-container-registry-with-buil]]'' di ''[[Flexible GAE|https://cloud.google.com/appengine/docs/flexible/python/serving-static-files]]'' dengan akses domain/subdomain yang sama dengan halaman static spt Load Balancer.
 # [[Review|https://blog.stephanbehnke.com/3-years-on-google-app-engine-an-epic-review/]] pemasangan GCE/GKE, otomasi ''[[Cloud Build|https://cloud.google.com/cloud-build/]]'', Load Balancing, Redis, dan Graph SQL. 
 
-Philosophy dari projek akan mengutamakan halaman statis. Halaman dinamis akan di clone menjadi halaman statis di belakang layar sedemikian rupa dengan tujuan untuk mendapatkan kinerja tinggi sekaligus menghemat biaya tagihan.
