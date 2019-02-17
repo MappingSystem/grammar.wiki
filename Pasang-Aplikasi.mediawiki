@@ -21,9 +21,10 @@ Dalam tahap mengetes aplikasi Anda bisa memperkirakan biaya jalannya Aplikasi di
 
 Tahun pertama Anda bisa menjalankan dengan kredit gratis sebesar [[$300 selama satu tahun|https://cloud.google.com/free/docs/gcp-free-tier#free-trial]] tergantung mana yang lebih dahulu tercapai.
 ===Perjalanan Waktu===
-Dengan berjalannya waktu Anda bisa mempersiapkan segala sesuatu yang berhubungan dengan aplikasi.
+Dengan berjalannya waktu Anda bisa mempersiapkan segala sesuatu yang berhubungan dengan aplikasi. Jika Anda siap maka Anda bisa segera promosikan bisnis Anda. 
 
-Jika Anda siap maka Anda bisa segera promosikan bisnis Anda. 
+[[<img src=https://developers.google.com/issue-tracker/images/public/homepage.png>|https://developers.google.com/issue-tracker/guides/access-ui]]
+Jika temukan masalah dengan produk dari Google Anda bisa googling, atau gabung [[Google Groups|https://groups.google.com/forum/#!forum/google-appengine]] bahkan [[kirim Issue|https://issuetracker.google.com/]] tentang detil permasalahannya ke Google langsung..
 
 Jikapun belum siap maka setelah kredit gratis berakhir Anda setel disesuaikan konfigurasi jalannya aplikasi dengan kondisi bisnisnya.
 ===Kebutuhan Tenaga===
