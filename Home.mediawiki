@@ -34,7 +34,7 @@ Dari berbagai tempat penginangan server yang menyediakan ''[[sumber daya cloud|h
 
 Di tag populer tersebut kita masukan kata ''<code>cloud</code>'' maka akan terlihat bahwa ''[[GCP: google-cloud-platform|https://stackoverflow.com/questions/tagged/google-cloud-platform]]'' mempunyai rating tertinggi dibanding provider lain spt amazon, azure, cloudflare, ibm, alibaba dll.
 
-Berita baiknya ada cabang ''[[GCP - Jakarta|https://m.detik.com/inet/business/d-4242136/google-buka-cloud-region-di-indonesia-apa-itu]]'' cloud region ke-8 setelah Mumbai, Singapura, Taiwan, Sydney, Tokyo, Osaka dan Hong Kong.
+Berita baiknya ada cabang ''[[GCP - Jakarta|https://m.detik.com/inet/business/d-4242136/google-buka-cloud-region-di-indonesia-apa-itu]]'' cloud region ke-8 setelah Mumbai, Singapura, Taiwan, Sydney, Tokyo, Osaka dan Hong Kong. Jadi kita akan diuntungkan, berupa tingkat latency rendah dan kinerja tinggi dalam penggunaan dan data berbasis cloud
 
 GCP enggan menyebutkan jumlah pelanggan mereka di Indonesia, namun mereka menyebutkan nama Blue Bird Group, CT Corp, Sale Stock, Go-Jek, Emtek, Tokopedia, dan Traveloka..
 
