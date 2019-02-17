@@ -197,5 +197,6 @@ gke-cluster-zone-c-default-pool-76541e4a-dgv2  asia-southeast1-c  n1-standard-1 
 * https://saleor.readthedocs.io/en/latest/deployment/docker.html
 * https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app
 * https://cloud.google.com/sdk/gcloud/reference/container/clusters/create
+* [[Packer builds Docker containers without the use of Dockerfiles|https://www.packer.io/docs/builders/docker.html]]
 
 
