@@ -317,7 +317,7 @@ Using 1 worker with 2048MB memory limit
 ```
 
 ==Via Hasil Image==
-Lihat ''[[app gen-config|https://cloud.google.com/sdk/gcloud/reference/beta/app/gen-config]]
+Lihat ''[[app gen-config|https://cloud.google.com/sdk/gcloud/reference/beta/app/gen-config]]''
 
 ===File yaml===
 Lihat ''[[Three Simple Steps|https://medium.com/google-cloud/three-simple-steps-to-save-costs-when-prototyping-with-app-engine-flexible-environment-104fc6736495#5e8c]]''
