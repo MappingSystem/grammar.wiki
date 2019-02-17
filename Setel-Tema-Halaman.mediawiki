@@ -2,7 +2,7 @@ https://bootstrapious.com/free-templates
 
 https://bootstrapious.com/p/universal-business-e-commerce-template
 
-```bash
+```txt
 LICENSE CONDITIONS
 
 You are completely free to use this template for your personal use or as a work for your client as long as you keep the link at the template footer pointing to us and our partner.
