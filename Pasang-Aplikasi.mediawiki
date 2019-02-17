@@ -79,7 +79,9 @@ Diskusi menarik bisa Anda simak ''[[disini|https://stackoverflow.com/questions/2
 
 Jika Anda sulit paham ''[[membedakan antara ketiga jenis|https://cloud.google.com/docs/choosing-a-compute-option]]'' tersebut, dapat disederhanakan sbb:<br> Taruhlah kita berperan sebagai penyewa, maka GAE adalah seperti sewa kamar dengan jenis ikut aturan empunya rumah, GCE adalah seperti sewa rumah atau apartemen sehingga penyewa bisa atur kamar² dan ruang lainnya sesukanya, dan GKE adalah seperti sewa kompleks dengan rumah² atau gedung dengan apartemen² yang semuanya bisa dikelola dengan satu aturan.
 
-Untuk tahap awal ''[[Apa itu Saleor|Aplikasi Saleor]]'' bisa kita [[Instalasi di GAE|jalankan di GAE]] dalam ''[[Kontainer Docker|https://cloud.google.com/appengine/docs/the-appengine-environments]]''. Namun jika harus bekerja dengan skala lebih tinggi maka akan memerlukan platform bantu untuk meningkatkan kinerja sebagai sebuah server yang mandiri sehingga harus  ''[[ditempatkan di GCE/GKE|https://medium.com/google-cloud/app-engine-flex-container-engine-946fbc2fe00a]]'' atau bahkan perlu dibuat ''[[Otomatisasi Pemasngan|https://www.packer.io/docs/builders/docker.html]]'' bila bekerja dengan skala bisnis lebih besar yang perlu banyak server.
+Untuk tahap awal ''[[Apa itu Saleor|Aplikasi Saleor]]'' bisa kita [[Instalasi di GAE|jalankan di GAE]]. Namun jika harus bekerja dengan skala lebih tinggi maka akan memerlukan platform bantu untuk meningkatkan kinerja sebagai sebuah server yang mandiri sehingga harus  ''[[ditempatkan di GCE/GKE|https://medium.com/google-cloud/app-engine-flex-container-engine-946fbc2fe00a]]''.
+
+Atau bahkan perlu dibuat ''[[Otomatisasi Pemasangan|https://gweb-cloudblog-publish.appspot.com/products/gcp/google-cloud-container-builder-a-fast-and-flexible-way-to-package-your-software/amp/]]'' bila bekerja dengan skala bisnis lebih besar yang perlu banyak server..
 [[<img src=https://cloud.google.com/images/01_WebApp_ArchDiagram.png>|https://cloud.google.com/solutions/web-serving-overview#app-engine]]
 
 ===Pemasangan Cloud SQL===
@@ -100,3 +102,4 @@ Skenario pemasangan akan diprioritaskan untuk dapat menjalankan ''Aplikasi Saleo
 
 ==Referensi==
 * [[Google Developers - Codelab|https://codelabs.developers.google.com/]]
+* [[Google Cloud Container Builder|https://gweb-cloudblog-publish.appspot.com/products/gcp/google-cloud-container-builder-a-fast-and-flexible-way-to-package-your-software/amp/]]
