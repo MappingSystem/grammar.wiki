@@ -334,21 +334,18 @@ manual_scaling:
 Lihat ''[[|]]''
 ```bash
 python manage.py populatedb 
-``` 
-
+```
 ===Image===
 Lihat ''[[|]]''
 ```bash
 $ gcloud app deploy --version dev
 $ gcloud app versions stop dev
-``` 
-
+```
 ===Dispatch yaml===
 Lihat ''[[|]]''
 ```bash
 
 ```
-
 ==Referensi==
 * [[GAE app.yaml Reference|https://cloud.google.com/appengine/docs/standard/python3/config/appref]]
 * [[Testing and deploying your application|https://cloud.google.com/appengine/docs/standard/python3/testing-and-deploying-your-app]]
