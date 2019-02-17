@@ -27,7 +27,7 @@ GAE memberikan dua jenis layanan yaitu ''[[Standard|https://cloud.google.com/app
 
 Di jenis standard kita bisa jalankan Aplikasi secara ''[[kuota gratis|https://cloud.google.com/free/docs/gcp-free-tier#always-free-usage-limits]]''. Jenis standard terdiri dari ''[[dua generasi|https://cloud.google.com/appengine/docs/standard/runtimes]]'' dimana generasi kedua banyak dilakukan peningkatan layanan.
 
-Namun Python Library yang disediakan hanya yang umum saja karenanya kita tidak dapat pasang Aplikasi Saleor yang pustala lebih requirement untuk ''[[jalankan|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/requirements.txt]]'' dan ''[[kembangkan|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/requirements_dev.txt]]''). 
+Namun Python Library yang disediakan hanya yang umum saja karenanya kita tidak dapat pasang Aplikasi Saleor yang perlu pustaka lebih untuk ''[[jalankan|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/requirements.txt]]'' maupun ''[[kembangkan|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/requirements_dev.txt]]''). 
 
 Selain itu dalam repo kita tidak pada tempatnya untuk pasang file pipe dan pipe.lock.
 ===Flexibel GAE===
