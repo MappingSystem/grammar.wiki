@@ -336,7 +336,7 @@ Lihat ''[[|]]''
 
 ```
 
-===Deploy===
+===Image===
 Lihat ''[[|]]''
 ```bash
 $ gcloud app deploy --version dev
