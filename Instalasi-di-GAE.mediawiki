@@ -333,15 +333,15 @@ manual_scaling:
 ===Database===
 Lihat ''[[|]]''
 ```bash
-
-```
+python manage.py populatedb 
+``` 
 
 ===Image===
 Lihat ''[[|]]''
 ```bash
 $ gcloud app deploy --version dev
 $ gcloud app versions stop dev
-```
+``` 
 
 ===Dispatch yaml===
 Lihat ''[[|]]''
