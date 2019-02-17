@@ -335,7 +335,7 @@ Lihat ''[[|]]''
 ```bash
 python manage.py populatedb 
 ```
-===Image===
+===Deploy Image===
 Lihat ''[[|]]''
 ```bash
 $ gcloud app deploy --version dev
