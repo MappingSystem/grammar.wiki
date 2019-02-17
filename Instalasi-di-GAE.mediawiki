@@ -23,7 +23,7 @@ App Engine menyediakan lingkungan standar, yang memungkinkan Anda menjalankan ap
 
 Aplikasi Anda berjalan di lingkungannya sendiri yang aman dan andal yang tidak tergantung pada perangkat keras, sistem operasi, atau lokasi fisik server. 
 
-Di jenis standard kita bisa jalankan Aplikasi secara kuota gratis. Jenis standard terdiri dari ''[[dua generasi|https://cloud.google.com/appengine/docs/standard/runtimes]]'' dimana generasi kedua banyak dilakukan peningkatan layanan.
+Di jenis standard kita bisa jalankan Aplikasi secara ''[[kuota gratis|https://cloud.google.com/free/docs/gcp-free-tier#always-free-usage-limits]]''. Jenis standard terdiri dari ''[[dua generasi|https://cloud.google.com/appengine/docs/standard/runtimes]]'' dimana generasi kedua banyak dilakukan peningkatan layanan.
 
 Namun Python Library yang disediakan hanya yang umum saja karenanya tidak dapat pasang Aplikasi Saleor yang perlu pustaka lebih (lihat requirement). Selain itu dalam repo kita tidak pada tempatnya untuk pasang file pipe dan pipe.lock.
 ===Flexibel GAE===
