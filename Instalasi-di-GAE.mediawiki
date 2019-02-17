@@ -27,7 +27,9 @@ GAE memberikan dua jenis layanan yaitu ''[[Standard|https://cloud.google.com/app
 
 Di jenis standard kita bisa jalankan Aplikasi secara ''[[kuota gratis|https://cloud.google.com/free/docs/gcp-free-tier#always-free-usage-limits]]''. Jenis standard terdiri dari ''[[dua generasi|https://cloud.google.com/appengine/docs/standard/runtimes]]'' dimana generasi kedua banyak dilakukan peningkatan layanan.
 
-Namun Python Library yang disediakan hanya yang umum saja karenanya tidak dapat pasang Aplikasi Saleor yang perlu pustakalebih (lihat file requirement untuk''[[menjalankan|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/requirements.txt]]'' dan ''[[mengembangkan|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/requirements_dev.txt]]). Selain itu dalam repo kita tidak pada tempatnya untuk pasang file pipe dan pipe.lock.
+Namun Python Library yang disediakan hanya yang umum saja karenanya tidak dapat pasang Aplikasi Saleor yang perlu pustakalebih (lihat file requirement untuk ''[[menjalankan|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/requirements.txt]]'' dan ''[[mengembangkan|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/requirements_dev.txt]]''). 
+
+Selain itu dalam repo kita tidak pada tempatnya untuk pasang file pipe dan pipe.lock.
 ===Flexibel GAE===
 Untuk memberi Anda lebih banyak opsi, App Engine menawarkan lingkungan yang fleksibel. Saat Anda menggunakan lingkungan yang fleksibel, aplikasi Anda berjalan pada mesin Compute Engine yang dapat dikonfigurasi, tetapi App Engine mengelola lingkungan hosting untuk Anda. 
 
