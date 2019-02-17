@@ -38,7 +38,7 @@ Berita baiknya ada cabang ''[[GCP - Jakarta|https://m.detik.com/inet/business/d-
 
 Google enggan menyebutkan jumlah pelanggan cloud mereka di Indonesia, namun mereka menyebutkan nama Blue Bird Group, CT Corp, Sale Stock, Go-Jek, Emtek, Tokopedia, dan Traveloka..
 
-Kemudian kita cek apakah Google Cloud support untuk ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]''. Di layanan Google Cloud terdapat 4 jenis komputasi yaitu App Engine,  Compute Engine, Kubernetes Engine dan Cloud Function. 
+Kemudian kita cek apakah GCP support ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]''. Di layanan GCP terdapat 4 jenis komputasi yaitu App Engine,  Compute Engine, Kubernetes Engine dan Cloud Function. 
 
 Dari keempat jenis layanan ini didapat bahwa tempat terbaik untuk penempatan adalah di cluster dari ''[[Apa Itu Kubernetes|Kubernetes]]''.
 
