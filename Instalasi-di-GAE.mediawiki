@@ -339,12 +339,12 @@ python manage.py populatedb
 
 ===Deploy Image===
 Lihat ''[[|]]''
-gcloud app deploy --image-url=gcr.io/marketstore/saleor:latest
-===Dispatch yaml===
-Lihat ''[[|]]''
 ```bash
+gcloud app deploy --image-url=gcr.io/marketstore/saleor:latest
 
 ```
+===Dispatch yaml===
+Lihat ''[[|]]''
 
 Star/Stop Instance
 ```bash
