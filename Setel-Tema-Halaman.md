@@ -1,1 +1,1 @@
-https://theme.chetabahana.com/
+https://github.com/chetabahana/theme
