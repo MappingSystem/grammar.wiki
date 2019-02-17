@@ -27,7 +27,7 @@ Anda juga dapat merujuk memilih lingkungan untuk ringkasan tingkat tinggi dari p
 
 ===Standard GAE===
 
-Di jenis standard kita bisa jalankan Aplikasi secara ''[[kuota gratis|https://cloud.google.com/free/docs/gcp-free-tier#always-free-usage-limits]]''. Jenis standard terdiri dari ''[[dua generasi|https://cloud.google.com/appengine/docs/standard/runtimes]]'' dimana generasi kedua banyak dilakukan peningkatan layanan.
+Di jenis standard kita bisa jalankan Aplikasi secara ''[[kuota harian gratis|https://cloud.google.com/appengine/quotas#Instances]]''. Jenis standard terdiri dari ''[[dua generasi|https://cloud.google.com/appengine/docs/standard/runtimes]]'' dimana generasi kedua banyak dilakukan peningkatan layanan.
 
 Selain ''[[Python library|https://docs.python.org/3/library/]]'' secara umum kita bisa pasang ''[[Apa Itu Saleor|Aplikasi Saleor]]'' dengan pustaka lebih untuk ''[[jalankan|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/requirements.txt]]'' maupun ''[[kembangkan|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/requirements_dev.txt]]''. Namun lingkungan standar ''[[tidak support|https://cloud.google.com/appengine/docs/standard/python3/runtime#dependencies]]'' untuk bisa ''[[kelola spesifikasnya|https://stackoverflow.com/a/49867443/4058484]]'' dengan file ''[[Pipfile|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/Pipfile]]'' dan ''[[Pipfile.lock|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/Pipfile.lock]]''.
 
