@@ -21,7 +21,9 @@ Aplikasi Anda berjalan di lingkungannya sendiri yang aman dan andal yang tidak t
 ==Jenis GAE==
 GAE memberikan dua jenis layanan yaitu ''[[Standard|https://cloud.google.com/appengine/docs/standard/]]'' dan ''[[Flexible|https://cloud.google.com/appengine/docs/flexible/]]''. Kedua lingkungan menyediakan Anda dengan infrastruktur penerapan, penyajian, dan penskalaan App Engine. 
 
-''[[Perbedaan utama|https://cloud.google.com/appengine/docs/the-appengine-environments#comparing_high-level_features]]'' adalah cara lingkungan menjalankan aplikasi Anda, bagaimana aplikasi Anda mengakses layanan eksternal, bagaimana Anda menjalankan aplikasi Anda secara lokal, dan bagaimana skala aplikasi Anda. Anda juga dapat merujuk memilih lingkungan untuk ringkasan tingkat tinggi dari perbedaan-perbedaan ini.
+''[[Perbedaan utama|https://cloud.google.com/appengine/docs/the-appengine-environments#comparing_high-level_features]]'' adalah cara lingkungan menjalankan aplikasi Anda, bagaimana aplikasi Anda mengakses layanan eksternal, bagaimana Anda menjalankan aplikasi Anda secara lokal, dan bagaimana skala aplikasi Anda. 
+
+Anda juga dapat merujuk memilih lingkungan untuk ringkasan tingkat tinggi dari perbedaan-perbedaan ini.
 
 ===Standard GAE===
 
