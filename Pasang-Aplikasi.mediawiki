@@ -7,9 +7,9 @@ Setelah kita mendapatkan gambaran tentang aplikasi yang akan kita pasang maka ta
 
 Pada sesi sebelumnya kita sudah mempertimbangkan untuk pasang aplikasi eCommerce di Google Cloud Platform (GCP).
 
-Pertimbangan yang paling pertama diperlukan tentu saja adalah masalah pembiayaan. Untuk itu kita perlu ketahui terlebih dahulu penawaran ''[[GCP Free Tier|https://cloud.google.com/free/]]'' tentang Always Free (fitur gratis selamanya) dan Free Extended Trial (fitur berbayar dengan masa gratis 1 tahun). 
+Pertimbangan yang paling pertama diperlukan tentu saja adalah masalah pembiayaan. Untuk itu kita perlu ketahui terlebih dahulu penawaran ''[[GCP Free Tier|https://cloud.google.com/free/]]'' tentang ''Always Free'' (fitur gratis selamanya) dan Free Extended Trial (fitur berbayar dengan masa gratis 1 tahun). 
 ===Analisa Pasang===
-Dari kebutuhan minimum Aplikasi kita bisa analisa apalah kita bisa pasang dengan fitur gratis. Setelah dianalisa dari berbagai fitur gratis hanya satu fitur yang tidak gratis yaitu ''Cloud SQL''.
+Dari kebutuhan minimum Aplikasi kita bisa analisa apalah kita bisa pasang dengan fitur gratis. Setelah dianalisa dari ''[[limit fitur gratis|https://cloud.google.com/free/docs/gcp-free-tier#always-free-usage-limits]] hanya satu fitur yang tidak gratis yaitu ''Cloud SQL''.
 
 ''Postgress'' termasuk di fitur ini. Untuk fitur berbayar kita harus mendaftar dengan ''[[kartu kredit|https://cloud.google.com/free/docs/gcp-free-tier#credit_card_verification]]'' atau ''[[akun bank|https://cloud.google.com/free/docs/gcp-free-tier#no_credit_card]]''. Jenis termurah adalah ''[[Test instance, stopped when not in use|https://cloud.google.com/sql/pricing#pg-examples]]'', ongkosnya sekitar US$ 3 per bulan, jika Anda memutuskan untuk ambil Anda bisa lanjut ke tahap pasang.
 ==Tahap Pasang==
@@ -40,8 +40,8 @@ Jika Anda belum mempunyai akun di Google maka sebelum kita memulai langkah menge
 Cara yang paling umum dilakukan di Google adalah dengan mendaptar akun email via GMail. 
 
 Setelah Anda mendapatkan Akun maka dengan Akun tersebut Anda bisa menggunakan semua fasilitas yang tersedia di layanan Google.
-===Banyak Akun Google===
 
+===Banyak Akun Google===
 Jika Anda mempunyai akun lebih dari satu maka sebaiknya Anda keluar atau logout dari semua Akun.  Kemudian masuk atau login kembali di salah satu Akun yang akan Anda gunakan dalam proyek yang akan Anda buat di Google. 
 
 Hal ini penting dilakukan karena Google akan memilih untuk menampilkan salah satu akun Anda yang paling pertama masuk. 
@@ -56,6 +56,7 @@ gcloud auth login
 gcloud config set project [PROJECT_ID]
 gcloud config set compute/zone us-central1-b
 ```
+Kita bisa daftarkan 24 projects, bahkan bisa ''[[request|https://support.google.com/code/contact/project_quota_increase]]'' bila kurang.
 ==Langkah Pasang==
 Berikut kita akan bahas tentang cara pemasangan instalasi di Google Cloud.
 ===Jenis Layanan===
