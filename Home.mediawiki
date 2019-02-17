@@ -32,11 +32,11 @@ Dari semua [[jenis server|https://en.wikipedia.org/wiki/Server_(computing)]] yan
 
 Dari berbagai tempat penginangan server yang menyediakan ''[[sumber daya cloud|https://en.wikipedia.org/wiki/Category:Cloud_computing_providers]]'' kita akan pilih provider yang paling banyak diminati publik. Cara simpel adalah dengan melihat ke ''[[tag populer stackoferflow|https://stackoverflow.com/tags?tab=popular]]'', tempat dimana orang² yang bergelut di dunia pemrograman berinteraksi. 
 
-Di tag populer tersebut kita masukan kata ''<code>cloud</code>'' maka akan terlihat bahwa ''[[google-cloud-platform|https://stackoverflow.com/questions/tagged/google-cloud-platform]]'' mempunyai rating tertinggi dibanding provider lain spt amazon, azure, cloudflare, ibm, alibaba dll.
+Di tag populer tersebut kita masukan kata ''<code>cloud</code>'' maka akan terlihat bahwa ''[[GCP: google-cloud-platform|https://stackoverflow.com/questions/tagged/google-cloud-platform]]'' mempunyai rating tertinggi dibanding provider lain spt amazon, azure, cloudflare, ibm, alibaba dll.
 
 Berita baiknya ada cabang ''[[GCP - Jakarta|https://m.detik.com/inet/business/d-4242136/google-buka-cloud-region-di-indonesia-apa-itu]]'' cloud region ke-8 setelah Mumbai, Singapura, Taiwan, Sydney, Tokyo, Osaka dan Hong Kong.
 
-Google enggan menyebutkan jumlah pelanggan cloud mereka di Indonesia, namun mereka menyebutkan nama Blue Bird Group, CT Corp, Sale Stock, Go-Jek, Emtek, Tokopedia, dan Traveloka..
+GCP enggan menyebutkan jumlah pelanggan mereka di Indonesia, namun mereka menyebutkan nama Blue Bird Group, CT Corp, Sale Stock, Go-Jek, Emtek, Tokopedia, dan Traveloka..
 
 Kemudian kita cek apakah GCP support ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]''. Di layanan GCP terdapat 4 jenis komputasi yaitu App Engine,  Compute Engine, Kubernetes Engine dan Cloud Function. 
 
