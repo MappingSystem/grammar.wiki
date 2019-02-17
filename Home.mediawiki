@@ -75,3 +75,5 @@ Untuk itu kita sempurnakan jalannya aplikasi dengan memasang ''[[Apa Itu HELM Ch
 Metoda Backend adalah tahap terakhir dari cara Instalasi. Detilnya akan meliputi cara yang ditempuh untuk memasang aplikasi ke domain.
 
 Berikutnya kita akan ulas tentang bagaimana mengoptimalkan database, penampilan tema, cara pembayaran, konfigurasi web, dan memanfaatkan API untuk menunjang kinerja sistem.
+
+Philosophy dari projek akan mengutamakan halaman statis. Halaman dinamis akan di clone menjadi halaman statis di belakang layar sedemikian rupa dengan tujuan untuk mendapatkan kinerja tinggi sekaligus menghemat biaya tagihan.
