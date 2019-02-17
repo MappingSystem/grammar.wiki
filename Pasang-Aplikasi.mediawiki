@@ -81,7 +81,7 @@ Jika Anda sulit paham ''[[membedakan antara ketiga jenis|https://cloud.google.co
 
 Untuk tahap awal ''[[Apa itu Saleor|Aplikasi Saleor]]'' bisa kita [[Instalasi di GAE|jalankan di GAE]]. Namun jika harus bekerja dengan skala lebih tinggi maka akan memerlukan platform bantu untuk meningkatkan kinerja sebagai sebuah server yang mandiri sehingga harus  ''[[ditempatkan di GCE/GKE|https://medium.com/google-cloud/app-engine-flex-container-engine-946fbc2fe00a]]''.
 
-Atau bahkan perlu dibuat ''[[Otomatisasi Pemasangan|https://gweb-cloudblog-publish.appspot.com/products/gcp/google-cloud-container-builder-a-fast-and-flexible-way-to-package-your-software/amp/]]'' bila bekerja dengan skala bisnis lebih besar yang perlu banyak server..
+Atau bahkan perlu dibuat ''[[Otomatisasi Pemasangan|https://codelabs.developers.google.com/codelabs/cloud-builder-gke-continuous-deploy/index.html]]'' bila bekerja dengan skala bisnis lebih besar yang perlu banyak server..
 [[<img src=https://cloud.google.com/images/01_WebApp_ArchDiagram.png>|https://cloud.google.com/solutions/web-serving-overview#app-engine]]
 
 ===Pemasangan Cloud SQL===
