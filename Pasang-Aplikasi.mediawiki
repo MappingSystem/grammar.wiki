@@ -5,9 +5,9 @@ __TOC__
 Setelah kita mendapatkan gambaran tentang aplikasi yang akan kita pasang maka tahap selanjutnya adalah mempertimbangkan apakah kita akan memasang aplikasi ini.
 ===Always Free===
 
-Pada sesi sebelumnya kita sudah mempertimbangkan untuk pasang aplikasi eCommerce di Google Cloud Platform (GCP).
+Pada sesi sebelumnya kita sudah mempertimbangkan untuk pasang aplikasi eCommerce di ''[[Google Cloud Platform (GCP)|https://id.wikipedia.org/wiki/Google_Cloud_Platform]]''. Berita baiknya ada cabang ''[[GCP - Jakarta|https://m.detik.com/inet/business/d-4242136/google-buka-cloud-region-di-indonesia-apa-itu]]''.
 
-Pertimbangan yang paling pertama diperlukan tentu saja adalah masalah pembiayaan. Untuk itu kita perlu ketahui terlebih dahulu penawaran ''[[GCP Free Tier|https://cloud.google.com/free/]]'' tentang ''Always Free'' (fitur gratis selamanya) dan ''Free Extended Trial'' (fitur berbayar, ''12-month $300 free trial''). 
+Lalu bagaimana tentang masalah pembiayaan? Untuk itu kita perlu ketahui terlebih dahulu penawaran ''[[GCP Free Tier|https://cloud.google.com/free/]]'' tentang ''Always Free'' (fitur gratis selamanya) dan ''Free Extended Trial'' (fitur berbayar, ''12-month $300 free trial''). 
 ===Analisa Pasang===
 Dari kebutuhan minimum Aplikasi kita bisa analisa apalah kita bisa pasang dengan fitur gratis. Setelah dianalisa dari ''[[limit fitur gratis|https://cloud.google.com/free/docs/gcp-free-tier#always-free-usage-limits]]'' hanya satu fitur yang tidak gratis yaitu ''[[Cloud SQL|https://cloud.google.com/sql/]]''.
 
