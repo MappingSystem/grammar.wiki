@@ -11,11 +11,11 @@ Pertimbangan yang paling pertama diperlukan tentu saja adalah masalah pembiayaan
 ===Analisa Pasang===
 Dari kebutuhan minimum Aplikasi kita bisa analisa apalah kita bisa pasang dengan fitur gratis. Setelah dianalisa dari berbagai fitur gratis hanya satu fitur yang tidak gratis yaitu ''Cloud SQL''.
 
-''Postgress'' termasuk di fitur ini. Untuk fitur berbayar kita harus mendaftar dengan kartu kredit. Jenis termurah adalah ''[[Test instance, stopped when not in use|https://cloud.google.com/sql/pricing#pg-examples]]'', ongkosnya sekitar US$ 3 per bulan, jika Anda memutuskan untuk ambil Anda bisa lanjut ke tahap pasang.
+''Postgress'' termasuk di fitur ini. Untuk fitur berbayar kita harus mendaftar dengan ''[[kartu kredit|https://cloud.google.com/free/docs/gcp-free-tier#credit_card_verification]]'' atau ''[[akun bank|https://cloud.google.com/free/docs/gcp-free-tier#no_credit_card]]''. Jenis termurah adalah ''[[Test instance, stopped when not in use|https://cloud.google.com/sql/pricing#pg-examples]]'', ongkosnya sekitar US$ 3 per bulan, jika Anda memutuskan untuk ambil Anda bisa lanjut ke tahap pasang.
 ==Tahap Pasang==
 Sebelum mendaftar sebaiknya Anda coba dahulu jalankan [[Instalasi di PC|aplikasi di komputer]], setelah yakin aplkasinya sesuai maka kita bisa bisa pasang di GCP. 
 
-Setelah siap untuk mengetes jalannya aplikasi di GCP Anda daftarkan terlebih dahulu kartu kredit Anda di Akun Penagihan. Jika belum siap maka Anda bisa pasang terlebih dahulu komponen lain dari eCommerce seperti [[Menyiapkan Frontend|website]] dan [[Menjalankan Backend API|program bantu]] di fitur gratis. 
+Setelah siap untuk mengetes jalannya aplikasi di GCP Anda daftarkan terlebih dahulu di Akun Penagihan. Jika belum siap maka Anda bisa pasang terlebih dahulu komponen lain dari eCommerce seperti [[Menyiapkan Frontend|website]] dan [[Menjalankan Backend API|program bantu]] di fitur gratis. 
 ===Estimasi Biaya===
 Dalam tahap mengetes aplikasi Anda bisa memperkirakan biaya jalannya Aplikasi di server. 
 
