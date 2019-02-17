@@ -3,8 +3,7 @@ __TOC__
 ==Apa Itu GAE==
 Prinsipnya GAE adalah layanan untuk membangun dan menggunakan aplikasi sehingga dapat fokus hanya pada penulisan kode, App Engine secara otomatis berskala tergantung pada lalu lintas aplikasi Anda dan hanya menghabiskan sumber daya saat kode Anda berjalan tanpa khawatir mengelola infrastruktur yang mendasarinya.
 
-Si GAE tersedia bahasa populer seperti Java, PHP, Node.js, Python, C #, .Net, Ruby dan Go. Di GAE ini kita akan pilih dengan bahasa Python, untuk kenal lebih jauh Anda bisa simak ''[[GAE Python|https://codelabs.developers.google.com/codelabs/cloud-app-engine-python/index.html?index=..%2F..index#0]]''.
-
+Si GAE tersedia bahasa populer seperti Java, PHP, Node.js, Python, C #, .Net, Ruby dan Go. Di GAE ini kita akan pilih dengan bahasa Python, untuk kenal lebih jauh Anda bisa simak ''[[GAE Python - Tutorial|https://codelabs.developers.google.com/codelabs/cloud-app-engine-python/]]''.
 
 ===Sebagai Fungsi Web===
 [[<img src=https://cloud.google.com/images/appengine/modern-web-applications.svg>|https://cloud.google.com/solutions/web-serving-overview#app-engine]]
