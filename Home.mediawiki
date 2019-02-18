@@ -76,4 +76,4 @@ Metoda Backend adalah tahap terakhir dari cara Instalasi. Detilnya akan meliputi
 
 Berikutnya kita akan ulas tentang bagaimana mengoptimalkan database, penampilan tema, cara pembayaran, konfigurasi web, dan memanfaatkan ''[[Backend API|https://codelabs.developers.google.com/codelabs/cloud-endpoints-appengine/index.html]]'' untuk menunjang kinerja sistem.
 
-Philosophy dari projek akan mengutamakan halaman statis. Halaman dinamis akan di clone menjadi halaman statis di belakang layar sedemikian rupa dengan tujuan untuk mendapatkan kinerja tinggi sekaligus menghemat biaya tagihan.
+Philosophy dari projek akan mengutamakan halaman statis. Halaman dinamis akan di clone menjadi halaman statis di belakang layar dengan ''[[Cloud Scheduler|https://cloud.google.com/scheduler/docs/quickstart?hl=in]]'' sedemikian rupa dengan tujuan untuk mendapatkan kinerja tinggi sekaligus menghemat biaya tagihan.
