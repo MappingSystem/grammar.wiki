@@ -73,7 +73,7 @@ Setelah kita berhasil menampilkan ''[[Apa-Itu-Saleor|Aplikasi Saleor]]'' maka ki
 Untuk itu kita sempurnakan dengan ''[[Apa Itu HELM Charts|HELM Charts]]'' termasuk implementasi ''[[Metoda IT|https://github.com/ansible/ansible]]'' kedalam otomatisasi pembuatan baik itu di ''[[Cloud Builder|https://cloud.google.com/cloud-build]]'' maupun di layanan lainnya seperti ''[[Codefresh|https://codefresh.io/]]''.
 
 ===Metoda BackEnd Domain===
-Metoda Backend adalah tahap terakhir dari cara Instalasi. Detilnya akan meliputi cara yang ditempuh untuk memasang aplikasi ke domain.
+Metoda Backend adalah tahap terakhir dari cara Instalasi. Detilnya akan meliputi cara yang ditempuh untuk menjalankan jalannya aplikasi secara otomatis dan terkendali.
 
 Berikutnya kita akan ulas tentang bagaimana mengoptimalkan database, penampilan tema, cara pembayaran, konfigurasi web, dan memanfaatkan ''[[Backend API|https://codelabs.developers.google.com/codelabs/cloud-endpoints-appengine/index.html]]'' untuk menunjang kinerja sistem.
 
