@@ -68,7 +68,7 @@ Untuk mengembangkan aplikasi maka kita dapat melakukan sistem otomatisasi dengan
 
 Dengan menggunakan layanan ini kita bisa otomatisasi pembuatan aplikasi supaya menyederhanakan rutinitas pemasangan setiap ada perubahan yang dilakukan.
 ===Metoda HELM Charts===
-Setelah kita berhasil menampilkan Saleor maka kita perlu menyetel komponen yang penting dari Aplikasi antara lain Arsitektur, Konfigurasi, Upgrade dan Maintenance.
+Setelah kita berhasil menampilkan ''[[Apa-Itu-Saleor|Aplikasi Saleor]]'' maka kita perlu menyetel komponen² yang penting dari sistem antara lain Arsitektur, Konfigurasi, Upgrade dan Maintenance.
 
 Untuk itu kita sempurnakan dengan ''[[Apa Itu HELM Charts|HELM Charts]]'' termasuk implementasi ''[[Metoda IT|https://github.com/ansible/ansible]]'' kedalam otomatisasi pembuatan baik itu di ''[[Cloud Builder|https://cloud.google.com/cloud-build]]'' maupun di layanan lainnya seperti ''[[Codefresh|https://codefresh.io/]]''.
 
