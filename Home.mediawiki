@@ -70,7 +70,7 @@ Dengan menggunakan layanan ini kita bisa otomatisasi pembuatan aplikasi supaya m
 ===Metoda HELM Charts===
 Setelah kita berhasil menampilkan Saleor maka kita perlu menyetel komponen yang penting dari Aplikasi antara lain Arsitektur, Konfigurasi, Upgrade dan Maintenance.
 
-Untuk itu kita sempurnakan jalannya aplikasi dengan memasang ''[[Apa Itu HELM Charts|HELM Charts]]'' termasuk cara implementasi dari Metoda ini kedalam otomatisasi pembuatan aplikasi di layanan Codefresh.
+Untuk itu kita sempurnakan jalannya aplikasi dengan memasang ''[[Apa Itu HELM Charts|HELM Charts]]'' termasuk cara implementasi dari ''[[Metoda IT|https://github.com/ansible/ansible]]'' kedalam otomatisasi pembuatan aplikasi di layanan Codefresh.
 ===Metoda BackEnd Domain===
 Metoda Backend adalah tahap terakhir dari cara Instalasi. Detilnya akan meliputi cara yang ditempuh untuk memasang aplikasi ke domain.
 
