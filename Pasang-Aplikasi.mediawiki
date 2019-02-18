@@ -49,7 +49,7 @@ Hal ini penting dilakukan karena Google akan memilih untuk menampilkan salah sat
 
 Setelah Anda login dengan akun yang Anda pilih maka Anda bisa masuk kembali ke akun Anda lainnya di Google.
 ===Mendaftarkan Project===
-Untuk mulai project kita bisa setel di ''[[Console|https://console.cloud.google.com/]]'' atau di ''[[Cloud Shell|https://cloud.google.com/blog/products/gcp/introducing-open-in-cloud-shell-a-new-way-to-create-frictionless-tutorials]]'' maupun di PC Via ''[[GCloud SDK|https://cloud.google.com/sdk/docs/quickstart-windows?hl=in]]'' dengan perintah <code>gcloud init</code>. Setelah memperoleh ID dari projek ini kita setel ''PROJECT_ID'' sebagai berikut:
+Untuk mulai project kita bisa setel ''PROJECT_ID'' di ''[[Console|https://console.cloud.google.com/]]'' atau di ''[[Cloud Shell|https://cloud.google.com/blog/products/gcp/introducing-open-in-cloud-shell-a-new-way-to-create-frictionless-tutorials]]'' maupun di PC Via ''[[GCloud SDK|https://cloud.google.com/sdk/docs/quickstart-windows?hl=in]]'' dengan perintah <code>gcloud init</code> sebagai berikut:
 ```python
 gcloud init
 gcloud auth login
