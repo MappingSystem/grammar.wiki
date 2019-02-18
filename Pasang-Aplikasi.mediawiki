@@ -57,7 +57,7 @@ gcloud auth login
 gcloud config set project [PROJECT_ID]
 gcloud config set compute/zone us-central1-b
 ```
-Kita bisa daftarkan 24 projects, bahkan bisa ''[[request|https://support.google.com/code/contact/project_quota_increase]]'' bila kurang.
+Di akun kita bisa daftarkan sampai 24 projects, bahkan bisa ''[[request|https://support.google.com/code/contact/project_quota_increase]]'' bila kurang.
 ==Langkah Pasang==
 Berikut kita akan bahas tentang cara pemasangan instalasi di Google Cloud.
 ===Jenis Layanan===
