@@ -1,3 +1,5 @@
+Pada sesi ini kita kan bahas secara detil tentang ''[[Saleor - Aplikasi eCommerce|https://getsaleor.com/]]''.
+__TOC__
 ==Arsitektur==
 ==Konfigurasi==
 ==Upgrade==
