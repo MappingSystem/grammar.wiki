@@ -3,8 +3,8 @@ __TOC__
 
 ==Tahap Awal==
 Setelah kita mendapatkan gambaran tentang aplikasi yang akan kita pasang maka tahap selanjutnya adalah mempertimbangkan apakah kita akan memasang aplikasi ini.
-===Always Free===
 
+===Always Free===
 Pada sesi sebelumnya kita sudah mempertimbangkan untuk pasang aplikasi eCommerce di ''[[Google Cloud Platform (GCP)|https://id.wikipedia.org/wiki/Google_Cloud_Platform]]''.
 
 Lalu bagaimana tentang masalah pembiayaan? Untuk itu kita perlu ketahui terlebih dahulu penawaran ''[[GCP Free Tier|https://cloud.google.com/free/]]'' tentang ''Always Free'' (fitur gratis selamanya) dan ''Free Extended Trial'' (fitur berbayar, ''12-month $300 free trial''). 
@@ -36,8 +36,8 @@ Cek bila ada seminar² yang berhubungan dengan pengetahuan yang Anda perlukan un
 ==Langkah Awal==
 
 Jika Anda belum mempunyai akun di Google maka sebelum kita memulai langkah mengelola sebuah proyek di Google kita perlu mendapatkan sebuah akun dengan cara mendaftar salah satu service di Google. 
-===Mendaftar Akun===
 
+===Mendaftar Akun===
 Cara yang paling umum dilakukan di Google adalah dengan mendaptar akun email via GMail. 
 
 Setelah Anda mendapatkan Akun maka dengan Akun tersebut Anda bisa menggunakan semua fasilitas yang tersedia di layanan Google.
@@ -49,7 +49,7 @@ Hal ini penting dilakukan karena Google akan memilih untuk menampilkan salah sat
 
 Setelah Anda login dengan akun yang Anda pilih maka Anda bisa masuk kembali ke akun Anda lainnya di Google.
 ===Mendaftarkan Project===
-Untuk mulai project kita bisa setel di ''[[Console|https://console.cloud.google.com/]]'' atau Via ''[[GCloud SDK|https://cloud.google.com/sdk/docs/quickstart-windows?hl=in]]'' dengan perintah <code>gcloud init</code>. Setelah memperoleh ID dari projek ini kita setel ''PROJECT_ID'' sebagai berikut:
+Untuk mulai project kita bisa setel di ''[[Console|https://console.cloud.google.com/]]'' atau di ''[[Cloud Shell|https://cloud.google.com/blog/products/gcp/introducing-open-in-cloud-shell-a-new-way-to-create-frictionless-tutorials]]'' maupun di PC Via ''[[GCloud SDK|https://cloud.google.com/sdk/docs/quickstart-windows?hl=in]]'' dengan perintah <code>gcloud init</code>. Setelah memperoleh ID dari projek ini kita setel ''PROJECT_ID'' sebagai berikut:
 ```python
 gcloud init
 gcloud auth login
