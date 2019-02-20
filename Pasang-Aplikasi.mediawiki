@@ -60,6 +60,7 @@ gcloud config set compute/region us-central1
 Catatan:
 * Mulai Tahun 2019/2020 pelanggan di Indonesia ''[[bisa setel|https://console.cloud.google.com/compute/settings]]'' region ''[[Jakarta|https://cloud.google.com/compute/docs/regions-zones/#announced]]''.
 * Di akun kita bisa daftarkan sampai 24 projects, bahkan bisa ''[[request|https://support.google.com/code/contact/project_quota_increase]]'' bila kurang.
+* Khusus untuk Google App Engine (GAE) layanan bersifat regional, tersedia hanya di ''[[region tertentu|https://cloud.google.com/appengine/docs/locations]]''
 
 ==Langkah Pasang==
 Berikut kita akan bahas tentang cara pemasangan instalasi di Google Cloud.
