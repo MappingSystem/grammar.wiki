@@ -58,7 +58,7 @@ gcloud config set project [PROJECT_ID]
 gcloud config set compute/zone us-central1-b
 ```
 Catatan:
-* Mulai Tahun 2019/2020 pelanggan di Indonesia bisa ambil region ''[[Jakarta|https://cloud.google.com/compute/docs/regions-zones/#announced]]''
+* Mulai Tahun 2019/2020 pelanggan di Indonesia bisa ambil region ''[[Jakarta|https://cloud.google.com/compute/docs/regions-zones/#announced]]''.
 * Di akun kita bisa daftarkan sampai 24 projects, bahkan bisa ''[[request|https://support.google.com/code/contact/project_quota_increase]]'' bila kurang.
 ==Langkah Pasang==
 Berikut kita akan bahas tentang cara pemasangan instalasi di Google Cloud.
