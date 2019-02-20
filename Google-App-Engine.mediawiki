@@ -1,3 +1,20 @@
+==Lokasi==
+Layanan tersedia untuk ''[[GAE Region|https://cloud.google.com/appengine/docs/locations]]'' berikut:
+```
+[1] asia-east2    (supports standard and flexible)
+[2] asia-northeast1 (supports standard and flexible)
+[3] asia-south1   (supports standard and flexible)
+[4] australia-southeast1 (supports standard and flexible)
+[5] europe-west   (supports standard and flexible)
+[6] europe-west2  (supports standard and flexible)
+[7] europe-west3  (supports standard and flexible)
+[8] northamerica-northeast1 (supports standard and flexible)
+[9] southamerica-east1 (supports standard and flexible)
+[10] us-central    (supports standard and flexible)
+[11] us-east1      (supports standard and flexible)
+[12] us-east4      (supports standard and flexible)
+[13] us-west2      (supports standard and flexible)
+```
 ==Konfigurasi==
 [[<img src=https://cloud.google.com/appengine/docs/images/modules_hierarchy.svg>|https://cloud.google.com/appengine/docs/standard/python/an-overview-of-app-engine#components_of_an_application]]
 
