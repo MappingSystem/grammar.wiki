@@ -53,11 +53,13 @@ Untuk mulai project kita bisa setel ''PROJECT_ID'' di ''[[Console|https://consol
 ```python
 gcloud init
 gcloud auth login
-
+gcloud components update
 gcloud config set project [PROJECT_ID]
 gcloud config set compute/zone us-central1-b
 ```
-Di akun kita bisa daftarkan sampai 24 projects, bahkan bisa ''[[request|https://support.google.com/code/contact/project_quota_increase]]'' bila kurang.
+Catatan:
+* Mulai Tahun 2019/2020 bisa ambil region ''[[Jakarta|https://cloud.google.com/compute/docs/regions-zones/#announced]]''
+* Di akun kita bisa daftarkan sampai 24 projects, bahkan bisa ''[[request|https://support.google.com/code/contact/project_quota_increase]]'' bila kurang.
 ==Langkah Pasang==
 Berikut kita akan bahas tentang cara pemasangan instalasi di Google Cloud.
 ===Jenis Layanan===
