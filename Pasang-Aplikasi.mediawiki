@@ -60,8 +60,6 @@ gcloud config set compute/region us-central1
 Catatan:
 * Mulai Tahun 2019/2020 pelanggan di Indonesia ''[[bisa setel|https://console.cloud.google.com/compute/settings]]'' region ''[[Jakarta|https://cloud.google.com/compute/docs/regions-zones/#announced]]''.
 * Di akun kita bisa daftarkan sampai 24 projects, bahkan bisa ''[[request|https://support.google.com/code/contact/project_quota_increase]]'' bila kurang.
-* URL dari aplikasi (default): <code>http://<app-version>.<application-id>.appspot.com]]</code>
-* URL (service): <code>http://<app-version>.<service-name>-dot-<application-id>.appspot.com</code>
 
 ==Langkah Pasang==
 Berikut kita akan bahas tentang cara pemasangan instalasi di Google Cloud.
