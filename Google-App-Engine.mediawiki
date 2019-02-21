@@ -26,7 +26,7 @@ Layanan tersedia untuk ''[[Region|https://cloud.google.com/appengine/docs/locati
 [13] us-west2      (supports standard and flexible)
 ```
 
-===Limit Free & Berbayar===
+===Limit Aplikasi===
 Jumlah [[limit services and versi|https://cloud.google.com/appengine/docs/standard/python/an-overview-of-app-engine#limits]]
 * Maksimum service per aplikasi: 5 (Gratis), 105 (Berbayar)
 * Maksimum versi per aplikasi: 15 (Gratis), 210 (Berbayar)
