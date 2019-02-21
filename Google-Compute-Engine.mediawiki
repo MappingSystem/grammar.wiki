@@ -25,8 +25,8 @@ Compute Engine menawarkan diskon untuk penggunaan mesin virtual yang berkelanjut
 
 GPU (Graphics Processing Unit) dan TPU (Tensor Processing Unit) tidak termasuk dalam penawaran Selalu Gratis. Anda akan selalu dikenai biaya untuk GPU dan TPUS yang Anda tambahkan ke instance.
 
-==Setelan==
-===Buat Instance===
+==Buat Instance==
+===Setelan===
 Lihat ''[[Tutorial|https://cloud.google.com/community/tutorials/setting-up-postgres]]''
 # Di Cloud Platform Console, buka halaman VM Instances.
 # Klik tombol Buat instance.
