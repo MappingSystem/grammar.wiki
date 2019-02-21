@@ -15,7 +15,7 @@ __TOC__
 ===Aturan Free===
 Batas instance f1-mikro Selalu Gratis Anda adalah berdasarkan waktu, bukan oleh instance. 
 
-Penggunaan yang layak dari '''semua instans f1-mikro Anda setiap bulan adalah gratis hingga Anda telah menggunakan jumlah jam yang sama dengan total jam pada bulan ini'''. Perhitungan penggunaan digabungkan di seluruh wilayah yang didukung.
+Penggunaan yang layak dari '''''semua instans f1-mikro Anda setiap bulan adalah gratis hingga Anda telah menggunakan jumlah jam yang sama dengan total jam pada bulan ini'''''. Perhitungan penggunaan digabungkan di seluruh wilayah yang didukung.
 
 Compute Engine menawarkan diskon untuk penggunaan mesin virtual yang berkelanjutan. Penggunaan Selalu Gratis Anda tidak menjadi faktor dalam penggunaan berkelanjutan.
 
