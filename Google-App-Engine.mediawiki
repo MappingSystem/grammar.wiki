@@ -32,7 +32,7 @@ Jumlah [[limit services and versi|https://cloud.google.com/appengine/docs/standa
 cd .. && rm -rf portfolio && git clone https://github.com/chetabahana/portfolio.git && cd portfolio && sh install.sh
 ```
 Output
-```bash
+```sh
 Got Sphinx 1.8.4.
 Getting distribution for 'sphinx_rtd_theme'.
 Got sphinx-rtd-theme 0.4.3.
