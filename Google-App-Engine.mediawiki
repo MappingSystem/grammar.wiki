@@ -114,7 +114,11 @@ skip_files:
 ```
 Instalasi
 ```bash
-cd .. && rm -rf portfolio && git clone https://github.com/chetabahana/portfolio.git && cd portfolio && sh install.sh
+cd .. 
+rm -rf portfolio 
+git clone https://github.com/chetabahana/portfolio.git 
+cd portfolio 
+sh install.sh
 ```
 Output
 ```sh
