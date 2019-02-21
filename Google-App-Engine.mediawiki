@@ -1,4 +1,4 @@
-__TOC_
+__TOC__
 
 ==Setelan Aplikasi==
 ===Lokasi GAE===
@@ -31,7 +31,7 @@ Jumlah [[limit services and versi|https://cloud.google.com/appengine/docs/standa
 * Maksimum Instance per manual/basic: 20 (Gratis), 25 (Berbayar), 200 (Berbayar kusus us-central)
 
 ==Rute URL==
-==-Dispatch yaml===
+===Dispatch yaml===
 # gcloud app deploy dispatch.yaml
 dispatch:
   # Default service serves the typical web resources and all static resources.
