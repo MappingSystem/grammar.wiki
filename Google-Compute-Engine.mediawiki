@@ -133,15 +133,15 @@ WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [ch
 ssh: connect to host 35.222.19.23 port 22: Connection timed out
 ERROR: (gcloud.compute.ssh) [/usr/bin/ssh] exited with return code [255].
 ```
-===Timeout 255===
-Lihat cara ''[[cek Instant|https://stackoverflow.com/a/49012827/4058484]]''
-
 ===Ganti Nama===
 Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
 ```bash
 ~$ sudo cp -r /home/user_gmail_com/. /home/user
 ~$ sudo chown -R user:user /home/user
 ```
+===Timeout 255===
+Lihat cara ''[[cek Instant|https://stackoverflow.com/a/49012827/4058484]]''
+
 
 ==Instal Redis==
 ==Instal MySQL==
