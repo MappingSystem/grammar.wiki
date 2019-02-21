@@ -150,6 +150,12 @@ Lihat cara ''[[cek Instant|https://stackoverflow.com/a/49012827/4058484]]''
 $ gcloud compute instances describe instance-sql --zone us-central1-a --project marketstore
 $ gcloud compute instances get-serial-port-output instance-sql --zone us-central1-a --project marketstore
 $ gcloud compute firewall-rules list --project marketstore
+$ gcloud compute firewall-rules list --project marketstore \
+NAME NETWORK DIRECTION PRIORITY ALLOW default-allow-ssh default INGRESS 65534 tcp:22
+gcloud compute firewall-rules update --priority 1000 default-allow-ssh
+gcloud compute instances describe instance-sql --format='get(networkInterfaces[0].accessConfigs[0].natIP)'
+sudo apt-get install netcat
+
 ```
 
 ==Instal Redis==
