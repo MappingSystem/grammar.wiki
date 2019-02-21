@@ -26,10 +26,12 @@ Compute Engine menawarkan diskon untuk penggunaan mesin virtual yang berkelanjut
 GPU (Graphics Processing Unit) dan TPU (Tensor Processing Unit) tidak termasuk dalam penawaran Selalu Gratis. Anda akan selalu dikenai biaya untuk GPU dan TPUS yang Anda tambahkan ke instance.
 
 ==Setelan==
+Lihat ''[[Enable OS Login|https://cloud.google.com/compute/docs/instances/managing-instance-access#enable_oslogin]]''
 ```bash
 ~$ gcloud compute --project "marketstore" ssh --zone "us-central1-a" "instance-sql"
-
-
+WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [chetabahana]
+```
+Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
 ==''Referensi''==
 * [[GCP Free Tier|https://cloud.google.com/free/docs/gcp-free-tier?hl=in]]
 * [[Always Free Products|https://cloud.google.com/free/?hl=in]]
