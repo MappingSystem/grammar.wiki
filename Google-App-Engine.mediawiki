@@ -112,7 +112,7 @@ skip_files:
 - ^venv
 
 ```
-Instalasi
+Instalasi via Cloud Shell
 ```bash
 cd .. 
 rm -rf portfolio 
@@ -120,9 +120,8 @@ git clone https://github.com/chetabahana/portfolio.git
 cd portfolio 
 sh install.sh
 ```
-Output
+Output [[install.sh|https://github.com/chetabahana/portfolio/blob/master/install.sh]]
 ```sh
-~$ rm -rf portfolio && git clone https://github.com/chetabahana/portfolio.git && cd portfolio && sh install.sh
 Cloning into 'portfolio'...
 remote: Enumerating objects: 84, done.
 remote: Counting objects: 100% (84/84), done.
