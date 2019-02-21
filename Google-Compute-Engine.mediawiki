@@ -23,7 +23,7 @@ Penggunaan yang layak dari '''''semua instans f1-mikro Anda setiap bulan adalah 
 
 Compute Engine menawarkan diskon untuk penggunaan mesin virtual yang berkelanjutan. Penggunaan Selalu Gratis Anda tidak menjadi faktor dalam penggunaan berkelanjutan.
 
-[[GPU (''[[Graphics Processing Unit|https://en.wikipedia.org/wiki/Graphics_processing_unit]]'') dan TPU ''[[(Tensor Processing Unit|https://en.wikipedia.org/wiki/Tensor_processing_unit]]'') tidak termasuk dalam penawaran Selalu Gratis. Anda akan selalu dikenai biaya untuk GPU dan TPUS yang Anda tambahkan ke instance.
+GPU (''[[Graphics Processing Unit|https://en.wikipedia.org/wiki/Graphics_processing_unit]]'') dan TPU ''[[(Tensor Processing Unit|https://en.wikipedia.org/wiki/Tensor_processing_unit]]'') tidak termasuk dalam penawaran Selalu Gratis. Anda akan selalu dikenai biaya untuk GPU dan TPUS yang Anda tambahkan ke instance.
 
 ==Instance==
 ===Buat===
