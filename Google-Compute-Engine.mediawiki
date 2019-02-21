@@ -43,6 +43,7 @@ Lihat ''[[General Tips|https://cloud.google.com/compute/docs/troubleshooting/gen
 ~$ gcloud compute instances list
 NAME          ZONE           MACHINE_TYPE  PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP   STATUS
 instance-sql  us-central1-a  f1-micro                   10.128.0.4   35.194.16.84  RUNNING
+
 ~$ gcloud compute instances list --format json
 [
   {
