@@ -27,3 +27,85 @@ Jumlah [[limit services and versi|https://cloud.google.com/appengine/docs/standa
 * Maksimum versi per aplikasi: 15 (Gratis), 210 (Berbayar)
 * Maksimum Instance per manual/basic: 20 (Gratis), 25 (Berbayar), 200 (Berbayar kusus us-central)
 
+==Portfolio==
+```bash
+cd .. && rm -rf portfolio && git clone https://github.com/chetabahana/portfolio.git && cd portfolio && sh install.sh
+```
+Output
+```bash
+Got Sphinx 1.8.4.
+Getting distribution for 'sphinx_rtd_theme'.
+Got sphinx-rtd-theme 0.4.3.
+Getting distribution for 'typing'.
+zip_safe flag not set; analyzing archive contents...
+Got typing 3.6.6.
+Getting distribution for 'sphinxcontrib-websupport'.
+Got sphinxcontrib-websupport 1.1.0.
+Getting distribution for 'packaging'.
+warning: no previously-included files found matching '.travis.yml'
+warning: no previously-included files found matching 'dev-requirements.txt'
+no previously-included directories found matching 'docs/_build'
+no previously-included directories found matching 'tasks'
+zip_safe flag not set; analyzing archive contents...
+Got packaging 19.0.
+Getting distribution for 'imagesize'.
+zip_safe flag not set; analyzing archive contents...
+Got imagesize 1.1.0.
+Getting distribution for 'alabaster<0.8,>=0.7'.
+warning: no files found matching 'README.md'
+warning: no previously-included files matching '.*.swp' found under directory 'alabaster'
+zip_safe flag not set; analyzing archive contents...
+alabaster.__init__: module references __file__
+Got alabaster 0.7.12.
+Getting distribution for 'babel!=2.0,>=1.3'.
+warning: no previously-included files matching '*' found under directory 'docs/_build'
+warning: no previously-included files matching '*.pyc' found under directory 'tests'
+warning: no previously-included files matching '*.pyo' found under directory 'tests'
+Got Babel 2.6.0.
+Getting distribution for 'snowballstemmer>=1.1'.
+warning: no files found matching '*.py' under directory 'src'
+zip_safe flag not set; analyzing archive contents...
+Got snowballstemmer 1.2.1.
+Getting distribution for 'docutils>=0.11'.
+warning: no files found matching 'MANIFEST'
+warning: no previously-included files matching '*.pyc' found under directory '*'
+...
+...
+copying extra files... done
+dumping search index in English (code: en) ... done
+dumping object inventory... done
+build succeeded, 81 warnings.
+
+The HTML pages are in _build/html.
+
+Build finished. The HTML pages are in _build/html.
+gcloud app deploy --project=chetabahana --version=v1-1
+Services to deploy:
+
+descriptor:      [/home/chetabahana/portfolio/app.yaml]
+source:          [/home/chetabahana/portfolio]
+target project:  [chetabahana]
+target service:  [portfolio]
+target version:  [v1-1]
+target url:      [http://portfolio.chetabahana.appspot.com]
+
+
+Do you want to continue (Y/n)?  y   
+
+Beginning deployment of service [portfolio]...
+╔════════════════════════════════════════════════════════════╗
+╠═ Uploading 200 files to Google Cloud Storage              ═╣
+╚════════════════════════════════════════════════════════════╝
+File upload done.
+Updating service [portfolio]...done.
+Setting traffic split for service [portfolio]...done.
+Deployed service [portfolio] to [http://portfolio.chetabahana.appspot.com]
+
+You can stream logs from the command line by running:
+  $ gcloud app logs tail -s portfolio
+
+To view your application in the web browser run:
+  $ gcloud app browse -s portfolio --project=chetabahana
+
+~/portfolio$
+```
