@@ -10,7 +10,7 @@ Anda dapat menemukan informasi harga dengan opsi berikut:
 ** Iowa: us-central1
 ** Carolina Selatan: us-east1
 * 30 GB penyimpanan ''[[disk persisten standar|https://cloud.google.com/compute/docs/disks/?hl=in#performance]]'' per bulan.
-* 5 GB penyimpanan snapshot per bulan.
+* 5 GB penyimpanan ''[[snapshot|https://codelabs.developers.google.com/codelabs/cpo200-snapshots/#0]]'' per bulan.
 * Batas Lalu Lintas Jaringan:
 ** Anda harus menggunakan ''[[Tingkat Premium|https://cloud.google.com/network-tiers/pricing?hl=in]]''. Anda tidak dapat menggunakan Tier Standar.
 ** Lalu lintas harus dikirim dari wilayah GCP di Amerika Utara.
