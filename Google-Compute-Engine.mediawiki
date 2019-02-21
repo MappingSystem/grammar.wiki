@@ -172,8 +172,17 @@ $ sudo apt-get install netcat
 
 ==Instal Redis==
 ==Instal MySQL==
+
 ==Instal Postgres==
 Lihat ''[[Setting up PostgreSQL|https://cloud.google.com/community/tutorials/setting-up-postgres#setting-up-postgresql]]''
+```bash
+$ sudo apt-get update
+$ sudo apt-get -y install postgresql postgresql-client postgresql-cont
+sudo -s
+root@instance-sql:~# 
+
+
+```
 
 ==Instal Image Saleor==
 ==Internal Load Ballance==
