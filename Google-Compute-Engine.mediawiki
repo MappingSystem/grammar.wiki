@@ -179,11 +179,17 @@ Lihat ''[[Setting up PostgreSQL|https://cloud.google.com/community/tutorials/set
 $ sudo apt-get update
 $ sudo apt-get -y install postgresql postgresql-client postgresql-cont
 sudo -s
-root@instance-sql:~# 
-
-
+root@instance-sql:~# sudo -u postgres psql postgres 
+postgres=# \password postgres
+postgres=# CREATE EXTENSION adminpack;
 ```
-
+Edit File <code>pg_hba.conf</code> dan <code>postgresql.conf</code>
+Restart postgres dan cek database
+```bash
+$ sudo service postgresql restart
+$ psql "host=127.0.0.1 sslmode=disable dbname=postgres user=postgres"
+postgres=# \q
+```
 ==Instal Image Saleor==
 ==Internal Load Ballance==
 
