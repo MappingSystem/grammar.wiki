@@ -36,7 +36,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Google MyWebSite]]
    * [[Google App Engine]]
    * [[Google Cloud Storage]]
-   * [[Google Cloud Fuctions]]
+   * [[Google Cloud Functions]]
    * [[Google Compute Engine]]
 * [[Menjalankan Backend API]]
    * [[Google Merchant Center]]
