@@ -50,7 +50,69 @@ dispatch:
     service: default
 ```
 
+===Default===
+File app.yaml
+```bash
+runtime: python37
+instance_class: F1
+default_expiration: "365d"
+
+handlers:
+# site root
+- url: /
+  static_files: index.html
+  upload: index.html
+  
+- url: /(.*)
+  static_files: \1
+  upload: .*
+
+- url: /.*
+  secure: always
+  redirect_http_response_code: 301
+  script: auto
+```
+
 ===Portfolio===
+File app.yaml
+```bash
+runtime: python27
+api_version: '1'
+env: standard
+threadsafe: true
+service: portfolio
+handlers:
+- url: /konsep/portfolio/
+  static_files: _build/html/index.html
+  upload: _build/html/index.html
+  secure: always
+  # login: admin
+
+- url: /konsep/portfolio/
+  static_dir: _build/html
+  secure: always
+  # login: admin
+
+- url: /konsep/portfolio/(.*\.(gif|png|jpg|ico|js|css|html))
+  static_files: /
+  upload: _build/html/(.*\.(gif|png|jpg|ico|js|css|html))
+  secure: always
+  # login: admin
+
+skip_files:
+- ^parts
+- ^bootstrap.py
+- ^env$
+- ^buildout.cfg
+- ^downloads$
+- ^eggs$
+- ^bin$
+- .installed.cfg
+- develop-eggs
+- ^venv
+
+```
+Instalasi
 ```bash
 cd .. && rm -rf portfolio && git clone https://github.com/chetabahana/portfolio.git && cd portfolio && sh install.sh
 ```
