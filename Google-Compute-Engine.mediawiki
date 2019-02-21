@@ -1,0 +1,6 @@
+__TOC__
+
+===Always Free===
+* 1 f1-micro instance per month (US regions only - Excluding Northern Virginia [us-east4])
+* 30 GB-months HDD, 5 GB-months snapshot
+* 1 GB network egress from North America to all region destinations per month (excluding China and Australia)
