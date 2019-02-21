@@ -173,6 +173,8 @@ $ sudo apt-get install netcat
 ==Instal Redis==
 ==Instal MySQL==
 ==Instal Postgres==
+Lihat ''[[Setting up PostgreSQL|https://cloud.google.com/community/tutorials/setting-up-postgres#setting-up-postgresql]]''
+
 ==Instal Image Saleor==
 ==Internal Load Ballance==
 
