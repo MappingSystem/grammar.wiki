@@ -2,15 +2,17 @@ __TOC__
 ==Billing==
 ===Always Free===
 * 1 instance VM f1-mikro non-preemptible per bulan di salah satu wilayah AS berikut:
-  # Oregon: us-west1
-  # Iowa: us-central1
-  # Carolina Selatan: us-east1
+** Oregon: us-west1
+** Iowa: us-central1
+** Carolina Selatan: us-east1
 * 30 GB penyimpanan disk persisten standar per bulan.
 * 5 GB penyimpanan snapshot per bulan.
 * Batas Lalu Lintas Jaringan:
-  * Anda harus menggunakan Tingkat Premium. Anda tidak dapat menggunakan Tier Standar.
-  * Lalu lintas harus dikirim dari wilayah GCP di Amerika Utara.
-  * Anda dapat mengirim hingga 1GB lalu lintas keluar, secara agregat, ke wilayah kecuali untuk yang di Oceania dan Cina
+** Anda harus menggunakan Tingkat Premium. Anda tidak dapat menggunakan Tier Standar.
+** Lalu lintas harus dikirim dari wilayah GCP di Amerika Utara.
+** Anda dapat mengirim hingga 1GB lalu lintas keluar, secara agregat, ke wilayah kecuali untuk 
+*** Oceania dan 
+*** Cina
 
 ===Aturan Free===
 Batas instance f1-mikro Selalu Gratis Anda adalah berdasarkan waktu, bukan oleh instance. 
