@@ -1,6 +1,6 @@
 __TOC__
 
-==Setelan Aplikasi==
+==Setelan==
 ===Lokasi GAE===
 Layanan tersedia untuk ''[[GAE Region|https://cloud.google.com/appengine/docs/locations]]'' berikut:
 ```
