@@ -911,3 +911,6 @@ To view your application in the web browser run:
 ```
 ===Service: Frontstore===
 ===Service: Wordpress===
+
+==Referensi==
+* [[PostgreSQL for WordPress (PG4WP)|https://wordpress.org/plugins/postgresql-for-wordpress/]]
