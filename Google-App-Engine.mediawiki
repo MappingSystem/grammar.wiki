@@ -450,20 +450,323 @@ maximum 1 argument(s) allowed, 3 supplied.
         will modify this dict during template evaluation but filters and
         context functions are not allowed to modify it.
 
-    .. attribute:: environment
+   .. attribute:: environment
 
         The environment that loaded the template.
 
+    .. attribute:: exported_vars
+
+        This set contains all the names the template exports.  The values for
+        the names are in the :attr:`vars` dict.  In order to get a copy of the
+        exported variables as dict, :meth:`get_exported` can be used.
+
+    .. attribute:: name
+
+        The load name of the template owning this context.
+
+    .. attribute:: blocks
+
+        A dict with the current mapping of blocks in the template.  The keys
+        in this dict are the names of the blocks, and the values a list of
+        blocks registered.  The last item in each list is the current active
+        block (latest in the inheritance chain).
+
+    .. attribute:: eval_ctx
+
+        The current :ref:`eval-context`.
+
+    .. automethod:: jinja2.runtime.Context.call(callable, \*args, \**kwargs)
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:420: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.BaseLoader
+    :members: get_source, load
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:425: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.FileSystemLoader
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:427: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.PackageLoader
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:429: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.DictLoader
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:431: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.FunctionLoader
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:433: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.PrefixLoader
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:435: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.ChoiceLoader
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:437: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.ModuleLoader
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:455: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.BytecodeCache
+    :members: load_bytecode, dump_bytecode, clear
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:458: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.bccache.Bucket
+    :members: write_bytecode, load_bytecode, bytecode_from_string,
+              bytecode_to_string, reset
+
+    .. attribute:: environment
+
+        The :class:`Environment` that created the bucket.
+
+    .. attribute:: key
+
+        The unique cache key for this bucket
+
+   .. attribute:: code
+
+        The bytecode if it's loaded, otherwise `None`.
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:477: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.FileSystemBytecodeCache
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:479: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.MemcachedBytecodeCache
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:488: WARNING: Unknown directive type "autofunction".
+
+.. autofunction:: jinja2.environmentfilter
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:490: WARNING: Unknown directive type "autofunction".
+
+.. autofunction:: jinja2.contextfilter
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:492: WARNING: Unknown directive type "autofunction".
+
+.. autofunction:: jinja2.evalcontextfilter
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:494: WARNING: Unknown directive type "autofunction".
+
+.. autofunction:: jinja2.environmentfunction
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:496: WARNING: Unknown directive type "autofunction".
+
+.. autofunction:: jinja2.contextfunction
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:498: WARNING: Unknown directive type "autofunction".
+
+.. autofunction:: jinja2.evalcontextfunction
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:509: WARNING: Unknown directive type "autofunction".
+
+.. autofunction:: jinja2.clear_caches
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:511: WARNING: Unknown directive type "autofunction".
+
+.. autofunction:: jinja2.is_undefined
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:513: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.Markup([string])
+   :members: escape, unescape, striptags
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:526: WARNING: Unknown directive type "autoexception".
+
+.. autoexception:: jinja2.TemplateError
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:528: WARNING: Unknown directive type "autoexception".
+
+.. autoexception:: jinja2.UndefinedError
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:530: WARNING: Unknown directive type "autoexception".
+
+.. autoexception:: jinja2.TemplateNotFound
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:532: WARNING: Unknown directive type "autoexception".
+
+.. autoexception:: jinja2.TemplatesNotFound
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:534: WARNING: Unknown directive type "autoexception".
+
+.. autoexception:: jinja2.TemplateSyntaxError
+
+    .. attribute:: message
+
+        The error message as utf-8 bytestring.
+
+    .. attribute:: lineno
+
+        The line number where the error occurred
+
+    .. attribute:: name
+
+        The load name for the template as unicode string.
+
+    .. attribute:: filename
+
+        The filename that loaded the template as bytestring in the encoding
+        of the file system (most likely utf-8 or mbcs on Windows systems).
+
+    The reason why the filename and error message are bytestrings and not
+    unicode strings is that Python 2.x is not using unicode for exceptions
+    and tracebacks as well as the compiler.  This will change with Python 3.
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:557: WARNING: Unknown directive type "autoexception".
+
+.. autoexception:: jinja2.TemplateAssertionError
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:665: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.nodes.EvalContext
+
+   .. attribute:: autoescape
+
+      `True` or `False` depending on if autoescaping is active or not.
+
+   .. attribute:: volatile
+
+      `True` if the compiler cannot evaluate some expressions at compile
+      time.  At runtime this should always be `False`.
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:740: WARNING: Unknown directive type "automethod".
+
+.. automethod:: Environment.lex
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:742: WARNING: Unknown directive type "automethod".
+
+.. automethod:: Environment.parse
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:744: WARNING: Unknown directive type "automethod".
+
+.. automethod:: Environment.preprocess
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:746: WARNING: Unknown directive type "automethod".
+
+.. automethod:: Template.new_context
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:788: WARNING: Unknown directive type "autofunction".
+
+.. autofunction:: jinja2.meta.find_undeclared_variables
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/api.rst:790: WARNING: Unknown directive type "autofunction".
+
+.. autofunction:: jinja2.meta.find_referenced_templates
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/extensions.rst:263: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: Extension
+    :members: preprocess, filter_stream, parse, attr, call_method
+
+    .. attribute:: identifier
+
+        The identifier of the extension.  This is always the true import name
+        of the extension class and must not be changed.
+
+    .. attribute:: tags
+
+        If the extension implements custom tags this is a set of tag names
+        the extension is listening for.
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/extensions.rst:283: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.parser.Parser
+    :members: parse_expression, parse_tuple, parse_assign_target,
+              parse_statements, free_identifier, fail
+
+    .. attribute:: filename
+
+        The filename of the template the parser processes.  This is **not**
+        the load name of the template.  For the load name see :attr:`name`.
+        For templates that were not loaded form the file system this is
+        `None`.
+
+    .. attribute:: name
+
+        The load name of the template.
+
+    .. attribute:: stream
+
+        The current :class:`~jinja2.lexer.TokenStream`
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/extensions.rst:302: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.lexer.TokenStream
+   :members: push, look, eos, skip, next, next_if, skip_if, expect
+
+   .. attribute:: current
+
+        The current :class:`~jinja2.lexer.Token`.
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/extensions.rst:309: WARNING: Unknown directive type "autoclass".
+
+.. autoclass:: jinja2.lexer.Token
+    :members: test, test_any
+
+    .. attribute:: lineno
+
+        The line number of the token
+
+    .. attribute:: type
+
+        The type of the token.  This string is interned so you may compare
+        it with arbitrary strings using the `is` operator.
+
+    .. attribute:: value
+
+        The value of the token.
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/extensions.rst:328: WARNING: Unknown directive type "autofunction".
+
+.. autofunction:: jinja2.lexer.count_newlines
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/extensions.rst:345: WARNING: Unknown directive type "jinjanodes".
+
+.. jinjanodes::
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/extensions.rst:347: WARNING: Unknown directive type "autoexception".
 
 
+.. autoexception:: Impossible
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/sandbox.rst:22: WARNING: Unknown directive type "autoclass".
 
+.. autoclass:: SandboxedEnvironment([options])
+    :members: is_safe_attribute, is_safe_callable, default_binop_table,
+              default_unop_table, intercepted_binops, intercepted_unops,
+              call_binop, call_unop
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/sandbox.rst:27: WARNING: Unknown directive type "autoclass".
 
+.. autoclass:: ImmutableSandboxedEnvironment([options])
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/sandbox.rst:29: WARNING: Unknown directive type "autoexception".
 
+.. autoexception:: SecurityError
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/sandbox.rst:31: WARNING: Unknown directive type "autofunction".
 
+.. autofunction:: unsafe
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/sandbox.rst:33: WARNING: Unknown directive type "autofunction".
 
+.. autofunction:: is_internal_attribute
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/sandbox.rst:35: WARNING: Unknown directive type "autofunction".
 
+.. autofunction:: modifies_known_mutable
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/templates.rst:1092: WARNING: Unknown directive type "jinjafilters".
 
+.. jinjafilters::
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/templates.rst:1100: WARNING: Unknown directive type "jinjatests".
 
+.. jinjatests::
+/home/chetabahana/portfolio/parts/google_appengine/lib/websocket/websocket/README.rst:35: WARNING: Block quote ends without a blank line; unexpected unindent.
+looking for now-outdated files... none found
+pickling environment... done
+checking consistency... /home/chetabahana/portfolio/README.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/eggs/Sphinx-1.8.4-py2.7.egg/sphinx/ext/autosummary/templates/autosummary/base.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/eggs/Sphinx-1.8.4-py2.7.egg/sphinx/ext/autosummary/templates/autosummary/class.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/eggs/Sphinx-1.8.4-py2.7.egg/sphinx/ext/autosummary/templates/autosummary/module.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/eggs/zc.recipe.egg-2.0.7-py2.7.egg/zc/recipe/egg/README.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/eggs/zc.recipe.egg-2.0.7-py2.7.egg/zc/recipe/egg/api.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/eggs/zc.recipe.egg-2.0.7-py2.7.egg/zc/recipe/egg/custom.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/eggs/zc.recipe.egg-2.0.7-py2.7.egg/zc/recipe/egg/working_set_caching.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/install.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/parts/google_appengine/lib/argparse/doc/source/index.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/parts/google_appengine/lib/django-1.11/CONTRIBUTING.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/parts/google_appengine/lib/django-1.11/README.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/parts/google_appengine/lib/django-1.5/README.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/parts/google_appengine/lib/django-1.9/README.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/parts/google_appengine/lib/jinja2-2.6/docs/index.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/parts/google_appengine/lib/markupsafe-0.15/README.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/parts/google_appengine/lib/markupsafe-0.23/README.rst: WARNING: document isn't included in any toctree
+/home/chetabahana/portfolio/parts/google_appengine/lib/websocket/websocket/README.rst: WARNING: document isn't included in any toctree
+done
+preparing documents... done
+writing output... [  2%] README
+writing output... [  5%] eggs/Sphinx-1.8.4-py2.7.egg/sphinx/ext/autosummary/templates/autosummary/base
+writing output... [  8%] eggs/Sphinx-1.8.4-py2.7.egg/sphinx/ext/autosummary/templates/autosummary/class
+writing output... [ 11%] eggs/Sphinx-1.8.4-py2.7.egg/sphinx/ext/autosummary/templates/autosummary/module
+writing output... [ 14%] eggs/zc.recipe.egg-2.0.7-py2.7.egg/zc/recipe/egg/README
+writing output... [ 17%] eggs/zc.recipe.egg-2.0.7-py2.7.egg/zc/recipe/egg/api
+writing output... [ 20%] eggs/zc.recipe.egg-2.0.7-py2.7.egg/zc/recipe/egg/custom
+writing output... [ 23%] eggs/zc.recipe.egg-2.0.7-py2.7.egg/zc/recipe/egg/working_set_caching
+writing output... [ 26%] index
+writing output... [ 29%] install
+writing output... [ 32%] parts/google_appengine/lib/argparse/doc/source/argparse
+writing output... [ 35%] parts/google_appengine/lib/argparse/doc/source/index
+writing output... [ 38%] parts/google_appengine/lib/argparse/doc/source/license
+writing output... [ 41%] parts/google_appengine/lib/django-1.11/CONTRIBUTING
+writing output... [ 44%] parts/google_appengine/lib/django-1.11/README
+writing output... [ 47%] parts/google_appengine/lib/django-1.5/README
+writing output... [ 50%] parts/google_appengine/lib/django-1.9/README
+writing output... [ 52%] parts/google_appengine/lib/jinja2-2.6/docs/api
+writing output... [ 55%] parts/google_appengine/lib/jinja2-2.6/docs/changelog
+writing output... [ 58%] parts/google_appengine/lib/jinja2-2.6/docs/extensions
+writing output... [ 61%] parts/google_appengine/lib/jinja2-2.6/docs/faq
+writing output... [ 64%] parts/google_appengine/lib/jinja2-2.6/docs/index
+writing output... [ 67%] parts/google_appengine/lib/jinja2-2.6/docs/integration
 writing output... [ 70%] parts/google_appengine/lib/jinja2-2.6/docs/intro
 writing output... [ 73%] parts/google_appengine/lib/jinja2-2.6/docs/latexindex
 writing output... [ 76%] parts/google_appengine/lib/jinja2-2.6/docs/sandbox
@@ -497,7 +800,6 @@ target project:  [chetabahana]
 target service:  [portfolio]
 target version:  [v1-1]
 target url:      [http://portfolio.chetabahana.appspot.com]
-
 
 Do you want to continue (Y/n)?  y   
 
