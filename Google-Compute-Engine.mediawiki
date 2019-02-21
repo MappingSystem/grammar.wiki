@@ -158,6 +158,23 @@ ERROR: (gcloud.compute.firewall-rules.update) Could not fetch resource:
 ```
 Lihat ''[[Using Firewall Rules|https://cloud.google.com/vpc/docs/using-firewalls]]''
 ```bash
+gcloud compute firewall-rules create [NAME] \
+    [--network [NETWORK]; default=”default”] \
+    [--priority [PRIORITY];default=1000] \
+    [--direction (ingress|egress|in|out); default=”ingress”] \
+    [--action (deny | allow )] \
+    [--target-tags [TAG][,TAG,...]] \
+    [--target-service-accounts=[IAM Service Account] \
+    [--source-ranges [CIDR-RANGE][,CIDR-RANGE…]] \
+    [--source-tags [TAG][,TAG,...]] \
+    [--source-service-accounts=[IAM Service Account] \
+    [--destination-ranges [CIDR-RANGE][,CIDR-RANGE...]] \
+    [--rules ([PROTOCOL][:PORT[-PORT]],[PROTOCOL[:PORT[-PORT]],...]] | all ) \
+    [--disabled | --no-disabled]
+    [--enable-logging | --no-enable-logging] (requires `gcloud beta`)
+```
+Cek
+```bash
 $ gcloud compute instances describe instance-sql --format='get(networkInterfaces[0].accessConfigs[0].natIP)'
 $ sudo apt-get install netcat
 ```
