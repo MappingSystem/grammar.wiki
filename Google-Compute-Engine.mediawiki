@@ -143,6 +143,10 @@ Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-brow
 ~$ sudo chown -R user:user /home/user
 ```
 
+==Instal MySQL==
+==Instal Postgres==
+==Internal Load Ballance==
+
 ==''Referensi''==
 * [[GCP Free Tier|https://cloud.google.com/free/docs/gcp-free-tier?hl=in]]
 * [[Always Free Products|https://cloud.google.com/free/?hl=in]]
