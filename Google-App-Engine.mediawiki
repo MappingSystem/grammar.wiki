@@ -1,6 +1,6 @@
 __TOC__
 
-==Setelan==
+==Layanan==
 
 ===Konfigurasi===
 [[<img src=https://cloud.google.com/appengine/docs/images/modules_hierarchy.svg>|https://cloud.google.com/appengine/docs/standard/python/an-overview-of-app-engine#components_of_an_application]]
@@ -32,7 +32,7 @@ Jumlah [[limit services and versi|https://cloud.google.com/appengine/docs/standa
 * Maksimum versi per aplikasi: 15 (Gratis), 210 (Berbayar)
 * Maksimum Instance per manual/basic: 20 (Gratis), 25 (Berbayar), 200 (Berbayar kusus us-central)
 
-==Rute URL==
+==Setelan URL==
 ===Dispatch===
 ```bash
 # gcloud app deploy dispatch.yaml
