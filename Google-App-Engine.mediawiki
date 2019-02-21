@@ -1,4 +1,6 @@
-==Lokasi==
+__TOC_
+==Setelan Aplikasi==
+===Lokasi GAE===
 Layanan tersedia untuk ''[[GAE Region|https://cloud.google.com/appengine/docs/locations]]'' berikut:
 ```
 [1] asia-east2    (supports standard and flexible)
@@ -15,19 +17,35 @@ Layanan tersedia untuk ''[[GAE Region|https://cloud.google.com/appengine/docs/lo
 [12] us-east4      (supports standard and flexible)
 [13] us-west2      (supports standard and flexible)
 ```
-==Konfigurasi==
+===Konfigurasi===
 [[<img src=https://cloud.google.com/appengine/docs/images/modules_hierarchy.svg>|https://cloud.google.com/appengine/docs/standard/python/an-overview-of-app-engine#components_of_an_application]]
 URL dari aplikasi (''[[Rute|https://cloud.google.com/appengine/docs/standard/python/how-requests-are-routed?hl=in]]''):
 * URL dari aplikasi (default): <code>http://<app-version>.<application-id>.appspot.com</code>
 * URL (service): <code>http://<app-version>.<service-name>-dot-<application-id>.appspot.com</code>
 
-==Limit==
+===Limit===
 Jumlah [[limit services and versi|https://cloud.google.com/appengine/docs/standard/python/an-overview-of-app-engine#limits]]
 * Maksimum service per aplikasi: 5 (Gratis), 105 (Berbayar)
 * Maksimum versi per aplikasi: 15 (Gratis), 210 (Berbayar)
 * Maksimum Instance per manual/basic: 20 (Gratis), 25 (Berbayar), 200 (Berbayar kusus us-central)
 
-==Portfolio==
+==Rute URL==
+==-Dispatch yaml===
+# gcloud app deploy dispatch.yaml
+dispatch:
+  # Default service serves the typical web resources and all static resources.
+  - url: "*/img/favicon.ico"
+    service: default
+
+  # Send to portfolio
+  - url: "*/konsep/portfolio/*"
+    service: portfolio
+
+  # Default service serves simple hostname request.
+  - url: "www.chetabahana.com/*"
+    service: default```
+
+===Portfolio===
 ```bash
 cd .. && rm -rf portfolio && git clone https://github.com/chetabahana/portfolio.git && cd portfolio && sh install.sh
 ```
