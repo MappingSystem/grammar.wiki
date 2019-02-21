@@ -30,6 +30,8 @@ Lihat ''[[Enable OS Login|https://cloud.google.com/compute/docs/instances/managi
 ```bash
 ~$ gcloud compute --project "marketstore" ssh --zone "us-central1-a" "instance-sql"
 WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [chetabahana]
+ssh: connect to host 35.222.19.23 port 22: Connection timed out
+ERROR: (gcloud.compute.ssh) [/usr/bin/ssh] exited with return code [255].
 ```
 Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
 ==''Referensi''==
