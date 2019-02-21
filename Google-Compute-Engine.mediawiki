@@ -146,7 +146,11 @@ ERROR: (gcloud.compute.ssh) [/usr/bin/ssh] exited with return code [255].
 ```
 
 Lihat cara ''[[cek Instant|https://stackoverflow.com/a/49012827/4058484]]''
-
+```bash
+$ gcloud compute instances describe instance-sql --zone us-central1-a --project marketstore
+$ gcloud compute instances get-serial-port-output instance-sql --zone us-central1-a --project marketstore
+$ gcloud compute firewall-rules list --project marketstore
+```
 
 ==Instal Redis==
 ==Instal MySQL==
