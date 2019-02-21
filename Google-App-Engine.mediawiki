@@ -122,14 +122,11 @@ cd portfolio
 sh install.sh
 ```
 Output ''[[shell logs|https://github.com/chetabahana/portfolio/blob/master/shell.logs]]''
+
 ===Service: Frontstore===
-```bash
 
-```
 ===Service: Wordpress===
-```bash
 
-```
 
 ==''Referensi''==
 * [[PostgreSQL for WordPress (PG4WP)|https://wordpress.org/plugins/postgresql-for-wordpress/]]
