@@ -17,7 +17,7 @@ Layanan tersedia untuk ''[[GAE Region|https://cloud.google.com/appengine/docs/lo
 ```
 ==Konfigurasi==
 [[<img src=https://cloud.google.com/appengine/docs/images/modules_hierarchy.svg>|https://cloud.google.com/appengine/docs/standard/python/an-overview-of-app-engine#components_of_an_application]]
-
+URL dari aplikasi (''[[Rute|https://cloud.google.com/appengine/docs/standard/python/how-requests-are-routed?hl=in]]''):
 * URL dari aplikasi (default): <code>http://<app-version>.<application-id>.appspot.com</code>
 * URL (service): <code>http://<app-version>.<service-name>-dot-<application-id>.appspot.com</code>
 
