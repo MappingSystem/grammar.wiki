@@ -1,5 +1,5 @@
 __TOC__
-
+==Billing==
 ===Always Free===
 * 1 f1-micro instance per month (US regions only - Excluding Northern Virginia [us-east4])
 * 30 GB-months HDD, 5 GB-months snapshot
