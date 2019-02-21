@@ -146,6 +146,7 @@ Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-brow
 ==Instal Redis==
 ==Instal MySQL==
 ==Instal Postgres==
+==Instal Image Saleor==
 ==Internal Load Ballance==
 
 ==''Referensi''==
