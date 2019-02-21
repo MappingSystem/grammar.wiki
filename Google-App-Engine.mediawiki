@@ -8,7 +8,7 @@ URL dari aplikasi (''[[Rute|https://cloud.google.com/appengine/docs/standard/pyt
 * URL dari aplikasi (default): <code>http://<app-version>.<application-id>.appspot.com</code>
 * URL (service): <code>http://<app-version>.<service-name>-dot-<application-id>.appspot.com</code>
 
-===Lokasi yang Tersedia===
+===Lokasi Tersedia===
 Layanan tersedia untuk ''[[GAE Region|https://cloud.google.com/appengine/docs/locations]]'' berikut:
 ```
 [1] asia-east2    (supports standard and flexible)
@@ -33,7 +33,7 @@ Jumlah [[limit services and versi|https://cloud.google.com/appengine/docs/standa
 * Maksimum Instance per manual/basic: 20 (Gratis), 25 (Berbayar), 200 (Berbayar kusus us-central)
 
 ==Rute URL==
-===Dispatch (Pengiriman)===
+===Dispatch===
 # gcloud app deploy dispatch.yaml
 dispatch:
   # Default service serves the typical web resources and all static resources.
