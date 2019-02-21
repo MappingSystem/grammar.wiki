@@ -27,7 +27,16 @@ GPU (Graphics Processing Unit) dan TPU (Tensor Processing Unit) tidak termasuk d
 
 ==Setelan==
 ===Buat Instance===
-
+Lihat ''[[Tutorial|https://cloud.google.com/community/tutorials/setting-up-postgres]]''
+# Di Cloud Platform Console, buka halaman VM Instances.
+# Klik tombol Buat instance.
+# Atur Nama untuk postgres-tutorial.
+# Di bagian Boot disk, klik Ubah untuk mulai mengonfigurasi disk boot Anda.
+# Di tab gambar prakonfigurasi, pilih Ubuntu 14.04 LTS.
+# Di bagian Tipe disk boot, pilih Disk persisten standar.
+# Klik Pilih.
+# Di bagian Firewall, pilih Izinkan lalu lintas HTTP dan Izinkan lalu lintas HTTPS.
+# Klik tombol Buat untuk membuat instance.
 ===Periksa===
 Lihat ''[[General Tips|https://cloud.google.com/compute/docs/troubleshooting/general-tips#ssherrors]]''
 ```bash
@@ -127,7 +136,7 @@ ERROR: (gcloud.compute.ssh) [/usr/bin/ssh] exited with return code [255].
 ===Timeout 255===
 Lihat cara ''[[cek Instant|https://stackoverflow.com/a/49012827/4058484]]''
 
-===Nama User===
+===Ganti Nama===
 Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
 ```bash
 ~$ sudo cp -r /home/user_gmail_com/. /home/user
