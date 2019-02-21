@@ -10,7 +10,7 @@ __TOC__
 * Batas Lalu Lintas Jaringan:
 ** Anda harus menggunakan Tingkat Premium. Anda tidak dapat menggunakan Tier Standar.
 ** Lalu lintas harus dikirim dari wilayah GCP di Amerika Utara.
-** Anda dapat mengirim hingga 1GB lalu lintas keluar, secara agregat, ke wilayah kecuali untuk 
+** Anda dapat mengirim hingga 1GB lalu lintas keluar, secara agregat, kecuali untuk 
 *** Oceania dan 
 *** Cina
 
