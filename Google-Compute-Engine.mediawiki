@@ -1,5 +1,9 @@
 __TOC__
 ==Billing==
+Anda dapat menemukan informasi harga dengan opsi berikut:
+
+* Lihat perkiraan biaya mesin virtual Anda dan sumber Komputer Hitung ketika Anda membuatnya di ''[[Google Cloud Platform Console|https://console.cloud.google.com/?hl=in]]''.
+* Perkirakan total biaya proyek Anda dengan ''[[Google Cloud Pricing Calculator|https://cloud.google.com/products/calculator/?hl=in]]''.
 ===Always Free===
 * 1 instance VM ''[[f1-mikro|https://cloud.google.com/compute/pricing#sharedcore]]'' non-preemptible per bulan di salah satu wilayah AS berikut:
 ** Oregon: us-west1
