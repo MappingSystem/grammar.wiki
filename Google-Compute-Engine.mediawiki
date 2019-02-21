@@ -183,7 +183,7 @@ root@instance-sql:~# sudo -u postgres psql postgres
 postgres=# \password postgres
 postgres=# CREATE EXTENSION adminpack;
 ```
-Edit File <code>pg_hba.conf</code> dan <code>postgresql.conf</code>
+Edit File [[<code>pg_hba.conf</code> dan <code>postgresql.conf</code>|https://cloud.google.com/community/tutorials/setting-up-postgres#configure-postgresql-remote-access]]
 Restart postgres dan cek database
 ```bash
 $ sudo service postgresql restart
