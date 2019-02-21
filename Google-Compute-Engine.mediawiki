@@ -26,6 +26,9 @@ Compute Engine menawarkan diskon untuk penggunaan mesin virtual yang berkelanjut
 GPU (Graphics Processing Unit) dan TPU (Tensor Processing Unit) tidak termasuk dalam penawaran Selalu Gratis. Anda akan selalu dikenai biaya untuk GPU dan TPUS yang Anda tambahkan ke instance.
 
 ==Setelan==
+===Membuat Instance===
+
+===Periksa Instance===
 Lihat ''[[General Tips|https://cloud.google.com/compute/docs/troubleshooting/general-tips#ssherrors]]''
 ```bash
 ~$ gcloud compute instances list
@@ -112,6 +115,8 @@ instance-sql  us-central1-a  f1-micro                   10.128.0.4   35.194.16.8
   }
 ]
 ```
+
+===OS Login===
 Lihat ''[[Enable OS Login|https://cloud.google.com/compute/docs/instances/managing-instance-access#enable_oslogin]]''
 ```bash
 ~$ gcloud compute --project "marketstore" ssh --zone "us-central1-a" "instance-sql"
@@ -119,9 +124,10 @@ WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [ch
 ssh: connect to host 35.222.19.23 port 22: Connection timed out
 ERROR: (gcloud.compute.ssh) [/usr/bin/ssh] exited with return code [255].
 ```
+===Pemecahan Masalah===
 Lihat cara ''[[cek Instant|https://stackoverflow.com/a/49012827/4058484]]''
 
-
+===Ganti Nama User===
 Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
 ```bash
 ~$ sudo cp -r /home/user_gmail_com/. /home/user
