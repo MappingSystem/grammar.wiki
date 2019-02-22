@@ -218,6 +218,8 @@ $ psql "host=127.0.0.1 sslmode=disable dbname=postgres user=postgres"
 postgres=# \q
 ```
 ===Instal Image Saleor===
+Konfigurasi pemasangan lihat [[Deploying Containers|https://cloud.google.com/compute/docs/containers/deploying-containers]]
+
 [[<img src=https://cloud.google.com/compute/images/containers-gce-process.png>|https://cloud.google.com/compute/docs/containers/deploying-containers]]<br>
 
 Catatan:
@@ -229,4 +231,3 @@ Catatan:
 * [[Always Free Products|https://cloud.google.com/free/?hl=in]]
 * [[Google Compute Engine Pricing|https://cloud.google.com/compute/pricing?hl=in]]
 
-Lihat [[Deploying Containers|https://cloud.google.com/compute/docs/containers/deploying-containers]]
