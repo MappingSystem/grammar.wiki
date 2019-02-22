@@ -171,6 +171,22 @@ $ sudo apt-get install netcat
 ```
 ==Install==
 ===Instal Redis===
+Lihat [[Set Up Redis|https://cloud.google.com/community/tutorials/setting-up-redis]]
+```bash
+$ sudo apt-get update
+$ sudo apt-get -y install redis-server
+$ ps -f -u redis
+
+```
+Edit [[<code>redis.conf</code>|https://cloud.google.com/community/tutorials/setting-up-redis#configure-redis-remote-access]] dan restart server
+```bash
+sudo service redis-server restart
+$ ps -f -u redis
+```
+Buat Firewall dan cek redis
+```bash
+redis-cli -h [REDIS_IPV4_ADDRESS] ping
+```
 
 ===Instal MySQL===
 Lihat [[Set Up MySQL|https://cloud.google.com/solutions/setup-mysql]]
