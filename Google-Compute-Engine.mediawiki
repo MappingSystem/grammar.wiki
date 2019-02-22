@@ -39,7 +39,7 @@ Lihat ''[[Tutorial|https://cloud.google.com/community/tutorials/setting-up-postg
 # Di bagian Firewall, pilih Izinkan lalu lintas HTTP dan Izinkan lalu lintas HTTPS.
 # Klik tombol Buat untuk membuat instance.
 ===Periksa===
-Lihat ''[[General Tips|https://cloud.google.com/compute/docs/troubleshooting/general-tips#ssherrors]]''
+Lihat ''[[Meta Data?|https://cloud.google.com/compute/docs/instances/managing-instance-access]]'' dan ''[[General Tips|https://cloud.google.com/compute/docs/troubleshooting/general-tips#ssherrors]]''
 ```bash
 ~$ gcloud compute instances list
 NAME          ZONE           MACHINE_TYPE  PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP   STATUS
