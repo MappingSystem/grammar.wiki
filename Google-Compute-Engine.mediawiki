@@ -206,8 +206,8 @@ mysql > exit
 Lihat ''[[Setting up PostgreSQL|https://cloud.google.com/community/tutorials/setting-up-postgres#setting-up-postgresql]]''
 ```bash
 $ sudo apt-get update
-$ sudo apt-get -y install postgresql postgresql-client postgresql-cont
-sudo -s
+$ sudo apt-get -y install postgresql postgresql-client postgresql-contrib
+$ sudo -s
 root@instance-sql:~# sudo -u postgres psql postgres 
 postgres=# \password postgres
 postgres=# CREATE EXTENSION adminpack;
