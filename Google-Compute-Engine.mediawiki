@@ -218,7 +218,7 @@ $ psql "host=127.0.0.1 sslmode=disable dbname=postgres user=postgres"
 postgres=# \q
 ```
 ===Instal Image Saleor===
-[[<img src=https://cloud.google.com/compute/images/container-image-cos.png>|https://cloud.google.com/compute/docs/containers/deploying-containers]]
+[[<img src=https://cloud.google.com/compute/images/containers-gce-process.png>|https://cloud.google.com/compute/docs/containers/deploying-containers]]<br>
 Lihat [[Deploying Containers|https://cloud.google.com/compute/docs/containers/deploying-containers]]
 
 ==''Referensi''==
