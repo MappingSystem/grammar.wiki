@@ -27,6 +27,8 @@ Compute Engine menawarkan diskon untuk penggunaan mesin virtual yang berkelanjut
 GPU (''[[Graphics Processing Unit|https://en.wikipedia.org/wiki/Graphics_processing_unit]]'') dan TPU ''[[(Tensor Processing Unit|https://en.wikipedia.org/wiki/Tensor_processing_unit]]'') tidak termasuk dalam penawaran Selalu Gratis. Anda akan dikenai biaya untuk GPU dan TPU yang Anda tambahkan ke instance.
 
 ==Instance==
+[[<img src=https://cloud.google.com/vpc/images/private-services-access-sql.svg?hl=in>|https://cloud.google.com/vpc/docs/private-access-options]]
+
 ===Buat===
 Lihat ''[[Tutorial|https://cloud.google.com/community/tutorials/setting-up-postgres]]''
 # Di Cloud Platform Console, buka halaman VM Instances.
@@ -170,7 +172,6 @@ $ gcloud compute instances describe instance-sql --format='get(networkInterfaces
 $ sudo apt-get install netcat
 ```
 ==Install==
-[[<img src=https://cloud.google.com/vpc/images/private-services-access-sql.svg?hl=in>|https://cloud.google.com/vpc/docs/private-access-options]]
 ===Instal Redis===
 Lihat [[Set Up Redis|https://cloud.google.com/community/tutorials/setting-up-redis]]
 ```bash
