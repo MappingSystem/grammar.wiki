@@ -220,6 +220,7 @@ postgres=# \q
 ===Instal Image Saleor===
 
 ===Internal Load Ballance===
+[[<img src=https://cloud.google.com/load-balancing/images/ilb-setting-up-ilb.svg>|https://cloud.google.com/load-balancing/docs/internal/setting-up-internal]]
 Lihat [[Setting Up Internal Load Balancing|https://cloud.google.com/load-balancing/docs/internal/setting-up-internal]]
 
 ==''Referensi''==
