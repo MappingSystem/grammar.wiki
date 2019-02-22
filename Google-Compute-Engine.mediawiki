@@ -223,7 +223,7 @@ Konfigurasi pemasangan lihat [[Deploying Containers|https://cloud.google.com/com
 [[<img src=https://cloud.google.com/compute/images/containers-gce-process.png>|https://cloud.google.com/compute/docs/containers/deploying-containers]]<br>
 
 Catatan:
-* Untuk memasang image kita perlu satu instance tersendiri. GCE hanya ijinkan satu image per instance. Seperti telah dijelaskan dia atas untuk GraphSQL, postgres, MySQL dan redis kita bisa pasang sekaligus dalam satu instance lainnya. 
+* Untuk memasang image kita [[perlu satu instance tersendiri|https://cloud.google.com/container-optimized-os/docs/concepts/features-and-benefits#limitations]]. GCE hanya ijinkan satu image per instance. Seperti telah dijelaskan dia atas untuk GraphSQL, postgres, MySQL dan redis kita bisa pasang sekaligus dalam satu instance lainnya. 
 * Dengan demikian Billing Free untuk f1-micro kita hanya bisa pakai di salah satu instance dan kita juga tidak bisa pasang saleor non container bersama yang lain karena build size nya yg besar (kisaran 1GB) sehingga kemungkinan besar Free 30GB-month akan terlampaui.
 * Bila kredit gratis sudah habis atau expired maka Kita bisa hentikan salah satunya supaya tidak kena tagihan bulanan. Karena MySQL dipakai oleh Wordpress maka yg kita bisa hentikan adalah instance image saleor. 
 * Biaya instance GCE terendah adalah $4.28 per bulan. Jika Bisnis Anda berjalan tentu tagihan ini semakin ringan malah bisa ditingkatkan lagi jenis layanannya. 
