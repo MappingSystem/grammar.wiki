@@ -227,6 +227,8 @@ Catatan:
 * Dengan demikian Billing Free untuk f1-micro kita hanya bisa pakai di salah satu instance dan kita juga tidak bisa pasang saleor non container bersama yang lain karena build size nya yg besar (kisaran 1GB) sehingga kemungkinan besar Free 30GB-month akan terlampaui.
 * Bila kredit gratis sudah habis atau expired maka Kita bisa hentikan salah satunya supaya tidak kena tagihan bulanan. Karena MySQL dipakai oleh Wordpress maka yg kita bisa hentikan adalah instance image saleor. 
 * Biaya instance GCE terendah adalah $4.28 per bulan. Jika Bisnis Anda berjalan tentu tagihan ini semakin ringan malah bisa ditingkatkan lagi jenis layanannya. 
+
+[[<img src=https://chetabahana.files.wordpress.com/2019/02/instance-saleor.png>|https://console.cloud.google.com/compute/instancesAdd]]
 ==''Referensi''==
 * [[GCP Free Tier|https://cloud.google.com/free/docs/gcp-free-tier?hl=in]]
 * [[Always Free Products|https://cloud.google.com/free/?hl=in]]
