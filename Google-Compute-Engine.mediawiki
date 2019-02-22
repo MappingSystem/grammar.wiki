@@ -170,6 +170,7 @@ $ gcloud compute instances describe instance-sql --format='get(networkInterfaces
 $ sudo apt-get install netcat
 ```
 ==Install==
+[[<img src=https://cloud.google.com/vpc/images/private-services-access-sql.svg?hl=in>|https://cloud.google.com/vpc/docs/private-access-options]]
 ===Instal Redis===
 Lihat [[Set Up Redis|https://cloud.google.com/community/tutorials/setting-up-redis]]
 ```bash
