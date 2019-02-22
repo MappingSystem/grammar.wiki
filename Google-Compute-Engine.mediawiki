@@ -35,7 +35,7 @@ Lihat ''[[Tutorial|https://cloud.google.com/community/tutorials/setting-up-postg
 # Di bagian Boot disk, klik Ubah untuk mulai mengonfigurasi disk boot Anda.
 # Di tab gambar prakonfigurasi, pilih Ubuntu 14.04 LTS.
 # Di bagian Tipe disk boot, pilih Disk persisten standar.
-# Klik Pilih.
+# Isi MetaData <code>enable-oslogin</code> nilai <code>TRUE</code>
 # Di bagian Firewall, pilih Izinkan lalu lintas HTTP dan Izinkan lalu lintas HTTPS.
 # Klik tombol Buat untuk membuat instance.
 ===Periksa===
