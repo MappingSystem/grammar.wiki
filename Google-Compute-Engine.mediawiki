@@ -218,7 +218,7 @@ $ psql "host=127.0.0.1 sslmode=disable dbname=postgres user=postgres"
 postgres=# \q
 ```
 ===Instal Image Saleor===
-Konfigurasi pemasangan lihat [[Deploying Containers|https://cloud.google.com/compute/docs/containers/deploying-containers]]
+Konfigurasi pemasangan di [[Console|https://console.cloud.google.com/compute/instancesAdd]] lihat [[Deploying Containers|https://cloud.google.com/compute/docs/containers/deploying-containers]]
 
 [[<img src=https://cloud.google.com/compute/images/containers-gce-process.png>|https://cloud.google.com/compute/docs/containers/deploying-containers]]<br>
 
@@ -228,7 +228,9 @@ Catatan:
 * Bila kredit gratis sudah habis atau expired maka Kita bisa hentikan salah satunya supaya tidak kena tagihan bulanan. Karena ''[[Google-Compute-Engine#instal-mysql|Instalasi MySQL]]'' dipakai oleh Wordpress maka yg kita bisa hentikan adalah instance image saleor. 
 * Biaya instance GCE terendah adalah $4.28 per bulan. Jika Bisnis Anda berjalan tentu tagihan ini semakin ringan malah bisa ditingkatkan lagi jenis layanannya. 
 
-[[<img src=https://chetabahana.files.wordpress.com/2019/02/instance-saleor.png>|https://console.cloud.google.com/compute/instancesAdd]]
+<img src=https://chetabahana.files.wordpress.com/2019/02/instance-saleor.png>
+
+
 ==''Referensi''==
 * [[GCP Free Tier|https://cloud.google.com/free/docs/gcp-free-tier?hl=in]]
 * [[Always Free Products|https://cloud.google.com/free/?hl=in]]
