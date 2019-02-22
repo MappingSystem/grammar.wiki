@@ -171,7 +171,18 @@ $ sudo apt-get install netcat
 ```
 
 ==Instal Redis==
+
 ==Instal MySQL==
+Lihat [[Set Up MySQL|https://cloud.google.com/solutions/setup-mysql]]
+
+```bash
+$ sudo apt-get update
+$ sudo apt-get -y install mysql-server
+$ sudo mysql_secure_installation
+$ sudo mysql -u root -p
+mysql > SELECT User, Host, Password FROM mysql.user;
+mysql > exit
+```
 
 ==Instal Postgres==
 Lihat ''[[Setting up PostgreSQL|https://cloud.google.com/community/tutorials/setting-up-postgres#setting-up-postgresql]]''
