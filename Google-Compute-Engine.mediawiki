@@ -169,10 +169,10 @@ Cek
 $ gcloud compute instances describe instance-sql --format='get(networkInterfaces[0].accessConfigs[0].natIP)'
 $ sudo apt-get install netcat
 ```
+==Install==
+===Instal Redis===
 
-==Instal Redis==
-
-==Instal MySQL==
+===Instal MySQL===
 Lihat [[Set Up MySQL|https://cloud.google.com/solutions/setup-mysql]]
 
 ```bash
@@ -184,7 +184,7 @@ mysql > SELECT User, Host, Password FROM mysql.user;
 mysql > exit
 ```
 
-==Instal Postgres==
+===Instal Postgres===
 Lihat ''[[Setting up PostgreSQL|https://cloud.google.com/community/tutorials/setting-up-postgres#setting-up-postgresql]]''
 ```bash
 $ sudo apt-get update
@@ -201,8 +201,8 @@ $ sudo service postgresql restart
 $ psql "host=127.0.0.1 sslmode=disable dbname=postgres user=postgres"
 postgres=# \q
 ```
-==Instal Image Saleor==
-==Internal Load Ballance==
+===Instal Image Saleor===
+===Internal Load Ballance===
 
 ==''Referensi''==
 * [[GCP Free Tier|https://cloud.google.com/free/docs/gcp-free-tier?hl=in]]
