@@ -221,6 +221,10 @@ postgres=# \q
 [[<img src=https://cloud.google.com/compute/images/containers-gce-process.png>|https://cloud.google.com/compute/docs/containers/deploying-containers]]<br>
 Lihat [[Deploying Containers|https://cloud.google.com/compute/docs/containers/deploying-containers]]
 
+Catatan:
+* Untuk memasang image kita perlu satu instance tersendiri. GCE hanya ijinkan satu image per instance. Seperti telah dijelaskan dia atas untuk postgres, GraphSQL, dan redis kita bisa pasang sekaligus dalam satu instance lainnya. 
+* Dengan demikian Billing Free untuk f1-micro kita hanya bisa pakai di salah satu instance dan kita juga tidak bisa pasang saleor non container bersama yang lain karena build size nya yg besar kisaran 1GB sehingga kemungkinan besar Free 30GB-month terlampaui.
+* Biaya instance GCE terendah adalah $4.28 per bulan. Kita bisa hentikan salah satunya supaya tidak kena tagihan. Karena  akan dipakai oleh Wordpress maka yg kita bisa hentikan adalah instance image saleor. Namun jika Bisnis Anda berjalan tentu dengan tagihan biaya ini tidak perlu berhenti. 
 ==''Referensi''==
 * [[GCP Free Tier|https://cloud.google.com/free/docs/gcp-free-tier?hl=in]]
 * [[Always Free Products|https://cloud.google.com/free/?hl=in]]
