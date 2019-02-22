@@ -218,10 +218,8 @@ $ psql "host=127.0.0.1 sslmode=disable dbname=postgres user=postgres"
 postgres=# \q
 ```
 ===Instal Image Saleor===
-
-===Internal Load Ballance===
-[[<img src=https://cloud.google.com/load-balancing/images/ilb-setting-up-ilb.svg>|https://cloud.google.com/load-balancing/docs/internal/setting-up-internal]]
-Lihat [[Setting Up Internal Load Balancing|https://cloud.google.com/load-balancing/docs/internal/setting-up-internal]]
+[[<img src=https://cloud.google.com/compute/images/container-image-cos.png>|https://cloud.google.com/compute/docs/containers/deploying-containers]]
+Lihat [[Deploying Containers|https://cloud.google.com/compute/docs/containers/deploying-containers]]
 
 ==''Referensi''==
 * [[GCP Free Tier|https://cloud.google.com/free/docs/gcp-free-tier?hl=in]]
