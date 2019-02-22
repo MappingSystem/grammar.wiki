@@ -219,7 +219,6 @@ postgres=# \q
 ```
 ===Instal Image Saleor===
 [[<img src=https://cloud.google.com/compute/images/containers-gce-process.png>|https://cloud.google.com/compute/docs/containers/deploying-containers]]<br>
-Lihat [[Deploying Containers|https://cloud.google.com/compute/docs/containers/deploying-containers]]
 
 Catatan:
 * Untuk memasang image kita perlu satu instance tersendiri. GCE hanya ijinkan satu image per instance. Seperti telah dijelaskan dia atas untuk postgres, GraphSQL, dan redis kita bisa pasang sekaligus dalam satu instance lainnya. 
@@ -229,3 +228,5 @@ Catatan:
 * [[GCP Free Tier|https://cloud.google.com/free/docs/gcp-free-tier?hl=in]]
 * [[Always Free Products|https://cloud.google.com/free/?hl=in]]
 * [[Google Compute Engine Pricing|https://cloud.google.com/compute/pricing?hl=in]]
+
+Lihat [[Deploying Containers|https://cloud.google.com/compute/docs/containers/deploying-containers]]
