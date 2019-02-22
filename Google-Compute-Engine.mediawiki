@@ -228,7 +228,7 @@ Catatan:
 * Bila kredit gratis sudah habis atau expired maka Kita bisa hentikan salah satunya supaya tidak kena tagihan bulanan. Karena ''[[Google-Compute-Engine#instal-mysql|Instalasi MySQL]]'' dipakai oleh Wordpress maka yg kita bisa hentikan adalah instance image saleor. 
 * Biaya instance GCE terendah adalah $4.28 per bulan. Jika Bisnis Anda berjalan tentu tagihan ini semakin ringan malah bisa ditingkatkan lagi jenis layanannya. 
 
-<img src=https://chetabahana.files.wordpress.com/2019/02/instance-saleor.png>
+[[<img src=https://chetabahana.files.wordpress.com/2019/02/instance-saleor.png>|https://chetabahana.files.wordpress.com/2019/02/instance-saleor.png]]
 
 
 ==''Referensi''==
