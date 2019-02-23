@@ -1,4 +1,7 @@
 __TOC__
-
+==Penerusan==
+===Internal===
+[[<img src=https://cloud.google.com/dns/images/dns-forwarding-1.svg>|https://cloud.google.com/dns/images/dns-forwarding-1.svg]]
 ==''Referensi''==
+* [[Internal DNS|https://cloud.google.com/compute/docs/internal-dns]]
 * [[Cloud Identity-Aware Proxy|https://cloud.google.com/iap/]]
