@@ -226,7 +226,7 @@ kubectl expose deployment saleor --type=LoadBalancer --port 80 --target-port 800
 ```
 
 Catatan:
-* Pertimbangkan [[biaya load balancing|https://cloud.google.com/compute/pricing#lb/]] sebelum menggunakan.
+* Pertimbangkan ''[[biaya load balancing|https://cloud.google.com/compute/pricing#lb/]]'' sebelum menggunakan.
 * Untuk menghemat bisa lakukan ''[[balancing dengan Nginx|https://cloud.google.com/community/tutorials/https-load-balancing-nginx]]''
 
 ==Referensi==
