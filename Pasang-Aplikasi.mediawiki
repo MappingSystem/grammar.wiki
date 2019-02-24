@@ -17,7 +17,7 @@ Sebelum mendaftar sebaiknya Anda coba dahulu jalankan [[Instalasi di PC|aplikasi
 
 Setelah siap untuk mengetes jalannya aplikasi di GCP Anda daftarkan terlebih dahulu di Akun Penagihan. Jika belum siap maka Anda bisa pasang terlebih dahulu komponen lain dari eCommerce seperti [[Menyiapkan Frontend|website]] dan [[Menjalankan Backend API|program bantu]] di fitur gratis. 
 ===Estimasi Biaya===
-Dalam tahap mengetes aplikasi Anda bisa memperkirakan biaya jalannya Aplikasi di server. 
+Dalam tahap mengetes aplikasi Anda bisa memperkirakan biaya jalannya Aplikasi di server. Untuk melihat ''[[detil biaya|https://cloud.google.com/billing/docs/how-to/bq-examples?hl=in]]'' maka Anda bisa ''[[membuat label|https://cloud.google.com/resource-manager/docs/creating-managing-labels?hl=in]]'' di tiap layanan.
 
 Tahun pertama Anda bisa menjalankan dengan kredit gratis sebesar [[$300 selama satu tahun|https://cloud.google.com/free/docs/gcp-free-tier#free-trial]] tergantung mana yang lebih dahulu tercapai.
 ===Perjalanan Waktu===
