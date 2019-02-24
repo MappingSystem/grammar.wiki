@@ -223,6 +223,11 @@ kubectl create -f saleor_deployment.yaml
 kubectl create -f saleor_backend_tier.yaml
 kubectl get pods
 kubectl expose deployment saleor --type=LoadBalancer --port 80 --target-port 8000
+
+Catatan:
+* Pertimbangkan [[biaya load balancing|https://cloud.google.com/compute/pricing#lb/]] sebelum menggunakan.
+* Untuk menghemat bisa lakukan ''[[balancing dengan Nginx|https://cloud.google.com/community/tutorials/https-load-balancing-nginx]]
+
 ```
 ==Referensi==
 * [[PostgreSQL server configuration|https://www.postgresql.org/docs/9.6/static/runtime-config.html]]
