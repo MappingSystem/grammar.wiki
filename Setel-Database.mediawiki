@@ -226,7 +226,10 @@ kubectl expose deployment saleor --type=LoadBalancer --port 80 --target-port 800
 ```
 
 ==Pembiayaan==
-Lihat [[Price List|https://cloud.google.com/pricing/list]]
+Untuk melihat harga masing layanan kita bisa lihat di ''[[Price List|https://cloud.google.com/pricing/list]]''. Pada ujung sesi dari dokumentasi ini kita akan ulas secara keseluruhan.
+
+Berikut ini kita bahas masing² komponen biaya yang terkait dengan Database.
+
 ===Cluster===
 ===Cloud SQL===
 ===Load Balancing===
