@@ -225,7 +225,11 @@ kubectl get pods
 kubectl expose deployment saleor --type=LoadBalancer --port 80 --target-port 8000
 ```
 
-Catatan:
+==Pembiayaan==
+Lihat [[Price List|https://cloud.google.com/pricing/list]]
+===Cluster===
+===Cloud SQL===
+===Load Balancing===
 * Pertimbangkan ''[[biaya load balancing|https://cloud.google.com/compute/pricing#lb/]]'' sebelum menggunakan.
 * Untuk menghemat bisa lakukan ''[[balancing dengan Nginx|https://cloud.google.com/community/tutorials/https-load-balancing-nginx]]''
 
