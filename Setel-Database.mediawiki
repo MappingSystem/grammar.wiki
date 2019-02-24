@@ -226,7 +226,7 @@ kubectl expose deployment saleor --type=LoadBalancer --port 80 --target-port 800
 ```
 
 ==Pembiayaan==
-Untuk melihat harga masing layanan kita bisa lihat di ''[[Price List|https://cloud.google.com/pricing/list]]''. Pada ujung sesi dari dokumentasi ini kita akan ulas secara keseluruhan.
+Untuk melihat harga masing layanan kita bisa lihat di ''[[Price List|https://cloud.google.com/pricing/list]]''. Pada ujung sesi dari dokumentasi ini kita akan ulas [[secara keseluruhan|https://github.com/MarketLeader/Toko-Chetabahana/wiki/Optimasi-Biaya]].
 
 Berikut ini kita bahas masing² komponen biaya yang terkait dengan Database.
 
