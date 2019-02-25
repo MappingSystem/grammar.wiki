@@ -355,7 +355,7 @@ $ gcloud app versions stop dev
 ```
 
 ==Referensi==
-* [[GAE app.yaml Reference|https://cloud.google.com/appengine/docs/standard/python3/config/appref]]
+* [[GAE app.yaml|https://cloud.google.com/appengine/docs/standard/python3/config/appref]]
 * [[GAE  Enabling Cloud IAP|https://cloud.google.com/iap/docs/app-engine-quickstart#enabling_iap]]
 * [[Testing and deploying your application|https://cloud.google.com/appengine/docs/standard/python3/testing-and-deploying-your-app]]
 * [[GAE Flexible - Google Cloud Container Builder|https://gweb-cloudblog-publish.appspot.com/products/gcp/google-cloud-container-builder-a-fast-and-flexible-way-to-package-your-software/amp/]]
