@@ -343,13 +343,14 @@ Maka GAE bisa connect via localhost <code>127.0.0.1:<TCP_PORT></code>
 
 Lihat ''[[|]]''
 ```bash
+gcloud sql connect instance-postgres --user=saleor
 python manage.py populatedb 
 ```
 
 ===Deploy Image===
 Lihat ''[[|]]''
 ```bash
-gcloud app deploy --image-url=gcr.io/marketstore/saleor:latest
+gcloud app deploy --image-url=gcr.io/chetabahana/saleor:latest
 
 ```
 ===Dispatch yaml===
