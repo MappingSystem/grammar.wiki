@@ -129,4 +129,5 @@ Output ''[[shell logs|https://github.com/chetabahana/portfolio/blob/master/shell
 
 
 ==''Referensi''==
+* [[Run WordPress on GAE standard|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]
 * [[PostgreSQL for WordPress (PG4WP)|https://wordpress.org/plugins/postgresql-for-wordpress/]]
