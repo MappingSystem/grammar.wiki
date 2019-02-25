@@ -334,6 +334,13 @@ manual_scaling:
 ```
 
 ===Database===
+Lihat [[Connecting from App Engine|https://cloud.google.com/sql/docs/postgres/connect-app-engine#connecting_the_flexible_environment_to]], kita setel di app.yaml:
+```bash
+beta_settings:
+  cloud_sql_instances: <INSTANCE_CONNECTION_NAME>=tcp:<TCP_PORT>
+```
+Maka GAE bisa connect via localhost <code>127.0.0.1:<TCP_PORT></code>
+
 Lihat ''[[|]]''
 ```bash
 python manage.py populatedb 
