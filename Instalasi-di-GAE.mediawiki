@@ -343,6 +343,7 @@ Maka GAE bisa connect via localhost <code>127.0.0.1:<TCP_PORT></code>
 
 Lihat ''[[|]]''
 ```bash
+psql "host=127.0.0.1 sslmode=disable dbname=saleor user=saleor"
 gcloud sql connect instance-postgres --user=saleor
 python manage.py populatedb 
 ```
