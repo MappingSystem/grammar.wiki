@@ -413,8 +413,18 @@ Maka GAE Flexible bisa connect via localhost <code>127.0.0.1:5243</code>
 ===Migrasi Data===
 Lihat ''[[|]]''
 ```bash
-psql "host=127.0.0.1 sslmode=disable dbname=saleor user=saleor"
-python manage.py populatedb 
+get https://dl.google.com/cloudsql/cloud_sql_proxy.linux.amd64 -O cloud_sql_proxy
+chmod +x cloud_sql_proxy
+./cloud_sql_proxy -instances="chetabahana:us-central1:instance-postgres"=tcp:5432
+
+virtualenv env
+source env/bin/activate
+pip install -r requirements.txt
+
+psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
+python manage.py migrate
+python manage.py populatedb
+python manage.py createsuperuser
 ```
 
 ===Deploy Image===
