@@ -334,9 +334,9 @@ manual_scaling:
 ```
 
 ===Database===
+Untuk jalankan Cloud SQL perlu Aktifkan ''[[Billing|https://console.cloud.google.com/project/_/settings]]'' dan ''[[SQL Admin API|https://console.cloud.google.com/flows/enableapi]]''
 
 [[<img src=https://cloud.google.com/sql/images/proxyconnection.svg>|https://cloud.google.com/sql/docs/postgres/sql-proxy]]
-Untuk jalankan Cloud SQL perlu Aktifkan ''[[Billing|https://console.cloud.google.com/project/_/settings]]'' dan ''[[SQL Admin API|https://console.cloud.google.com/flows/enableapi]]''
 
 Lihat ''[[flexible-environment|https://cloud.google.com/python/django/flexible-environment]]'', dan ''[[app.yaml|https://gist.github.com/the-vampiire/5248133fa2e0d05928ae7b3194af3d1d]]'', cek intance sbb
 
