@@ -515,8 +515,17 @@ f110c24063d3        gcr.io/google-appengine/cloud-sql-proxy                     
 85333d8870c3        gcr.io/google-appengine/nginx-proxy                                                                 "/var/lib/nginx/bi..."   26 minutes ago      Up 26 minutes       8080/tcp, 0.0.0.0:8443->8443/tcp, 8090/tcp, 0.0.0.0:10402->10402/tcp   nginx_proxy
 f62b3402b29e        gcr.io/google-appengine/iap-watcher                                                                 "./start_iap_watch..."   26 minutes ago      Up 26 minutes                                                                              iap_watcher
 ~$ sudo docker logs cloudsql
-2019/02/26 11:29:11 Ready for new connections
-2019/02/26 11:29:11 Listening on /cloudsql/chetabahana:us-central1:instance-postgres/.s.PGSQL.5432 for chetabahana:us-central1:instance-postgres
+2019/02/26 14:31:42 Listening on 0.0.0.0:5432 for chetabahana:us-central1:instance-postgres
+2019/02/26 14:31:42 Ready for new connections
+~$ netstat -nlt
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State
+tcp        0      0 172.17.0.1:8080         0.0.0.0:*               LISTEN
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN
+tcp        0      0 172.17.0.1:5432         0.0.0.0:*               LISTEN
+tcp6       0      0 :::22                   :::*                    LISTEN
+tcp6       0      0 :::8443                 :::*                    LISTEN
+tcp6       0      0 :::10402                :::*                    LISTEN
 ~$ sudo docker exec -it  gaeapp /bin/bash /bin/bash
 ```
 
