@@ -455,7 +455,7 @@ psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
 
 ===Deploy Image===
 * Lihat ''[[Django’s secret key setting|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]]''
-* Lihat ''[[Creating and Managing PostgreSQL Users|https://cloud.google.com/sql/docs/mysql/create-manage-users]]'' untuk mengubah default <code>saleor</code>: ''[[user/password|https://console.cloud.google.com/sql/instances/instance-postgres/users]]'', dan ''[[database|https://console.cloud.google.com/sql/instances/instance-postgres/databases]]'' yang digunakan
+* Lihat ''[[PostgreSQL Users|https://cloud.google.com/sql/docs/mysql/create-manage-users]]'' untuk ubah default <code>saleor</code>: ''[[user/password|https://console.cloud.google.com/sql/instances/instance-postgres/users]]'', dan ''[[database|https://console.cloud.google.com/sql/instances/instance-postgres/databases]]''
 ```bash
 env: flex
 runtime: custom
