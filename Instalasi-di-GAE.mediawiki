@@ -316,27 +316,12 @@ Using 1 worker with 2048MB memory limit
 (.venv) ~/MYAPP$  python manage.py runserver
 ```
 
-==Via Hasil Image==
+==Via Image==
 Lihat ''[[custom runtimes|https://cloud.google.com/appengine/docs/flexible/custom-runtimes/]]'' dan ''[[app gen-config|https://cloud.google.com/sdk/gcloud/reference/beta/app/gen-config]]''
-
-===File yaml===
-Lihat ''[[Three Simple Steps|https://medium.com/google-cloud/three-simple-steps-to-save-costs-when-prototyping-with-app-engine-flexible-environment-104fc6736495#5e8c]]''
-
-```bash
-runtime: nodejs
-env: flex
-manual_scaling:
-  instances: 1
-#resources:
-#  cpu: .5
-#  memory_gb: 0.18
-#  disk_size_gb: 10
-```
+[[<img src=https://cloud.google.com/sql/images/proxyconnection.svg>|https://cloud.google.com/sql/docs/postgres/sql-proxy]]
 
 ===Database===
 Untuk jalankan Cloud SQL perlu Aktifkan ''[[Billing|https://console.cloud.google.com/project/_/settings]]'' dan ''[[SQL Admin API|https://console.cloud.google.com/flows/enableapi]]''
-
-[[<img src=https://cloud.google.com/sql/images/proxyconnection.svg>|https://cloud.google.com/sql/docs/postgres/sql-proxy]]
 
 Lihat ''[[flexible-environment|https://cloud.google.com/python/django/flexible-environment]]'', dan ''[[app.yaml|https://gist.github.com/the-vampiire/5248133fa2e0d05928ae7b3194af3d1d]]'', cek intance sbb
 
@@ -454,6 +439,7 @@ psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
 ```
 
 ===Deploy Image===
+* Lihat ''[[Three Simple Steps|https://medium.com/google-cloud/three-simple-steps-to-save-costs-when-prototyping-with-app-engine-flexible-environment-104fc6736495#5e8c]]''
 * Lihat ''[[Django’s secret key setting|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]]''
 * Lihat ''[[PostgreSQL Users|https://cloud.google.com/sql/docs/mysql/create-manage-users]]'' untuk ubah default <code>saleor</code>: ''[[user/password|https://console.cloud.google.com/sql/instances/instance-postgres/users]]'', dan ''[[database|https://console.cloud.google.com/sql/instances/instance-postgres/databases]]''
 ```bash
@@ -463,6 +449,10 @@ service: product
 entrypoint: safe_load(stream)
 manual_scaling:
   instances: 1
+resources:
+  cpu: .5
+  memory_gb: 0.18
+  disk_size_gb: 10
 env_variables:
   SECRET_KEY: [DJANGO_SECRET_KEY] 
   ALLOWED_HOSTS: product-dot-chetabahana.appspot.com,www.chetabahana.com
