@@ -410,7 +410,16 @@ Supaya GAE Flexible bisa connect via localhost <code>127.0.0.1:5243</code>, copy
 beta_settings:
   cloud_sql_instances: chetabahana:us-central1:instance-postgres
 ```
-
+Untuk Aktifkan Publik IP 
+```bash
+$ gcloud sql connect instance-postgres
+Whitelisting your IP for incoming connection for 5 minutes...done.
+ERROR: (gcloud.sql.connect) It seems your client does not have ipv6 connectivity and the database instance does not have an ipv4 address. Please request an ipv4 address for this database instance.
+```
+Selajutnya Instance kita "Muat Ulang" lalu kita Aktifkan Public IP dan pilih jaringan yang muncul
+```bash
+sql connect at time 2019-02-26 10:42:41.811213+00:00
+```
 ===Migrasi Data===
 Lihat ''[[|]]''
 ```bash
