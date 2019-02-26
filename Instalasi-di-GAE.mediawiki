@@ -455,7 +455,7 @@ psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
 
 ===Deploy Image===
 * Lihat ''[[Django’s secret key setting|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]]''
-* Lihat ''[[Creating and Managing MySQL Users|https://cloud.google.com/sql/docs/mysql/create-manage-users]] untuk mengubah <code>saleor</code>: ''[[user/password|https://console.cloud.google.com/sql/instances/instance-postgres/users]], dan ''[[database|https://console.cloud.google.com/sql/instances/instance-postgres/databases]]'' yang digunakan
+* Lihat ''[[Creating and Managing PostgreSQL Users|https://cloud.google.com/sql/docs/mysql/create-manage-users]] untuk mengubah default <code>saleor</code>: ''[[user/password|https://console.cloud.google.com/sql/instances/instance-postgres/users]], dan ''[[database|https://console.cloud.google.com/sql/instances/instance-postgres/databases]]'' yang digunakan
 ```bash
 env: flex
 runtime: custom
@@ -476,7 +476,7 @@ beta_settings:
 
 Lihat 
 ```bash
-$ gcloud app deploy --image-url=gcr.io/chetabahana/saleor:latest --version=v1-1  instances enable-debug
+$ gcloud app deploy --image-url=gcr.io/chetabahana/saleor:latest --version=v1-1
 Services to deploy:
 
 descriptor:      [C:\Users\Chetabahana\Project\Google\GAE\Python\product\app.yam
