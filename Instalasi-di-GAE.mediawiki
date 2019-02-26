@@ -506,7 +506,7 @@ Waiting for operation [apps/chetabahana/operations/599b6731-9413-4c64-8226-79d8
 d3c581a9] to complete...done.
 Enabling debug mode for instance [product/v1-1/aef-product-v1--1-85rr]...done.
 ```
-Setelah semua OK
+Akses SSH di ''[[Halaman Instance|https://console.cloud.google.com/appengine/instances]]'', pilih servisnya. Setelah semua OK kembalikan ke normal
 ```bash
 $ gcloud app instances disable-debug
 ```
