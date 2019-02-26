@@ -408,7 +408,7 @@ state: RUNNABLE
 Supaya GAE Flexible bisa connect via localhost <code>127.0.0.1:5243</code>, copy dan isikan <code>connectionName</code> ke  <code>app.yaml</code> sbb:
 ```bash
 beta_settings:
-  cloud_sql_instances: chetabahana:us-central1:instance-postgres
+  cloud_sql_instances: chetabahana:us-central1:instance-postgres=tcp:5432
 ```
 
 ===Publik IP ===
