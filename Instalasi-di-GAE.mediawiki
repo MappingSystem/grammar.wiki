@@ -491,7 +491,20 @@ To view your application in the web browser run:
 Lihat ''[[Debugging an Instance|https://cloud.google.com/appengine/docs/flexible/python/debugging-an-instance]]''
 ```bash
 $ gcloud app instances enable-debug
+Choosing [product] for service.
 
+Choosing [v1-1] for version.
+
+Choosing [product/v1-1/aef-product-v1--1-85rr] for instance.
+
+About to enable debug mode for instance
+[product/v1-1/aef-product-v1--1-85rr].
+
+Do you want to continue (Y/n)?  y
+
+Waiting for operation [apps/chetabahana/operations/599b6731-9413-4c64-8226-79d8
+d3c581a9] to complete...done.
+Enabling debug mode for instance [product/v1-1/aef-product-v1--1-85rr]...done.
 ```
 Setelah semua OK
 ```bash
