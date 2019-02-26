@@ -439,7 +439,7 @@ Connecting to database with SQL user [saleor].Password for user saleor:
 psql: FATAL:  database "saleor" does not exist
 
 ```
-===Migrasi Data===
+===Tes Koneksi===
 Lihat ''[[|]]''
 ```bash
 get https://dl.google.com/cloudsql/cloud_sql_proxy.linux.amd64 -O cloud_sql_proxy
@@ -451,11 +451,6 @@ source env/bin/activate
 pip install -r requirements.txt
 
 psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
-python manage.py migrate
-python manage.py populatedb
-python manage.py createsuperuser
-python manage.py runserver 
-#http://localhost:8000/admin
 ```
 
 ===Deploy Image===
@@ -531,6 +526,9 @@ tcp6       0      0 :::22                   :::*                    LISTEN
 tcp6       0      0 :::8443                 :::*                    LISTEN
 tcp6       0      0 :::10402                :::*                    LISTEN
 ~$ sudo docker exec -it gaeapp /bin/bash
+root@id:/app# python manage.py migrate
+root@id:/app# manage.py populatedb
+root@id:/app# manage.py createsuperuser
 ```
 
 Setelah semua OK kembalikan ke normal
