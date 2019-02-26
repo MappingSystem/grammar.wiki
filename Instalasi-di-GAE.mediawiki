@@ -422,7 +422,7 @@ Selajutnya Instance kita "Muat Ulang" lalu kita Aktifkan Public IP dan pilih jar
 ```bash
 sql connect at time 2019-02-26 10:42:41.811213+00:00
 ```
-Ulang koneksi
+Simpan perubahan dan ulang koneksi
 ```bash
 ~$ gcloud sql connect instance-postgres
 Whitelisting your IP for incoming connection for 5 minutes...done.
