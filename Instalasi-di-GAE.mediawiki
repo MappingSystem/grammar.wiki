@@ -454,6 +454,25 @@ psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
 ```
 
 ===Deploy Image===
+Lihat ''[[Django’s secret key setting|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]]''
+```bash
+env: flex
+runtime: custom
+service: product
+entrypoint: safe_load(stream)
+manual_scaling:
+  instances: 1
+env_variables:
+  SECRET_KEY: [DJANGO_SECRET_KEY] 
+  ALLOWED_HOSTS: product-dot-chetabahana.appspot.com,www.chetabahana.com
+  DATABASE_URL: postgresql://saleor:saleor@172.17.0.1:5432/saleor
+  DEFAULT_CURRENCY: Rp
+  DEFAULT_COUNTRY: INDONESIA
+  CREATE_IMAGES_ON_DEMAND: False
+beta_settings:
+  cloud_sql_instances: chetabahana:us-central1:instance-postgres=tcp:5432
+```
+
 Lihat 
 ```bash
 $ gcloud app deploy --image-url=gcr.io/chetabahana/saleor:latest --version=v1-1  instances enable-debug
