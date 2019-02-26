@@ -403,12 +403,11 @@ settings:
 state: RUNNABLE
 ```
 
-isikan <code>connectionName</code> di app.yaml:
+Supaya GAE Flexible bisa connect via localhost <code>127.0.0.1:5243</code>, isikan <code>connectionName</code> di app.yaml:
 ```bash
 beta_settings:
   cloud_sql_instances: chetabahana:us-central1:instance-postgres
 ```
-Maka GAE Flexible bisa connect via localhost <code>127.0.0.1:5243</code>
 
 ===Migrasi Data===
 Lihat ''[[|]]''
