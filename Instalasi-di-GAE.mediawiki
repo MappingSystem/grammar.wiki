@@ -458,7 +458,7 @@ python manage.py runserver
 ```
 
 ===Deploy Image===
-Lihat ''[[Debugging an Instance|https://cloud.google.com/appengine/docs/flexible/python/debugging-an-instance]]''
+Lihat 
 ```bash
 $ gcloud app deploy --image-url=gcr.io/chetabahana/saleor:latest --version=v1-1  instances enable-debug
 Services to deploy:
@@ -487,13 +487,16 @@ You can stream logs from the command line by running:
 To view your application in the web browser run:
   $ gcloud app browse -s product
 ```
-
-Setelah semua OK
+===Debug===
+Lihat ''[[Debugging an Instance|https://cloud.google.com/appengine/docs/flexible/python/debugging-an-instance]]''
 ```bash
-$ gcloud app deploy --image-url=gcr.io/chetabahana/saleor:latest --version=v1-1  instances disable-debug
+$ gcloud app instances enable-debug
 
 ```
-
+Setelah semua OK
+```bash
+$ gcloud app instances disable-debug
+```
 ===Dispatch yaml===
 Lihat ''[[|]]''
 
