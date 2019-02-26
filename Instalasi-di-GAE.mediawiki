@@ -334,7 +334,7 @@ manual_scaling:
 ```
 
 ===Database===
-Untuk jalankan Cloud SQL perlu Aktifkan ''Billing'' dan ''[[SQL Admin API|https://console.cloud.google.com/flows/enableapi]]''
+Untuk jalankan Cloud SQL perlu Aktifkan ''[[Billing|https://console.cloud.google.com/project/_/settings?_ga=2.64758191.-1463201083.1549918765]]'' dan ''[[SQL Admin API|https://console.cloud.google.com/flows/enableapi]]''
 
 Lihat ''[[Connecting from App Engine|https://cloud.google.com/sql/docs/postgres/connect-app-engine#connecting_the_flexible_environment_to]]'', juga ''[[flexible-environment|https://cloud.google.com/python/django/flexible-environment]]'', dan ''[[app.yaml|https://gist.github.com/the-vampiire/5248133fa2e0d05928ae7b3194af3d1d]]'', cek intance sbb
 
