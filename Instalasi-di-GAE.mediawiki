@@ -336,7 +336,7 @@ manual_scaling:
 ===Database===
 Untuk jalankan Cloud SQL perlu Aktifkan ''[[Billing|https://console.cloud.google.com/project/_/settings?_ga=2.64758191.-1463201083.1549918765]]'' dan ''[[SQL Admin API|https://console.cloud.google.com/flows/enableapi]]''
 
-Lihat ''[[Connecting from App Engine|https://cloud.google.com/sql/docs/postgres/connect-app-engine#connecting_the_flexible_environment_to]]'', juga ''[[flexible-environment|https://cloud.google.com/python/django/flexible-environment]]'', dan ''[[app.yaml|https://gist.github.com/the-vampiire/5248133fa2e0d05928ae7b3194af3d1d]]'', cek intance sbb
+Lihat ''[[flexible-environment|https://cloud.google.com/python/django/flexible-environment]]'', dan ''[[app.yaml|https://gist.github.com/the-vampiire/5248133fa2e0d05928ae7b3194af3d1d]]'', cek intance sbb
 
 ```bash
 $ gcloud sql connect instance-postgres --user=saleor
@@ -404,8 +404,7 @@ settings:
     component: database
 state: RUNNABLE
 ```
-
-Supaya GAE Flexible bisa connect via localhost <code>127.0.0.1:5243</code>, copy dan isikan <code>connectionName</code> ke  <code>app.yaml</code> sbb:
+Lihat ''[[Connecting from App Engine|https://cloud.google.com/sql/docs/postgres/connect-app-engine#connecting_the_flexible_environment_to]]''. Supaya GAE Flexible bisa connect via localhost <code>127.0.0.1:5243</code>, copy dan isikan nilai <code>connectionName</code> di atas ke  <code>app.yaml</code> sbb:
 ```bash
 beta_settings:
   cloud_sql_instances: chetabahana:us-central1:instance-postgres=tcp:5432
