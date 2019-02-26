@@ -334,16 +334,83 @@ manual_scaling:
 ```
 
 ===Database===
-Lihat ''[[Connecting from App Engine|https://cloud.google.com/sql/docs/postgres/connect-app-engine#connecting_the_flexible_environment_to]]'', juga ''[[flexible-environment|https://cloud.google.com/python/django/flexible-environment]]'', dan ''[[app.yaml|https://gist.github.com/the-vampiire/5248133fa2e0d05928ae7b3194af3d1d]]'', kita setel di app.yaml:
+Lihat ''[[Connecting from App Engine|https://cloud.google.com/sql/docs/postgres/connect-app-engine#connecting_the_flexible_environment_to]]'', juga ''[[flexible-environment|https://cloud.google.com/python/django/flexible-environment]]'', dan ''[[app.yaml|https://gist.github.com/the-vampiire/5248133fa2e0d05928ae7b3194af3d1d]]'', cek intance sbb
+
+```bash
+$ gcloud sql instances describe instance-postgres
+backendType: SECOND_GEN
+connectionName: chetabahana:us-central1:instance-postgres
+databaseVersion: POSTGRES_9_6
+etag: 326a754445644907a9c2fc3954599c801ffbdd802bab1fadcefadcc5ad3045ce
+gceZone: us-central1-c
+instanceType: CLOUD_SQL_INSTANCE
+ipAddresses:
+- ipAddress: 10.59.224.3
+  type: PRIVATE
+kind: sql#instance
+name: instance-postgres
+project: chetabahana
+region: us-central1
+selfLink: https://www.googleapis.com/sql/v1beta4/projects/chetabahana/instances/
+instance-postgres
+serverCaCert:
+  cert: |-
+    -----BEGIN CERTIFICATE-----
+    ...
+    ...
+    -----END CERTIFICATE-----
+  certSerialNumber: '0'
+  commonName: C=US,O=Google\, Inc,CN=Google Cloud SQL Server CA
+  createTime: '2019-02-25T18:07:19.716000+00:00'
+  expirationTime: '2029-02-22T18:08:19.716000+00:00'
+  instance: instance-postgres
+  kind: sql#sslCert
+  sha1Fingerprint: c1eb9bca950838b0fa8474211f80d5f2142866c9
+serviceAccountEmailAddress: hvbaq25vvnfp5bh2caeedqanyq@speckle-umbrella-pg-8.iam
+.gserviceaccount.com
+settings:
+  activationPolicy: NEVER
+  availabilityType: ZONAL
+  backupConfiguration:
+    binaryLogEnabled: false
+    enabled: true
+    kind: sql#backupConfiguration
+    replicationLogArchivingEnabled: false
+    startTime: 23:00
+  dataDiskSizeGb: '10'
+  dataDiskType: PD_SSD
+  ipConfiguration:
+    ipv4Enabled: false
+    privateNetwork: projects/chetabahana/global/networks/default
+  kind: sql#settings
+  locationPreference:
+    kind: sql#locationPreference
+    zone: us-central1-c
+  maintenanceWindow:
+    day: 0
+    hour: 0
+    kind: sql#maintenanceWindow
+  pricingPlan: PER_USE
+  replicationType: SYNCHRONOUS
+  settingsVersion: '14'
+  storageAutoResize: true
+  storageAutoResizeLimit: '0'
+  tier: db-custom-1-3840
+  userLabels:
+    component: database
+state: RUNNABLE
+```
+
+isikan <code>connectionName</code> di app.yaml:
 ```bash
 beta_settings:
-  cloud_sql_instances: instance-postgres
+  cloud_sql_instances: chetabahana:us-central1:instance-postgres
 ```
 Maka GAE bisa connect via localhost <code>127.0.0.1:<TCP_PORT></code>
 
 Lihat ''[[|]]''
 ```bash
-gcloud sql instances describe [YOUR_INSTANCE_NAME]
+gcloud sql instances describe instance-postgres
 psql "host=127.0.0.1 sslmode=disable dbname=saleor user=saleor"
 gcloud sql connect instance-postgres --user=saleor
 python manage.py populatedb 
