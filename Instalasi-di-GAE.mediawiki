@@ -458,11 +458,42 @@ python manage.py runserver
 ```
 
 ===Deploy Image===
-Lihat ''[[|]]''
+Lihat ''[[Debugging an Instance|https://cloud.google.com/appengine/docs/flexible/python/debugging-an-instance]]''
 ```bash
-gcloud app deploy --image-url=gcr.io/chetabahana/saleor:latest
+$ gcloud app deploy --image-url=gcr.io/chetabahana/saleor:latest --version=v1-1  instances enable-debug
+Services to deploy:
+
+descriptor:      [C:\Users\Chetabahana\Project\Google\GAE\Python\product\app.yam
+l]
+source:          [C:\Users\Chetabahana\Project\Google\GAE\Python\product]
+target project:  [chetabahana]
+target service:  [product]
+target version:  [v1-1]
+target url:      [https://product-dot-chetabahana.appspot.com]
+
+
+Do you want to continue (Y/n)?  y
+
+Beginning deployment of service [product]...
+WARNING: Deployment of service [product] will ignore the skip_files field in the
+ configuration file, because the image has already been built.
+Updating service [product] (this may take several minutes)...done.
+Setting traffic split for service [product]...done.
+Deployed service [product] to [https://product-dot-chetabahana.appspot.com]
+
+You can stream logs from the command line by running:
+  $ gcloud app logs tail -s product
+
+To view your application in the web browser run:
+  $ gcloud app browse -s product
+```
+
+Setelah semua OK
+```bash
+$ gcloud app deploy --image-url=gcr.io/chetabahana/saleor:latest --version=v1-1  instances disable-debug
 
 ```
+
 ===Dispatch yaml===
 Lihat ''[[|]]''
 
