@@ -334,15 +334,16 @@ manual_scaling:
 ```
 
 ===Database===
-Lihat [[Connecting from App Engine|https://cloud.google.com/sql/docs/postgres/connect-app-engine#connecting_the_flexible_environment_to]], kita setel di app.yaml:
+Lihat ''[[Connecting from App Engine|https://cloud.google.com/sql/docs/postgres/connect-app-engine#connecting_the_flexible_environment_to]]'', juga ''[[flexible-environment|https://cloud.google.com/python/django/flexible-environment]]'', dan ''[[app.yaml|https://gist.github.com/the-vampiire/5248133fa2e0d05928ae7b3194af3d1d]]'', kita setel di app.yaml:
 ```bash
 beta_settings:
-  cloud_sql_instances: <INSTANCE_CONNECTION_NAME>=tcp:<TCP_PORT>
+  cloud_sql_instances: instance-postgres
 ```
 Maka GAE bisa connect via localhost <code>127.0.0.1:<TCP_PORT></code>
 
 Lihat ''[[|]]''
 ```bash
+gcloud sql instances describe [YOUR_INSTANCE_NAME]
 psql "host=127.0.0.1 sslmode=disable dbname=saleor user=saleor"
 gcloud sql connect instance-postgres --user=saleor
 python manage.py populatedb 
