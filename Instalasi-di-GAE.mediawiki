@@ -430,8 +430,13 @@ Connecting to database with SQL user [postgres].Password for user postgres:
 psql (9.6.10)
 SSL connection (protocol: TLSv1.2, cipher: ECDHE-RSA-AES128-GCM-SHA256, bits: 128, compression: off)
 Type "help" for help.
-
 postgres=> \q
+
+~$ gcloud sql connect instance-postgres --user=saleor
+Whitelisting your IP for incoming connection for 5 minutes...done.
+Connecting to database with SQL user [saleor].Password for user saleor:
+psql: FATAL:  database "saleor" does not exist
+
 ```
 ===Migrasi Data===
 Lihat ''[[|]]''
