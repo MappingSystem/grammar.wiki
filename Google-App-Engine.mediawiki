@@ -126,7 +126,11 @@ Output ''[[shell logs|https://github.com/chetabahana/portfolio/blob/master/shell
 ===Service: Frontstore===
 
 ===Service: Reverse Proxy===
+Untuk Frontend diluar Aplikasi Saleor seperti di Tutorial Wordpress tidak akan dilakukan di GAE.
 
+Hal ini dikarenakan dia memerlukan instance MySQL di Cloud SQL sementara kita sudah pasang Postgres sehingga biaya database tidak akan efektif karena fungsinya secara keseluruhan hanya sebagai penunjang saja. 
+
+Solusinya kita pasang di GCE dalam satu localhost dengan database nya. Namun supaya berada dalam domain maka tampilan akan tetap dimunculkan via disptach di GAE dengan memasang Reverse Proxy.
 
 ==''Referensi''==
 * [[Run WordPress on GAE standard|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]
