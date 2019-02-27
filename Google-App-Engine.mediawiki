@@ -128,8 +128,7 @@ sh install.sh
 Output ''[[shell logs|https://github.com/chetabahana/portfolio/blob/master/shell.logs]]''
 
 ===Service: Frontstore===
-Untuk Frontend dari Fronstore kita pakai ''Build Image'' spt yang sudah dibahas di
- ''[[Instalasi-di-GAE#deploy-image|Instalasi di GAE]]''
+Untuk Frontend dari Fronstore kita pakai ''Build Image'' spt yang sudah dibahas di ''[[Instalasi-di-GAE#deploy-image|Instalasi di GAE]]''
 
 Seperti halnya [[Google-App-Engine#service-portfolio|Portfolio]] kita akan tampilkan ''[[Google-App-Engine#dispatch|via disptach di GAE]]'' dengan menyetel template halaman sesuai halaman utama.
 ===Service: Reverse Proxy===
