@@ -44,7 +44,7 @@ Alih-alih, identifikasi bagian-bagian aplikasi Anda yang membutuhkan lebih banya
 Setelah Anda mengidentifikasi bagian-bagian ini dari aplikasi Anda, buat layanan App Engine kecil yang menggunakan lingkungan fleksibel untuk menangani hanya bagian-bagian itu. Layanan Anda yang ada yang berjalan di lingkungan standar dapat memanggil layanan lain menggunakan HTTP, Cloud Tasks (beta), atau Cloud Pub / Sub.
 Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/docs/flexible/python/flexible-for-standard-users]]''.
 
-==Via <code>Source Code</code>==
+==Via Source Code==
 Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#prerequisites]]
 * Python 3.5 or later
 * Version 10 or later
@@ -317,7 +317,7 @@ Using 1 worker with 2048MB memory limit
 (.venv) ~/MYAPP$  python manage.py runserver
 ```
 
-==Via Image==
+==Via Build Image==
 [[<img src=https://cloud.google.com/sql/images/proxyconnection.svg>|https://cloud.google.com/sql/docs/postgres/sql-proxy]]
 
 ===Database===
