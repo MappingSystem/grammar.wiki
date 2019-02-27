@@ -2,6 +2,8 @@ Sesi ini kita akan kupas tentang cara mempersiapkan [[Intalasi Saleor - Docker|h
 ==Membuat Aplikasi==
 Langkah selanjutnya kita siapkan image untuk kita upload ke Google Kubernetes Engine (GKE). GKE ini dapat menerima image dari docker, untuk itu kita clone projek kita di GitHub sebagai berikut:
 
+[[<img src=https://cloud.google.com/compute/images/containers-gce-process.png>|https://cloud.google.com/compute/docs/containers/deploying-containers]]<br>
+
 ===Update===
 ```python
 gcloud components update
