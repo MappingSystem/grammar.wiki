@@ -51,7 +51,7 @@ dispatch:
     service: product
 
   # Send to wordpress
-  - url: "*/wordpress/*"
+  - url: "*/blog/*"
     service: wordpress
 
   # Send to reverse-proxy
