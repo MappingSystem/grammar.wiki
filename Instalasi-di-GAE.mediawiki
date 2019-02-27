@@ -45,7 +45,7 @@ Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/in
 * Version 10 or later
 * PostgreSQL version 9.4 or above
 
-===Source Code===
+===Deploy Code===
 http://toguko.com/blog/install-saleor-e-commerce.html
 ```bash
 gcloud init
@@ -314,6 +314,66 @@ Using 1 worker with 2048MB memory limit
 ==Via Build Image==
 [[<img src=https://cloud.google.com/sql/images/proxyconnection.svg>|https://cloud.google.com/sql/docs/postgres/sql-proxy]]
 
+===Deploy Image===
+Setelan <code>app.yaml</code> lihat:
+* ''[[Gen - Config|https://cloud.google.com/sdk/gcloud/reference/beta/app/gen-config]]''
+* ''[[Runtimes - Custom|https://cloud.google.com/appengine/docs/flexible/custom-runtimes/]]''
+* ''[[Resources - Three Simple Steps|https://medium.com/google-cloud/three-simple-steps-to-save-costs-when-prototyping-with-app-engine-flexible-environment-104fc6736495#5e8c]]''
+* ''[[Resources - f1-micro Bursting|https://cloud.google.com/compute/docs/machine-types#sharedcore]]''
+* ''[[Env Variables - Django’s Secret key setting|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]]''
+* ''[[Env Variables - PostgreSQL Users|https://cloud.google.com/sql/docs/mysql/create-manage-users]]'' untuk ubah default <code>saleor</code>: ''[[user/password|https://console.cloud.google.com/sql/instances/instance-postgres/users]]'', dan ''[[database|https://console.cloud.google.com/sql/instances/instance-postgres/databases]]''
+```bash
+env: flex
+runtime: custom
+service: product
+entrypoint: safe_load(stream)
+manual_scaling:
+  instances: 1
+resources:
+  cpu: 0.2
+  memory_gb: 0.60
+  disk_size_gb: 10
+env_variables:
+  SECRET_KEY: [DJANGO_SECRET_KEY] 
+  ALLOWED_HOSTS: product-dot-chetabahana.appspot.com,www.chetabahana.com
+  DATABASE_URL: postgresql://saleor:saleor@172.17.0.1:5432/saleor
+  DEFAULT_CURRENCY: Rp
+  DEFAULT_COUNTRY: INDONESIA
+  CREATE_IMAGES_ON_DEMAND: False
+beta_settings:
+  cloud_sql_instances: chetabahana:us-central1:instance-postgres=tcp:5432
+```
+
+Lihat 
+```bash
+$ gcloud app deploy --image-url=gcr.io/chetabahana/saleor:latest --version=v1-1
+Services to deploy:
+
+descriptor:      [C:\Users\Chetabahana\Project\Google\GAE\Python\product\app.yam
+l]
+source:          [C:\Users\Chetabahana\Project\Google\GAE\Python\product]
+target project:  [chetabahana]
+target service:  [product]
+target version:  [v1-1]
+target url:      [https://product-dot-chetabahana.appspot.com]
+
+
+Do you want to continue (Y/n)?  y
+
+Beginning deployment of service [product]...
+WARNING: Deployment of service [product] will ignore the skip_files field in the
+ configuration file, because the image has already been built.
+Updating service [product] (this may take several minutes)...done.
+Setting traffic split for service [product]...done.
+Deployed service [product] to [https://product-dot-chetabahana.appspot.com]
+
+You can stream logs from the command line by running:
+  $ gcloud app logs tail -s product
+
+To view your application in the web browser run:
+  $ gcloud app browse -s product
+```
+
 ===Database===
 Untuk jalankan Cloud SQL perlu Aktifkan ''[[Billing|https://console.cloud.google.com/project/_/settings]]'' dan ''[[SQL Admin API|https://console.cloud.google.com/flows/enableapi]]''
 
@@ -431,66 +491,15 @@ pip install -r requirements.txt
 psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
 ```
 
-===Deploy Image===
-Setelan <code>app.yaml</code> lihat:
-* ''[[Gen - Config|https://cloud.google.com/sdk/gcloud/reference/beta/app/gen-config]]''
-* ''[[Runtimes - Custom|https://cloud.google.com/appengine/docs/flexible/custom-runtimes/]]''
-* ''[[Resources - Three Simple Steps|https://medium.com/google-cloud/three-simple-steps-to-save-costs-when-prototyping-with-app-engine-flexible-environment-104fc6736495#5e8c]]''
-* ''[[Resources - f1-micro Bursting|https://cloud.google.com/compute/docs/machine-types#sharedcore]]''
-* ''[[Env Variables - Django’s Secret key setting|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]]''
-* ''[[Env Variables - PostgreSQL Users|https://cloud.google.com/sql/docs/mysql/create-manage-users]]'' untuk ubah default <code>saleor</code>: ''[[user/password|https://console.cloud.google.com/sql/instances/instance-postgres/users]]'', dan ''[[database|https://console.cloud.google.com/sql/instances/instance-postgres/databases]]''
+
+===Start/Stop Instance===
 ```bash
-env: flex
-runtime: custom
-service: product
-entrypoint: safe_load(stream)
-manual_scaling:
-  instances: 1
-resources:
-  cpu: 0.2
-  memory_gb: 0.60
-  disk_size_gb: 10
-env_variables:
-  SECRET_KEY: [DJANGO_SECRET_KEY] 
-  ALLOWED_HOSTS: product-dot-chetabahana.appspot.com,www.chetabahana.com
-  DATABASE_URL: postgresql://saleor:saleor@172.17.0.1:5432/saleor
-  DEFAULT_CURRENCY: Rp
-  DEFAULT_COUNTRY: INDONESIA
-  CREATE_IMAGES_ON_DEMAND: False
-beta_settings:
-  cloud_sql_instances: chetabahana:us-central1:instance-postgres=tcp:5432
+$ gcloud app deploy --version dev
+$ gcloud app versions stop dev
 ```
 
-Lihat 
-```bash
-$ gcloud app deploy --image-url=gcr.io/chetabahana/saleor:latest --version=v1-1
-Services to deploy:
-
-descriptor:      [C:\Users\Chetabahana\Project\Google\GAE\Python\product\app.yam
-l]
-source:          [C:\Users\Chetabahana\Project\Google\GAE\Python\product]
-target project:  [chetabahana]
-target service:  [product]
-target version:  [v1-1]
-target url:      [https://product-dot-chetabahana.appspot.com]
-
-
-Do you want to continue (Y/n)?  y
-
-Beginning deployment of service [product]...
-WARNING: Deployment of service [product] will ignore the skip_files field in the
- configuration file, because the image has already been built.
-Updating service [product] (this may take several minutes)...done.
-Setting traffic split for service [product]...done.
-Deployed service [product] to [https://product-dot-chetabahana.appspot.com]
-
-You can stream logs from the command line by running:
-  $ gcloud app logs tail -s product
-
-To view your application in the web browser run:
-  $ gcloud app browse -s product
-```
 ==Debug==
+===Enable Debug===
 Lihat ''[[Debugging an Instance|https://cloud.google.com/appengine/docs/flexible/python/debugging-an-instance]]''
 ```bash
 $ gcloud app instances enable-debug
@@ -509,6 +518,7 @@ Waiting for operation [apps/chetabahana/operations/599b6731-9413-4c64-8226-79d8
 d3c581a9] to complete...done.
 Enabling debug mode for instance [product/v1-1/aef-product-v1--1-85rr]...done.
 ```
+===Akses SSH===
 Akses SSH di ''[[Halaman Instance|https://console.cloud.google.com/appengine/instances]]'', pilih servisnya. 
 ```bash
 ~$ sudo docker ps
@@ -541,11 +551,6 @@ root@id:/app# manage.py createsuperuser
 Setelah semua OK kembalikan ke normal
 ```bash
 $ gcloud app instances disable-debug
-```
-Star/Stop Instance
-```bash
-$ gcloud app deploy --version dev
-$ gcloud app versions stop dev
 ```
 
 ==Referensi==
