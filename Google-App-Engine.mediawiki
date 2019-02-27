@@ -1,3 +1,4 @@
+Pada sesi ini kita akan bahas tentang cara tampilkan Frontend di GAE.
 __TOC__
 
 ==Layanan==
