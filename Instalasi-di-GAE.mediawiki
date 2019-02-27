@@ -45,7 +45,7 @@ Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/in
 * Version 10 or later
 * PostgreSQL version 9.4 or above
 
-===Instal NVM===
+===Source Code===
 http://toguko.com/blog/install-saleor-e-commerce.html
 ```bash
 gcloud init
@@ -142,7 +142,7 @@ stable -> 10.15 (-> v10.15.1) (default)
 iojs -> N/A (default)
 ```
 
-===Instal venv===
+Virtual Environtment
 ```bash
 ********************************************************************************
 You are running pip as root. Note that that your Cloud Shell machine is ephemeral
@@ -160,7 +160,7 @@ $git clone https://github.com/mirumee/saleor.git MYAPP && cd MYAPP
 (.venv) ~/MYAPP$ pip install pip --upgrade
 (.venv) ~/MYAPP$ pip install -r requirements.txt
 ```
-===Instal PostgreSQL===
+===Database===
 Lihat [[install-and-use-postgresql|https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-16-04]]
 ```bash
 (.venv) ~/MYAPP$ sudo apt-get update
@@ -258,8 +258,7 @@ Running migrations:
   Applying social_django.0007_code_timestamp... OK
   Applying social_django.0008_partial_timestamp... OK
 ```
-
-===Instal Frontend===
+Upload Data
 ```bash
 (.venv) ~/MYAPP$ npm i webpack -g
 /usr/local/nvm/versions/node/v10.14.2/bin/webpack -> /usr/local/nvm/versions/node/v10.14.2/lib/node_modules/webpack/bin/webpack.js
