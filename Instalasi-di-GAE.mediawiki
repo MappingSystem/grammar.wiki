@@ -7,18 +7,14 @@ App Engine secara otomatis berskala tergantung pada lalu lintas aplikasi Anda da
 
 GAE sedia bahasa populer seperti Java, PHP, Node.js, Python, C #, .Net, Ruby dan Go. Di GAE ini kita akan pilih dengan bahasa Python, untuk kenal lebih jauh Anda bisa simak ''[[GAE Python - Tutorial|https://codelabs.developers.google.com/codelabs/cloud-app-engine-python/]]''.
 
-===Fungsi Web===
+* Sebagai Fungsi Web: App Engine menyediakan lingkungan standar, yang memungkinkan Anda menjalankan aplikasi di lingkungan yang aman dan  mendistribusikan permintaan di beberapa server, dan mengukur server untuk memenuhi permintaan lalu lintas. 
+
 [[<img src=https://cloud.google.com/images/appengine/modern-web-applications.svg>|https://cloud.google.com/solutions/web-serving-overview#app-engine]]
 
-App Engine menyediakan lingkungan standar, yang memungkinkan Anda menjalankan aplikasi di lingkungan yang aman dan  mendistribusikan permintaan di beberapa server, dan mengukur server untuk memenuhi permintaan lalu lintas. 
-
-===Mobile Backend===
+* Sebagai Backend Aplikasi Mobile: Aplikasi Anda berjalan di lingkungannya sendiri yang aman dan andal yang tidak tergantung pada perangkat keras, sistem operasi, atau lokasi fisik server. 
 [[<img src=https://cloud.google.com/images/appengine/modern-web-applications.svg>|https://cloud.google.com/appengine/]]
 [[<https://cloud.google.com/images/appengine/scalable-mobile-backends.svg>|https://cloud.google.com/solutions/mobile/mobile-app-backend-services/]]
 
-Aplikasi Anda berjalan di lingkungannya sendiri yang aman dan andal yang tidak tergantung pada perangkat keras, sistem operasi, atau lokasi fisik server. 
-
-==Memilih GAE==
 GAE memberikan dua jenis layanan yaitu ''[[Standard|https://cloud.google.com/appengine/docs/standard/]]'' dan ''[[Flexible|https://cloud.google.com/appengine/docs/flexible/]]''. Kedua lingkungan menyediakan Anda dengan infrastruktur penerapan, penyajian, dan penskalaan App Engine. 
 
 ''[[Perbedaan utama|https://cloud.google.com/appengine/docs/the-appengine-environments#comparing_high-level_features]]'' adalah cara lingkungan menjalankan aplikasi Anda, bagaimana aplikasi Anda mengakses layanan eksternal, bagaimana Anda menjalankan aplikasi Anda secara lokal, dan bagaimana skala aplikasi Anda. 
