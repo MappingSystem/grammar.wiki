@@ -29,6 +29,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
 * [[Penyetelan Aplikasi]]
    * [[Setel Domain]]
    * [[Setel Database]]
+   * [[Setel Firewall]]
    * [[Setel Penerusan]]
    * [[Setel Tema Halaman]]
    * [[Setel Cara Pembayaran]]
