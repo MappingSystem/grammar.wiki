@@ -46,7 +46,7 @@ dispatch:
   - url: "*/konsep/portfolio/*"
     service: portfolio
 
-  # Send to product
+  # Send to Frontstore
   - url: "*/product/*"
     service: product
 
@@ -63,7 +63,7 @@ dispatch:
     service: default
 ```
 ==Service==
-===Service: Default===
+===Default===
 File app.yaml
 ```bash
 runtime: python37
@@ -86,7 +86,7 @@ handlers:
   script: auto
 ```
 
-===Service: Portfolio===
+===Portfolio===
 File [[app.yaml|https://github.com/chetabahana/portfolio/blob/master/app.yaml]]
 ```bash
 runtime: python27
@@ -135,7 +135,7 @@ sh install.sh
 ```
 Output ''[[shell logs|https://github.com/chetabahana/portfolio/blob/master/shell.logs]]''
 
-===Service: Frontstore===
+===Frontstore===
 Untuk Frontend dari Fronstore kita pakai ''Build Image''. 
 
 Kita sudah bahas di ''[[Instalasi-di-GAE#deploy-image|Instalasi di GAE]]'' jika pemasangan tidak dapat dilakukan di GAE Standard. Jadi kita pasang di GAE Flexible supaya transaksi bisa dilakukan dalam satu host.
@@ -151,7 +151,7 @@ Solusi yang dapat dilakukan agar tidak perlu pasang instance MySQL adalah:
 * ''[[Pasang di GAE|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]'' dengan ''[[PostgreSQL for WordPress (PG4WP)|https://wordpress.org/plugins/postgresql-for-wordpress/]]''
 * ''[[Pasang di GCE|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Google-Compute-Engine]]'' dengan database nya dalam satu localhost . 
 
-===Service: Reverse Proxy===
+===Reverse Proxy===
 Sepanjang bisa  dilakukan maka sebaiknya aplikasi dipasang di GAE Standard. 
 
 Apabila tidak bisa maka jika tidak harus pasang di GAE Fleksibel (misal tidak perlu transaksi di domain utama), akan lebih hemat jika dilakukan pakai type ''[[GCE yang Always Free|https://cloud.google.com/free/docs/gcp-free-tier#always-free-usage-limits]]'' dan disetel sbb:
