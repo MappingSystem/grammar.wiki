@@ -125,7 +125,7 @@ Output ''[[shell logs|https://github.com/chetabahana/portfolio/blob/master/shell
 
 ===Service: Frontstore===
 
-===Service: Wordpress===
+===Service: Reverse Proxy===
 
 
 ==''Referensi''==
