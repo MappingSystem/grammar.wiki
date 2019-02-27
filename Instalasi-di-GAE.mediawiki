@@ -547,14 +547,15 @@ Setelah semua OK kembalikan ke normal
 $ gcloud app instances disable-debug
 ```
 
-===Stop Instance===
-==GAE Instance==
+==Stop Instance==
+
+===GAE Instance===
 ```bash
 $ gcloud app deploy --version dev
 $ gcloud app versions stop dev
 ```
 
-==Cloud SQL Instance==
+===Cloud SQL Instance===
 
 ==Referensi==
 * [[GAE app.yaml|https://cloud.google.com/appengine/docs/standard/python3/config/appref]]
