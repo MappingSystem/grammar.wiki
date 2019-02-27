@@ -128,7 +128,10 @@ sh install.sh
 Output ''[[shell logs|https://github.com/chetabahana/portfolio/blob/master/shell.logs]]''
 
 ===Service: Frontstore===
+Untuk Frontend dari Fronstore kita pakai ''Build Image'' spt yang sudah dibahas di
+ ''[[Instalasi-di-GAE#deploy-image|Instalasi di GAE]]''
 
+Seperti halnya [[Google-App-Engine#service-portfolio|Portfolio]] kita akan tampilkan ''[[Google-App-Engine#dispatch|via disptach di GAE]]'' dengan menyetel template halaman sesuai halaman utama.
 ===Service: Reverse Proxy===
 Salah satu kelebihan dari GAE Standar adalah kita bisa setel ''[[Batas Biaya Harian|https://cloud.google.com/appengine/docs/standard/python/console/#setting_a_spending_limit]]''. Karenanya untuk memperkaya Site maka diluar Frontend dari [[Google-App-Engine#service-portfolio|Portfolio]] dan [[Google-App-Engine#Service_Frontstore|Frontstore]] kita perlu pasang juga untuk menampilkan layanan lain seperti Blog, Panduan dll.
 
