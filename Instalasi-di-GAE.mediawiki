@@ -312,6 +312,8 @@ Using 1 worker with 2048MB memory limit
 ```
 
 ==Via Build Image==
+Build image adalah biner yang dibuat dari Source Code via [[Docker|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-itu-Docker]] dan dijalankan via Kontainer di GAE. Koneksi ke Database dilakukan via Cloud Proxy seperti terlihat di bagan berikut.
+
 [[<img src=https://cloud.google.com/sql/images/proxyconnection.svg>|https://cloud.google.com/sql/docs/postgres/sql-proxy]]
 
 ===Deploy Image===
