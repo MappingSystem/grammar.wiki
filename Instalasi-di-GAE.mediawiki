@@ -1,4 +1,4 @@
-Sesi ini kita akan kupas tentang cara mempersiapkan [[Instalasi Saleor - Linux|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#installation]] di [[GAE|https://en.wikipedia.org/wiki/Google_App_Engine]]
+Sesi ini kita akan kupas tentang cara mempersiapkan Instalasi [[Saleor - Linux|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Saleor]] di [[GAE|https://en.wikipedia.org/wiki/Google_App_Engine]]
 __TOC__
 ==Apa Itu GAE==
 Prinsipnya GAE adalah layanan untuk membangun dan menggunakan aplikasi sehingga dapat fokus hanya pada penulisan kode tanpa khawatir mengelola infrastruktur yang mendasarinya.
