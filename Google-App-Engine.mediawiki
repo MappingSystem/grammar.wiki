@@ -42,13 +42,17 @@ dispatch:
   - url: "*/img/favicon.ico"
     service: default
 
+  # Send to portfolio
+  - url: "*/konsep/portfolio/*"
+    service: portfolio
+
   # Send to product
   - url: "*/product/*"
     service: product
 
-  # Send to portfolio
-  - url: "*/konsep/portfolio/*"
-    service: portfolio
+  # Send to wordpress
+  - url: "*/wordpress/*"
+    service: wordpress
 
   # Default service serves simple hostname request.
   - url: "www.chetabahana.com/*"
