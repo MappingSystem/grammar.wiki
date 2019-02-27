@@ -134,6 +134,8 @@ Solusi yang dapat dilakukan agar tidak perlu pasang instance MySQL adalah:
 * ''[[Pasang di GAE|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]'' dengan ''[[PostgreSQL for WordPress (PG4WP)|https://wordpress.org/plugins/postgresql-for-wordpress/]]''
 * ''[[Pasang di GCE|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Google-Compute-Engine]]'' dengan database nya dalam satu localhost . 
 
+Dari kedua solusi ini maka yang paling mudah adalah yang pertama tapi jika dilihat dari segi biaya maka solusi kedua lebih hemat karena bisa pakai type GCE yang Always Free.
+
 Namun untuk solusi yang kedua supaya Frontend nya berada dalam domain maka tampilan akan tetap dimunculkan via disptach di GAE dengan memasang ''[[Reverse Proxy|https://github.com/bechurch/reverse-proxy-demo]]'' atau ''[[https proxy|https://medium.com/@mlowicki/http-s-proxy-in-golang-in-less-than-100-lines-of-code-6a51c2f2c38c]]''.
 
 ==''Referensi''==
