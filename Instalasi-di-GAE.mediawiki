@@ -317,7 +317,6 @@ Using 1 worker with 2048MB memory limit
 ```
 
 ==Via Image==
-Lihat ''[[custom runtimes|https://cloud.google.com/appengine/docs/flexible/custom-runtimes/]]'' dan ''[[app gen-config|https://cloud.google.com/sdk/gcloud/reference/beta/app/gen-config]]''
 [[<img src=https://cloud.google.com/sql/images/proxyconnection.svg>|https://cloud.google.com/sql/docs/postgres/sql-proxy]]
 
 ===Database===
@@ -439,9 +438,13 @@ psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
 ```
 
 ===Deploy Image===
-* Lihat ''[[Three Simple Steps|https://medium.com/google-cloud/three-simple-steps-to-save-costs-when-prototyping-with-app-engine-flexible-environment-104fc6736495#5e8c]]''
-* Lihat ''[[Django’s secret key setting|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]]''
-* Lihat ''[[PostgreSQL Users|https://cloud.google.com/sql/docs/mysql/create-manage-users]]'' untuk ubah default <code>saleor</code>: ''[[user/password|https://console.cloud.google.com/sql/instances/instance-postgres/users]]'', dan ''[[database|https://console.cloud.google.com/sql/instances/instance-postgres/databases]]''
+Setelan <code>app.yaml</code> lihat:
+* ''[[Gen - Config|https://cloud.google.com/sdk/gcloud/reference/beta/app/gen-config]]''
+* ''[[Runtimes - Custom|https://cloud.google.com/appengine/docs/flexible/custom-runtimes/]]''
+* ''[[Resources - Three Simple Steps|https://medium.com/google-cloud/three-simple-steps-to-save-costs-when-prototyping-with-app-engine-flexible-environment-104fc6736495#5e8c]]''
+* ''[[Resources - f1-micro Bursting|https://cloud.google.com/compute/docs/machine-types#sharedcore]]''
+* ''[[Env Variables - Django’s Secret key setting|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]]''
+* ''[[Env Variables - PostgreSQL Users|https://cloud.google.com/sql/docs/mysql/create-manage-users]]'' untuk ubah default <code>saleor</code>: ''[[user/password|https://console.cloud.google.com/sql/instances/instance-postgres/users]]'', dan ''[[database|https://console.cloud.google.com/sql/instances/instance-postgres/databases]]''
 ```bash
 env: flex
 runtime: custom
@@ -450,8 +453,8 @@ entrypoint: safe_load(stream)
 manual_scaling:
   instances: 1
 resources:
-  cpu: .5
-  memory_gb: 0.18
+  cpu: 0.2
+  memory_gb: 0.60
   disk_size_gb: 10
 env_variables:
   SECRET_KEY: [DJANGO_SECRET_KEY] 
