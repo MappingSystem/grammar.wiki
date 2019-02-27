@@ -391,8 +391,7 @@ beta_settings:
   cloud_sql_instances: chetabahana:us-central1:instance-postgres=tcp:5432
 ```
 
-===Publik IP ===
-Untuk Aktifkan Publik IP 
+Privat/Publik IP
 ```bash
 $ gcloud sql connect instance-postgres
 Whitelisting your IP for incoming connection for 5 minutes...done.
@@ -418,7 +417,7 @@ Connecting to database with SQL user [saleor].Password for user saleor:
 psql: FATAL:  database "saleor" does not exist
 
 ```
-===Tes Koneksi===
+Tes Koneksi
 Lihat ''[[|]]''
 ```bash
 get https://dl.google.com/cloudsql/cloud_sql_proxy.linux.amd64 -O cloud_sql_proxy
