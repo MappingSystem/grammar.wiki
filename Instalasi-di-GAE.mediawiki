@@ -555,7 +555,7 @@ $ gcloud app deploy --version dev
 $ gcloud app versions stop dev
 ```
 
-===Cloud SQL Instance===
+===Cloud SQL===
 
 ==Referensi==
 * [[GAE app.yaml|https://cloud.google.com/appengine/docs/standard/python3/config/appref]]
