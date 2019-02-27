@@ -138,6 +138,7 @@ Output ''[[shell logs|https://github.com/chetabahana/portfolio/blob/master/shell
 
 ===Frontstore===
 Untuk Frontend dari Fronstore kita pakai ''Build Image''. 
+
 [[<img src=https://cloud.google.com/compute/images/containers-gce-process.png>|https://cloud.google.com/compute/docs/containers/deploying-containers]]<br>
 
 Kita sudah bahas di ''[[Instalasi-di-GAE#deploy-image|Instalasi di GAE]]'' jika pemasangan tidak dapat dilakukan di GAE Standard. Jadi kita pasang di GAE Flexible supaya transaksi bisa dilakukan dalam satu host.
