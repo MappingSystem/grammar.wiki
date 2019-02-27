@@ -27,7 +27,7 @@ Layanan tersedia untuk ''[[Region|https://cloud.google.com/appengine/docs/locati
 [13] us-west2      (supports standard and flexible)
 ```
 
-==Setelan URL==
+==Setelan==
 
 ===Limit Aplikasi===
 Jumlah [[limit services and versi|https://cloud.google.com/appengine/docs/standard/python/an-overview-of-app-engine#limits]]
@@ -35,7 +35,7 @@ Jumlah [[limit services and versi|https://cloud.google.com/appengine/docs/standa
 * Maksimum versi per aplikasi: 15 (Gratis), 210 (Berbayar)
 * Maksimum Instance per manual/basic: 20 (Gratis), 25 (Berbayar), 200 (Berbayar kusus us-central)
 
-===Dispatch===
+===Dispatch URL===
 ```bash
 #gcloud app deploy dispatch.yaml
 dispatch:
