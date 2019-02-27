@@ -492,12 +492,6 @@ psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
 ```
 
 
-===Start/Stop Instance===
-```bash
-$ gcloud app deploy --version dev
-$ gcloud app versions stop dev
-```
-
 ==Debug==
 ===Enable Debug===
 Lihat ''[[Debugging an Instance|https://cloud.google.com/appengine/docs/flexible/python/debugging-an-instance]]''
@@ -552,6 +546,15 @@ Setelah semua OK kembalikan ke normal
 ```bash
 $ gcloud app instances disable-debug
 ```
+
+===Stop Instance===
+==GAE Instance==
+```bash
+$ gcloud app deploy --version dev
+$ gcloud app versions stop dev
+```
+
+==Cloud SQL Instance==
 
 ==Referensi==
 * [[GAE app.yaml|https://cloud.google.com/appengine/docs/standard/python3/config/appref]]
