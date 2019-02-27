@@ -126,11 +126,12 @@ Output ''[[shell logs|https://github.com/chetabahana/portfolio/blob/master/shell
 ===Service: Frontstore===
 
 ===Service: Reverse Proxy===
-Frontend diluar Aplikasi Saleor kita perlu pasang seperti di ''[[Tutorial Wordpress|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]''.
+Untuk perkaya Site maka diluar [[Service: Frontstore|Aplikasi Saleor]] kita perlu pasang Frontend seperti Blog, Team dll.
 
-Hal ini dikarenakan dia memerlukan instance MySQL di Cloud SQL sementara kita sudah pasang Postgres sehingga biaya database tidak akan efektif karena fungsinya secara keseluruhan hanya sebagai penunjang saja. 
+Hal ini dikarenakan dia memerlukan instance MySQL di Cloud SQL sementara kita sudah pasang Postgres sehingga ongkosnya tidak akan efektif karena fungsinya secara keseluruhan hanya sebagai penunjang saja. 
 
-Solusinya kita ''[[Pasang di GCE|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Google-Compute-Engine]]'' dalam satu localhost dengan database nya. Namun supaya berada dalam domain maka tampilan akan tetap dimunculkan via disptach di GAE dengan memasang Reverse Proxy.
+Solusi yang dapat dilakukan adalah 
+* ''[[Pasang di GAE|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]'' dengan [[PostgreSQL for WordPress (PG4WP)|https://wordpress.org/plugins/postgresql-for-wordpress/]]
+* ''[[Pasang di GCE|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Google-Compute-Engine]]'' dalam satu localhost dengan database nya. Namun supaya berada dalam domain maka tampilan akan tetap dimunculkan via disptach di GAE dengan memasang ''[[Reverse Proxy|https://github.com/bechurch/reverse-proxy-demo]]'' atau ''[[https proxy|https://medium.com/@mlowicki/http-s-proxy-in-golang-in-less-than-100-lines-of-code-6a51c2f2c38c]]''.
 
 ==''Referensi''==
-* [[PostgreSQL for WordPress (PG4WP)|https://wordpress.org/plugins/postgresql-for-wordpress/]]
