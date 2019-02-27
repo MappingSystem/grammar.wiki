@@ -1,6 +1,7 @@
 Pada sesi ini kita kan bahas secara detil tentang ''[[Saleor - Aplikasi eCommerce|https://getsaleor.com/]]''.
 __TOC__
 ==Arsitektur==
+Sampel: https://www.prettygreen.com/
 ==Konfigurasi==
 ==Upgrade==
 ==Maintenance==
