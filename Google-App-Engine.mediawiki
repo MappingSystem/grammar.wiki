@@ -54,6 +54,10 @@ dispatch:
   - url: "*/wordpress/*"
     service: wordpress
 
+  # Send to reverse-proxy
+  - url: "*/ansible/*"
+    service: proxy
+
   # Default service serves simple hostname request.
   - url: "www.chetabahana.com/*"
     service: default
