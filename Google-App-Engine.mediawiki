@@ -126,7 +126,7 @@ Output ''[[shell logs|https://github.com/chetabahana/portfolio/blob/master/shell
 ===Service: Frontstore===
 
 ===Service: Reverse Proxy===
-Untuk perkaya Site maka diluar [[Service: Frontstore|Aplikasi Saleor]] kita perlu pasang Frontend seperti Blog, Team dll.
+Untuk perkaya Site maka diluar [[#Service_Frontstore|Aplikasi Saleor]] kita perlu pasang Frontend seperti Blog, Team dll.
 
 Hal ini dikarenakan dia memerlukan instance MySQL di Cloud SQL sementara kita sudah pasang Postgres sehingga ongkosnya tidak akan efektif karena fungsinya secara keseluruhan hanya sebagai penunjang saja. 
 
