@@ -30,7 +30,7 @@ Selain ''[[Python library|https://docs.python.org/3/library/]]'' secara umum kit
 ===Flexibel GAE===
 Untuk memberi Anda lebih banyak opsi, App Engine menawarkan lingkungan yang fleksibel. Saat Anda menggunakan lingkungan yang fleksibel, aplikasi Anda berjalan pada mesin Compute Engine yang dapat dikonfigurasi, tetapi App Engine mengelola lingkungan hosting untuk Anda. 
 
-Ini berarti bahwa Anda dapat menggunakan runtimes tambahan, termasuk runtimes khusus, untuk pilihan bahasa pemrograman lainnya. Anda juga dapat memanfaatkan beberapa fleksibilitas yang ditawarkan Compute Engine, seperti memilih dari berbagai opsi CPU dan memori.
+Ini berarti bahwa Anda dapat menggunakan runtimes tambahan, termasuk runtimes khusus, untuk pilihan bahasa pemrograman lainnya. Anda juga dapat memanfaatkan beberapa fleksibilitas yang ditawarkan Compute Engine, seperti memilih dari berbagai [[Opsi CPU dan memori|https://cloud.google.com/compute/docs/instances/creating-instance-with-custom-machine-type]].
 
 Lingkungan yang fleksibel dimaksudkan untuk ''[[melengkapi lingkungan standar|https://stackoverflow.com/a/47324010/4058484]]''. Jika Anda memiliki aplikasi yang sudah berjalan di lingkungan standar, biasanya tidak perlu untuk memigrasi seluruh aplikasi ke lingkungan yang fleksibel.
 
