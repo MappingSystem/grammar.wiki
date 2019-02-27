@@ -234,11 +234,9 @@ Untuk melihat harga masing layanan kita bisa lihat di ''[[Price List|https://clo
 
 Berikut ini kita bahas masing² komponen biaya yang terkait dengan Database.
 
-===Cluster===
+===GCE===
 ===Cloud SQL===
-===Load Balancing===
-* Pertimbangkan ''[[biaya load balancing|https://cloud.google.com/compute/pricing#lb/]]'' sebelum menggunakan.
-* Untuk menghemat bisa lakukan ''[[balancing dengan Nginx|https://cloud.google.com/community/tutorials/https-load-balancing-nginx]]''
+===Kubernetes===
 
 ==Referensi==
 * [[PostgreSQL server configuration|https://www.postgresql.org/docs/9.6/static/runtime-config.html]]
