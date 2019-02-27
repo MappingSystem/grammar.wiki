@@ -146,7 +146,7 @@ Solusi yang dapat dilakukan agar tidak perlu pasang instance MySQL adalah:
 * ''[[Pasang di GCE|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Google-Compute-Engine]]'' dengan database nya dalam satu localhost . 
 
 ===Service: Reverse Proxy===
-Dari kedua solusi ini maka yang paling mudah adalah yang pertama tapi jika dilihat dari segi biaya maka solusi kedua lebih hemat karena bisa pakai type ''[[GCE yang Always Free|https://cloud.google.com/free/docs/gcp-free-tier#always-free-usage-limits]]'' dan disetel sbb:
+Sepanjang bisa  dilakukan maka sebaiknya aplikasi dipasang di GAE Standard. Apabila tidak bisa maka dibandingkan dengan memasang di GAE Fleksibel akan lebih hemat jika dilakukan pakai type ''[[GCE yang Always Free|https://cloud.google.com/free/docs/gcp-free-tier#always-free-usage-limits]]'' dan disetel sbb:
 
 * Pakai 1 non-preemptible f1-micro VM US regions dengan manual instance 
 * Pasang dan operasikan HDD dibawah 30 GB-months
