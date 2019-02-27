@@ -2,6 +2,15 @@ __TOC__
 ==Penerusan==
 ===Internal===
 [[<img src=https://cloud.google.com/dns/images/dns-forwarding-1.svg>|https://cloud.google.com/dns/images/dns-forwarding-1.svg]]
+
+==Pembiayaan==
+===Nginx===
+===Load Balancing===
+* Pertimbangkan ''[[biaya load balancing|https://cloud.google.com/compute/pricing#lb/]]'' sebelum menggunakan.
+* Untuk menghemat bisa lakukan ''[[balancing dengan Nginx|https://cloud.google.com/community/tutorials/https-load-balancing-nginx]]''
+
+
+
 ==''Referensi''==
 * [[Internal DNS|https://cloud.google.com/compute/docs/internal-dns]]
 * [[Cloud Identity-Aware Proxy|https://cloud.google.com/iap/]]
