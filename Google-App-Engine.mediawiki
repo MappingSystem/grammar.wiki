@@ -139,6 +139,19 @@ Output ''[[shell logs|https://github.com/chetabahana/portfolio/blob/master/shell
 ===Frontstore===
 Untuk Frontend dari Fronstore kita pakai ''Build Image''. 
 
+===Instal Image Saleor===
+Konfigurasi pemasangan di [[Console|https://console.cloud.google.com/compute/instancesAdd]] lihat [[Deploying Containers|https://cloud.google.com/compute/docs/containers/deploying-containers]]
+
+[[<img src=https://cloud.google.com/compute/images/containers-gce-process.png>|https://cloud.google.com/compute/docs/containers/deploying-containers]]<br>
+
+Catatan:
+* Untuk memasang image kita [[perlu satu instance tersendiri|https://cloud.google.com/container-optimized-os/docs/concepts/features-and-benefits#limitations]]. GCE hanya ijinkan [[satu image per instance|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]. Seperti telah dijelaskan dia atas untuk GraphSQL, postgres, MySQL dan redis kita bisa pasang sekaligus dalam satu instance lainnya. 
+* Dengan demikian Billing Free untuk ''[[f1-micro|https://cloud.google.com/free/]]'' kita hanya bisa pakai di salah satu instance dan kita juga tidak bisa pasang saleor non container bersama yang lain karena build size nya yg besar (kisaran 1GB) sehingga kemungkinan besar ''[[Free 30GB-month|https://cloud.google.com/free/docs/gcp-free-tier#always-free-usage-limits]]'' akan terlampaui.
+* Bila kredit gratis sudah habis atau expired maka Kita bisa hentikan salah satunya supaya tidak kena tagihan bulanan. Karena ''[[Google-Compute-Engine#instal-mysql|Instalasi MySQL]]'' dipakai oleh Wordpress maka yg kita bisa hentikan adalah instance image saleor. 
+* Biaya instance GCE terendah adalah $4.28 per bulan. Jika Bisnis Anda berjalan tentu tagihan ini semakin ringan malah bisa ditingkatkan lagi jenis layanannya. 
+
+[[<img src=https://chetabahana.files.wordpress.com/2019/02/instance-saleor.png>|https://chetabahana.files.wordpress.com/2019/02/instance-saleor.png]]
+
 Kita sudah bahas di ''[[Instalasi-di-GAE#deploy-image|Instalasi di GAE]]'' jika pemasangan tidak dapat dilakukan di GAE Standard. Jadi kita pasang di GAE Flexible supaya transaksi bisa dilakukan dalam satu host.
 
 Seperti halnya [[Google-App-Engine#service-portfolio|Portfolio]] kita akan tampilkan ''[[Google-App-Engine#dispatch-url|via disptach di GAE]]'' dengan menyetel template halaman sesuai halaman utama.
