@@ -16,7 +16,7 @@ Anda dapat menemukan informasi harga dengan opsi berikut:
 
 * Lihat perkiraan biaya mesin virtual Anda dan sumber Komputer Hitung ketika Anda membuatnya di ''[[Google Cloud Platform Console|https://console.cloud.google.com/?hl=in]]''.
 * Perkirakan total biaya proyek Anda dengan ''[[Google Cloud Pricing Calculator|https://cloud.google.com/products/calculator/?hl=in]]''.
-* Contoh kalkulasi tersimpan untuk Instance type: [[f1-micro & 10GB Disk Standar dipotong Always Free|https://cloud.google.com/products/calculator/#id=dde5844f-f3c1-4d31-99d0-32f0fcb42f4a]]
+* Contoh kalkulasi Instance ''[[f1-micro + 10GB Disk Standar - Always Free|https://cloud.google.com/products/calculator/#id=dde5844f-f3c1-4d31-99d0-32f0fcb42f4a]]''
 
 ===Ketentuan===
 Batas instance f1-mikro Selalu Gratis Anda adalah berdasarkan waktu, bukan oleh instance. 
