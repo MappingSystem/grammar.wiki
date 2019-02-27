@@ -40,7 +40,7 @@ Tekan ''Ctrl+C'' untuk keluar..<br>
 ==Setel IP==
 ===Public===
 ===Private===
-Lihat ''[[Cloud SQL - Private Connections|https://gweb-cloudblog-publish.appspot.com/products/databases/cloud-sql-now-supports-private-connections-and-app-engine-second-generation-runtimes/amp/]]
+Lihat ''[[Cloud SQL - Private Connections|https://gweb-cloudblog-publish.appspot.com/products/databases/cloud-sql-now-supports-private-connections-and-app-engine-second-generation-runtimes/amp/]]''
 
 ==Setel Proxy==
 Aktifkan SSL dengan cara ''Hanya izinkan koneksi yang aman'' di ''[[KONEKSI|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/connections]]''
