@@ -492,7 +492,7 @@ psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
 ```
 
 
-==Debug==
+==Debug Instance==
 ===Enable Debug===
 Lihat ''[[Debugging an Instance|https://cloud.google.com/appengine/docs/flexible/python/debugging-an-instance]]''
 ```bash
