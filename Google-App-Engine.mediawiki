@@ -36,11 +36,15 @@ Jumlah [[limit services and versi|https://cloud.google.com/appengine/docs/standa
 
 ===Dispatch===
 ```bash
-# gcloud app deploy dispatch.yaml
+#gcloud app deploy dispatch.yaml
 dispatch:
   # Default service serves the typical web resources and all static resources.
   - url: "*/img/favicon.ico"
     service: default
+
+  # Send to portfolio
+  - url: "*/product/*"
+    service: product
 
   # Send to portfolio
   - url: "*/konsep/portfolio/*"
