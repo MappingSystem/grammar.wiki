@@ -37,6 +37,10 @@ saleor=>
 ```
 Tekan ''Ctrl+C'' untuk keluar..<br>
 
+==Setel IP==
+===Public===
+===Private===
+
 ==Setel Proxy==
 Aktifkan SSL dengan cara ''Hanya izinkan koneksi yang aman'' di ''[[KONEKSI|https://console.cloud.google.com/sql/instances/cloud-sql-postgres-instance/connections]]''
 
