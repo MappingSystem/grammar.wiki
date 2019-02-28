@@ -46,10 +46,10 @@ Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/d
 * Batas biaya tagihan harian bisa disetel via ''[[Spending Limit|https://cloud.google.com/appengine/docs/standard/python/console/#setting_a_spending_limit]]''
 
 ===GAE Flexible===
+* Batas biaya tagihan harian ''[[tidak bisa disetel|https://cloud.google.com/appengine/docs/flexible/java/upgrading#pricing_changes]]''
 * Mesin default n1-standard-1 VMs dual core
 * Konfigurasi core/CPUs ''[[tidak bisa di pecah via app.yaml|https://stackoverflow.com/a/44569110/4058484]]''
 * Total ''[[Estimasi Tagihan|https://cloud.google.com/appengine/pricing#flexible-environment-instances]]'' minimum per bulan: ''[[USD 82.38|https://cloud.google.com/products/calculator/#id=3d442a05-5a24-42a7-888f-b7eab2c2c552]]''
-* Batas biaya tagihan harian ''[[tidak bisa disetel|https://cloud.google.com/appengine/docs/flexible/java/upgrading#pricing_changes]]''
 
 ===Database===
 * Tagihan mengikuti tabel ''[[Instance Pricing|https://cloud.google.com/sql/pricing#2nd-gen-instance-pricing]]''
