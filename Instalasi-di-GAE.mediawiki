@@ -40,6 +40,13 @@ Setelah Anda mengidentifikasi bagian-bagian ini dari aplikasi Anda, buat layanan
 Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/docs/flexible/python/flexible-for-standard-users]]''.
 
 ==Billing==
+==GAE Standard==
+* Batas biaya tagihan harian bisa disetel
+==GAE Flexible==
+* Type mesin default yang digunakan GAE Flexible adalah n1-standard-1 VMs dual core
+* Konfigurasi core/CPUs ''[[tidak bisa di pecah via app.yaml|https://stackoverflow.com/a/44569110/4058484]]''
+* Total Estimasi Tagihan minimum per bulan: ''[[US$ USD 82.38|https://cloud.google.com/products/calculator/?hl=in#id=7d3318d6-9920-4a1c-bfbc-5bed6d58eabf]]''
+
 ==Via Source Code==
 Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#prerequisites]]
 * Python 3.5 or later
