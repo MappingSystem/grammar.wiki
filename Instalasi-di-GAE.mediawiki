@@ -55,6 +55,7 @@ Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/d
 * Tagihan mengikuti tabel ''[[Instance Pricing|https://cloud.google.com/sql/pricing#2nd-gen-instance-pricing]]''
 * Mesin default ''[[1 vCPUs 3.75 GiB db-n1-standard-1|https://cloud.google.com/sql/docs/postgres/create-instance#machine-types]]''
 * Total ''[[Estimasi Tagihan|https://cloud.google.com/appengine/pricing#flexible-environment-instances]]'' minimum per bulan: ''[[USD 51.01|https://cloud.google.com/products/calculator/?hl=in#id=7d3318d6-9920-4a1c-bfbc-5bed6d58eabf]]''
+* Type shared (db-f1-micro and db-g1-small) ''[[tidak tersedia|https://cloud.google.com/sql/pricing#2nd-gen-instance-pricing]]''
 
 ==Deploy Via Source Code==
 Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#prerequisites]]
