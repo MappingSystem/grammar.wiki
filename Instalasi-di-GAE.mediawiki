@@ -42,8 +42,8 @@ Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/d
 ==Billing==
 ===GAE Standard===
 * Tagihan mengikuti tabel ''[[GAE Standar|https://cloud.google.com/appengine/pricing#standard_instance_pricing]]'' 
-* ''[[Free Daily Quota|https://cloud.google.com/appengine/quotas#Instances]]'' 28 jam F1 plus 9 jam B1
-* Batas biaya tagihan harian bisa disetel via ''[[Spending Limit|https://cloud.google.com/appengine/docs/standard/python/console/setting_a_spending_limit]]''
+* ''[[Free Daily Quota|https://cloud.google.com/appengine/quotas#Instances]]'' 28 jam type F1 plus 9 jam type B1
+* Batas biaya tagihan harian bisa disetel via ''[[Spending Limit|https://cloud.google.com/appengine/docs/standard/python/console/#setting_a_spending_limit]]''
 ===GAE Flexible===
 * Type mesin default yang digunakan GAE Flexible adalah n1-standard-1 VMs dual core
 * Konfigurasi core/CPUs ''[[tidak bisa di pecah via app.yaml|https://stackoverflow.com/a/44569110/4058484]]''
