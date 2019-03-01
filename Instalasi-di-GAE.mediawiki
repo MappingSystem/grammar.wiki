@@ -54,12 +54,14 @@ GAE Flexible
 
 ===Database===
 GCE
+
 * Tagihan mengikuti tabel ''[[Instance Pricing|https://cloud.google.com/compute/pricing#Predefined vCPUs and memory#standard_machine_types]]''
 * Mesin default ''[[1 vCPUs 3.75 GiB n1-standard-1|https://cloud.google.com/compute/pricing#predefined]]''
 * Total ''[[Estimasi Tagihan|https://cloud.google.com/appengine/pricing#flexible-environment-instances]]'' minimum per bulan: ''[[USD 24.27|https://cloud.google.com/products/calculator/#id=8d216ac0-855c-4510-8b92-8a54a221bd0f]]''
 * Tersedia ''[[Always Free|https://cloud.google.com/compute/pricing#freeusage]]'' type ''[[f1-micro|https://cloud.google.com/compute/pricing#sharedcore]]'' dan ''[[30 GB Standard|https://cloud.google.com/compute/docs/disks/#performance]]''
 
 Cloud SQL
+
 * Tagihan mengikuti tabel ''[[Instance Pricing|https://cloud.google.com/sql/pricing#2nd-gen-instance-pricing]]''
 * Mesin default ''[[1 vCPUs 3.75 GiB db-n1-standard-1|https://cloud.google.com/sql/docs/postgres/create-instance#machine-types]]''
 * Total ''[[Estimasi Tagihan|https://cloud.google.com/appengine/pricing#flexible-environment-instances]]'' minimum per bulan: ''[[USD 51.01|https://cloud.google.com/products/calculator/#id=3d442a05-5a24-42a7-888f-b7eab2c2c552]]''
