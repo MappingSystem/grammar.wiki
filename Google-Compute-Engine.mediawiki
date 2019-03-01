@@ -258,6 +258,7 @@ $ gcloud compute instances add-tags instance-sql --tags postgres-server
 $ gcloud compute firewall-rules create "postgres-remote-access" \
     --allow tcp:5432 --source-tags "postgres-client" \
     --target-tags "postgres-server"
+$ psql "host=23.251.156.175 sslmode=disable dbname=saleor user=saleor"
 ```
 
 ==''Referensi''==
