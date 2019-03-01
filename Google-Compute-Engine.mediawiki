@@ -208,8 +208,9 @@ Lihat [[Set Up MySQL|https://cloud.google.com/solutions/setup-mysql]]
 $ sudo apt-get update
 $ sudo apt-get -y install mysql-server
 $ sudo mysql_secure_installation
-$ sudo mysql -u root -p
-mysql > SELECT User, Host, Password FROM mysql.user;
+$ sudo mysql --user=root -p[ROOT_PASSWORD] -e "show databases"
+$ sudo mysql -u root -p admin
+mysql > SELECT User FROM mysql.user;
 mysql > exit
 ```
 
