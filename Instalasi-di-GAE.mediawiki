@@ -526,7 +526,7 @@ psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
 
 ==Debug Instance==
 ===Enable Debug===
-Lihat ''[[Debugging an Instance|https://cloud.google.com/appengine/docs/flexible/python/debugging-an-instance]]''
+Lihat ''[[Debugging an Instance|https://cloud.google.com/appengine/docs/flexible/python/debugging-an-instance]]'' (Hanya bekerja pada type ''[[GAE Flexible|https://cloud.google.com/sdk/gcloud/reference/app/instances/enable-debug]]'').
 ```bash
 $ gcloud app instances enable-debug
 Choosing [product] for service.
