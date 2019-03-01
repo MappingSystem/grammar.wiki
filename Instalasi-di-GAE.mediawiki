@@ -41,16 +41,16 @@ Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/d
 
 ==Billing Instance==
 ===GAE===
-Standard
-* Tagihan mengikuti tabel ''[[GAE Standar|https://cloud.google.com/appengine/pricing#standard_instance_pricing]]'' 
-* ''[[Free Daily Quota|https://cloud.google.com/appengine/quotas#Instances]]'' 28 jam type F1 plus 9 jam type B1
-* Batas biaya tagihan harian bisa disetel via ''[[Spending Limit|https://cloud.google.com/appengine/docs/standard/python/console/#setting_a_spending_limit]]''
+* Standard
+** Tagihan mengikuti tabel ''[[GAE Standar|https://cloud.google.com/appengine/pricing#standard_instance_pricing]]'' 
+** ''[[Free Daily Quota|https://cloud.google.com/appengine/quotas#Instances]]'' 28 jam type F1 plus 9 jam type B1
+** Batas biaya tagihan harian bisa disetel via ''[[Spending Limit|https://cloud.google.com/appengine/docs/standard/python/console/#setting_a_spending_limit]]''
 
-GAE Flexible
-* Batas biaya tagihan harian ''[[tidak bisa disetel|https://cloud.google.com/appengine/docs/flexible/java/upgrading#pricing_changes]]''
-* Mesin default ''[[1 vCPUs 3.75 GiB VMs n1-standard-1|https://cloud.google.com/sql/docs/postgres/create-instance#machine-types]]''
-* Konfigurasi core/CPUs ''[[tidak bisa di pecah via app.yaml|https://stackoverflow.com/a/44569110/4058484]]''
-* Total ''[[Estimasi Tagihan|https://cloud.google.com/appengine/pricing#flexible-environment-instances]]'' minimum per bulan: ''[[USD 82.38|https://cloud.google.com/products/calculator/?hl=in#id=7d3318d6-9920-4a1c-bfbc-5bed6d58eabf]]''
+* GAE Flexible
+** Batas biaya tagihan harian ''[[tidak bisa disetel|https://cloud.google.com/appengine/docs/flexible/java/upgrading#pricing_changes]]''
+** Mesin default ''[[1 vCPUs 3.75 GiB VMs n1-standard-1|https://cloud.google.com/sql/docs/postgres/create-instance#machine-types]]''
+** Konfigurasi core/CPUs ''[[tidak bisa di pecah via app.yaml|https://stackoverflow.com/a/44569110/4058484]]''
+** Total ''[[Estimasi Tagihan|https://cloud.google.com/appengine/pricing#flexible-environment-instances]]'' minimum per bulan: ''[[USD 82.38|https://cloud.google.com/products/calculator/?hl=in#id=7d3318d6-9920-4a1c-bfbc-5bed6d58eabf]]''
 
 ===Database===
 * GCE
@@ -60,12 +60,11 @@ GAE Flexible
 ** Tersedia ''[[Always Free|https://cloud.google.com/compute/pricing#freeusage]]'' type ''[[f1-micro|https://cloud.google.com/compute/pricing#sharedcore]]'' dan ''[[30 GB Standard|https://cloud.google.com/compute/docs/disks/#performance]]''
 ** Cara pasang ikuti Tutorial Remote Access ''[[MySQL|https://cloud.google.com/solutions/mysql-remote-access]]'' dan ''[[Postgres|https://cloud.google.com/community/tutorials/setting-up-postgres]]''
 
-Cloud SQL
-
-* Tagihan mengikuti tabel ''[[Instance Pricing|https://cloud.google.com/sql/pricing#2nd-gen-instance-pricing]]''
-* Mesin default ''[[1 vCPUs 3.75 GiB db-n1-standard-1|https://cloud.google.com/sql/docs/postgres/create-instance#machine-types]]''
-* Total ''[[Estimasi Tagihan|https://cloud.google.com/appengine/pricing#flexible-environment-instances]]'' minimum per bulan: ''[[USD 51.01|https://cloud.google.com/products/calculator/#id=3d442a05-5a24-42a7-888f-b7eab2c2c552]]''
-* Type shared (db-f1-micro and db-g1-small) ''[[tidak tersedia|https://cloud.google.com/sql/pricing#2nd-gen-instance-pricing]]''
+* Cloud SQL
+** Tagihan mengikuti tabel ''[[Instance Pricing|https://cloud.google.com/sql/pricing#2nd-gen-instance-pricing]]''
+** Mesin default ''[[1 vCPUs 3.75 GiB db-n1-standard-1|https://cloud.google.com/sql/docs/postgres/create-instance#machine-types]]''
+** Total ''[[Estimasi Tagihan|https://cloud.google.com/appengine/pricing#flexible-environment-instances]]'' minimum per bulan: ''[[USD 51.01|https://cloud.google.com/products/calculator/#id=3d442a05-5a24-42a7-888f-b7eab2c2c552]]''
+** Type shared (db-f1-micro and db-g1-small) ''[[tidak tersedia|https://cloud.google.com/sql/pricing#2nd-gen-instance-pricing]]''
 
 ==Deploy Via Source Code==
 Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#prerequisites]]
