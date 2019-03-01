@@ -246,8 +246,8 @@ Edit File [[<code>pg_hba.conf</code> dan <code>postgresql.conf</code>|https://cl
 Restart postgres dan cek database
 ```bash
 $ sudo service postgresql restart
-$ psql "host=127.0.0.1 sslmode=disable dbname=postgres user=postgres"
-postgres=# \q
+$ psql "host=127.0.0.1 sslmode=disable dbname=saleor user=saleor"
+saleor=# \q
 ```
 
 Koneksi
