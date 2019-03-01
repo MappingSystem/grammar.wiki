@@ -214,6 +214,14 @@ mysql > SELECT User FROM mysql.user;
 mysql > exit
 ```
 
+Koneksi
+```bash
+$ gcloud compute instances add-tags instance-sql --tags mysql-server
+$ gcloud compute firewall-rules create "mysql-remote-access" \
+    --allow tcp:3306 --source-tags "mysql-client" \
+    --target-tags "mysql-server"
+```
+
 ===Instal Postgres===
 Lihat ''[[Setting up PostgreSQL|https://cloud.google.com/community/tutorials/setting-up-postgres#setting-up-postgresql]]''
 ```bash
