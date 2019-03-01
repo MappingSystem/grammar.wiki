@@ -176,6 +176,12 @@ $ gcloud compute instances describe instance-sql --format='get(networkInterfaces
 $ sudo apt-get install netcat
 ```
 https://serverfault.com/questions/895580/open-443-on-google-compute-instance
+
+Update
+```bash
+do-release-upgrade
+```
+
 ==Install==
 ===Instal Redis===
 Lihat [[Set Up Redis|https://cloud.google.com/community/tutorials/setting-up-redis]]
