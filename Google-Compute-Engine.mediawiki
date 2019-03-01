@@ -201,6 +201,14 @@ Buat [[Firewall|https://cloud.google.com/community/tutorials/setting-up-redis#op
 redis-cli -h [REDIS_IPV4_ADDRESS] ping
 ```
 
+Koneksi
+```bash
+$ gcloud compute instances add-tags instance-sql --tags redis-server
+$ gcloud compute firewall-rules create "redis-remote-access" \
+    --allow tcp:3306 --source-tags "redis-client" \
+    --target-tags "redis-server"
+```
+
 ===Instal MySQL===
 Lihat [[Set Up MySQL|https://cloud.google.com/solutions/setup-mysql]]
 
@@ -238,6 +246,14 @@ Restart postgres dan cek database
 $ sudo service postgresql restart
 $ psql "host=127.0.0.1 sslmode=disable dbname=postgres user=postgres"
 postgres=# \q
+```
+
+Koneksi
+```bash
+$ gcloud compute instances add-tags instance-sql --tags postgres-server
+$ gcloud compute firewall-rules create "postgres-remote-access" \
+    --allow tcp:3306 --source-tags "postgres-client" \
+    --target-tags "postgres-server"
 ```
 
 ==''Referensi''==
