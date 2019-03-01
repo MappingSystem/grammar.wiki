@@ -183,6 +183,8 @@ do-release-upgrade
 ```
 
 ==Install==
+Untuk koneksi ''[[Setel Akun Layanan dan Cakupan|https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#changeserviceaccountandscopes]]'' ke Izinkan akses penuh ke semua API Cloud
+
 ===Instal Redis===
 Lihat [[Set Up Redis|https://cloud.google.com/community/tutorials/setting-up-redis]]
 ```bash
@@ -205,7 +207,7 @@ Koneksi
 ```bash
 $ gcloud compute instances add-tags instance-sql --tags redis-server
 $ gcloud compute firewall-rules create "redis-remote-access" \
-    --allow tcp:3306 --source-tags "redis-client" \
+    --allow tcp:6379 --source-tags "redis-client" \
     --target-tags "redis-server"
 ```
 
@@ -252,7 +254,7 @@ Koneksi
 ```bash
 $ gcloud compute instances add-tags instance-sql --tags postgres-server
 $ gcloud compute firewall-rules create "postgres-remote-access" \
-    --allow tcp:3306 --source-tags "postgres-client" \
+    --allow tcp:5432 --source-tags "postgres-client" \
     --target-tags "postgres-server"
 ```
 
