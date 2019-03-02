@@ -592,10 +592,9 @@ app.json          docker-compose.override.yml  LICENSE    package.json       Pro
 CHANGELOG.md      docker-compose.yml           locale     package-lock.json  README.md             saleor            templates  tslint.json
 common.env        Dockerfile                   manage.py  Pipfile            requirements_dev.txt  scripts           tests      webpack-bundle.json
 
+chetabahana_gmail_com@aef-product-v1--3-39p9:~$ cd tar -zcvf saleor.tgz app
 chetabahana_gmail_com@aef-product-v1--3-39p9:~$ exit
-~$ gcloud compute scp --recurse chetabahana_gmail_com@aef-product-v1--3-39p9:~/saleor .
-
-
+~$ gcloud compute scp --recurse chetabahana_gmail_com@aef-product-v1--3-39p9:~/saleor.tgz .
 ```
 
 ==Stop Instance==
