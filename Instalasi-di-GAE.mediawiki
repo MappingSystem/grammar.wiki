@@ -596,7 +596,9 @@ chetabahana_gmail_com@aef-product-v1--3-39p9:~$ cd tar -zcvf saleor.tgz app
 chetabahana_gmail_com@aef-product-v1--3-39p9:~$ exit
 ~$ gcloud compute scp --recurse chetabahana_gmail_com@aef-product-v1--3-39p9:~/saleor.tgz .
 ```
+
 ===Runtime app===
+Lihat ''[[Runtime Environment|https://cloud.google.com/appengine/docs/standard/python3/runtime#dependencies]]''
 ```bash
 #gcloud app deploy -version=v1-4
 env: standard
