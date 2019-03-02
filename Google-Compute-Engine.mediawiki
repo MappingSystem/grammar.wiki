@@ -286,6 +286,7 @@ postgres=# SELECT version();
 (1 row)
 postgres=# \password postgres
 postgres=# CREATE EXTENSION adminpack;
+CREATE EXTENSION
 postgres=# \q
 root@instance:~# exit
 exit
