@@ -616,6 +616,19 @@ env_variables:
   CREATE_IMAGES_ON_DEMAND: False
 ```
 
+Deploy
+```bash
+docker run -d gcr.io/chetabahana/saleor
+CONTAINER_ID=$(docker ps -alq)
+docker cp $CONTAINER_ID:/app .
+docker stop $CONTAINER_ID
+cd app
+rm -rf Pipfile
+rm -rf Pipfile.lock
+gcloud app deploy --version=v1-1
+```
+
+
 ==Stop Instance==
 
 ===GAE Instance===
