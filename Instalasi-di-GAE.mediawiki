@@ -596,6 +596,23 @@ chetabahana_gmail_com@aef-product-v1--3-39p9:~$ cd tar -zcvf saleor.tgz app
 chetabahana_gmail_com@aef-product-v1--3-39p9:~$ exit
 ~$ gcloud compute scp --recurse chetabahana_gmail_com@aef-product-v1--3-39p9:~/saleor.tgz .
 ```
+===Runtime app===
+```bash
+#gcloud app deploy -version=v1-4
+env: standard
+service: product
+runtime: python37
+instance_class: F1
+entrypoint: gunicorn -b :8000 main:app
+
+env_variables:
+  SECRET_KEY: [DJANGO_SECRET_KEY]
+  ALLOWED_HOSTS: product-dot-chetabahana.appspot.com,www.chetabahana.com
+  DATABASE_URL: postgresql://saleor:saleor@23.251.156.175/saleor
+  DEFAULT_CURRENCY: Rp
+  DEFAULT_COUNTRY: INDONESIA
+  CREATE_IMAGES_ON_DEMAND: False
+```
 
 ==Stop Instance==
 
