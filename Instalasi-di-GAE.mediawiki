@@ -544,16 +544,22 @@ Waiting for operation [apps/chetabahana/operations/599b6731-9413-4c64-8226-79d8
 d3c581a9] to complete...done.
 Enabling debug mode for instance [product/v1-1/aef-product-v1--1-85rr]...done.
 ```
+
+Setelah semua OK kembalikan ke normal
+```bash
+$ gcloud app instances disable-debug
+```
+
 ===Akses SSH===
 Akses SSH di ''[[Halaman Instance|https://console.cloud.google.com/appengine/instances]]'', pilih servisnya. 
 ```bash
 ~$ sudo docker ps
-CONTAINER ID        IMAGE                                                                                               COMMAND                  CREATED             STATUS              PORTS                                                                  NAMES
-68ab1c22c900        gcr.io/chetabahana/saleor@sha256:5fcba6227555ac7f9e743238314b777df0dbad4c27279b8546641f2702e62433   "uwsgi --ini /app/..."   25 minutes ago      Up 25 minutes       8000/tcp, 172.17.0.1:8080->8080/tcp                                    gaeapp
-f110c24063d3        gcr.io/google-appengine/cloud-sql-proxy                                               "/cloud_sql_proxy ..."   25 minutes ago      Up 25 minutes                                                                              cloudsql
-4e3dcbca9a85        gcr.io/google-appengine/api-proxy                                                                   "/proxy"                 25 minutes ago      Up 25 minutes                                                                              api
-85333d8870c3        gcr.io/google-appengine/nginx-proxy                                                                 "/var/lib/nginx/bi..."   26 minutes ago      Up 26 minutes       8080/tcp, 0.0.0.0:8443->8443/tcp, 8090/tcp, 0.0.0.0:10402->10402/tcp   nginx_proxy
-f62b3402b29e        gcr.io/google-appengine/iap-watcher                                                                 "./start_iap_watch..."   26 minutes ago      Up 26 minutes                                                                              iap_watcher
+CONTAINER ID        IMAGE                                    COMMAND                  CREATED             STATUS              PORTS                                                                  NAMES
+ba72d25928cd        gcr.io/chetabahana/saleor                "uwsgi --ini /app/sa…"   5 hours ago         Up 5 hours          8000/tcp, 172.17.0.1:8080->8080/tcp                                    gaeapp
+c0fdcc8ecab0        gcr.io/google-appengine/api-proxy        "/proxy"                 5 hours ago         Up 5 hours                                                                                 api
+829f7a631c00        gcr.io/google-appengine/nginx-proxy      "/var/lib/nginx/bin/…"   5 hours ago         Up 5 hours          8080/tcp, 0.0.0.0:8443->8443/tcp, 8090/tcp, 0.0.0.0:10402->10402/tcp   nginx_proxy
+00b8be4f0ef4        gcr.io/google-appengine/iap-watcher      "./start_iap_watcher…"   5 hours ago         Up 5 hours                                                                                 iap_watcher
+b671d1701612        gcr.io/google-appengine/fluentd-logger   "/opt/google-fluentd…"   5 hours ago         Up 5 hours                                                                                 fluentd_logger
 
 ~$ sudo docker logs cloudsql
 2019/02/26 14:31:42 Listening on 0.0.0.0:5432 for chetabahana:us-central1:instance-postgres
@@ -573,11 +579,23 @@ tcp6       0      0 :::10402                :::*                    LISTEN
 root@id:/app# python manage.py migrate
 root@id:/app# python manage.py populatedb
 root@id:/app# python manage.py createsuperuser
+root@id:/app# exit
 ```
 
-Setelah semua OK kembalikan ke normal
+===Copying Files===
 ```bash
-$ gcloud app instances disable-debug
+$ sudo docker cp ba72d25928cd:/app .
+$ cd app
+app$ ls
+apollo.config.js  deployment                   docs       media              Pipfile.lock          requirements.txt  setup.cfg  tox.ini              webpack.config.js
+app.json          docker-compose.override.yml  LICENSE    package.json       Procfile              runtime.txt       static     tsconfig.json        webpack.d.ts
+CHANGELOG.md      docker-compose.yml           locale     package-lock.json  README.md             saleor            templates  tslint.json
+common.env        Dockerfile                   manage.py  Pipfile            requirements_dev.txt  scripts           tests      webpack-bundle.json
+
+chetabahana_gmail_com@aef-product-v1--3-39p9:~$ exit
+~$ gcloud compute scp --recurse chetabahana_gmail_com@aef-product-v1--3-39p9:~/saleor .
+
+
 ```
 
 ==Stop Instance==
