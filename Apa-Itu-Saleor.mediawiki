@@ -3,6 +3,7 @@ __TOC__
 ==Arsitektur==
 * Demo: https://demo.getsaleor.com/
 * Sampel: https://www.prettygreen.com/
+* Guides: https://github.com/mirumee/saleor/issues/2533
 ==Konfigurasi==
 ==Upgrade==
 ==Maintenance==
