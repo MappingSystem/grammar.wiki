@@ -259,19 +259,19 @@ Untuk ubah versi lihat ''[[Cek Port|https://serverfault.com/a/325947/366042]]'',
 $ sudo nano /etc/postgresql/9.3/main/start.conf 
 #ubah 'auto' ke 'disabled'
 
-$ sudo nano /etc/postgresql/9.5/main/start.conf 
+$ sudo nano /etc/postgresql/10/main/start.conf 
 #ubah 'auto' ke 'disabled'
 ```
 
 Edit File [[<code>pg_hba.conf</code> dan <code>postgresql.conf</code>|https://cloud.google.com/community/tutorials/setting-up-postgres#configure-postgresql-remote-access]]
 ```bash
-$ sudo nano /etc/postgresql/10/main/postgresql.conf 
+$ sudo nano /etc/postgresql/9.5/main/postgresql.conf 
+#hapus tagar dan ubah 'localhost' ke '*' dan
 #ubah '5434' ke '5432'
-#hapus tagar dan ubah 'localhost' ke '*'
 
-$ sudo nano /etc/postgresql/10/main/pg_hba.conf
-#ubah '[YOUR_IPV4_ADDRESS]/32' ke '0.0.0.0/0' dan
-#ubah 'md5'  ke 'trust'
+$ sudo nano /etc/postgresql/9.5/main/pg_hba.conf
+#tambahkan di baris paling bawah
+#host    all             all           0.0.0.0/0        trust
 ```
 
 Restart postgres dan cek database
@@ -280,8 +280,15 @@ $ sudo service postgresql restart
 $ sudo -s
 root@instance-sql:~# sudo -u postgres psql postgres 
 postgres=# SELECT version();
+-------------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 10.6 (Ubuntu 10.6-0ubuntu0.18.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.3.0-16ubuntu3) 7.3.0, 64-bit
+(1 row)
 postgres=# \password postgres
 postgres=# CREATE EXTENSION adminpack;
+postgres=# \q
+root@instance:~# exit
+exit
+$
 ```
 
 Buat Superuser dan database <code>saleor</code>
