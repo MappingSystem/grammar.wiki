@@ -253,15 +253,17 @@ Ver Cluster Port Status Owner    Data directory               Log file
 9.5 main    5433 online postgres /var/lib/postgresql/9.5/main /var/log/postgresql/postgresql-9.5-main.log
 10  main    5434 online postgres /var/lib/postgresql/10/main  /var/log/postgresql/postgresql-10-main.log
 
+Untuk ubah versi lihat ''[[Cek Port|https://serverfault.com/a/325947/366042]]'', ''[[Ubah ```
+Port|https://askubuntu.com/a/33231/486942]]'' atau ''[[Disable Versi|https://serverfault.com/a/582718/366042]]''
+```bash
 $ sudo nano /etc/postgresql/9.3/main/start.conf 
 #ubah 'auto' ke 'disable'
 
 $ sudo nano /etc/postgresql/9.5/main/start.conf 
 #ubah 'auto' ke 'disable'
-
 ```
+
 Edit File [[<code>pg_hba.conf</code> dan <code>postgresql.conf</code>|https://cloud.google.com/community/tutorials/setting-up-postgres#configure-postgresql-remote-access]]
-Restart postgres dan cek database
 ```bash
 $ sudo nano /etc/postgresql/10/main/postgresql.conf 
 #ubah '5434' ke '5432'
@@ -270,22 +272,24 @@ $ sudo nano /etc/postgresql/10/main/postgresql.conf
 $ sudo nano /etc/postgresql/10/main/pg_hba.conf
 #ubah '[YOUR_IPV4_ADDRESS]/32' ke '0.0.0.0/0' dan
 #ubah 'md5'  ke 'trust'
+```
 
+Restart postgres dan cek database
+```bash
 $ sudo service postgresql restart
-
-postgres=# \password postgres
+$ sudo -s
+root@instance-sql:~# sudo -u postgres psql postgres 
+postgres=# SELECT version();
 postgres=# \password postgres
 postgres=# CREATE EXTENSION adminpack;
+```
 
-
+Buat Superuser dan database <code>saleor</code>
+```bash
 $ psql "host=127.0.0.1 sslmode=disable dbname=saleor user=saleor"
 saleor=# CREATE EXTENSION adminpack;
 saleor=# \q
 ```
-Untuk ubah versi lihat ''[[Cek Port|https://serverfault.com/a/325947/366042]]'', ''[[Ubah Port|https://askubuntu.com/a/33231/486942]]'' atau ''[[Disable Versi|https://serverfault.com/a/582718/366042]]''
-```bash
-```
-
 
 Koneksi
 ```bash
