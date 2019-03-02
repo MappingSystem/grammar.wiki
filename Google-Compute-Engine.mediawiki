@@ -257,10 +257,10 @@ Ver Cluster Port Status Owner    Data directory               Log file
 Untuk ubah versi lihat ''[[Cek Port|https://serverfault.com/a/325947/366042]]'', ''[[Ubah Port|https://askubuntu.com/a/33231/486942]]'' atau ''[[Disable Versi|https://serverfault.com/a/582718/366042]]''
 ```bash
 $ sudo nano /etc/postgresql/9.3/main/start.conf 
-#ubah 'auto' ke 'disable'
+#ubah 'auto' ke 'disabled'
 
 $ sudo nano /etc/postgresql/9.5/main/start.conf 
-#ubah 'auto' ke 'disable'
+#ubah 'auto' ke 'disabled'
 ```
 
 Edit File [[<code>pg_hba.conf</code> dan <code>postgresql.conf</code>|https://cloud.google.com/community/tutorials/setting-up-postgres#configure-postgresql-remote-access]]
