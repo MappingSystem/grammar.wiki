@@ -616,7 +616,7 @@ env_variables:
   CREATE_IMAGES_ON_DEMAND: False
 ```
 
-Deploy
+Lihat ''[[Deploy Options|https://github.com/mirumee/saleor/issues/2533]]''
 ```bash
 docker run -d gcr.io/chetabahana/saleor
 CONTAINER_ID=$(docker ps -alq)
