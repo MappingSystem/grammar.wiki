@@ -3,7 +3,7 @@ __TOC__
 ==Arsitektur==
 * Demo: https://demo.getsaleor.com/
 * Sampel: https://www.prettygreen.com/
-* Guides: https://github.com/mirumee/saleor/issues/2533
+
 ==Konfigurasi==
 ==Upgrade==
 ==Maintenance==
@@ -11,3 +11,4 @@ __TOC__
 * [[Getting Started|https://docs.getsaleor.com/en/latest/gettingstarted.html#getting-started]]
 * [[Documentation - pdf|https://media.readthedocs.org/pdf/saleor/stable/saleor.pdf]]
 * [[Saleor Releases - zip/tar.gz|https://github.com/mirumee/saleor/releases]]
+* [[Guides - Install in GCP|https://github.com/mirumee/saleor/issues/2533#issuecomment-468963508]]
