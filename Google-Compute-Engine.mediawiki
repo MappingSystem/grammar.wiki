@@ -254,8 +254,7 @@ Ver Cluster Port Status Owner    Data directory               Log file
 10  main    5434 online postgres /var/lib/postgresql/10/main  /var/log/postgresql/postgresql-10-main.log
 ```
 
-Untuk ubah versi lihat ''[[Cek Port|https://serverfault.com/a/325947/366042]]'', ''[[Ubah ```
-Port|https://askubuntu.com/a/33231/486942]]'' atau ''[[Disable Versi|https://serverfault.com/a/582718/366042]]''
+Untuk ubah versi lihat ''[[Cek Port|https://serverfault.com/a/325947/366042]]'', ''[[Ubah Port|https://askubuntu.com/a/33231/486942]]'' atau ''[[Disable Versi|https://serverfault.com/a/582718/366042]]''
 ```bash
 $ sudo nano /etc/postgresql/9.3/main/start.conf 
 #ubah 'auto' ke 'disable'
