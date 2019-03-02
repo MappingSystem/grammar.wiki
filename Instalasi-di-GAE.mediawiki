@@ -568,6 +568,7 @@ tcp        0      0 172.17.0.1:5432         0.0.0.0:*               LISTEN
 tcp6       0      0 :::22                   :::*                    LISTEN
 tcp6       0      0 :::8443                 :::*                    LISTEN
 tcp6       0      0 :::10402                :::*                    LISTEN
+
 ~$ sudo docker exec -it gaeapp /bin/bash
 root@id:/app# python manage.py migrate
 root@id:/app# manage.py populatedb
