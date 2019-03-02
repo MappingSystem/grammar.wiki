@@ -267,7 +267,7 @@ Edit File [[<code>pg_hba.conf</code> dan <code>postgresql.conf</code>|https://cl
 ```bash
 $ sudo nano /etc/postgresql/9.5/main/postgresql.conf 
 #hapus tagar dan ubah 'localhost' ke '*' dan
-#ubah '5434' ke '5432'
+#ubah '5433' ke '5432'
 
 $ sudo nano /etc/postgresql/9.5/main/pg_hba.conf
 #tambahkan di baris paling bawah
@@ -280,8 +280,9 @@ $ sudo service postgresql restart
 $ sudo -s
 root@instance-sql:~# sudo -u postgres psql postgres 
 postgres=# SELECT version();
--------------------------------------------------------------------------------------------------------------------------------
- PostgreSQL 10.6 (Ubuntu 10.6-0ubuntu0.18.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.3.0-16ubuntu3) 7.3.0, 64-bit
+                                                      version                                                      
+-------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 9.5.14 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 5.4.0-6ubuntu1~16.04.10) 5.4.0 20160609, 64-bit
 (1 row)
 postgres=# \password postgres
 postgres=# CREATE EXTENSION adminpack;
