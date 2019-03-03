@@ -43,18 +43,19 @@ Misi Saleor selalu untuk mentransformasikan bisnis dan memberikan teknologi kepa
 
 ==Konfigurasi==
 
-* __PWA__: Pengguna akhir dapat berbelanja offline untuk pengalaman penjualan dan belanja yang lebih baik
-* __GraphQL API__: Akses semua data dari web atau klien seluler apa pun menggunakan teknologi terbaru
-* __Headless commerce__: Bangun aplikasi seluler, sesuaikan tampilan toko dan proses eksternalisasi
-* __UX dan UI__: Dirancang untuk pengalaman pengguna yang menyaingi bahkan platform komersial teratas
-* __Dashboard__: Administrator memiliki kontrol penuh terhadap pengguna, proses dan produk
-* __Orders__: Sistem komprehensif untuk pesanan, pengiriman dan pengembalian uang
-* __Cart__: Pembayaran lanjutan dan opsi pajak, dengan kontrol penuh atas diskon dan promosi
-* __Pembayaran _: Arsitektur API fleksibel memungkinkan integrasi metode pembayaran apa pun. Dilengkapi dengan dukungan Braintree di luar kotak.
-* __Geo-adaptif__: Harga yang dilokalkan secara otomatis. Lebih dari 20 bahasa lokal. Pengalaman checkout yang dilokalkan oleh negara.
-* __SEO__: Dikemas dengan fitur yang membuat toko ke audiens yang lebih luas
-* __Cloud__: Dioptimalkan untuk penyebaran menggunakan Docker
-* __Analytics__: Google Analytics sisi-server melaporkan metrik e-niaga tanpa memengaruhi privasi
+
+* '''PWA''': Pengguna akhir dapat berbelanja offline untuk pengalaman penjualan dan belanja yang lebih baik
+* '''GraphQL API''': Akses semua data dari web atau klien seluler apa pun menggunakan teknologi terbaru
+* '''Headless commerce''': Bangun aplikasi seluler, sesuaikan tampilan toko dan proses eksternalisasi
+* '''UX dan UI''': Dirancang untuk pengalaman pengguna yang menyaingi bahkan platform komersial teratas
+* '''Dashboard''': Administrator memiliki kontrol penuh terhadap pengguna, proses dan produk
+* '''Orders''': Sistem komprehensif untuk pesanan, pengiriman dan pengembalian uang
+* '''Cart''': Pembayaran lanjutan dan opsi pajak, dengan kontrol penuh atas diskon dan promosi
+* '''Pembayaran ''': Arsitektur API fleksibel memungkinkan integrasi metode pembayaran apa pun. Dilengkapi dengan dukungan Braintree di luar kotak.
+* '''Geo-adaptif''': Harga yang dilokalkan secara otomatis. Lebih dari 20 bahasa lokal. Pengalaman checkout yang dilokalkan oleh negara.
+* '''SEO''': Dikemas dengan fitur yang membuat toko ke audiens yang lebih luas
+* '''Cloud''': Dioptimalkan untuk penyebaran menggunakan Docker
+* '''Analytics''': Google Analytics sisi-server melaporkan metrik e-niaga tanpa memengaruhi privasi
 
 ===Skema===
 Berdasarkan <code>products/models/base.py</code> and <code>images.py</code> dan <code>postgresql</code> database tables
