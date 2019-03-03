@@ -1,6 +1,7 @@
 Pada sesi ini kita kan bahas secara detil tentang ''[[Saleor - Aplikasi eCommerce|https://getsaleor.com/]]''.
 __TOC__
 ==Arsitektur==
+Etalase e-commerce modular yang berkinerja tinggi yang dibangun dengan Python, GraphQL, Django, dan ReactJS
 * Demo: https://demo.getsaleor.com/
 * Sampel: https://www.prettygreen.com/
 
