@@ -7,7 +7,7 @@ __TOC__
 ==Konfigurasi==
 
 ===Django===
-''[[Django|https://en.wikipedia.org/wiki/Django_(web_framework)]]'' adalah kerangka kerja web gratis dan open-source berbasis-Python, yang mengikuti pola arsitektur model-view-template. Ini dikelola oleh [[Django Software Foundation|https://en.wikipedia.org/wiki/Django_Software_Foundation]], sebuah organisasi nirlaba.
+''[[Django|https://en.wikipedia.org/wiki/Django_(web_framework)]]'' adalah kerangka kerja web gratis dan open-source berbasis-Python, yang mengikuti pola arsitektur model-view-template, dikelola oleh [[Django Software Foundation|https://en.wikipedia.org/wiki/Django_Software_Foundation]], organisasi nirlaba.
 
 
 ==Upgrade==
