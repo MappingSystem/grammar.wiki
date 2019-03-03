@@ -56,6 +56,16 @@ deployment
 : elasticbeanstalk
 :: Dockerrun.aws.json
 </td></tr>
+<tr><td>locale</td></tr>
+<tr><td>
+saleor
+: celeryconf.py
+: settings.py
+: urls.py
+</td></tr>
+<tr><td>scripts</td></tr>
+<tr><td>templates</td></tr>
+<tr><td>test</td></tr>
 <tr><td>common.env</td></tr>
 <tr><td>docker-compose.override.yml</td></tr>
 <tr><td>docker-compose.yml</td></tr>
