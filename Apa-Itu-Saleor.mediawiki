@@ -18,7 +18,7 @@ Python diklaim sebagai bahasa yang menggabungkan kapabilitas, kemampuan, dengan 
 Bahasa pemrograman Python dalam lima tahun terakhir, seperti yang terlihat oleh lalu lintas Stack Overflow denga istilah "yang paling cepat berkembang" mungkin sulit untuk didefinisikan secara tepat, tetapi bahwa Python memiliki klaim kuat untuk menjadi bahasa pemrograman utama yang paling cepat berkembang.
 
 ===Django===
-[[Django|https://en.wikipedia.org/wiki/Django_(web_framework)]] adalah ''[[kerangka kerja web|https://github.com/django/django]]'' gratis dan open-source berbasis-Python, yang mengikuti pola arsitektur model-view-template, dikelola oleh [[Django Software Foundation|https://en.wikipedia.org/wiki/Django_Software_Foundation]], organisasi nirlaba.
+[[Django|https://en.wikipedia.org/wiki/Django_(web_framework)]] adalah ''[[Kerangka kerja web - Open Source||https://github.com/django/django]]'' berbasis-Python, yang mengikuti pola arsitektur model-view-template, dikelola oleh [[Django Software Foundation|https://en.wikipedia.org/wiki/Django_Software_Foundation]], organisasi nirlaba.
 
 Selama 5 tahun terakhir, solusi open source berbasis Django telah menjadi salah satu solusi e-commerce Python yang paling cepat berkembang di dunia. 
 
@@ -29,7 +29,7 @@ Ini adalah salah satu platform e-commerce paling populer untuk programmer, diduk
 [[<img src=https://3.bp.blogspot.com/-AtUznsbX32s/WM1BnQWfETI/AAAAAAAACDk/_j_hYq82IQEDYNUj6XgqoaCSWcK5QVl6wCLcB/s1600/django-project-structure.png>|http://django-easy-tutorial.blogspot.com/2017/03/django-project-layout-and-settings.html]]
 
 ===GraphQL===
-[[GraphQL|https://en.wikipedia.org/wiki/GraphQL]] adalah [[kueri sumber dan manipulasi data sumber terbuka untuk API|https://github.com/graphql/graphiql]], dan runtime untuk memenuhi kueri dengan data yang ada. GraphQL dikembangkan secara internal oleh Facebook pada tahun 2012 sebelum dirilis secara publik pada tahun 2015
+[[GraphQL|https://en.wikipedia.org/wiki/GraphQL]] adalah kueri sumber dan manipulasi data sumber terbuka untuk ''[[API - Open Source||https://github.com/graphql/graphiql]]'', dan runtime untuk memenuhi kueri dengan data yang ada. GraphQL dikembangkan secara internal oleh Facebook pada tahun 2012 sebelum dirilis secara publik pada tahun 2015
 
 [[<img src=https://cdn-images-1.medium.com/max/1200/1*ObWwLWml6KVvh-ZXbYSTVQ.png>|https://cdn-images-1.medium.com/max/1200/1*ObWwLWml6KVvh-ZXbYSTVQ.png]]
 
@@ -40,11 +40,10 @@ Kerangka kerja yang fleksibel namun fungsional ini berarti Saleor 2.0 mungkin me
 Misi Saleor selalu untuk mentransformasikan bisnis dan memberikan teknologi kepada pengembang yang mereka sukai untuk bekerja sama — arsitektur baru menghadirkan keduanya.
 
 ===ReactJs===
-[[ReactJs|https://en.wikipedia.org/wiki/React_(JavaScript_library)]] adalah [[perpustakaan JavaScript|https://github.com/reactjs/reactjs.org]] untuk membangun antarmuka pengguna. Itu dikelola oleh Facebook dan komunitas pengembang dan perusahaan individu. Bereaksi dapat digunakan sebagai dasar dalam pengembangan aplikasi satu halaman atau mobile
+[[ReactJs|https://en.wikipedia.org/wiki/React_(JavaScript_library)]] adalah ''[[Perpustakaan JavaScript - Open Source||https://github.com/reactjs/reactjs.org]]'' untuk membangun antarmuka pengguna. Itu dikelola oleh Facebook dan komunitas pengembang dan perusahaan individu. Bereaksi dapat digunakan sebagai dasar dalam pengembangan aplikasi satu halaman atau mobile
 [[<img src=https://jelvix.com/images/tinymce/source/is%20reactjs%20faster.png?1515770752595>|https://jelvix.com/images/tinymce/source/is%20reactjs%20faster.png?1515770752595]]
 
 ==Konfigurasi==
-
 
 * '''PWA''': Pengguna akhir dapat berbelanja offline untuk pengalaman penjualan dan belanja yang lebih baik
 * '''GraphQL API''': Akses semua data dari web atau klien seluler apa pun menggunakan teknologi terbaru
