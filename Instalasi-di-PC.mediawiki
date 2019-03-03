@@ -59,6 +59,8 @@ C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>tutorial-env\S
 * konflik [[path sistem di nodejs|https://docs.npmjs.com/try-the-latest-stable-version-of-npm]]
 
 ==Build Image==
+Build image adalah biner yang dibuat dari Source Code via [[Docker|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-itu-Docker]]. 
+
 ===Pasang Docker===
 On PowerShell
 ```bash
