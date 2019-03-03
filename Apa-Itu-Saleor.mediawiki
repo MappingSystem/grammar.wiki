@@ -51,6 +51,7 @@ Berdasarkan <code>products/models/base.py</code> and <code>images.py</code> dan 
 : deployment
 :: elasticbeanstalk
 ::: Dockerrun.aws.json
+: root
 :: common.env
 :: docker-compose.override.yml
 :: docker-compose.yml
