@@ -52,6 +52,9 @@ Data Model dapat dibuat dengan [[django-extensions|http://django-extensions.read
 
 [[<img src=https://i.stack.imgur.com/a45YV.jpg>|https://i.stack.imgur.com/a45YV.jpg]]
 
+===Dokumentasi==
+[[Dokumentasi|https://docs.getsaleor.com/en/latest/]] bisa di download [[disini|https://readthedocs.org/projects/saleor/downloads/]]
+
 ==Pengembangan==
 ===Etalase===
 Etalase PWA (Aplikasi Web Progresif) memungkinkan pengguna untuk menelusuri dan membeli produk di seluruh perangkat dan platform, memberikan pengalaman berbelanja yang menarik
