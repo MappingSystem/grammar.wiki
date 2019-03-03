@@ -4,6 +4,15 @@ __TOC__
 * Demo: https://demo.getsaleor.com/
 * Sampel: https://www.prettygreen.com/
 
+===Python===
+[[Python|https://id.wikipedia.org/wiki/Python_(bahasa_pemrograman)]] adalah [[bahasa pemrograman interpretatif multiguna|https://github.com/python/cpython]] dengan filosofi perancangan yang berfokus pada tingkat keterbacaan kode.
+
+Python diklaim sebagai bahasa yang menggabungkan kapabilitas, kemampuan, dengan sintaksis kode yang sangat jelas,[11] dan dilengkapi dengan fungsionalitas pustaka standar yang besar serta komprehensif. Python juga didukung oleh komunitas yang besar.
+
+[[<img src=https://zgab33vy595fw5zq-zippykid.netdna-ssl.com/wp-content/uploads/2017/09/growth_major_languages-1-1024x878.png>|https://stackoverflow.blog/2017/09/06/incredible-growth-python/]]
+
+Bahasa pemrograman Python dalam lima tahun terakhir, seperti yang terlihat oleh lalu lintas Stack Overflow denga istilah "yang paling cepat berkembang" mungkin sulit untuk didefinisikan secara tepat, tetapi bahwa Python memiliki klaim kuat untuk menjadi bahasa pemrograman utama yang paling cepat berkembang.
+
 ===Django===
 [[Django|https://en.wikipedia.org/wiki/Django_(web_framework)]] adalah ''[[kerangka kerja web|https://github.com/django/django]]'' gratis dan open-source berbasis-Python, yang mengikuti pola arsitektur model-view-template, dikelola oleh [[Django Software Foundation|https://en.wikipedia.org/wiki/Django_Software_Foundation]], organisasi nirlaba.
 
