@@ -58,10 +58,6 @@ Misi Saleor selalu untuk mentransformasikan bisnis dan memberikan teknologi kepa
 * '''Cloud''': Dioptimalkan untuk penyebaran menggunakan Docker
 * '''Analytics''': Google Analytics sisi-server melaporkan metrik e-niaga tanpa memengaruhi privasi
 
-===Skema===
-Berdasarkan <code>products/models/base.py</code> and <code>images.py</code> dan <code>postgresql</code> database tables
-[[<img src=https://i.stack.imgur.com/17aW2.png>|https://i.stack.imgur.com/17aW2.png]]
-
 ===Repository===
 <table>
 <thead><tr><th>Nama</th></tr></thead>
@@ -91,6 +87,12 @@ saleor
 <tr><td>setup.cfg</td></tr>
 </tbody>
 </table>
+
+===Data Skema===
+Berdasarkan <code>products/models/base.py</code> and <code>images.py</code> dan <code>postgresql</code> database tables
+
+[[<img src=https://i.stack.imgur.com/17aW2.png>|https://i.stack.imgur.com/17aW2.png]]
+
 ===Data Model===
 Data Model dapat dibuat dengan [[django-extensions|http://django-extensions.readthedocs.io/en/latest/graph_models.html]]
 
