@@ -51,14 +51,14 @@ Berdasarkan <code>products/models/base.py</code> and <code>images.py</code> dan 
 : deployment
 :: elasticbeanstalk
 ::: Dockerrun.aws.json
-: common.env
-: docker-compose.override.yml
-: docker-compose.yml
-: manage.py
-: requirements.txt
-: requirements_dev.txt
-: runtime.txt
-: setup.cfg
+:: common.env
+:: docker-compose.override.yml
+:: docker-compose.yml
+:: manage.py
+:: requirements.txt
+:: requirements_dev.txt
+:: runtime.txt
+:: setup.cfg
 
 ===Data Model===
 Data Model dapat dibuat dengan [[django-extensions|http://django-extensions.readthedocs.io/en/latest/graph_models.html]]
