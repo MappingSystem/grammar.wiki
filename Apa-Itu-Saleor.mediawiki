@@ -18,11 +18,14 @@ Ini adalah salah satu platform e-commerce paling populer untuk programmer, diduk
 ===GraphQL===
 [[GraphQL|https://en.wikipedia.org/wiki/GraphQL]] adalah [[kueri sumber dan manipulasi data sumber terbuka untuk API|https://github.com/graphql/graphiql]], dan runtime untuk memenuhi kueri dengan data yang ada. GraphQL dikembangkan secara internal oleh Facebook pada tahun 2012 sebelum dirilis secara publik pada tahun 2015
 
+[[<img src=https://cdn-images-1.medium.com/max/1200/1*ObWwLWml6KVvh-ZXbYSTVQ.png>|https://cdn-images-1.medium.com/max/1200/1*ObWwLWml6KVvh-ZXbYSTVQ.png]]
+
 Saleor 2.0 bergeser dari struktur monolitik berbasis Django, dan memperkenalkan GraphQL API terpisah dengan dashboard dinamis dan modul etalase yang ditulis dalam React. 
 
 Kerangka kerja yang fleksibel namun fungsional ini berarti Saleor 2.0 mungkin merupakan satu-satunya platform open source yang menawarkan GraphQL API dengan pengalaman e-commerce penuh. Saleor 2.0 memungkinkan platform sebagai aplikasi satu halaman yang menawarkan pengalaman seluler PWA seperti aplikasi asli. 
 
 Misi Saleor selalu untuk mentransformasikan bisnis dan memberikan teknologi kepada pengembang yang mereka sukai untuk bekerja sama — arsitektur baru menghadirkan keduanya.
+
 
 ==Konfigurasi==
 
