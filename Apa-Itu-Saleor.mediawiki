@@ -52,7 +52,7 @@ Berdasarkan <code>products/models/base.py</code> and <code>images.py</code> dan 
 <thead><tr><th>Nama</th></tr></thead>
 <tbody>
 <tr><td>
-: deployment
+:+deployment
 :: elasticbeanstalk
 ::: Dockerrun.aws.json
 </td></tr>
