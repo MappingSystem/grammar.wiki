@@ -1,7 +1,7 @@
 Pada sesi ini kita kan bahas secara detil tentang ''[[Saleor - Aplikasi eCommerce|https://getsaleor.com/]]''.
 __TOC__
 ==Arsitektur==
-[[Saleor|https://getsaleor.com/]] adalah sebuah Aplikasi e-commerce dengan Etalase modular yang berkinerja tinggi yang dibangun dengan [[Apa-Itu-Saleor#python|Python]], [[Apa-Itu-Saleor#graphql|GraphQL]], [[Apa-Itu-Saleor#django|Django]], dan [[Apa-Itu-Saleor#reactjs|ReactJS]]
+[[Saleor|https://getsaleor.com/]] dapat diartikan sebagai sebuah Aplikasi e-commerce dengan Etalase modular yang berkinerja tinggi yang dibangun dengan [[Apa-Itu-Saleor#python|Python]], [[Apa-Itu-Saleor#graphql|GraphQL]], [[Apa-Itu-Saleor#django|Django]], dan [[Apa-Itu-Saleor#reactjs|ReactJS]]
 * Demo: https://demo.getsaleor.com/
 * Sampel: https://www.prettygreen.com/
 
