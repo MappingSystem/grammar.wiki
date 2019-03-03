@@ -4,6 +4,8 @@ __TOC__
 * Demo: https://demo.getsaleor.com/
 * Sampel: https://www.prettygreen.com/
 
+[[<img src=https://www.prdistribution.com/assets/uploads/submissions/5d0a53740ee7b0c849bf998ec5abadf7953d9d87.jpg>|https://www.prdistribution.com/assets/uploads/submissions/5d0a53740ee7b0c849bf998ec5abadf7953d9d87.jpg]]
+
 ===Python===
 [[Python|https://id.wikipedia.org/wiki/Python_(bahasa_pemrograman)]] adalah [[bahasa pemrograman interpretatif multiguna|https://github.com/python/cpython]] dengan filosofi perancangan yang berfokus pada tingkat keterbacaan kode.
 
@@ -67,7 +69,7 @@ Saleor 2.0 dibangun berdasarkan kesuksesan itu tetapi menghadirkan pengalaman pe
 
 ===Modul===
 Modularitas dari GraphQL API memungkinkan administrator untuk menjaga backend up-to-date tanpa perubahan minimal di frontend
-[[<img src=https://www.prdistribution.com/assets/uploads/submissions/5d0a53740ee7b0c849bf998ec5abadf7953d9d87.jpg>|https://www.prdistribution.com/assets/uploads/submissions/5d0a53740ee7b0c849bf998ec5abadf7953d9d87.jpg]]
+[[<img src=https://user-images.githubusercontent.com/5421321/47799917-8afd7a00-dd2b-11e8-88c7-63588e25bcea.png>|https://user-images.githubusercontent.com/5421321/47799917-8afd7a00-dd2b-11e8-88c7-63588e25bcea.png]]
 
 ===Dasbor===
 Dasbor baru membuat fungsi terbaik dari versi sebelumnya tetapi menggunakan fitur pengalaman yang paling diinginkan seperti Shopify
