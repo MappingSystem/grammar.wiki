@@ -33,6 +33,12 @@ Dasbor baru membuat fungsi terbaik dari versi sebelumnya tetapi menggunakan fitu
 Pengelola Aplikasi Saleor adalah [[Mirumee Software|https://mirumee.com/]] yang didirikan pada tahun 2009, sebuah rumah perangkat lunak yang berspesialisasi dalam aplikasi dan e-commerce Python dan kinerja tinggi. 
 
 Perusahaan ini menawarkan layanan pengembangan web dan konsultasi untuk bisnis dari pengecer online volume tinggi hingga inovator yang mengganggu di Forbes 30 Under 30 List. Mirumee adalah kontributor aktif dalam komunitas open source dan diperingkatkan sebagai kontributor Python open source teratas di Polandia.
+
+===Komitmen===
+Mirumee melihat Saleor 2.0 sebagai platform e-commerce open source untuk era PWA. Fungsionalitas tambahan seperti kemampuan multi-vendor, API permintaan pembayaran, dan perhitungan pajak lanjutan dengan integrasi Avalara ditargetkan dalam beberapa bulan mendatang seiring berkembangnya solusi. 
+
+Perusahaan juga bertujuan untuk implementasi lebih lanjut untuk perusahaan ritel bervolume tinggi dan sedang mempersiapkan perluasan yang diperlukan dari platform Saleor saat basis pelanggan tumbuh.
+
 ==Referensi==
 * [[Getting Started|https://docs.getsaleor.com/en/latest/gettingstarted.html#getting-started]]
 * [[Documentation - pdf|https://media.readthedocs.org/pdf/saleor/stable/saleor.pdf]]
