@@ -8,8 +8,12 @@ __TOC__
 
 ===Django===
 [[Django|https://en.wikipedia.org/wiki/Django_(web_framework)]] adalah ''[[kerangka kerja web|https://github.com/django/django]]'' gratis dan open-source berbasis-Python, yang mengikuti pola arsitektur model-view-template, dikelola oleh [[Django Software Foundation|https://en.wikipedia.org/wiki/Django_Software_Foundation]], organisasi nirlaba.
+===GraphQL===
+Saleor 2.0 bergeser dari struktur monolitik berbasis Django, dan memperkenalkan GraphQL API terpisah dengan dashboard dinamis dan modul etalase yang ditulis dalam React. 
 
+Kerangka kerja yang fleksibel namun fungsional ini berarti Saleor 2.0 mungkin merupakan satu-satunya platform open source yang menawarkan GraphQL API dengan pengalaman e-commerce penuh. Saleor 2.0 memungkinkan platform sebagai aplikasi satu halaman yang menawarkan pengalaman seluler PWA seperti aplikasi asli. 
 
+Misi Saleor selalu untuk mentransformasikan bisnis dan memberikan teknologi kepada pengembang yang mereka sukai untuk bekerja sama — arsitektur baru menghadirkan keduanya.
 ==Upgrade==
 ==Maintenance==
 ===Pengelola===
