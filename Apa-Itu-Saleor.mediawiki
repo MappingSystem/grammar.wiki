@@ -27,7 +27,7 @@ Kerangka kerja yang fleksibel namun fungsional ini berarti Saleor 2.0 mungkin me
 Misi Saleor selalu untuk mentransformasikan bisnis dan memberikan teknologi kepada pengembang yang mereka sukai untuk bekerja sama — arsitektur baru menghadirkan keduanya.
 
 ===ReactJs===
-[[ReactJs|https://en.wikipedia.org/wiki/React_(JavaScript_library)]] adalah perpustakaan JavaScript untuk membangun antarmuka pengguna. Itu dikelola oleh Facebook dan komunitas pengembang dan perusahaan individu. Bereaksi dapat digunakan sebagai dasar dalam pengembangan aplikasi satu halaman atau mobile
+[[ReactJs|https://en.wikipedia.org/wiki/React_(JavaScript_library)]] adalah [[perpustakaan JavaScript|https://github.com/reactjs/reactjs.org]] untuk membangun antarmuka pengguna. Itu dikelola oleh Facebook dan komunitas pengembang dan perusahaan individu. Bereaksi dapat digunakan sebagai dasar dalam pengembangan aplikasi satu halaman atau mobile
 [[<img src=https://jelvix.com/images/tinymce/source/is%20reactjs%20faster.png?1515770752595>|https://jelvix.com/images/tinymce/source/is%20reactjs%20faster.png?1515770752595]]
 
 ==Konfigurasi==
