@@ -52,11 +52,13 @@ Berdasarkan <code>products/models/base.py</code> and <code>images.py</code> dan 
 <thead><tr><th>Nama</th></tr></thead>
 <tbody>
 <tr><td>
-:+deployment
+: deployment
 :: elasticbeanstalk
 ::: Dockerrun.aws.json
 </td></tr>
-<tr><td>common.env</td></tr>
+<tr><td>
+common.env
+</td></tr>
 <tr><td>docker-compose.override.yml</td></tr>
 <tr><td>docker-compose.yml</td></tr>
 <tr><td>manage.py</td></tr>
