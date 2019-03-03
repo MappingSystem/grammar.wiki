@@ -5,7 +5,7 @@ __TOC__
 * Sampel: https://www.prettygreen.com/
 
 ===Skema==
-[[img src=https://i.stack.imgur.com/17aW2.png>|https://i.stack.imgur.com/17aW2.png]]
+[[<img src=https://i.stack.imgur.com/17aW2.png>|https://i.stack.imgur.com/17aW2.png]]
 
 ===Data Model===
 [[<img src=https://i.stack.imgur.com/a45YV.jpg>|https://i.stack.imgur.com/a45YV.jpg]]
