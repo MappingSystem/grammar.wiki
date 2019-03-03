@@ -48,19 +48,25 @@ Berdasarkan <code>products/models/base.py</code> and <code>images.py</code> dan 
 [[<img src=https://i.stack.imgur.com/17aW2.png>|https://i.stack.imgur.com/17aW2.png]]
 
 ===Repository===
+<table>
+<thead>
+</thead>
+<tbody>
+<tr><td>
 : deployment
 :: elasticbeanstalk
 ::: Dockerrun.aws.json
-: root
-:: common.env
-:: docker-compose.override.yml
-:: docker-compose.yml
-:: manage.py
-:: requirements.txt
-:: requirements_dev.txt
-:: runtime.txt
-:: setup.cfg
-
+</td></tr>
+<tr><td>: common.env</td></tr>
+<tr><td>: docker-compose.override.yml</td></tr>
+<tr><td>: docker-compose.yml</td></tr>
+<tr><td>: manage.py</td></tr>
+<tr><td>: requirements.txt</td></tr>
+<tr><td>: requirements_dev.txt</td></tr>
+<tr><td>: runtime.txt</td></tr>
+<tr><td>: setup.cfg</td></tr>
+</tbody>
+</table>
 ===Data Model===
 Data Model dapat dibuat dengan [[django-extensions|http://django-extensions.readthedocs.io/en/latest/graph_models.html]]
 
