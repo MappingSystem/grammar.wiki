@@ -75,10 +75,7 @@ Pemasangan [[Instalasi-di-PC#sumber-code|via Source Code]] di GAE akan mengikuti
 
 
 ===Via Build Image===
-Build image adalah biner yang dibuat dari Source Code via [[Docker|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-itu-Docker]] dan dijalankan via Kontainer di GAE. Koneksi ke Database dilakukan via Cloud Proxy seperti terlihat di bagan berikut.
-
-[[<img src=https://cloud.google.com/sql/images/proxyconnection.svg>|https://cloud.google.com/sql/docs/postgres/sql-proxy]]
-
+Build image adalah biner yang dibuat dari Source Code via [[Docker|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-itu-Docker]] dan dijalankan via Kontainer di GAE. 
 Setelan <code>app.yaml</code> lihat:
 
 * ''[[Gen - Config|https://cloud.google.com/sdk/gcloud/reference/beta/app/gen-config]]''
@@ -141,6 +138,10 @@ To view your application in the web browser run:
 ```
 
 ==Database==
+Koneksi ke Database bisa dilakukan secara langsung maupun dilakukan via Cloud Proxy seperti terlihat di bagan berikut.
+
+[[<img src=https://cloud.google.com/sql/images/proxyconnection.svg>|https://cloud.google.com/sql/docs/postgres/sql-proxy]]
+
 ===GCE===
 Lihat [[install-and-use-postgresql|https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-16-04]]
 ```bash
