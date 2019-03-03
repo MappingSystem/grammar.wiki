@@ -39,6 +39,7 @@ Saleor 2.0 dibangun berdasarkan kesuksesan itu tetapi menghadirkan pengalaman pe
 
 ===Modul===
 Modularitas dari GraphQL API memungkinkan administrator untuk menjaga backend up-to-date tanpa perubahan minimal di frontend
+[[<img src=https://www.prdistribution.com/assets/uploads/submissions/5d0a53740ee7b0c849bf998ec5abadf7953d9d87.jpg>|https://www.prdistribution.com/assets/uploads/submissions/5d0a53740ee7b0c849bf998ec5abadf7953d9d87.jpg]]
 
 ===Dasbor===
 Dasbor baru membuat fungsi terbaik dari versi sebelumnya tetapi menggunakan fitur pengalaman yang paling diinginkan seperti Shopify
