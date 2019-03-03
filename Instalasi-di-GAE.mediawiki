@@ -79,6 +79,9 @@ Setelan <code>app.yaml</code> lihat:
 
 * ''[[Gen - Config|https://cloud.google.com/sdk/gcloud/reference/beta/app/gen-config]]''
 * ''[[Runtimes - Custom|https://cloud.google.com/appengine/docs/flexible/custom-runtimes/]]''
+```bash
+runtime: custom
+```
 * ''[[Environment - Flexible|https://cloud.google.com/python/django/flexible-environment]]'
 * ''[[Resources - Three Simple Steps|https://medium.com/google-cloud/three-simple-steps-to-save-costs-when-prototyping-with-app-engine-flexible-environment-104fc6736495#5e8c]]''
 * ''[[Resources - f1-micro Bursting|https://cloud.google.com/compute/docs/machine-types#sharedcore]]''
