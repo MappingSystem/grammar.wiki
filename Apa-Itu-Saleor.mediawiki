@@ -26,7 +26,7 @@ Misi Saleor selalu untuk mentransformasikan bisnis dan memberikan teknologi kepa
 ===Etalase===
 Etalase PWA (Aplikasi Web Progresif) memungkinkan pengguna untuk menelusuri dan membeli produk di seluruh perangkat dan platform, memberikan pengalaman berbelanja yang menarik
 
-[[<img src=https://www.prdistribution.com/assets/uploads/submissions/f1b7a2cebc6507fcbb795ca296447f375cbcb1c0.jpg]>|https://www.prdistribution.com/assets/uploads/submissions/f1b7a2cebc6507fcbb795ca296447f375cbcb1c0.jpg]]
+[[<img src=https://www.prdistribution.com/assets/uploads/submissions/f1b7a2cebc6507fcbb795ca296447f375cbcb1c0.jpg>|https://www.prdistribution.com/assets/uploads/submissions/f1b7a2cebc6507fcbb795ca296447f375cbcb1c0.jpg]]
 
 ===Platform===
 API GraphQL, menggunakan Bereaksi, menggeser Saleor menjadi e-commerce tanpa kepala dan memindahkan solusi ke platform yang kedepan-bukti untuk tim pengembangan
