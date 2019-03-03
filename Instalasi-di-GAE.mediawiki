@@ -70,7 +70,7 @@ Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/d
 ==Deploy==
 Setelah kita selesai membuat [[Instalasi-di-PC|Aplikasi di PC]] maka ada dua cara untuk memasang di GAE. Kita bisa pasang [[Instalasi-di-GAE#via-source-code|via Source Code]] dan [[Instalasi-di-GAE#via-build-image|juga via Build Image]].
 ===Via Source Code===
-Pemasangan [[Instalasi-di-PC#sumber-code|via Source Code]] di GAE akan mengikuti kaidah [[Apa-Itu-Saleor#Django|Django]]
+Pemasangan [[Instalasi-di-PC#sumber-code|via Source Code]] di GAE akan mengikuti kaidah [[Apa-Itu-Saleor#Django|Django]] dimana berdasarkan tutorial ''[[<code>app.yaml</code>|https://github.com/GoogleCloudPlatform/python-docs-samples/blob/master/appengine/standard_python37/django/app.yaml]]'' bisa masukkan entrypoint <code>gunicorn</code>
 
 
 
