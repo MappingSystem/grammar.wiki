@@ -1,15 +1,11 @@
 Sesi ini kita akan kupas tentang cara mempersiapkan [[Apa itu Saleor|Aplikasi Saleor]] di PC.
 __TOC__
-==Standard GAE==
-Shell Cloud SDK
-```bash
-C:\Program Files\Google\Cloud SDK>cd %HOMEPATH%
-C:\Users\Chetabahana>mklink /j Project D:\
-C:\Users\Chetabahana>Set PROJECT="C:\Users\Chetabahana\Project\Google\GAE\Python"
-C:\Users\Chetabahana>cd %PROJECT%
-C:\Users\Chetabahana\Project\Google\GAE\Python>git clone https://github.com/MarketLeader/Tutorial-Buka-Toko.git
-C:\Users\Chetabahana\Project\Google\GAE\Python>cd Tutorial-Buka-Toko
-C:\Users\Chetabahana\Project\Google\GAE\Python>Tutorial-Buka-Toko>
+==Kebutuhan Minimum==
+Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#prerequisites]]
+* Python 3.5 or later
+* Version 10 or later
+* PostgreSQL version 9.4 or above
+
 ```
 ===Setel Directory===
 File <code>C:\Program Files\Google\Cloud SDK\cloud_env.bat</code>
