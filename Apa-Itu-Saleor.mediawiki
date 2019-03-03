@@ -5,6 +5,7 @@ __TOC__
 * Sampel: https://www.prettygreen.com/
 
 ===Skema===
+Berdasarkan <code>products/models/base.py</code> and <code>images.py</code> dan <code>postgresql</code> database tables
 [[<img src=https://i.stack.imgur.com/17aW2.png>|https://i.stack.imgur.com/17aW2.png]]
 
 ===Data Model===
