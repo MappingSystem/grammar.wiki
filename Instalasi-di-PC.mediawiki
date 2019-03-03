@@ -1,4 +1,4 @@
-Sesi ini kita akan kupas tentang cara mempersiapkan [[Instalasi Saleor - Windows|https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html]] di PC.
+Sesi ini kita akan kupas tentang cara mempersiapkan [[Apa itu Saleor|lAplikasi Saleor]] di PC.
 __TOC__
 ==Standard GAE==
 Shell Cloud SDK
