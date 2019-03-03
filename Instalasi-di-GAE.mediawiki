@@ -68,7 +68,7 @@ Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/d
 ** Cara pasang dan koneksi ikuti Dokumentasi ''[[MySQL|https://cloud.google.com/sql/docs/mysql/configure-private-ip]]'' dan ''[[Postgres|https://cloud.google.com/sql/docs/postgres/configure-private-ip]]''
 
 ==Deploy==
-
+Setelah kita selesai membuat [[Instalasi-di-PC|Aplikasi di PC]] maka ada dua cara untuk memasang di GAE. Kita bisa pasang [[Instalasi-di-PC#sumber-code|via Source Code]] dan [[Instalasi-di-PC#build-image|juga via Build Image]].
 ===Via Source Code===
 
 
