@@ -9,7 +9,7 @@ __TOC__
 [[<img src=https://www.prdistribution.com/assets/uploads/submissions/5d0a53740ee7b0c849bf998ec5abadf7953d9d87.jpg>|https://www.prdistribution.com/assets/uploads/submissions/5d0a53740ee7b0c849bf998ec5abadf7953d9d87.jpg]]
 
 ===Python===
-[[Python|https://id.wikipedia.org/wiki/Python_(bahasa_pemrograman)]] adalah [[Bahasa Pemrograman - Open Source |https://github.com/python/cpython]] yang interpretatif multiguna dengan filosofi perancangan yang berfokus pada tingkat keterbacaan kode.
+[[Python|https://id.wikipedia.org/wiki/Python_(bahasa_pemrograman)]] adalah ''[[Bahasa Pemrograman - Open Source |https://github.com/python/cpython]]'' yang interpretatif multiguna dengan filosofi perancangan yang berfokus pada tingkat keterbacaan kode.
 
 Python diklaim sebagai bahasa yang menggabungkan kapabilitas, kemampuan, dengan sintaksis kode yang sangat jelas,[11] dan dilengkapi dengan fungsionalitas pustaka standar yang besar serta komprehensif. Python juga didukung oleh komunitas yang besar.
 
