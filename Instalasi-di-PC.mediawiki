@@ -7,6 +7,18 @@ Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/in
 * Version 10 or later
 * PostgreSQL version 9.4 or above
 
+===Database===
+Create a PostgreSQL user<br>
+Create a PostgreSQL database
+
+http://toguko.com/blog/install-saleor-e-commerce.html
+```bash
+DATABASES = {
+    'default': dj_database_url.config(
+        default='postgres://USER:PASS@localhost:5432/saleor',
+        conn_max_age=600)}
+```
+
 
 ==Sumber Code==
 
@@ -32,18 +44,6 @@ C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>tutorial-env\S
 (tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python -m pip install --upgrade pip
 (tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python -m pip install -r requirements.txt
 ```
-===Database===
-Create a PostgreSQL user<br>
-Create a PostgreSQL database
-
-http://toguko.com/blog/install-saleor-e-commerce.html
-```bash
-DATABASES = {
-    'default': dj_database_url.config(
-        default='postgres://USER:PASS@localhost:5432/saleor',
-        conn_max_age=600)}
-```
-
 ===Front End===
 ```bash
 (tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>npm install
