@@ -72,7 +72,8 @@ Setelah kita selesai membuat [[Instalasi-di-PC|Aplikasi di PC]] maka ada dua car
 ===Via Source Code===
 Pemasangan [[Instalasi-di-PC#sumber-code|via Source Code]] di GAE akan mengikuti kaidah [[Apa-Itu-Saleor#Django|Django]] dimana berdasarkan tutorial ''[[<code>app.yaml</code>|https://github.com/GoogleCloudPlatform/python-docs-samples/blob/master/appengine/standard_python37/django/app.yaml]]'' bisa pakai <code>gunicorn</code>
 
-* Tambahkan baris dengan code <code>gunicorn==19.7.1</code> kedalam file <code>requirement.txt</code>
+* Masukkan code <code>entrypoint: gunicorn -b :$PORT saleor.wsgi</code> kedalam file <code>app.yaml</code>
+* Tambahkan baris dengan code <code>gunicorn==19.7.1</code> kedalam file <code>requirements.txt</code>
 
 ===Via Build Image===
 Setelan <code>app.yaml</code> lihat:
