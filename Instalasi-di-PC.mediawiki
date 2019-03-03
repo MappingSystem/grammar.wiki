@@ -1,4 +1,4 @@
-Sesi ini kita akan kupas tentang cara mempersiapkan [[Apa itu Saleor|lAplikasi Saleor]] di PC.
+Sesi ini kita akan kupas tentang cara mempersiapkan [[Apa itu Saleor|Aplikasi Saleor]] di PC.
 __TOC__
 ==Standard GAE==
 Shell Cloud SDK
