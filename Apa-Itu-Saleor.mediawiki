@@ -43,6 +43,8 @@ Modularitas dari GraphQL API memungkinkan administrator untuk menjaga backend up
 
 ===Dasbor===
 Dasbor baru membuat fungsi terbaik dari versi sebelumnya tetapi menggunakan fitur pengalaman yang paling diinginkan seperti Shopify
+[[<img src=http://scotttactical.com/images/saleor4.png>|http://scotttactical.com/images/saleor4.png]]
+
 
 ==Maintenance==
 ===Pengelola===
