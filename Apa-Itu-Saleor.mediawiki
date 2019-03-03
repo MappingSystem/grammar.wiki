@@ -49,22 +49,21 @@ Berdasarkan <code>products/models/base.py</code> and <code>images.py</code> dan 
 
 ===Repository===
 <table>
-<thead>
-</thead>
+<thead><tr><th>Nama</th></tr></thead>
 <tbody>
 <tr><td>
 : deployment
 :: elasticbeanstalk
 ::: Dockerrun.aws.json
 </td></tr>
-<tr><td>: common.env</td></tr>
-<tr><td>: docker-compose.override.yml</td></tr>
-<tr><td>: docker-compose.yml</td></tr>
-<tr><td>: manage.py</td></tr>
-<tr><td>: requirements.txt</td></tr>
-<tr><td>: requirements_dev.txt</td></tr>
-<tr><td>: runtime.txt</td></tr>
-<tr><td>: setup.cfg</td></tr>
+<tr><td>common.env</td></tr>
+<tr><td>docker-compose.override.yml</td></tr>
+<tr><td>docker-compose.yml</td></tr>
+<tr><td>manage.py</td></tr>
+<tr><td>requirements.txt</td></tr>
+<tr><td>requirements_dev.txt</td></tr>
+<tr><td>runtime.txt</td></tr>
+<tr><td>setup.cfg</td></tr>
 </tbody>
 </table>
 ===Data Model===
