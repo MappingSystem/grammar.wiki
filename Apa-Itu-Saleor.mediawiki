@@ -13,6 +13,8 @@ Ia dipercaya oleh pengecer volume tinggi dari merek-merek mapan — di sektor-se
 
 Ini adalah salah satu platform e-commerce paling populer untuk programmer, didukung oleh komunitas pengembang dari lebih dari 60 negara, dengan lebih dari 2600 bintang di Github.
 
+[[<img src=https://3.bp.blogspot.com/-AtUznsbX32s/WM1BnQWfETI/AAAAAAAACDk/_j_hYq82IQEDYNUj6XgqoaCSWcK5QVl6wCLcB/s1600/django-project-structure.png>|https://3.bp.blogspot.com/-AtUznsbX32s/WM1BnQWfETI/AAAAAAAACDk/_j_hYq82IQEDYNUj6XgqoaCSWcK5QVl6wCLcB/s1600/django-project-structure.png]]
+
 ===GraphQL===
 Saleor 2.0 bergeser dari struktur monolitik berbasis Django, dan memperkenalkan GraphQL API terpisah dengan dashboard dinamis dan modul etalase yang ditulis dalam React. 
 
