@@ -75,7 +75,7 @@ Pemasangan [[Instalasi-di-PC#sumber-code|via Source Code]] di GAE akan mengikuti
 * Masukkan code <code>entrypoint: gunicorn -b :$PORT saleor.wsgi</code> kedalam file <code>app.yaml</code>
 * Tambahkan baris dengan code <code>gunicorn==19.7.1</code> kedalam file <code>requirements.txt</code>
 * Saleor butuh memory lebih dari 128MB. Minimum ''[[instance_class: F2/B2|https://cloud.google.com/appengine/docs/standard/python3/config/appref#scaling_elements]]''
-```bash
+
 ```bash
 docker run -d gcr.io/chetabahana/saleor
 CONTAINER_ID=$(docker ps -alq)
