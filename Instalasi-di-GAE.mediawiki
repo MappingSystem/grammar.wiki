@@ -44,8 +44,8 @@ Billing bisa diestimasi via ''[[Google Cloud Pricing Calculator|https://cloud.go
 ===GAE Instance===
 * Standard
 ** Tagihan mengikuti tabel ''[[GAE Standar|https://cloud.google.com/appengine/pricing#standard_instance_pricing]]'' 
-** ''[[Free Daily Quota|https://cloud.google.com/appengine/quotas#Instances]]'' 28 jam type F1 plus 9 jam type B1
-** Total Estimasi Tagihan Type F2/B2 per bulan: ''[[USD 30.44|https://cloud.google.com/products/calculator/#id=b122169e-b308-4d1a-91e0-3d1a7e2d1988]]''
+** ''[[Free Daily Quota|https://cloud.google.com/appengine/quotas#Instances]]'' 28 jam type F1 plus 9 jam type B1 (RAM 128MB)
+** Total Estimasi Tagihan [[Type F2/B2 (RAM 256MB)|https://cloud.google.com/appengine/docs/standard/#instance_classes]]'' per bulan: ''[[USD 30.44|https://cloud.google.com/products/calculator/#id=b122169e-b308-4d1a-91e0-3d1a7e2d1988]]''
 ** Batas biaya tagihan harian bisa disetel via ''[[Spending Limit|https://cloud.google.com/appengine/docs/standard/python/console/#setting_a_spending_limit]]''
 
 * Flexible
