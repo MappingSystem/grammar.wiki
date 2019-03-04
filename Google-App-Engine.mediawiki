@@ -144,7 +144,7 @@ Kita sudah bahas di ''[[Instalasi-di-GAE#deploy-image|Instalasi di GAE]]'' jika 
 Seperti halnya [[Google-App-Engine#service-portfolio|Portfolio]] kita akan tampilkan ''[[Google-App-Engine#dispatch-url|via disptach di GAE]]'' dengan menyetel template halaman sesuai halaman utama.
 
 ===Wordpress===
-Salah satu kelebihan dari GAE Standar adalah kita bisa setel ''[[Batas Biaya Harian|https://cloud.google.com/appengine/docs/standard/python/console/#setting_a_spending_limit]]''. Karenanya untuk memperkaya Site maka diluar Frontend dari [[Google-App-Engine#service-portfolio|Portfolio]] dan [[Google-App-Engine#Service_Frontstore|Frontstore]] kita perlu pasang juga untuk menampilkan layanan lain seperti Blog, Panduan dll.
+Salah satu kelebihan dari GAE Standar adalah kita bisa setel ''[[Batas Biaya Harian|https://cloud.google.com/appengine/docs/standard/python/console/#setting_a_spending_limit]]''. Karenanya untuk optimalkan biaya tagihan, kita bisa memperkaya Site maka diluar Frontend dari [[Google-App-Engine#service-portfolio|Portfolio]] dan [[Google-App-Engine#Service_Frontstore|Frontstore]] kita perlu pasang juga untuk menampilkan layanan lain seperti Blog, Panduan dll.
 
 Namun jika dia memerlukan instance MySQL di Cloud SQL sementara kita sudah pasang Postgres maka ongkosnya tidak akan efektif karena secara keseluruhan hanya sebagai penunjang. 
 
