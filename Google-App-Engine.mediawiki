@@ -153,7 +153,9 @@ Solusi yang dapat dilakukan agar tidak perlu pasang instance MySQL adalah:
 * ''[[Google-Compute-Engine|Pasang di GCE]]'' berikut dengan ''[[Google-Compute-Engine#Instal_MySQL|MySQL]]'' dalam satu localhost.
 * ''[[Pasang di GAE|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]'' dengan ''[[Google-Compute-Engine#Instal_MySQL|MySQL di GCE]]'' konek via ''[[VPC Peering|https://cloud.google.com/sdk/gcloud/reference/beta/services/vpc-peerings/]]''.
 
-Catatan: Untuk  update plugins-and-themes lakukan via ''[[wp-cli|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard#install-and-update-wordpress-plugins-and-themes]]''
+Catatan: 
+* Untuk  update plugins-and-themes lakukan via ''[[wp-cli|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard#install-and-update-wordpress-plugins-and-themes]]''
+* Untuk pasang ''[[Joomla|https://forum.joomla.org/viewtopic.php?t=828565]]''
 
 ===Reverse Proxy===
 Sepanjang bisa  dilakukan maka sebaiknya aplikasi dipasang di GAE Standard. 
