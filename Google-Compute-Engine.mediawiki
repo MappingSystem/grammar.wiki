@@ -214,7 +214,7 @@ $ gcloud compute firewall-rules create "redis-remote-access" \
 ```
 
 ===Instal MySQL===
-Lihat [[Set Up MySQL|https://cloud.google.com/solutions/setup-mysql]]
+Lihat [[Set Up MySQL|https://cloud.google.com/solutions/setup-mysql]] dan [[connect to MySQL|https://stackoverflow.com/a/1559992/4058484]]
 
 ```bash
 $ sudo apt-get update
