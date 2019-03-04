@@ -149,9 +149,9 @@ Salah satu kelebihan dari GAE Standar adalah kita bisa setel ''[[Batas Biaya Har
 Namun jika dia memerlukan instance MySQL di Cloud SQL sementara kita sudah pasang Postgres maka ongkosnya tidak akan efektif karena secara keseluruhan hanya sebagai penunjang. 
 
 Solusi yang dapat dilakukan agar tidak perlu pasang instance MySQL adalah: 
-* ''[[Pasang di GAE|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]'' dengan ''[[PostgreSQL for WordPress (PG4WP)|https://wordpress.org/plugins/postgresql-for-wordpress/]]''
-* ''[[Pasang di GCE|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Google-Compute-Engine]]'' berikut dengan database nya dalam satu localhost. 
-* ''[[Pasang di GAE|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]'' dengan ''[[Google-Compute-Engine#Instal_MySQL|Database di GCE]]'' dan konek via ''[[VPC Peering|https://cloud.google.com/sdk/gcloud/reference/beta/services/vpc-peerings/]]''
+* ''[[Pasang di GAE|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]'' dengan ''[[PostgreSQL for WordPress (PG4WP)|https://wordpress.org/plugins/postgresql-for-wordpress/]]''.
+* ''[[Google-Compute-Engine|Pasang di GCE]]'' berikut dengan ''[[Google-Compute-Engine#Instal_MySQL|MySQL di GCE]]'' dalam satu localhost.
+* ''[[Pasang di GAE|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]'' dengan ''[[Google-Compute-Engine#Instal_MySQL|MySQL di GCE]]'' dan konek via ''[[VPC Peering|https://cloud.google.com/sdk/gcloud/reference/beta/services/vpc-peerings/]]''.
 
 ===Reverse Proxy===
 Sepanjang bisa  dilakukan maka sebaiknya aplikasi dipasang di GAE Standard. 
