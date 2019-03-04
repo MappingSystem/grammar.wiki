@@ -236,6 +236,10 @@ $ gcloud compute instances add-tags instance-sql --tags mysql-server
 $ gcloud compute firewall-rules create "mysql-remote-access" \
     --allow tcp:3306 --source-tags "mysql-client" \
     --target-tags "mysql-server"
+
+$ sudo nano /etc/mysql/mysql.conf.d/mysqld.cnf
+bind-address            = 0.0.0.0
+$ sudo service mysql restart
 ```
 
 ===Instal Postgres===
