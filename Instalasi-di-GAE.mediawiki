@@ -78,15 +78,7 @@ Actual total biaya harian bisa Anda cek di ''Status Penagihan'' via ''[[Dasbor A
 
 Untuk mengenal sistem secara keseluruhan maka dalam masa ''[[Free Trial|https://cloud.google.com/free/docs/gcp-free-tier#free-trial]]'' Anda bisa lakukan tes running GAE baik type standard maupun flexible berikut semua opsi database. 
 
-Sebelum kredit atau masanya habis sebaiknya Anda sudah dapat menyetel konfigurasi semua mesin disesuaikan dengam budget Anda. 
-
-Berikut ini akan kita ulas cara memasang ''[[Aplikasi Saleor|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Saleor]]'' dengan opsi seperti berikut:
-
-* Opsi 1: Pasang Aplikasi di GAE Standard dengan Opsi Database diterapkan di GCE.
-* Opsi 2: Pasang Aplikasi di GAE Standard dengan Opsi Database diterapkan di Cloud SQL.
-* Opsi 3: Pasang Aplikasi di GAE Flexible dengan Opsi Database diterapkan di Cloud SQL. 
-
-Karena semua opsi bisa dilakukan maka Anda bisa mulai bekerja dengan budget minim sekalipun. Namun tentu saja akan ada konsekuensi terhadap kerentanan layanan. 
+Karena semua opsi bisa dilakukan maka Anda bisa mulai bekerja dengan budget minim sekalipun. Namun tentu saja akan ada konsekuensi terhadap kerentanan layanan. Sebelum kredit atau masanya habis sebaiknya Anda sudah dapat menyetel konfigurasi semua mesin disesuaikan dengam budget Anda. 
 
 Dilain pihak jika bisnis Anda berkembang besar maka opsi di atas juga akan mengalami kerentanan sehingga perlu ditingkatkan guna melayani beban layanan tinggi dengan cara:
 
@@ -94,7 +86,13 @@ Dilain pihak jika bisnis Anda berkembang besar maka opsi di atas juga akan menga
 * Topang oleh Skala via Memory Redis  
 * Atur beban dengan Load Balancing 
 
-Tentang hal ini kita akan ulas secara mendetil di ''[[Optimasi Biaya|https://github.com/MarketLeader/Toko-Chetabahana/wiki/Optimasi-Biaya]] pada sesi terakhir.
+Tentang hal ini kita akan ulas secara mendetil di ''[[Optimasi Biaya|https://github.com/MarketLeader/Toko-Chetabahana/wiki/Optimasi-Biaya]]'' pada sesi terakhir.
+
+Berikut ini akan kita ulas cara memasang ''[[Aplikasi Saleor|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Saleor]]'' dengan opsi seperti berikut:
+
+* Opsi 1: Pasang Aplikasi di GAE Flexible dengan Opsi Database diterapkan di GCE.
+* Opsi 2: Pasang Aplikasi di GAE Flexible dengan Opsi Database diterapkan di Cloud SQL.
+* Opsi 3: Pasang Aplikasi di GAE Standard dengan Opsi Database diterapkan di Cloud SQL. 
 
 ==Deploy==
 Setelah kita selesai membuat [[Instalasi-di-PC|Aplikasi di PC]] maka ada dua cara untuk memasang di GAE. Kita bisa pasang [[Instalasi-di-GAE#via-source-code|via Source Code]] dan [[Instalasi-di-GAE#via-build-image|juga via Build Image]].
