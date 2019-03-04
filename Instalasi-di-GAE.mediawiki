@@ -75,15 +75,37 @@ Pemasangan [[Instalasi-di-PC#sumber-code|via Source Code]] di GAE akan mengikuti
 * Masukkan code <code>entrypoint: gunicorn -b :$PORT saleor.wsgi</code> kedalam file <code>app.yaml</code>
 * Tambahkan baris dengan code <code>gunicorn==19.7.1</code> kedalam file <code>requirements.txt</code>
 * Saleor butuh memory lebih dari 128MB. Minimum ''[[instance_class: F2/B2|https://cloud.google.com/appengine/docs/standard/python3/config/appref#scaling_elements]]''
+```bash
+#gcloud app deploy --version=v1-4
+env: standard
+service: product
+runtime: python37
+entrypoint: gunicorn -b :$PORT saleor.wsgi
+
+instance_class: F2
+automatic_scaling:
+  max_instances: 1
+
+env_variables:
+  SECRET_KEY: [DJANGO_SECRET_KEY]
+  ALLOWED_HOSTS: product-dot-chetabahana.appspot.com,www.chetabahana.com
+  DATABASE_URL: postgresql://saleor:saleor@23.251.156.175/saleor
+  DEFAULT_CURRENCY: Rp
+  DEFAULT_COUNTRY: INDONESIA
+  CREATE_IMAGES_ON_DEMAND: False
+
+handlers:
+- url: /static
+  static_dir: static/
+
+- url: /.*
+  script: auto
+```
 
 ===Via Build Image===
 Setelan <code>app.yaml</code> lihat:
-
 * ''[[Gen - Config|https://cloud.google.com/sdk/gcloud/reference/beta/app/gen-config]]''
 * ''[[Runtimes - Custom|https://cloud.google.com/appengine/docs/flexible/custom-runtimes/]]''
-```bash
-runtime: custom
-```
 * ''[[Environment - Flexible|https://cloud.google.com/python/django/flexible-environment]]'
 * ''[[Resources - Three Simple Steps|https://medium.com/google-cloud/three-simple-steps-to-save-costs-when-prototyping-with-app-engine-flexible-environment-104fc6736495#5e8c]]''
 * ''[[Resources - f1-micro Bursting|https://cloud.google.com/compute/docs/machine-types#sharedcore]]''
