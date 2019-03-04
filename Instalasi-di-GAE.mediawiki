@@ -40,6 +40,7 @@ Setelah Anda mengidentifikasi bagian-bagian ini dari aplikasi Anda, buat layanan
 Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/docs/flexible/python/flexible-for-standard-users]]''.
 
 ==Billing==
+Billing bisa diestimasi via ''[[Google Cloud Pricing Calculator|https://cloud.google.com/products/calculator/]]''
 ===GAE Instance===
 * Standard
 ** Tagihan mengikuti tabel ''[[GAE Standar|https://cloud.google.com/appengine/pricing#standard_instance_pricing]]'' 
