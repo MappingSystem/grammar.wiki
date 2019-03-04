@@ -46,7 +46,7 @@ Billing bisa diestimasi via ''[[Google Cloud Pricing Calculator|https://cloud.go
 ** Tagihan mengikuti tabel ''[[GAE Standar|https://cloud.google.com/appengine/pricing#standard_instance_pricing]]'' 
 ** Batas biaya tagihan harian bisa disetel via ''[[Spending Limit|https://cloud.google.com/appengine/docs/standard/python/console/#setting_a_spending_limit]]''
 ** Free Daily Quota: ''[[28 jam type F1 plus 9 jam type B1 (RAM 128MB)|https://cloud.google.com/appengine/quotas#Instances]]''
-** Total Estimasi Tagihan [[Type F2/B2 (RAM 256MB)|https://cloud.google.com/appengine/docs/standard/#instance_classes]]'' per bulan: ''[[USD 30.44|https://cloud.google.com/products/calculator/#id=b122169e-b308-4d1a-91e0-3d1a7e2d1988]]''
+** Total Estimasi Tagihan [[Type F2/B2 (RAM 256MB)|https://cloud.google.com/appengine/docs/standard/#instance_classes]]'' per bulan: ''[[USD 30.44|https://cloud.google.com/products/calculator/#id=29cba647-c313-4a8e-9944-d9d27048ecf0]]''
 ** Bisa setel [[Automatic/Manual/Basic|https://cloud.google.com/appengine/docs/standard/python3/how-instances-are-managed#instance_scaling]]: Stop via Idle / <code>_ah/stop</code> / <code>idle_timeout</code>.
 
 * Flexible
@@ -54,7 +54,7 @@ Billing bisa diestimasi via ''[[Google Cloud Pricing Calculator|https://cloud.go
 ** Batas biaya tagihan harian ''[[tidak bisa disetel|https://cloud.google.com/appengine/docs/flexible/java/upgrading#pricing_changes]]''
 ** Mesin default ''[[2 vCPUs 3.75 GiB VMs n1-standard-1|https://medium.com/google-cloud/three-simple-steps-to-save-costs-when-prototyping-with-app-engine-flexible-environment-104fc6736495]]''
 ** Konfigurasi core/CPUs ''[[tidak bisa di pecah via app.yaml|https://stackoverflow.com/a/44569110/4058484]]''
-** Total ''[[Estimasi Tagihan|https://cloud.google.com/appengine/pricing#flexible-environment-instances]]'' minimum per bulan: ''[[USD 82.38|https://cloud.google.com/products/calculator/?hl=in#id=7d3318d6-9920-4a1c-bfbc-5bed6d58eabf]]''
+** Total ''[[Estimasi Tagihan|https://cloud.google.com/appengine/pricing#flexible-environment-instances]]'' minimum per bulan: ''[[USD 83.42|https://cloud.google.com/products/calculator/?hl=in#id=7d3318d6-9920-4a1c-bfbc-5bed6d58eabf]]''
 ** Tidak bisa setel stop otomatis. ''[[Minimum 1 Instance Running|https://cloud.google.com/appengine/docs/the-appengine-environments#comparing_high-level_features]]''
 
 ===Opsi Database===
