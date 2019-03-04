@@ -40,7 +40,10 @@ Setelah Anda mengidentifikasi bagian-bagian ini dari aplikasi Anda, buat layanan
 Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/docs/flexible/python/flexible-for-standard-users]]''.
 
 ==Billing==
-Billing bisa diestimasi via ''[[Google Cloud Pricing Calculator|https://cloud.google.com/products/calculator/]]''
+Sebelum memasang aplikasi sebaiknya Anda pelajari terlebih dahulu tentang biaya penagihan (billing). Billing bisa diestimasi via ''[[Google Cloud Pricing Calculator|https://cloud.google.com/products/calculator/]]''. 
+
+Actual total biaya harian bisa Anda cek di ''Status Penagihan'' via ''[[Dasbor Aplikasi|https://console.cloud.google.com/appengine]]''. Namun dikarenakan oleh cara penghitungan perkiraannya, jumlah biaya resource individual mungkin tidak sama persis dengan jumlah total yang ditampilkan.
+
 ===GAE Instance===
 * Standard
 ** Tagihan mengikuti tabel ''[[GAE Standar|https://cloud.google.com/appengine/pricing#standard_instance_pricing]]'' 
