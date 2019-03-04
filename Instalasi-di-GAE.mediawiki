@@ -50,10 +50,12 @@ Billing bisa diestimasi via ''[[Google Cloud Pricing Calculator|https://cloud.go
 ** Bisa setel [[Automatic/Manual/Basic|https://cloud.google.com/appengine/docs/standard/python3/how-instances-are-managed#instance_scaling]]: Stop via Idle / <code>_ah/stop</code> / <code>idle_timeout</code>.
 
 * Flexible
+** Tagihan mengikuti tabel ''[[GAE Flexible|https://cloud.google.com/appengine/pricing#flexible-environment-instances]]''
 ** Batas biaya tagihan harian ''[[tidak bisa disetel|https://cloud.google.com/appengine/docs/flexible/java/upgrading#pricing_changes]]''
 ** Mesin default ''[[1 vCPUs 3.75 GiB VMs n1-standard-1|https://cloud.google.com/sql/docs/postgres/create-instance#machine-types]]''
 ** Konfigurasi core/CPUs ''[[tidak bisa di pecah via app.yaml|https://stackoverflow.com/a/44569110/4058484]]''
 ** Total ''[[Estimasi Tagihan|https://cloud.google.com/appengine/pricing#flexible-environment-instances]]'' minimum per bulan: ''[[USD 82.38|https://cloud.google.com/products/calculator/?hl=in#id=7d3318d6-9920-4a1c-bfbc-5bed6d58eabf]]''
+** Instance tidak bisa disetel stop otomatis. ''[[Minimum 1 Instance Running|https://cloud.google.com/appengine/docs/the-appengine-environments#comparing_high-level_features]]''
 
 ===Opsi Database===
 * GCE
