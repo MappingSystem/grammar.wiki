@@ -46,7 +46,7 @@ Billing bisa diestimasi via ''[[Google Cloud Pricing Calculator|https://cloud.go
 ** Tagihan mengikuti tabel ''[[GAE Standar|https://cloud.google.com/appengine/pricing#standard_instance_pricing]]'' 
 ** Batas biaya tagihan harian bisa disetel via ''[[Spending Limit|https://cloud.google.com/appengine/docs/standard/python/console/#setting_a_spending_limit]]''
 ** Free Daily Quota: ''[[28 jam type F1 plus 9 jam type B1 (RAM 128MB)|https://cloud.google.com/appengine/quotas#Instances]]''
-** Total Estimasi Tagihan [[Type F2/B2 (RAM 256MB)|https://cloud.google.com/appengine/docs/standard/#instance_classes]]'' per bulan: ''[[USD 30.44|https://cloud.google.com/products/calculator/#id=29cba647-c313-4a8e-9944-d9d27048ecf0]]''
+** Total Estimasi Tagihan ''[[Type F2/B2 (RAM 256MB)|https://cloud.google.com/appengine/docs/standard/#instance_classes]]'' per bulan: ''[[USD 30.44|https://cloud.google.com/products/calculator/#id=29cba647-c313-4a8e-9944-d9d27048ecf0]]''
 ** Bisa setel [[Automatic/Manual/Basic|https://cloud.google.com/appengine/docs/standard/python3/how-instances-are-managed#instance_scaling]]: Stop via Idle / <code>_ah/stop</code> / <code>idle_timeout</code>.
 
 * Flexible
