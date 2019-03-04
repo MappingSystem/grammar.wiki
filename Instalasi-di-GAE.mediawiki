@@ -76,7 +76,16 @@ Pemasangan [[Instalasi-di-PC#sumber-code|via Source Code]] di GAE akan mengikuti
 * Tambahkan baris dengan code <code>gunicorn==19.7.1</code> kedalam file <code>requirements.txt</code>
 * Saleor butuh memory lebih dari 128MB. Minimum ''[[instance_class: F2/B2|https://cloud.google.com/appengine/docs/standard/python3/config/appref#scaling_elements]]''
 ```bash
-#gcloud app deploy --version=v1-4
+```bash
+docker run -d gcr.io/chetabahana/saleor
+CONTAINER_ID=$(docker ps -alq)
+docker cp $CONTAINER_ID:/app .
+docker stop $CONTAINER_ID
+cd app
+rm -rf Pipfile
+rm -rf Pipfile.lock
+
+
 env: standard
 service: product
 runtime: python37
@@ -100,6 +109,7 @@ handlers:
 
 - url: /.*
   script: auto
+$ gcloud app deploy --version=v1-4
 ```
 
 ===Via Build Image===
@@ -131,36 +141,6 @@ env_variables:
   CREATE_IMAGES_ON_DEMAND: False
 beta_settings:
   cloud_sql_instances: chetabahana:us-central1:instance-postgres=tcp:5432
-```
-
-Lihat 
-```bash
-$ gcloud app deploy --image-url=gcr.io/chetabahana/saleor:latest --version=v1-1
-Services to deploy:
-
-descriptor:      [C:\Users\Chetabahana\Project\Google\GAE\Python\product\app.yam
-l]
-source:          [C:\Users\Chetabahana\Project\Google\GAE\Python\product]
-target project:  [chetabahana]
-target service:  [product]
-target version:  [v1-1]
-target url:      [https://product-dot-chetabahana.appspot.com]
-
-
-Do you want to continue (Y/n)?  y
-
-Beginning deployment of service [product]...
-WARNING: Deployment of service [product] will ignore the skip_files field in the
- configuration file, because the image has already been built.
-Updating service [product] (this may take several minutes)...done.
-Setting traffic split for service [product]...done.
-Deployed service [product] to [https://product-dot-chetabahana.appspot.com]
-
-You can stream logs from the command line by running:
-  $ gcloud app logs tail -s product
-
-To view your application in the web browser run:
-  $ gcloud app browse -s product
 ```
 
 ==Database==
@@ -442,51 +422,7 @@ root@id:/app# python manage.py createsuperuser
 root@id:/app# exit
 ```
 
-===Copying Files===
-```bash
-chetabahana_gmail_com@aef-product-v1--3-39p9:~$ sudo docker cp ba72d25928cd:/app .
-chetabahana_gmail_com@aef-product-v1--3-39p9:~$ cd app
-chetabahana_gmail_com@aef-product-v1--3-39p9:app$ ls
-apollo.config.js  deployment                   docs       media              Pipfile.lock          requirements.txt  setup.cfg  tox.ini              webpack.config.js
-app.json          docker-compose.override.yml  LICENSE    package.json       Procfile              runtime.txt       static     tsconfig.json        webpack.d.ts
-CHANGELOG.md      docker-compose.yml           locale     package-lock.json  README.md             saleor            templates  tslint.json
-common.env        Dockerfile                   manage.py  Pipfile            requirements_dev.txt  scripts           tests      webpack-bundle.json
 
-chetabahana_gmail_com@aef-product-v1--3-39p9:~$ cd tar -zcvf saleor.tgz app
-chetabahana_gmail_com@aef-product-v1--3-39p9:~$ exit
-~$ gcloud compute scp --recurse chetabahana_gmail_com@aef-product-v1--3-39p9:~/saleor.tgz .
-```
-
-===Runtime app===
-Lihat ''[[Runtime Environment|https://cloud.google.com/appengine/docs/standard/python3/runtime#dependencies]]''
-```bash
-#gcloud app deploy -version=v1-4
-env: standard
-service: product
-runtime: python37
-instance_class: F1
-entrypoint: gunicorn -b :8000 main:app
-
-env_variables:
-  SECRET_KEY: [DJANGO_SECRET_KEY]
-  ALLOWED_HOSTS: product-dot-chetabahana.appspot.com,www.chetabahana.com
-  DATABASE_URL: postgresql://saleor:saleor@23.251.156.175/saleor
-  DEFAULT_CURRENCY: Rp
-  DEFAULT_COUNTRY: INDONESIA
-  CREATE_IMAGES_ON_DEMAND: False
-```
-
-Lihat ''[[Deploy Options|https://github.com/mirumee/saleor/issues/2533]]''
-```bash
-docker run -d gcr.io/chetabahana/saleor
-CONTAINER_ID=$(docker ps -alq)
-docker cp $CONTAINER_ID:/app .
-docker stop $CONTAINER_ID
-cd app
-rm -rf Pipfile
-rm -rf Pipfile.lock
-gcloud app deploy --version=v1-1
-```
 
 
 ==Stop Instance==
