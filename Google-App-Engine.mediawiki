@@ -151,7 +151,7 @@ Namun jika dia memerlukan instance MySQL di Cloud SQL sementara kita sudah pasan
 Solusi yang dapat dilakukan agar tidak perlu pasang instance MySQL adalah: 
 * ''[[Pasang di GAE|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]'' dengan ''[[PostgreSQL for WordPress (PG4WP)|https://wordpress.org/plugins/postgresql-for-wordpress/]]''.
 * ''[[Google-Compute-Engine|Pasang di GCE]]'' berikut dengan ''[[Google-Compute-Engine#Instal_MySQL|MySQL]]'' dalam satu localhost.
-* ''[[Pasang di GAE|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]'' dengan ''[[Google-Compute-Engine#Instal_MySQL|MySQL di GCE]]'' dan konek via ''[[VPC Peering|https://cloud.google.com/sdk/gcloud/reference/beta/services/vpc-peerings/]]''.
+* ''[[Pasang di GAE|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard]]'' dengan ''[[Google-Compute-Engine#Instal_MySQL|MySQL di GCE]]'' konek via ''[[VPC Peering|https://cloud.google.com/sdk/gcloud/reference/beta/services/vpc-peerings/]]''.
 
 ===Reverse Proxy===
 Sepanjang bisa  dilakukan maka sebaiknya aplikasi dipasang di GAE Standard. 
