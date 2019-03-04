@@ -222,6 +222,7 @@ $ sudo apt-get -y install mysql-server
 $ sudo mysql_secure_installation
 $ sudo mysql --user=root -p[ROOT_PASSWORD] -e "show databases"
 $ sudo mysql -u root -p admin
+mysql> CREATE DATABASE dbname;
 mysql> SELECT User FROM mysql.user;
 mysql> CREATE USER 'monty'@'localhost' IDENTIFIED BY 'some_pass';
 mysql> GRANT ALL PRIVILEGES ON *.* TO 'monty'@'localhost' WITH GRANT OPTION;
