@@ -242,18 +242,17 @@ mysql> CREATE USER 'monty'@'%' IDENTIFIED BY 'some_pass';
 mysql> GRANT ALL PRIVILEGES ON *.* TO 'monty'@'%' WITH GRANT OPTION;
 mysql> SELECT User FROM mysql.user;
 mysql > exit
+$ sudo nano /etc/mysql/mysql.conf.d/mysqld.cnf
+cat bind-address            = 0.0.0.0
+$ sudo service mysql restart
 ```
 
-Koneksi
+Firewall
 ```bash
 $ gcloud compute instances add-tags instance-sql --tags mysql-server
 $ gcloud compute firewall-rules create "mysql-remote-access" \
     --allow tcp:3306 --source-tags "mysql-client" \
     --target-tags "mysql-server"
-
-$ sudo nano /etc/mysql/mysql.conf.d/mysqld.cnf
-bind-address            = 0.0.0.0
-$ sudo service mysql restart
 ```
 
 ===Instal Postgres===
