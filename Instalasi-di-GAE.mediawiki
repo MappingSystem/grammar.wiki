@@ -93,7 +93,7 @@ Untuk mengenal sistem secara keseluruhan maka dalam masa ''[[Free Trial|https://
 * Topang oleh Skala via Memory Redis  
 * Atur beban dengan Load Balancing 
 
-Ada banyak cara lain untuk optimalkan biaya bisa dipertimbangkan, bahkan Anda juga ''[[bisa berkontribusi|https://cloud.google.com/community/tutorials/write]]. Hal ini kita akan ulas secara mendetil di ''[[Optimasi Biaya|https://github.com/MarketLeader/Toko-Chetabahana/wiki/Optimasi-Biaya]]'' pada sesi terakhir. 
+Ada banyak cara lain untuk optimalkan biaya bisa dipertimbangkan, bahkan Anda juga ''[[bisa berkontribusi|https://cloud.google.com/community/tutorials/write]]''. Kita akan ulas secara mendetil di ''[[Optimasi Biaya|https://github.com/MarketLeader/Toko-Chetabahana/wiki/Optimasi-Biaya]]'' pada sesi terakhir. 
 
 ==Deploy==
 Setelah kita selesai membuat [[Instalasi-di-PC|Aplikasi di PC]] maka kita bisa pasang [[Instalasi-di-GAE#via-source-code|via Source Code]] dan [[Instalasi-di-GAE#via-build-image|juga via Build Image]] baik secara ''[[Manual via Gcloud|https://cloud.google.com/appengine/docs/standard/python/getting-started/deploying-the-application]]'' maupun ''[[Otomatis via Cloud Build|https://cloud.google.com/source-repositories/docs/quickstart-triggering-builds-with-source-repositories]]''.
