@@ -213,10 +213,10 @@ $ gcloud compute firewall-rules create "redis-remote-access" \
     --allow tcp:6379 --source-tags "redis-client" \
     --target-tags "redis-server"
 ```
-Cara Koneksi lihat ''[[Cek Redis|https://redis.io/topics/quickstart#check-if-redis-is-working]]''
 
+Cara Koneksi lihat ''[[Cek Redis|https://redis.io/topics/quickstart#check-if-redis-is-working]]''
 ```bash
-$ redis-cli -h [REDIS_IPV4_ADDRESS]                                                        
+$ redis-cli -h [REDIS_IPV4_ADDRESS]                                                   
 redis> ping
 PONG
 redis> set mykey somevalue
