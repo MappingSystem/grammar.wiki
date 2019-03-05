@@ -216,7 +216,7 @@ $ gcloud compute firewall-rules create "redis-remote-access" \
 
 Cara Koneksi lihat ''[[Cek Redis|https://redis.io/topics/quickstart#check-if-redis-is-working]]''
 ```bash
-$ redis-cli -h [REDIS_IPV4_ADDRESS]                                                   
+$ redis-cli -h [IPV4_ADDRESS]                                                   
 redis> ping
 PONG
 redis> set mykey somevalue
@@ -253,6 +253,8 @@ $ gcloud compute instances add-tags instance-sql --tags mysql-server
 $ gcloud compute firewall-rules create "mysql-remote-access" \
     --allow tcp:3306 --source-tags "mysql-client" \
     --target-tags "mysql-server"
+$ mysql --host=[IPV4_ADDRESS] -u wordpress -p
+MySQL > exit
 ```
 
 ===Instal Postgres===
@@ -327,7 +329,7 @@ $ gcloud compute instances add-tags instance-sql --tags postgres-server
 $ gcloud compute firewall-rules create "postgres-remote-access" \
     --allow tcp:5432 --source-tags "postgres-client" \
     --target-tags "postgres-server"
-$ psql "host=23.251.156.175 sslmode=disable dbname=saleor user=saleor"
+$ psql "host=[IPV4_ADDRESS] sslmode=disable dbname=saleor user=saleor"
 ```
 
 ==''Referensi''==
