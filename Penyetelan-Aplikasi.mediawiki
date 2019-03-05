@@ -1,3 +1,5 @@
 Setelah Anda berhasil membuat dan menjalankan image menjadi aplikasi di Google Cloud maka tahap berikutnya adalah mengatur fiturnya supaya dapat ditampakkan sebagai layanan.
 
 __TOC__
+
+==Perangkat Krja==
