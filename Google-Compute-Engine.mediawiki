@@ -203,15 +203,27 @@ $ ps -f -u redis
 Buat [[Firewall|https://cloud.google.com/community/tutorials/setting-up-redis#open-the-network-port-optional]] dan cek redis
 ```bash
 redis-cli -h [REDIS_IPV4_ADDRESS] ping
+PONG
 ```
 
-Koneksi
+Firewall
 ```bash
 $ gcloud compute instances add-tags instance-sql --tags redis-server
 $ gcloud compute firewall-rules create "redis-remote-access" \
     --allow tcp:6379 --source-tags "redis-client" \
     --target-tags "redis-server"
 ```
+Cara Koneksi lihat ''[[Cek Redis|https://redis.io/topics/quickstart#check-if-redis-is-working]]''
+```bash
+$ redis-cli -h [REDIS_IPV4_ADDRESS]                                                               
+redis> ping
+PONG
+redis> set mykey somevalue
+OK
+redis> get mykey
+"somevalue"
+```
+
 
 ===Instal MySQL===
 Lihat [[Set Up MySQL|https://cloud.google.com/solutions/setup-mysql]] dan [[connect to MySQL|https://stackoverflow.com/a/1559992/4058484]]
