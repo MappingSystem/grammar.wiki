@@ -3,4 +3,13 @@ Setelah Anda berhasil membuat dan menjalankan image menjadi aplikasi di Google C
 __TOC__
 
 ==Perangkat Kerja==
-https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/
+===Pemilihan Editor===
+Ada begitu banyak perangkat editor yang bisa didapatkan secara online dengan gratis. 
+
+Dari sekian perangkat editor yang ada ada bauknya Anda mencoba Notepad++. Banyak fitur yang dapat mebantu kita untuk lebih nyaman bekerja bahkan untuk bisa ''[[update git repository secara mudah|https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/]]''. 
+
+===Mencatat Langkah===
+Dari sekian banyak langkah yang Anda lakukan ada baiknya mencatat apa saja yang sudah dilakukan agar dapat kilas balik jika ada masalah dengan pemrograman. 
+
+GitHub ini adalah salah satu layanan yang memungkinkan Anda agar tidak kehilangan metoda aoa saja yang sudah diterapkan.
+
