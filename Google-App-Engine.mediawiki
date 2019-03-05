@@ -36,6 +36,7 @@ Jumlah [[limit services and versi|https://cloud.google.com/appengine/docs/standa
 * Maksimum Instance per manual/basic: 20 (Gratis), 25 (Berbayar), 200 (Berbayar kusus us-central)
 
 ===Dispatch URL===
+Dispatch rute URL kita bisa arahkan sampai ''[[20 service|https://cloud.google.com/appengine/docs/standard/python3/reference/dispatch-yaml#limits]]''
 ```bash
 #gcloud app deploy dispatch.yaml
 dispatch:
@@ -62,6 +63,13 @@ dispatch:
   # Default service serves simple hostname request.
   - url: "www.chetabahana.com/*"
     service: default
+```
+===Download Code===
+Untuk download Aplikasi pakai ''[[appcfg.py download_app|https://cloud.google.com/appengine/docs/standard/python/tools/appcfg-arguments#download_app]]''
+
+```bash
+$ cd 'C:\Program Files\Google\Cloud SDK\google-cloud-sdk\platform\google_appengine'
+$ appcfg.py --application=[APPLICATION_ID] --module=[SERVICE_ID] --version=[VERSION_ID] download_app <TARGET_PATH>
 ```
 ==Service==
 ===Default===
