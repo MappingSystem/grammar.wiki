@@ -2,4 +2,5 @@ Setelah Anda berhasil membuat dan menjalankan image menjadi aplikasi di Google C
 
 __TOC__
 
-==Perangkat Krja==
+==Perangkat Kerja==
+https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/
