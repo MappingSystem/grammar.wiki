@@ -11,5 +11,5 @@ Ada ada bauknya Anda mencoba Notepad++. Banyak fitur yang dapat membantu kita un
 ===Mencatat Langkah===
 Dari sekian banyak langkah yang Anda lakukan ada baiknya mencatat apa saja yang sudah dilakukan agar dapat kilas balik jika ada masalah dengan pemrograman. 
 
-GitHub ini adalah salah satu layanan yang memungkinkan Anda agar tidak kehilangan metoda apa saja yang sudah diterapkan.
+Pencatatan di [[GitHub Wiki|https://help.github.com/en/articles/about-wikis]] seperti ini dan [[GCP Build History|https://console.cloud.google.com/cloud-build/builds]] ini adalah cara yang memungkinkan Anda agar tidak kehilangan metoda apa saja yang sudah diterapkan.
 
