@@ -96,7 +96,8 @@ Untuk mengenal sistem secara keseluruhan maka dalam masa ''[[Free Trial|https://
 Tentang hal ini kita akan ulas secara mendetil di ''[[Optimasi Biaya|https://github.com/MarketLeader/Toko-Chetabahana/wiki/Optimasi-Biaya]]'' pada sesi terakhir. 
 
 ==Deploy==
-Setelah kita selesai membuat [[Instalasi-di-PC|Aplikasi di PC]] maka ada dua cara untuk memasang di GAE. Kita bisa pasang [[Instalasi-di-GAE#via-source-code|via Source Code]] dan [[Instalasi-di-GAE#via-build-image|juga via Build Image]].
+Setelah kita selesai membuat [[Instalasi-di-PC|Aplikasi di PC]] maka kita bisa pasang [[Instalasi-di-GAE#via-source-code|via Source Code]] dan [[Instalasi-di-GAE#via-build-image|juga via Build Image]] baik secara manual maupun ''[[otomatis|https://cloud.google.com/source-repositories/docs/quickstart-triggering-builds-with-source-repositories]]''.
+
 ===Via Source Code===
 Pemasangan [[Instalasi-di-PC#sumber-code|via Source Code]] di GAE akan mengikuti kaidah [[Apa-Itu-Saleor#Django|Django]] dimana berdasarkan tutorial ''[[<code>app.yaml</code>|https://github.com/GoogleCloudPlatform/python-docs-samples/blob/master/appengine/standard_python37/django/app.yaml]]'' bisa pakai <code>gunicorn</code>
 
