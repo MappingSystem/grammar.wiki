@@ -155,7 +155,7 @@ Solusi yang dapat dilakukan agar tidak perlu pasang instance MySQL adalah:
 
 Catatan: 
 * Untuk  update plugins-and-themes lakukan via ''[[wp-cli|https://cloud.google.com/community/tutorials/run-wordpress-on-appengine-standard#install-and-update-wordpress-plugins-and-themes]]''
-* Untuk pasang ''[[Joomla|https://forum.joomla.org/viewtopic.php?t=828565]]''
+* Simak untuk pasang ''[[Joomla|https://forum.joomla.org/viewtopic.php?t=828565]]'', ''[[drupal|https://www.appnovation.com/blog/drupal-setup-google-app-engine]]''
 
 ===Reverse Proxy===
 Sepanjang bisa  dilakukan maka sebaiknya aplikasi dipasang di GAE Standard. 
