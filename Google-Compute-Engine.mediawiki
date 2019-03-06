@@ -347,8 +347,8 @@ Lihat [[Setting Up LAMP|https://cloud.google.com/community/tutorials/setting-up-
 ```bash
 $ sudo apt-get update
 $ sudo apt-get install apache2 php libapache2-mod-php
-$ sudo service httpd start
-$ sudo chkconfig httpd on
+$ sudo /usr/sbin/apachectl start
+$ sudo chkconfig apache2ctl on
 $ sudo sh -c 'echo "[YOUR_PHP_CODE]" > /var/www/html/phpinfo.php'
 ```
 
