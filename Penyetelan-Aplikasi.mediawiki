@@ -66,11 +66,11 @@ Jadi bila perubahan disetujui atau tidak maka master Anda tetap bersih jadi Anda
 Jika Anda mengalami konflik git dengan master dan sumber maka Anda dapat reset sbb:
 ```bash
 Chetabahana@Desktop MINGW32 /d/GitHub/MarketLeader
-$ git remote add upstream /url/to/original/repo
+$ git remote add upstream https://github.com/mirumee/saleor
 $ git fetch upstream
 $ git checkout master
 $ git reset --hard upstream/master  
 $ git push origin master --force 
 ```
-Cek master Anda akan tertulis: "This branch is even with <code>user:upstream</code>".
+Cek master Anda akan tertulis: "This branch is even with <code>mirumee:master</code>".
 
