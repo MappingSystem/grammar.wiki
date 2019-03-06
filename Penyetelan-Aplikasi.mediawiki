@@ -49,5 +49,5 @@ Jika Anda berkolaborasi dengan suatu tim dalam mengembangkan aplikasi secara ber
 
 Hal ini penting agar master Anda tetap sinkron dengan sumbernya sehingga begitu ada perubahan maka mudah untuk di update (merge). Dan jika perubahan yang Anda lakukan maka dorong perubahannya langsung ke sumber nya (bukan ke master Anda). 
 
-Jadi bila perubahan disetujui atau tidak maka master Anda tetap bersih jadi Anda mudah buat cabang lagi yang masih sinkron dengan sumbarnya. Untuk jelasnya silahakn simak ''[[artikel ini|https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html]]''.
+Jadi bila perubahan disetujui atau tidak maka master Anda tetap bersih jadi Anda mudah buat cabang lagi yang masih sinkron dengan sumbarnya. Untuk jelasnya silahkan simak ''[[artikel ini|https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html]]''.
 
