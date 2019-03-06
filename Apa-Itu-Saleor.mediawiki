@@ -213,8 +213,8 @@ Anda dapat meminta untuk bergabung dengan tim proyek "Saleor" dengan cara sbb
 * Kontrusi koding di [[GitHub|https://github.com/mirumee/saleor]]
 * Diskusi tentang masa depan Saleor di [[Gitter|https://gitter.im/mirumee/saleor]]
 * Kemukakan keiinginan / peroleh jawaban di [[Spectrum|https://spectrum.chat/saleor]]
-* Membagi solusi masalah pemrograman [[Stackoverflow|https://stackoverflow.com/questions/tagged/saleor]]
-* Membantu menterjemahkan ke bahasa Indonesia [[Transifex|https://www.transifex.com/mirumee/saleor-1/]]
+* Membagi solusi masalah pemrograman di [[Stackoverflow|https://stackoverflow.com/questions/tagged/saleor]]
+* Membantu menterjemahkan ke bahasa Indonesia di [[Transifex|https://www.transifex.com/mirumee/saleor-1/]]
 
 ==Referensi==
 * [[Getting Started|https://docs.getsaleor.com/en/latest/gettingstarted.html#getting-started]]
