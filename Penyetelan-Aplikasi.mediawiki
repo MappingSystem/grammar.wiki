@@ -45,7 +45,11 @@ timeout: "1600s"
 ==Cara Kolaborasi==
 
 ===Menjaga Master===
-Jika Anda berkolaborasi dengan suatu tim dalam mengembangkan aplikasi secara bersama maka sebaiknya Anda fork sumbernya sebagai master. Kemudian buat lagi cabang dari master tsb sebagai tempat Anda bekerja. 
+Jika Anda berkolaborasi dengan suatu tim dalam mengembangkan aplikasi secara bersama maka sebaiknya Anda fork sumbernya sebagai master. Kemudian buat lagi cabang dari master tsb sebagai tempat Anda bekerja. Contoh: 
+
+```bash
+git clone -b Chetabahana --single-branch https://github.com/MarketLeader/Tutorial-Buka-Toko.git
+```
 
 Hal ini penting agar master Anda tetap sinkron dengan sumbernya sehingga begitu ada perubahan maka mudah untuk di update (merge). Dan jika perubahan yang Anda lakukan maka dorong perubahannya langsung ke sumber nya (bukan ke master Anda). 
 
