@@ -64,14 +64,7 @@ dispatch:
   - url: "www.chetabahana.com/*"
     service: default
 ```
-===Download Code===
-Untuk download Aplikasi pakai ''[[appcfg.py download_app|https://cloud.google.com/appengine/docs/standard/python/tools/appcfg-arguments#download_app]]''
 
-```bash
-$ cd 'C:\Program Files\Google\Cloud SDK\google-cloud-sdk\platform\google_appengine'
-$ appcfg.py --application=[APPLICATION_ID] --version=[VERSION_ID] \
-   --module=[SERVICE_ID] download_app <TARGET_PATH>
-```
 ==Service==
 ===Default===
 File app.yaml
