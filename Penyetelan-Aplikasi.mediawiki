@@ -14,6 +14,12 @@ Dari sekian banyak langkah yang Anda lakukan ada baiknya mencatat apa saja yang 
 Pencatatan di [[GitHub Wiki|https://help.github.com/en/articles/about-wikis]] seperti ini dan [[GCP Build History|https://console.cloud.google.com/cloud-build/builds]] ini adalah cara yang memungkinkan Anda agar tidak kehilangan metoda apa saja yang sudah diterapkan.
 
 ==Otomatisasi==
+===Buat Repository===
+```bash
+git add .
+git commit -m "Initial commit"
+git push origin master
+```
 ===Cloud Builder===
 Lihat ''[[Cloud Build with App Engine|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''
 ```bash
