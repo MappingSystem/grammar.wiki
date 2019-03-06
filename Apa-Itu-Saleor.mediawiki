@@ -209,7 +209,12 @@ Mirumee melihat Saleor 2.0 sebagai platform e-commerce open source untuk era PWA
 Perusahaan juga bertujuan untuk implementasi lebih lanjut untuk perusahaan ritel bervolume tinggi dan sedang mempersiapkan perluasan yang diperlukan dari platform Saleor saat basis pelanggan tumbuh.
 
 ===Gabung Tim===
-Anda dapat membantu menerjemahkan "Saleor" dengan meminta untuk bergabung dengan [[tim proyek|https://www.transifex.com/mirumee/saleor-1/]]
+Anda dapat meminta untuk bergabung dengan tim proyek "Saleor" dengan cara sbb
+* Kontrusi koding di [[GitHub|https://github.com/mirumee/saleor]]
+* Diskusi masa depan Saleor di [[Gitter|https://gitter.im/mirumee/saleor]]
+* Kemukakan keiinginan di [[Spectrum|https://spectrum.chat/saleor]]
+* Membagi solusi masalah pemrograman [[Stackoverflow|https://stackoverflow.com/questions/tagged/saleor]]
+* Membantu menterjemahkan ke bahasa Indonesia [[Transifex|https://www.transifex.com/mirumee/saleor-1/]]
 
 ==Referensi==
 * [[Getting Started|https://docs.getsaleor.com/en/latest/gettingstarted.html#getting-started]]
