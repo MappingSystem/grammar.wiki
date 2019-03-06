@@ -349,7 +349,7 @@ $ sudo apt-get update
 $ sudo apt-get install apache2 php libapache2-mod-php
 $ sudo /usr/sbin/apachectl start
 $ sudo chkconfig apache2ctl on
-$ sudo sh -c 'echo "[YOUR_PHP_CODE]" > /var/www/html/phpinfo.php'
+$ sudo sh -c 'echo "<?php phpinfo();?>" > /var/www/html/phpinfo.php'
 ```
 
 Cek <code>http://[IP_ADDRESS]</code> dan <code>http://[IP_ADDRESS]/phpinfo.php</code>
