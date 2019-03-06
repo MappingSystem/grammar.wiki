@@ -42,3 +42,12 @@ steps:
 timeout: "1600s"
 ```
 
+==Cara Kolaborasi==
+
+===Menjaga Master===
+Jika Anda berkolaborasi dengan suatu tim dalam mengembangkan aplikasi secara bersama maka sebaiknya Anda fork sumbernya sebagai master. Kemudian buat lagi cabang dari master tsb sebagai tempat Anda bekerja. 
+
+Hal ini penting agar master Anda tetap sinkron dengan sumbernya sehingga begitu ada perubahan maka mudah untuk di update (merge). Dan jika perubahan yang Anda lakukan maka dorong perubahannya langsung ke sumber nya (bukan ke master Anda). 
+
+Jadi bila perubahan disetukui atau tidak maka master Anda tetap bersih jadi Anda mudah buat cabang lagi yang masih sinkron dengan sumbarnya. Untuk jelasnya silahakn simak ''[[artikel ini|https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html]]''.
+
