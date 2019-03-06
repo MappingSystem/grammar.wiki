@@ -6,7 +6,7 @@ __TOC__
 ===Pemilihan Editor===
 Ada begitu banyak perangkat editor yang bisa didapatkan secara online dengan gratis. 
 
-Ada ada bauknya Anda mencoba Notepad++. Banyak fitur yang dapat membantu kita untuk lebih nyaman bekerja bahkan untuk bisa ''[[update git repository secara mudah|https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/]]''. 
+Ada ada baiknya Anda mencoba Notepad++. Banyak fitur yang dapat membantu kita untuk lebih nyaman bekerja bahkan untuk bisa ''[[update git repository secara mudah|https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/]]''. 
 
 ===Mencatat Langkah===
 Dari sekian banyak langkah yang Anda lakukan ada baiknya mencatat apa saja yang sudah dilakukan agar dapat kilas balik jika ada masalah dengan pemrograman. 
@@ -50,9 +50,10 @@ Jika Anda berkolaborasi dengan suatu tim dalam mengembangkan aplikasi secara ber
 Contoh: 
 
 ```bash
-NAMA_BRANCH=Chetabahana
-URL_PROJECT=https://github.com/MarketLeader/Tutorial-Buka-Toko.git
-git clone -b $NAMA_BRANCH --single-branch $URL_PROJECT
+Chetabahana@Desktop MINGW32 /d/GitHub/MarketLeader
+$ NAMA_BRANCH=Chetabahana
+$ URL_PROJECT=https://github.com/MarketLeader/Tutorial-Buka-Toko.git
+$ git clone -b $NAMA_BRANCH --single-branch $URL_PROJECT
 ```
 
 Hal ini penting agar master Anda tetap sinkron dengan sumbernya sehingga begitu ada perubahan maka mudah untuk di update (merge). Dan jika perubahan yang Anda lakukan maka dorong perubahannya langsung ke sumber nya (bukan ke master Anda). 
@@ -64,11 +65,12 @@ Jadi bila perubahan disetujui atau tidak maka master Anda tetap bersih jadi Anda
 ===Solusi Konflik===
 Jika Anda mengalami konflik git dengan master dan sumber maka Anda dapat reset sbb:
 ```bash
-git remote add upstream /url/to/original/repo
-git fetch upstream
-git checkout master
-git reset --hard upstream/master  
-git push origin master --force 
+Chetabahana@Desktop MINGW32 /d/GitHub/MarketLeader
+$ git remote add upstream /url/to/original/repo
+$ git fetch upstream
+$ git checkout master
+$ git reset --hard upstream/master  
+$ git push origin master --force 
 ```
 Cek master Anda akan tertulis: "This branch is even with /url/to/original/repo".
 
