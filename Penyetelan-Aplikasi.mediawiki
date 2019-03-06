@@ -13,3 +13,12 @@ Dari sekian banyak langkah yang Anda lakukan ada baiknya mencatat apa saja yang 
 
 Pencatatan di [[GitHub Wiki|https://help.github.com/en/articles/about-wikis]] seperti ini dan [[GCP Build History|https://console.cloud.google.com/cloud-build/builds]] ini adalah cara yang memungkinkan Anda agar tidak kehilangan metoda apa saja yang sudah diterapkan.
 
+==Otomatisasi==
+===Cloud Builder===
+```bash
+steps:
+- name: "gcr.io/cloud-builders/gcloud"
+  args: ["app", "deploy", '--version=v1-1']
+timeout: "1600s"
+```
+
