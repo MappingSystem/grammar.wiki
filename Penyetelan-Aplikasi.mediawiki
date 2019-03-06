@@ -14,13 +14,23 @@ Dari sekian banyak langkah yang Anda lakukan ada baiknya mencatat apa saja yang 
 Pencatatan di [[GitHub Wiki|https://help.github.com/en/articles/about-wikis]] seperti ini dan [[GCP Build History|https://console.cloud.google.com/cloud-build/builds]] ini adalah cara yang memungkinkan Anda agar tidak kehilangan metoda apa saja yang sudah diterapkan.
 
 ==Otomatisasi==
+===Download Code===
+Untuk download Aplikasi pakai ''[[appcfg.py download_app|https://cloud.google.com/appengine/docs/standard/python/tools/appcfg-arguments#download_app]]''
+
+```bash
+$ cd 'C:\Program Files\Google\Cloud SDK\google-cloud-sdk\platform\google_appengine'
+$ appcfg.py --application=[APPLICATION_ID] --version=[VERSION_ID] \
+   --module=[SERVICE_ID] download_app <TARGET_PATH>
+```
+
 ===Buat Repository===
-Lihat ''[[creating a new repository|https://cloud.google.com/source-repositories/docs/quickstart]]
+Lihat ''[[creating a new repository|https://cloud.google.com/source-repositories/docs/quickstart]]''
 ```bash
 git add .
 git commit -m "Initial commit"
 git push origin master
 ```
+
 ===Cloud Builder===
 Lihat ''[[Cloud Build with App Engine|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''
 ```bash
