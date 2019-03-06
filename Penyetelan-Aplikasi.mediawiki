@@ -15,6 +15,7 @@ Pencatatan di [[GitHub Wiki|https://help.github.com/en/articles/about-wikis]] se
 
 ==Otomatisasi==
 ===Buat Repository===
+Lihat ''[[creating a new repository|https://cloud.google.com/source-repositories/docs/quickstart]]
 ```bash
 git add .
 git commit -m "Initial commit"
