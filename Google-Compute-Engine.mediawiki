@@ -352,7 +352,7 @@ $ sudo chkconfig apache2ctl on
 $ sudo sh -c 'echo "<?php phpinfo();?>" > /var/www/html/phpinfo.php'
 ```
 
-Cek <code>http://[IP_ADDRESS]</code> dan <code>http://[IP_ADDRESS]/phpinfo.php</code>
+Cek [[<code>http://[IP_ADDRESS]</code>|http://apache2.chetabahana.com]] dan [[<code>http://[IP_ADDRESS]/phpinfo.php</code>|http://php.chetabahana.com/phpinfo.php]] 
 ```bash
 /etc/apache2/
 |-- apache2.conf
