@@ -15,7 +15,7 @@ Pencatatan di [[GitHub Wiki|https://help.github.com/en/articles/about-wikis]] se
 
 ==Otomatisasi==
 ===Cloud Builder===
-Lihat ''[[Cloud Build with App Engine|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]
+Lihat ''[[Cloud Build with App Engine|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''
 ```bash
 steps:
 - name: "gcr.io/cloud-builders/gcloud"
