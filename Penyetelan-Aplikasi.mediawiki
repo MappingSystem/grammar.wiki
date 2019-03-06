@@ -72,5 +72,5 @@ $ git checkout master
 $ git reset --hard upstream/master  
 $ git push origin master --force 
 ```
-Cek master Anda akan tertulis: "This branch is even with /url/to/original/repo".
+Cek master Anda akan tertulis: "This branch is even with <code>user:upstream</code>".
 
