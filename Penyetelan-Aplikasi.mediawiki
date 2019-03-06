@@ -51,3 +51,6 @@ Hal ini penting agar master Anda tetap sinkron dengan sumbernya sehingga begitu 
 
 Jadi bila perubahan disetujui atau tidak maka master Anda tetap bersih jadi Anda mudah buat cabang lagi yang masih sinkron dengan sumbarnya. Untuk jelasnya silahkan simak ''[[artikel ini|https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html]]''.
 
+==Solusi Konflik==
+[[<img src=https://i.stack.imgur.com/LtFGa.png>|https://stackoverflow.com/a/9646323/4058484]]
+
