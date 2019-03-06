@@ -352,7 +352,7 @@ $ sudo chkconfig apache2ctl on
 $ sudo sh -c 'echo "[YOUR_PHP_CODE]" > /var/www/html/phpinfo.php'
 ```
 
-Cek <code>http://[IP_ADDRESS]</code>, <code>http://[IP_ADDRESS]/manual</code>, dan <code>http://[IP_ADDRESS]/phpinfo.php</code>
+Cek <code>http://[IP_ADDRESS]</code> dan <code>http://[IP_ADDRESS]/phpinfo.php</code>
 ```bash
 /etc/apache2/
 |-- apache2.conf
@@ -366,13 +366,15 @@ Cek <code>http://[IP_ADDRESS]</code>, <code>http://[IP_ADDRESS]/manual</code>, d
 |       `-- *.conf
 ```
 
-Konfigurasi Apache2
+Konfigurasi Apache2 Ubuntu 
 
 * File konfigurasi utama adalah <code>apache2.conf</code>. Ini menempatkan potongan-potongan bersama dengan memasukkan semua file konfigurasi yang tersisa ketika memulai server web, <code>* ports.conf</code> selalu disertakan dari file konfigurasi utama. Ini digunakan untuk menentukan port mendengarkan untuk koneksi masuk, dan file ini dapat disesuaikan kapan saja.
 * File-file konfigurasi di direktori-direktori <code>mod-enabled /</code>, <code>conf-enabled /</code> dan <code>enabled-enabled /</code> berisi cuplikan-cuplikan konfigurasi tertentu yang masing-masing mengelola modul, fragmen konfigurasi global, atau konfigurasi host virtual. Mereka diaktifkan dengan menghubungkan file-file konfigurasi yang tersedia dari masing-masing <code>* -tersedia /</code> rekan. Ini harus dikelola dengan menggunakan <code>a2enmod</code> pembantu kami, <code>a2dismod</code>, <code>a2ensite</code>, <code>a2dissite</code>, dan <code>a2enconf</code>, <code>a2disconf</code>. Lihat halaman manual masing-masing untuk informasi terperinci.
 * Biner disebut <code>apache2</code>. Karena penggunaan variabel lingkungan, dalam konfigurasi default, <code>apache2</code> perlu dimulai / dihentikan dengan <code>/etc/init.d/apache2</code> atau <code>apache2ctl</code>. Memanggil <code>/ usr / bin / apache2</code> secara langsung tidak akan berfungsi dengan konfigurasi default.
 * Root Dokumen Secara default, Ubuntu tidak mengizinkan akses melalui browser web ke file apa pun selain dari yang terletak di <code>/ var / www</code>, direktori <code>public_html (bila diaktifkan) dan <code>/ usr / share</code> (untuk aplikasi web). Jika situs Anda menggunakan root dokumen web yang terletak di tempat lain (seperti di <code>/ srv)</code>, Anda mungkin perlu memasukkan daftar putih direktori root dokumen Anda di <code>/etc/apache2/apache2.conf</code>.
 * Root dokumen default Ubuntu adalah <code>/ var / www / html. Anda dapat membuat host virtual sendiri di bawah <code>/ var / www</code>. Ini berbeda dengan rilis sebelumnya yang memberikan keamanan yang lebih baik.
+
+Dokumen Lengkap <code>apache2-doc</code> tersedia di: <code>/usr/share/doc/apache2/README.Debian.gz</code>
 
 ==''Referensi''==
 * [[GCP Free Tier|https://cloud.google.com/free/docs/gcp-free-tier?hl=in]]
