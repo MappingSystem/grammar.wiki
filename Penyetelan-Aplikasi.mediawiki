@@ -121,7 +121,7 @@ Kemudian kita gunakan cara kirim email ke script sbb:
 * pakai [[FeedParser API|http://docs.python.org/2/library/email.parser.html#feedparser-api]] untuk kirim ke [[python script|https://stackoverflow.com/a/14389780/4058484]].
 
 ===Update Master===
-Pada script yang dituju kita buat perintah yang dijalankan di shell script untuk ''[[update master|Penyetelan-Aplikasi#Force_Update_Master]]''.
+Pada script yang dituju kita buat perintah yang dijalankan di shell script untuk ''[[Penyetelan-Aplikasi#Force_Update_Master|update master]]''.
 ```bash
 $ REPO_URL=https://source.developers.google.com/p/chetabahana/r/github_chetabahana_saleor
 $ cloudshell_open --repo_url "REPO_URL" \
