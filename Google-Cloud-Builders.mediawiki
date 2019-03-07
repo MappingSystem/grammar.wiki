@@ -9,7 +9,7 @@ __TOC__
 * Scan kerentanan hasil build untuk Mesin ''Ubuntu'', ''Debian'', and ''Alpine''.
 * Dapat dijalankan secara lokal untuk ''debug'' sebelum mengirimkan ke cloud.
 
-===Ragam Cara===
+===Ragam Cara/Opsi===
 * Selesai dalam hitungan menit dengan trigger di ''GitHub'', ''Cloud Source'', atau ''Bitbucket''
 * Build Kontainer ''Docker'' atau non-kontainer via ''Maven'', ''Gradle'', ''webpack'', ''Go'', atau ''Bazel''
 * Deploy ke ''Kubernetes'', ''App Engine'', ''Cloud Fuctions'', dan ''Firebase'' via ''Spinnaker'' pipelines
