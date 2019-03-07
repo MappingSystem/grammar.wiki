@@ -41,6 +41,12 @@ Lihat ''[[Tutorial|https://cloud.google.com/community/tutorials/setting-up-postg
 # Isi MetaData <code>enable-oslogin</code> nilai <code>TRUE</code>
 # Di bagian Firewall, pilih Izinkan lalu lintas HTTP dan Izinkan lalu lintas HTTPS.
 # Klik tombol Buat untuk membuat instance.
+
+Untuk koneksi 
+* Buat ''[[Akun Layanan|https://cloud.google.com/compute/docs/access/service-accounts]]'' untuk ''[[Akses GCE|https://cloud.google.com/compute/docs/access/granting-access-to-resources]]''
+* Setel ''[[Cakupan|https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#changeserviceaccountandscopes]]'' Akun Layanan ke Izinkan akses penuh ke semua API Cloud
+
+
 ===Periksa===
 Lihat ''[[Meta Data?|https://cloud.google.com/compute/docs/instances/managing-instance-access]]'' dan ''[[General Tips|https://cloud.google.com/compute/docs/troubleshooting/general-tips#ssherrors]]''
 ```bash
@@ -217,10 +223,6 @@ tcp6       0      0 :::5432                 :::*                    LISTEN      
 https://serverfault.com/questions/895580/open-443-on-google-compute-instance
 
 ==Install==
-Untuk koneksi 
-* Buat ''[[Akun Layanan|https://cloud.google.com/compute/docs/access/service-accounts]]'' untuk ''[[Akses GCE|https://cloud.google.com/compute/docs/access/granting-access-to-resources]]''
-* Setel ''[[Cakupan|https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#changeserviceaccountandscopes]]'' Akun Layanan ke Izinkan akses penuh ke semua API Cloud
-
 ===Instal Apache2===
 Lihat [[Setting Up LAMP|https://cloud.google.com/community/tutorials/setting-up-lamp]]
 ```bash
