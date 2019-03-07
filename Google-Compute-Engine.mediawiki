@@ -223,13 +223,13 @@ Untuk koneksi
 
 ===Upgrade===
 ```bash
-do-release-upgrade
+$ do-release-upgrade
+$ sudo apt-get update
 ```
 
 ===Instal Redis===
 Lihat [[Set Up Redis|https://cloud.google.com/community/tutorials/setting-up-redis]]
 ```bash
-$ sudo apt-get update
 $ sudo apt-get -y install redis-server
 $ ps -f -u redis
 
@@ -269,7 +269,6 @@ redis> exit
 Lihat [[Set Up MySQL|https://cloud.google.com/solutions/setup-mysql]] dan [[connect to MySQL|https://stackoverflow.com/a/1559992/4058484]]
 
 ```bash
-$ sudo apt-get update
 $ sudo apt-get -y install mysql-server
 $ sudo mysql_secure_installation
 $ sudo mysql --user=root -p[ROOT_PASSWORD] -e "show databases"
@@ -299,7 +298,6 @@ MySQL > exit
 ===Instal Postgres===
 Lihat ''[[Setting up PostgreSQL|https://cloud.google.com/community/tutorials/setting-up-postgres#setting-up-postgresql]]''
 ```bash
-$ sudo apt-get update
 $ sudo apt-get -y install postgresql postgresql-client postgresql-contrib
 $ sudo -s
 root@instance-sql:~# sudo -u postgres psql postgres 
@@ -370,10 +368,10 @@ $ gcloud compute firewall-rules create "postgres-remote-access" \
     --target-tags "postgres-server"
 $ psql "host=[IPV4_ADDRESS] sslmode=disable dbname=saleor user=saleor"
 ```
+
 ===Instal Apache2===
 Lihat [[Setting Up LAMP|https://cloud.google.com/community/tutorials/setting-up-lamp]]
 ```bash
-$ sudo apt-get update
 $ sudo apt-get install apache2 php libapache2-mod-php
 $ sudo /usr/sbin/apachectl start
 $ sudo chkconfig apache2ctl on
