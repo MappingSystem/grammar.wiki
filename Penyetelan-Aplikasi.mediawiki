@@ -60,7 +60,7 @@ $ appcfg.py --application=[APPLICATION_ID] --version=[VERSION_ID] \
 ==Cara Kolaborasi==
 
 ===Menjaga Master===
-Jika Anda berkolaborasi dengan suatu tim dalam mengembangkan aplikasi secara bersama maka sebaiknya Anda fork sumbernya sebagai master. Kemudian buat lagi cabang dari master tsb sebagai tempat Anda bekerja. 
+Jika Anda berkolaborasi dengan suatu tim dalam mengembangkan aplikasi secara bersama maka sebaiknya Anda fork sumbernya sebagai master. Kemudian buat lagi cabang dari master tsb sebagai tempat Anda bekerja sehingga tidak interferensi Master. 
 
 Contoh: 
 
