@@ -17,14 +17,14 @@ __TOC__
 * Hak cipta dari create, view, source code diamankan oleh ''Google Cloud security''
 
 ==Implementasi==
-==Langsung Deploy===
-Opsi ini kita ambil untuk deploy standar.
+===Langsung Deploy===
+Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi non build.
 
 ===Pre Shell Script===
-Opsi ini kita ambil untuk deploy ''Aplikasi Sphynx''.
+Opsi ini kita ambil untuk deploy ''Aplikasi Sphynx'' dengan build di shell.
 
 ===Pre Running Docker===
-Opsi ini kita ambil untuk deploy ''Aplikasi Saleor''.
+Opsi ini kita ambil untuk deploy ''Aplikasi Saleor''dengan build di shell dan registry.
 
 ==''Referensi''==
 * [[Cloud Build pricing|https://cloud.google.com/cloud-build/#cloud-build-pricing]]
