@@ -98,9 +98,20 @@ Cek master Anda akan tertulis:
 This branch is even with mirumee:master
 ```
 
-===Otomatisasi Update===
+==Otomatisasi Update==
 Secara umum GitHub tidak sediakan fasilitas untuk update otomatis ke upstream. Kita hanya dapat melakukannya manual.
 
 Sejauh ini cara yang paling mungkin sesuai diskusi di ''[[stackoverflow|https://stackoverflow.com/a/38802129/4058484]]'' adalah via ''[[backstroke|https://github.com/1egoman/backstroke]]'' di input sebagai url payload untuk Webhook.
 
 [[<img src=https://i.stack.imgur.com/gKtEX.png|https://stackoverflow.com/a/38171158/4058484]]
+
+===Subscribe Update===
+```bash
+Subject: [mirumee/saleor] 2.3.1
+
+Fix access to private variant fields in API - #3773 by maarcingebala
+
+—
+You are receiving this because you are subscribed to this thread.
+View it on GitHub or unsubscribe from all notifications for this repository.
+```
