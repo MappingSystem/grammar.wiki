@@ -2,7 +2,8 @@ Setelah Anda berhasil membuat dan menjalankan image menjadi aplikasi di Google C
 
 __TOC__
 
-==Langkah Kerja==
+==Penyetelan==
+===Langkah Kerja===
 Pada sesi ini selanjutnya kita akan bahas secara detil tentang apa saja yang perlu kita setel setelah Aplikasi Saleor berhasil kita pasang. 
 
 ===Target Kerja===
