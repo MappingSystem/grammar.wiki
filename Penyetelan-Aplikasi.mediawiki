@@ -77,7 +77,7 @@ Jadi bila perubahan disetujui atau tidak maka master Anda tetap bersih jadi Anda
 
 [[<img src=https://i.stack.imgur.com/LtFGa.png>|https://stackoverflow.com/a/9646323/4058484]]
 
-===Solusi Konflik===
+===Solusi Konflik Master===
 Jika Anda mengalami konflik git dengan master dan sumber maka Anda dapat reset sbb:
 ```bash
 Chetabahana@Desktop MINGW32 /d/GitHub/MarketLeader
