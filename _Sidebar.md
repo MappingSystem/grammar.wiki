@@ -30,6 +30,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Setel Domain]]
    * [[Setel Database]]
    * [[Setel Penerusan]]
+   * [[Setel Konfigurasi]]
    * [[Setel Tema Halaman]]
    * [[Setel Cara Pembayaran]]
 * [[Menyiapkan Frontend]]
