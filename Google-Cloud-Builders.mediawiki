@@ -24,7 +24,7 @@ Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi ''[[non build|https://mediu
 Opsi ini kita ambil untuk ''Aplikasi Sphynx''. ''[[Build di shell|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' sebelum deploy .
 
 ===Pre Running Docker===
-Opsi ini kita ambil untuk ''Aplikasi Saleor''. Run build image dari registry sebelum deploy.
+Opsi ini kita ambil untuk ''Aplikasi Saleor''. ''[[Run build image|https://cloud.google.com/cloud-build/docs/speeding-up-builds]]'' dari registry sebelum deploy.
 
 ==''Referensi''==
 * [[Cloud Build pricing|https://cloud.google.com/cloud-build/#cloud-build-pricing]]
