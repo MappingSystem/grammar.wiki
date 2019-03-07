@@ -29,7 +29,7 @@ Opsi ini kita ambil untuk ''Aplikasi Sphynx''. ''[[Build di shell|https://cloud.
 Opsi ini kita ambil untuk ''Aplikasi Saleor''. ''[[Run build image|https://cloud.google.com/cloud-build/docs/create-custom-build-steps]]'' dari registry sebelum deploy.
 
 ===Deploy GCE/GKE===
-Lihat ''[[continuous-deployment GCE|https://documentation.codeship.com/pro/continuous-deployment/google-compute-engine/]]''
+Lihat continuous-deployment ke GCE ''[[via scp|https://documentation.codeship.com/pro/continuous-deployment/google-compute-engine/]]'' dan ''[[cloud build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-compute-engine-a95bf4fd1821]]''
 
 ==Hasil Build==
 ===Lihat Hasil===
