@@ -161,7 +161,7 @@ ERROR: (gcloud.compute.firewall-rules.update) Could not fetch resource:
  - The resource 'projects/chetabahana/global/firewalls/default-allow-ssh' was not found
 ```
 
-===Setel Firewall===
+===Setel Firewall SSH===
 Lihat ''[[Using Firewall Rules|https://cloud.google.com/vpc/docs/using-firewalls]]'' dan ''[[troubleshooting-ssh|https://cloud.google.com/compute/docs/troubleshooting/troubleshooting-ssh]]''
 ```bash
 ~$ gcloud compute firewall-rules create default-allow-ssh --allow tcp:22
