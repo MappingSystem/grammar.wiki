@@ -26,7 +26,7 @@ Pencatatan di [[GitHub Wiki|https://help.github.com/en/articles/about-wikis]] se
 Dalam menyetel aplikasi sesuai dengan kebutuhan maka Anda akan membuat langkah yang berulang². Untuk itu jangan segan² untuk mempelajari cara otomatis dalam mengulangi langkah rutinitas karena itu akan sangat membantu Anda menghemat waktu.
 
 ===Cloud Builder===
-Lihat ''[[Cloud Build with App Engine|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''
+Contoh ''cloudbuild.yaml'' 
 ```bash
 steps:
 - name: "gcr.io/cloud-builders/gcloud"
