@@ -33,6 +33,7 @@ Opsi ini kita ambil untuk ''Aplikasi Saleor''. ''[[Run build image|https://cloud
 Lihat ''[[Viewing build results|https://cloud.google.com/cloud-build/docs/view-build-results]]'' dan ''[[cara kirim notifikasi|https://cloud.google.com/cloud-build/docs/send-build-notifications]]''
 
 ===Debug Hasil===
+Lihat ''[[lokal debug|https://cloud.google.com/cloud-build/docs/build-debug-locally]]''
 
 ==''Referensi''==
 * [[Cloud Build pricing|https://cloud.google.com/cloud-build/#cloud-build-pricing]]
