@@ -28,7 +28,7 @@ Opsi ini kita ambil untuk ''Aplikasi Sphynx''. ''[[Build di shell|https://cloud.
 ===Pre Run Docker===
 Opsi ini kita ambil untuk ''Aplikasi Saleor''. ''[[Run build image|https://cloud.google.com/cloud-build/docs/create-custom-build-steps]]'' dari registry sebelum deploy.
 
-===Deploy ke GCE/GKE===
+===Deploy GCE/GKE===
 
 ==Hasil Build==
 ===Lihat Hasil===
