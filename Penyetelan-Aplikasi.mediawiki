@@ -105,7 +105,7 @@ Sejauh ini cara yang paling mungkin sesuai diskusi di ''[[stackoverflow|https://
 
 [[<img src=https://i.stack.imgur.com/gKtEX.png|https://stackoverflow.com/a/38171158/4058484]]
 
-===Subscribe Update===
+===Subscribe==
 ```bash
 Subject: [mirumee/saleor] 2.3.1
 
@@ -115,5 +115,5 @@ Fix access to private variant fields in API - #3773 by maarcingebala
 You are receiving this because you are subscribed to this thread.
 View it on GitHub or unsubscribe from all notifications for this repository.
 ```
-===Filter Email Update===
-===Update Master/Upstream===
+===Filter Email===
+===Update Master===
