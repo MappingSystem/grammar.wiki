@@ -51,6 +51,11 @@ steps:
 timeout: "1600s"
 ```
 
+Dapat kita lihat bahwa langkah di atas adalah simulasi dari perintah deploy:
+```bash
+Gcloud app deploy --version=v1-1
+```
+Dengan demikian langkah apapun di Google Cloud dapat kita gabungkan.
 ==Cara Kolaborasi==
 
 ===Menjaga Master===
