@@ -132,4 +132,4 @@ $ cloudshell_open --repo_url "REPO_URL" \
                 --git_branch "master"
 ```
 
-Setelah repo di update maka [[Cloud Builder|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Penyetelan-Aplikasi#otomatisasi]] akan ditrigger untuk deploy.
+Setelah repo di update maka [[Cloud Builder|Penyetelan-Aplikasi#cloud-builder]] otomatis akan ditrigger untuk deploy versi terbaru.
