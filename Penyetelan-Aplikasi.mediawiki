@@ -38,7 +38,7 @@ Dapat kita lihat bahwa langkah di atas adalah simulasi dari perintah deploy:
 ```bash
 gcloud app deploy --version=v1-1
 ```
-Dengan demikian langkah apapun di ''[[Google Cloud SDK|https://cloud.google.com/sdk/gcloud/reference/]] dapat kita gabungkan di ''[[Google-Cloud-Builders|Google Cloud Builders]]''. Sebelum melangkah kesitu maka kita perlu ''[[Penyetelan-Aplikasi#mencatat-langkah|catat semua langkah]]'' yang kita perlukan,
+Dengan demikian langkah apapun di ''[[Google Cloud SDK|https://cloud.google.com/sdk/gcloud/reference/]]'' dapat kita gabungkan di ''[[Google-Cloud-Builders|Google Cloud Builders]]''. Sebelum melangkah kesitu maka kita perlu ''[[Penyetelan-Aplikasi#mencatat-langkah|catat semua langkah]]'' yang kita perlukan,
 
 ===Buat Repository===
 Lihat ''[[creating a new repository|https://cloud.google.com/source-repositories/docs/quickstart]]''
