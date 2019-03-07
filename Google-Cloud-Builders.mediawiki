@@ -1,6 +1,6 @@
 __TOC__
 
-==Fiture==
+==Fiture Builder==
 
 ===Keistimewaan===
 * Support Build dengan ''Docker'' dari ''Docker Hub'' atau ''Registry''
