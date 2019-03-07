@@ -3,11 +3,11 @@ Setelah Anda berhasil membuat dan menjalankan image menjadi aplikasi di Google C
 __TOC__
 
 ==Penyetelan==
-===Langkah Kerja===
+===Target Kerja===
 Pada sesi ini selanjutnya kita akan bahas secara detil tentang apa saja yang perlu kita setel setelah Aplikasi Saleor berhasil kita pasang. 
 
-===Target Kerja===
-Selanjutnya kita padukan aplikasi ini dengan aplikasi lain yang bisa menunjang kinerjanya di Google Cloud utamanya dari segi tampilan (''[[Menyiapkan-Frontend|Frontend]]'').
+===Langkah Kerja===
+Kita akan padukan aplikasi ini dengan aplikasi lain yang bisa menunjang kinerjanya di Google Cloud utamanya dari segi tampilan (''[[Menyiapkan-Frontend|Frontend]]'').
 
 Kemudian kita lakukan otomatisasi dari semua langkahnya itu dengan menggunakan fasilitas dari ''[[Google-Cloud-Builders|Google Cloud Builders]]'' dan ''[[Google=Cloud-Functions|Google Cloud Functions]]'' yang dijalankan di ''[[Google-Compute-Engine|Google Compute Engine]]''.
 
