@@ -136,13 +136,6 @@ Lihat ''[[Enable OS Login|https://cloud.google.com/compute/docs/instances/managi
 ~$ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "instance-sql"
 WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [chetabahana]
 ```
-===Ganti Nama===
-Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
-```bash
-~$ sudo cp -r /home/user_gmail_com/. /home/user
-~$ sudo chown -R user:user /home/user
-```
-
 ==Koneksi==
 ===Timeout 255===
 ```bash
@@ -198,7 +191,14 @@ groups: cannot find name for group ID 1107890316
 chetabahana_gmail_com@instance:~$ 
 ```
 
-Cek Service sbb:
+===Ganti Nama===
+Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
+```bash
+~$ sudo cp -r /home/user_gmail_com/. /home/user
+~$ sudo chown -R user:user /home/user
+```
+
+===Cek Service===
 ```bash
 $ gcloud compute instances describe instance-sql --format='get(networkInterfaces[0].accessConfigs[0].natIP)'
 $ sudo apt-get install netcat
@@ -216,7 +216,7 @@ tcp6       0      0 :::5432                 :::*                    LISTEN      
 ```
 https://serverfault.com/questions/895580/open-443-on-google-compute-instance
 
-Update
+===Update===
 ```bash
 do-release-upgrade
 ```
