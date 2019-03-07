@@ -117,8 +117,8 @@ View it on GitHub or unsubscribe from all notifications for this repository.
 ```
 ===Filter Email===
 Kemudian kita gunakan cara kirim email ke script sbb:
-* pakai [[FeedParser API|http://docs.python.org/2/library/email.parser.html#feedparser-api]] untuk kirim ke [[python script|https://stackoverflow.com/a/14389780/4058484]] atau
-* pakai [[CLI SAPI|http://php.net/manual/en/features.commandline.io-streams.php]] untuk kirim ke [[php script|http://harrybailey.com/2009/02/send-or-pipe-an-email-to-a-php-script/]].
+* pakai [[CLI SAPI|http://php.net/manual/en/features.commandline.io-streams.php]] untuk kirim ke [[php script|http://harrybailey.com/2009/02/send-or-pipe-an-email-to-a-php-script/]] atau
+* pakai [[FeedParser API|http://docs.python.org/2/library/email.parser.html#feedparser-api]] untuk kirim ke [[python script|https://stackoverflow.com/a/14389780/4058484]].
 
 ===Update Master===
 ```bash
