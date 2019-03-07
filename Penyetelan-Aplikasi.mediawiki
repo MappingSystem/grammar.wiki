@@ -6,9 +6,9 @@ __TOC__
 Pada sesi ini selanjutnya kita akan bahas secara detil tentang apa saja yang perlu kita setel setelah Aplikasi Saleor berhasil kita pasang. 
 
 ===Target Kerja===
-Selanjutnya kita padukan aplikasi ini dengan aplikasi lain yang bisa menunjang kinerjanya di Google Cloud.
+Selanjutnya kita padukan aplikasi ini dengan aplikasi lain yang bisa menunjang kinerjanya di Google Cloud utamanya dari segi tampilan (''[[Menyiapkan-Frontend|Frontend]]'').
 
-Kemudian kita lakukan otomatisasi dari semua langkah yang kita tetapkan dengan menggunakan fasilitas dari Google Cloud Builders dan Google Cloud Functions yang dijalankan di [[Google-Compute-Engine|Google Compute Engine]].
+Kemudian kita lakukan otomatisasi dari semua langkah yang kita tetapkan dengan menggunakan fasilitas dari ''[[Google-Cloud-Builders|Google Cloud Builders]]'' dan [[Google=Cloud-Functions|Google Cloud Functions]]'' yang dijalankan di ''[[Google-Compute-Engine|Google Compute Engine]]''.
 
 ==Perangkat Kerja==
 ===Pemilihan Editor===
