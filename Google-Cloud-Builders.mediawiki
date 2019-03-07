@@ -66,7 +66,7 @@ $ cloudshell_open --repo_url "REPO_URL" \
                 --git_branch "master"
 ```
 
-Setelah repo di update maka [[Penyetelan-Aplikasi#cloud-builder|Cloud Builder]] otomatis akan ditrigger untuk deploy versi terbaru.
+Setelah repo di update maka [[Google-Cloud-Builders#implementasi|Cloud Builder]] otomatis akan ditrigger untuk deploy versi terbaru.
 ==Hasil Build==
 ===Lihat Hasil===
 Lihat ''[[Viewing build results|https://cloud.google.com/cloud-build/docs/view-build-results]]'' dan ''[[cara kirim notifikasi|https://cloud.google.com/cloud-build/docs/send-build-notifications]]''
