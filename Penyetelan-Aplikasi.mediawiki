@@ -83,7 +83,7 @@ Anda akan mudah update master Anda ke upstream ataupun buat cabang lain lagi tan
 
 Untuk lebih jelasnya silahkan simak ''[[artikel ini|https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html]]''.
 
-===Konflik di Master===
+===Force Update Master===
 Jika Anda mengalami konflik git dengan master dari sumbernya maka Anda dapat reset sbb:
 ```bash
 Chetabahana@Desktop MINGW32 /d/GitHub/MarketLeader
@@ -121,6 +121,7 @@ Kemudian kita gunakan cara kirim email ke script sbb:
 * pakai [[FeedParser API|http://docs.python.org/2/library/email.parser.html#feedparser-api]] untuk kirim ke [[python script|https://stackoverflow.com/a/14389780/4058484]].
 
 ===Update Master===
+Pada script yang dituju kita buat perintah yang dijalankan di shell script untuk update master.
 ```bash
 $ REPO_URL=https://source.developers.google.com/p/chetabahana/r/github_chetabahana_saleor
 $ cloudshell_open --repo_url "REPO_URL" \
