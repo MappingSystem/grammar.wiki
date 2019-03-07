@@ -131,3 +131,5 @@ $ cloudshell_open --repo_url "REPO_URL" \
                 --page "editor" --open_in_editor "./" \
                 --git_branch "master"
 ```
+
+Setelah repo di update maka [[Cloud Builder|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Penyetelan-Aplikasi#otomatisasi]] akan ditrigger untuk deploy.
