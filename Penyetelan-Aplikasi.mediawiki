@@ -119,7 +119,7 @@ View it on GitHub or unsubscribe from all notifications for this repository.
 ===Update Master===
 ```bash
 $ REPO_URL=https://source.developers.google.com/p/chetabahana/r/github_chetabahana_saleor
-cloudshell_open --repo_url "REPO_URL" \
+$ cloudshell_open --repo_url "REPO_URL" \
                 --page "editor" --open_in_editor "./" \
                 --git_branch "master"
 ```
