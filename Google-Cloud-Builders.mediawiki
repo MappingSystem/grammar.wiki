@@ -30,7 +30,7 @@ Opsi ini kita ambil untuk ''Aplikasi Saleor''. ''[[Run build image|https://cloud
 
 ==Hasil Build==
 ===Lihat Hasil===
-Lihat ''[[Viewing build results|https://cloud.google.com/cloud-build/docs/view-build-results]]'' dan ''[[kirim notifikasi|https://cloud.google.com/cloud-build/docs/send-build-notifications]]''
+Lihat ''[[Viewing build results|https://cloud.google.com/cloud-build/docs/view-build-results]]'' dan ''[[cara kirim notifikasi|https://cloud.google.com/cloud-build/docs/send-build-notifications]]''
 
 ===Debug Hasil===
 
