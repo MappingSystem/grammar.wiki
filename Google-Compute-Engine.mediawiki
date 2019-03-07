@@ -204,24 +204,6 @@ Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-brow
 ~$ sudo chown -R user:user /home/user
 ```
 
-===Cek Service===
-```bash
-$ gcloud compute instances describe instance-sql --format='get(networkInterfaces[0].accessConfigs[0].natIP)'
-$ sudo apt-get install netcat
-$ sudo netstat -plnt
-Active Internet connections (only servers)
-Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
-tcp        0      0 0.0.0.0:6379            0.0.0.0:*               LISTEN      798/redis-server 0.
-tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN      637/systemd-resolve
-tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      1073/sshd
-tcp        0      0 0.0.0.0:5432            0.0.0.0:*               LISTEN      910/postgres
-tcp6       0      0 :::3306                 :::*                    LISTEN      909/mysqld
-tcp6       0      0 :::80                   :::*                    LISTEN      2422/apache2
-tcp6       0      0 :::22                   :::*                    LISTEN      1073/sshd
-tcp6       0      0 :::5432                 :::*                    LISTEN      910/postgres
-```
-https://serverfault.com/questions/895580/open-443-on-google-compute-instance
-
 ==Install==
 ===Instal Apache2===
 Lihat [[Setting Up LAMP|https://cloud.google.com/community/tutorials/setting-up-lamp]]
@@ -406,6 +388,26 @@ Lihat ''[[Install Git Server Linux|https://www.linux.com/learn/how-run-your-own-
 $ do-release-upgrade
 $ sudo apt-get update
 ```
+
+===Service===
+```bash
+$ gcloud compute instances describe instance-sql --format='get(networkInterfaces[0].accessConfigs[0].natIP)'
+$ sudo apt-get install netcat
+$ sudo netstat -plnt
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
+tcp        0      0 0.0.0.0:6379            0.0.0.0:*               LISTEN      798/redis-server 0.
+tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN      637/systemd-resolve
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      1073/sshd
+tcp        0      0 0.0.0.0:5432            0.0.0.0:*               LISTEN      910/postgres
+tcp6       0      0 :::3306                 :::*                    LISTEN      909/mysqld
+tcp6       0      0 :::80                   :::*                    LISTEN      2422/apache2
+tcp6       0      0 :::22                   :::*                    LISTEN      1073/sshd
+tcp6       0      0 :::5432                 :::*                    LISTEN      910/postgres
+```
+https://serverfault.com/questions/895580/open-443-on-google-compute-instance
+
+
 
 ==''Referensi''==
 * [[GCP Free Tier|https://cloud.google.com/free/docs/gcp-free-tier?hl=in]]
