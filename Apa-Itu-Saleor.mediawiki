@@ -104,75 +104,74 @@ Data Model dapat dibuat dengan [[django-extensions|http://django-extensions.read
 
 Contents:
 
-* Getting Started
-** Installation for macOS
-** Installation for Windows
-** Installation for Linux
-** Configuration
-** Creating an Administrator Account
-** Debug tools
-** Example Data
-* Customizing Saleor
-** Using Docker for Development
-** Customizing Templates
-** Customizing Emails
-** Customizing CSS and JavaScript
-** Working with Python Code
-** Internationalization
-** Running Tests
-** Continuous Integration
-** Running with PyPy 3.5
-* Supported Payment Gateways
-** Braintree (supports PayPal and Credit Cards)
-** Razorpay (supports only the paisa currency)
-** Stripe (supports Credit Cards)
-* Contributing Guides
-** EditorConfig
-** Coding Style
-** Naming Conventions
-* Architecture
-** Handling Money Amounts
-** Product Structure
-** Thumbnails
-** Stock Management
-** Order Management
-** Events
-** Internationalization
-** Model Translations
-** Search
-** Payments Architecture
-** Shippings
-** Site Settings
-** Pages
-** GDPR Compliance
-** Manual actions required
-** GraphQL API (Beta)
-* Integrations
-** Search Engine Optimization (SEO)
-** Social Media Optimization (SMO)
-** Email Markup
-** Elasticsearch
-** Google Analytics
-** Google for Retail
-** Open Exchange Rates
-** Error tracking with Sentry
-* Deployment
-** Docker
-** Heroku
-** Storing Files on Amazon S3
-* Guides
-** Orders
-** Payments
-** Example
-** Navigation
-** Taxes
-** ReCaptcha
-** Email Configuration and Integration
-* Indices and tables
-** Index
-** Module Index
-** Search Page
-
+* [[Getting Started|https://docs.getsaleor.com/en/latest/gettingstarted.html]]
+** [[Installation for macOS|https://docs.getsaleor.com/en/latest/gettingstarted/installation-macos.html]]
+** [[Installation for Windows|https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html]]
+** [[Installation for Linux|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html]]
+** [[Configuration|https://docs.getsaleor.com/en/latest/gettingstarted/configuration.html]]
+** [[Creating an Administrator Account|https://docs.getsaleor.com/en/latest/gettingstarted/superuser.html]]
+** [[Debug tools|https://docs.getsaleor.com/en/latest/gettingstarted/dev-tools.html]]
+** [[Example Data|https://docs.getsaleor.com/en/latest/gettingstarted/example-data.html]]
+* [[Customizing Saleor|]]
+** [[Using Docker for Development|]]
+** [[Customizing Templates|]]
+** [[Customizing Emails|]]
+** [[Customizing CSS and JavaScript|]]
+** [[Working with Python Code|]]
+** [[Internationalization|]]
+** [[Running Tests|]]
+** [[Continuous Integration|]]
+** [[Running with PyPy 3.5|]]
+* [[Supported Payment Gateways|]]
+** [[Braintree (supports PayPal and Credit Cards)|]]
+** [[Razorpay (supports only the paisa currency)|]]
+** [[Stripe (supports Credit Cards)|]]
+* [[Contributing Guides|]]
+** [[EditorConfig|]]
+** [[Coding Style|]]
+** [[Naming Conventions|]]
+* [[Architecture|]]
+** [[Handling Money Amounts|]]
+** [[Product Structure|]]
+** [[Thumbnails|]]
+** [[Stock Management|]]
+** [[[[Order Management|]]
+** [[Events|]]
+** [[Internationalization|]]
+** [[Model Translations|]]
+** [[Search|]]
+** [[Payments Architecture|]]
+** [[Shippings|]]
+** [[Site Settings|]]
+** [[Pages|]]
+** [[GDPR Compliance|]]
+** [[Manual actions required|]]
+** [[GraphQL API (Beta)|]]
+* [[Integrations|]]
+** [[Search Engine Optimization (SEO)|]]
+** [[Social Media Optimization (SMO)|]]
+** [[Email Markup|]]
+** [[Elasticsearch|]]
+** [[Google Analytics|]]
+** [[Google for Retail|]]
+** [[Open Exchange Rates|]]
+** [[Error tracking with Sentry|]]
+* [[Deployment|]]
+** [[Docker|]]
+** [[Heroku|]]
+** [[Storing Files on Amazon S3|]]
+* [[Guides|]]
+** [[Orders|]]
+** [[Payments|]]
+** [[Example|]]
+** [[Navigation|]]
+** [[Taxes|]]
+** [[ReCaptcha|]]
+** [[Email Configuration and Integration|]]
+* [[Indices and tables|]]
+** [[Index|]]
+** [[Module Index|]]
+** [[Search Page|]]
 
 ==Pengembangan==
 ===Etalase===
