@@ -106,7 +106,7 @@ Sejauh ini cara yang paling mungkin sesuai diskusi di ''[[stackoverflow|https://
 [[<img src=https://i.stack.imgur.com/gKtEX.png|https://stackoverflow.com/a/38171158/4058484]]
 
 ===Subscribe===
-```bash
+```txt
 Subject: [mirumee/saleor] 2.3.1
 
 Fix access to private variant fields in API - #3773 by maarcingebala
