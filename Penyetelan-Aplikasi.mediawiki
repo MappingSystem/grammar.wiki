@@ -98,4 +98,4 @@ Cek master Anda akan tertulis:
 This branch is even with mirumee:master
 ```
 
-===Update Otomatis ke Upstream===
+===Otomatisasi Update===
