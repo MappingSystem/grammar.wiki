@@ -13,7 +13,7 @@ __TOC__
 * Selesai dalam hitungan menit dengan trigger di ''GitHub'', ''Cloud Source'', atau ''Bitbucket''
 * Build Kontainer ''Docker'' atau non-kontainer via ''Maven'', ''Gradle'', ''webpack'', ''Go'', atau ''Bazel''
 * Deploy ke ''Kubernetes'', ''App Engine'', ''Cloud Fuctions'', dan ''Firebase'' via ''Spinnaker'' pipelines
-* Kontrol penuh atas langkah-langkah kustom membangun, menguji, dan menggunakan. 
+* ''[[Kontrol via API|https://cloud.google.com/cloud-build/docs/api/reference/rest/]]'' atas langkah-langkah kustom membangun, menguji, dan menggunakan. 
 * Hak cipta dari create, view, source code diamankan oleh ''Google Cloud security''
 
 ==Implementasi==
