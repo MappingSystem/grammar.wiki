@@ -17,7 +17,7 @@ __TOC__
 * Hak cipta dari create, view, source code diamankan oleh ''Google Cloud security''
 
 ==Implementasi==
-Lihat build via triggers ''[[manual|https://cloud.google.com/cloud-build/docs/running-builds/start-build-manually]] dan ''[[otomatis|https://cloud.google.com/cloud-build/docs/running-builds/automate-builds]]''
+Lihat build via triggers ''[[manual|https://cloud.google.com/cloud-build/docs/running-builds/start-build-manually]]'' dan ''[[otomatis|https://cloud.google.com/cloud-build/docs/running-builds/automate-builds]]''
 
 ===Non Kontainer===
 Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi ''[[non build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''.
