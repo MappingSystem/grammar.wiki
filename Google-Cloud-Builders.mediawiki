@@ -3,11 +3,11 @@ __TOC__
 ===Build===
 
 ==Fiture Build==
-* Support Build dengan "Docker" dari "Docker Hub" atau "Registry"
-* Gratis "120 build-menit" per hari dan hingga "10 build" bersamaan
-* Hsil build dilengkapi build "errors" dab "warnings" mudah "debugging"
-* Scan kerentanan hasil build untuk Mesin "Ubuntu", "Debian", and "Alpine".
-* Dapat dijalankan secara lokal untuk "debug" sebelum mengirimkan ke cloud.
+* Support Build dengan ''Docker'' dari ''Docker Hub'' atau ''Registry''
+* Gratis ''120 build-menit'' per hari dan hingga ''10 build'' bersamaan
+* Hsil build dilengkapi build ''errors'' dab ''warnings'' mudah ''debugging''
+* Scan kerentanan hasil build untuk Mesin ''Ubuntu'', ''Debian'', and ''Alpine''.
+* Dapat dijalankan secara lokal untuk ''debug'' sebelum mengirimkan ke cloud.
 
 ===Ragam Cara Build===
 * Selesai dalam hitungan menit dengan trigger di ''GitHub'', ''Cloud Source'', atau ''Bitbucket''
