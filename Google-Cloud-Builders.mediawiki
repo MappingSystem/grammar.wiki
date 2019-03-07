@@ -18,7 +18,7 @@ __TOC__
 
 ==Implementasi==
 ===Non Kontainer===
-Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi ''[[Aplikasi non build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''.
+Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi ''[[non build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''.
 
 ===Pre Shell Script===
 Opsi ini kita ambil untuk ''Aplikasi Sphynx''. ''[[Build di shell|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' sebelum deploy .
