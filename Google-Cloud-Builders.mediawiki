@@ -18,13 +18,13 @@ __TOC__
 
 ==Implementasi==
 ===Langsung Deploy===
-Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi non build.
+Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi yang non build.
 
 ===Pre Shell Script===
-Opsi ini kita ambil untuk deploy ''Aplikasi Sphynx'' dengan build di shell.
+Opsi ini kita ambil untuk ''Aplikasi Sphynx''. Build di shell sebelum deploy .
 
 ===Pre Running Docker===
-Opsi ini kita ambil untuk deploy ''Aplikasi Saleor''dengan build di shell dan registry.
+Opsi ini kita ambil untuk ''Aplikasi Saleor''. Run build image dari registry sebelum deploy.
 
 ==''Referensi''==
 * [[Cloud Build pricing|https://cloud.google.com/cloud-build/#cloud-build-pricing]]
