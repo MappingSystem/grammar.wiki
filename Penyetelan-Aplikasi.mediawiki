@@ -119,8 +119,7 @@ View it on GitHub or unsubscribe from all notifications for this repository.
 Kemudian kita gunakan cara kirim email ke script sbb:
 * pakai ''[[CLI SAPI|http://php.net/manual/en/features.commandline.io-streams.php]]'' untuk kirim ke ''[[php script|http://harrybailey.com/2009/02/send-or-pipe-an-email-to-a-php-script/]]'' atau
 * pakai ''[[FeedParser API|http://docs.python.org/2/library/email.parser.html#feedparser-api]]'' untuk kirim ke ''[[python script|https://stackoverflow.com/a/14389780/4058484]]''.
-Email ini kemudian kita filter pakai ''[[GMail Penerusan dan POP/IMAP|https://mail.google.com/mail/u/0/#settings/fwdandpop]]'' untuk dikirim ke alamat ''[[IAM
- - akun layanan|https://console.cloud.google.com/iam-admin/iam]]'' di Google Cloud.
+Email ini kemudian kita filter pakai ''[[GMail Penerusan dan POP/IMAP|https://mail.google.com/mail/u/0/#settings/fwdandpop]]'' untuk dikirim ke alamat email dari ''[[IAM|https://console.cloud.google.com/iam-admin/iam]]'' di Google Cloud.
 
 ===Update Master===
 Pada script yang dituju kita buat perintah yang dijalankan di shell script untuk ''[[Penyetelan-Aplikasi#Force_Update_Master|update master]]''.
