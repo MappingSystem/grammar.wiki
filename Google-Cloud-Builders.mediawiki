@@ -1,7 +1,7 @@
 __TOC__
 
 ==Fiture Builder==
-Google Cloud Build memungkinkan Anda membuat bangunan cepat, konsisten, dan andal di semua bahasa. Secara otomatis membuat wadah atau artefak non-wadah. 
+Google Cloud Build memungkinkan Anda membuat bangunan cepat, konsisten, dan andal di semua bahasa pemrograman secara otomatis dalam membuat kontainer atau artefak non-kontainer. 
 
 ===Keistimewaan===
 * Support Build dengan ''Docker'' dari ''Docker Hub'' atau ''Registry''
