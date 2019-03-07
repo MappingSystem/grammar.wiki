@@ -62,7 +62,7 @@ $ appcfg.py --application=[APPLICATION_ID] --version=[VERSION_ID] \
 ===Menjaga Master===
 Jika Anda berkolaborasi dengan suatu tim dalam mengembangkan aplikasi secara bersama maka sebaiknya Anda fork sumbernya sebagai master. Kemudian buat lagi cabang dari master tsb untuk di <code>clone</code> sebagai tempat Anda bekerja sehingga tidak akan interferensi Master. 
 
-Contoh: 
+Contoh <code>clone</code>: 
 
 ```bash
 Chetabahana@Desktop MINGW32 /d/GitHub/MarketLeader
