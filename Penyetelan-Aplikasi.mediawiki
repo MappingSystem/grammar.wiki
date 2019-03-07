@@ -93,5 +93,8 @@ $ git checkout master
 $ git reset --hard upstream/master  
 $ git push origin master --force 
 ```
-Cek master Anda akan tertulis: "This branch is even with <code>mirumee:master</code>".
+Cek master Anda akan tertulis: 
+```txt
+This branch is even with mirumee:master
+'''
 
