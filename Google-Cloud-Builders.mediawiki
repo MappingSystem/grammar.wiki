@@ -41,6 +41,41 @@ Lihat ''[[lokal debug|https://cloud.google.com/cloud-build/docs/build-debug-loca
 
 ===Percepat Hasil===
 Lihat ''[[Speeding up your Builds|https://cloud.google.com/cloud-build/docs/speeding-up-builds]]''
+==Syncing Upstream==
+Secara umum GitHub tidak sediakan fasilitas untuk update otomatis ke upstream. Kita hanya dapat melakukannya manual.
+
+Sejauh ini cara yang paling mungkin sesuai diskusi di ''[[stackoverflow|https://stackoverflow.com/a/38802129/4058484]]'' adalah via ''[[backstroke|https://github.com/1egoman/backstroke]]'' di input sebagai url payload untuk Webhook.
+
+[[<img src=https://i.stack.imgur.com/gKtEX.png|https://stackoverflow.com/a/38171158/4058484]]
+
+===Subscribe===
+Subscibe dengan GMail. 
+```txt
+Subject: [mirumee/saleor] 2.3.1
+
+Fix access to private variant fields in API - #3773 by maarcingebala
+
+—
+You are receiving this because you are subscribed to this thread.
+View it on GitHub or unsubscribe from all notifications for this repository.
+```
+Email ini kemudian kita filter pakai ''[[Penerusan dan POP/IMAP|https://mail.google.com/mail/u/0/#settings/fwdandpop]]'' untuk dikirim ke alamat email dari ''[[IAM Akun Admin|https://console.cloud.google.com/iam-admin/iam]]'' di Google Cloud.
+
+===Filter Email===
+Kemudian kita gunakan cara kirim email ke script sbb:
+* pakai ''[[CLI SAPI|http://php.net/manual/en/features.commandline.io-streams.php]]'' untuk kirim ke ''[[php script|http://harrybailey.com/2009/02/send-or-pipe-an-email-to-a-php-script/]]'' atau
+* pakai ''[[FeedParser API|http://docs.python.org/2/library/email.parser.html#feedparser-api]]'' untuk kirim ke ''[[python script|https://stackoverflow.com/a/14389780/4058484]]''.
+
+===Update Master===
+Pada script yang dituju kita buat perintah yang dijalankan di shell script untuk ''[[Penyetelan-Aplikasi#Force_Update_Master|update master]]''.
+```bash
+$ REPO_URL=https://source.developers.google.com/p/chetabahana/r/github_chetabahana_saleor
+$ cloudshell_open --repo_url "REPO_URL" \
+                --page "editor" --open_in_editor "./" \
+                --git_branch "master"
+```
+
+Setelah repo di update maka [[Penyetelan-Aplikasi#cloud-builder|Cloud Builder]] otomatis akan ditrigger untuk deploy versi terbaru.
 
 ==''Referensi''==
 * [[Cloud Build pricing|https://cloud.google.com/cloud-build/#cloud-build-pricing]]
