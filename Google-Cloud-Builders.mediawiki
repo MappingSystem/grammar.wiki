@@ -35,6 +35,9 @@ Lihat ''[[Viewing build results|https://cloud.google.com/cloud-build/docs/view-b
 ===Debug Hasil===
 Lihat ''[[lokal debug|https://cloud.google.com/cloud-build/docs/build-debug-locally]]''
 
+===Percepat Hasil===
+Lihat ''[[Speeding up your Builds|https://cloud.google.com/cloud-build/docs/speeding-up-builds]]''
+
 ==''Referensi''==
 * [[Cloud Build pricing|https://cloud.google.com/cloud-build/#cloud-build-pricing]]
 * [[Cloud Build documentation|https://cloud.google.com/cloud-build/docs/]]
