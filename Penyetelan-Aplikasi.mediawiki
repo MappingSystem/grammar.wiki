@@ -77,7 +77,7 @@ Jika ada perubahan yang ingin Anda usulkan maka dorong perubahannya langsung ke 
 
 [[<img src=https://i.stack.imgur.com/LtFGa.png>|https://stackoverflow.com/a/9646323/4058484]]
 
-Jadi bila perubahan disetujui atau tidak maka master Anda tetap bersih. Anda akan mudah buat cabang lagi tanpa konflik apapun karena masih sinkron dengan sumbernya. 
+Jadi bila perubahan disetujui atau tidak maka master Anda tetap bersih. Anda akan mudah update master Anda ataupun buat cabang lagi tanpa konflik apapun karena masih sinkron dengan sumbernya. 
 
 Untuk lebih jelasnya silahkan simak ''[[artikel ini|https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html]]''.
 
