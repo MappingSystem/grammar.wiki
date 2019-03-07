@@ -99,5 +99,5 @@ This branch is even with mirumee:master
 ```
 
 ===Otomatisasi Update===
-
+Secara umum GitHub tidak sediakan fasilitas untuk update otomatis ke upstream.
 [[<img src=https://i.stack.imgur.com/gKtEX.png|https://stackoverflow.com/a/38171158/4058484]]
