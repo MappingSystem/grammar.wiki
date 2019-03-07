@@ -98,7 +98,7 @@ Cek master Anda akan tertulis:
 This branch is even with mirumee:master
 ```
 
-==Syncing Update==
+==Syncing Upstream==
 Secara umum GitHub tidak sediakan fasilitas untuk update otomatis ke upstream. Kita hanya dapat melakukannya manual.
 
 Sejauh ini cara yang paling mungkin sesuai diskusi di ''[[stackoverflow|https://stackoverflow.com/a/38802129/4058484]]'' adalah via ''[[backstroke|https://github.com/1egoman/backstroke]]'' di input sebagai url payload untuk Webhook.
