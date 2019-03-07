@@ -391,7 +391,6 @@ $ sudo apt-get update
 
 ===Service===
 ```bash
-$ gcloud compute instances describe instance-sql --format='get(networkInterfaces[0].accessConfigs[0].natIP)'
 $ sudo apt-get install netcat
 $ sudo netstat -plnt
 Active Internet connections (only servers)
