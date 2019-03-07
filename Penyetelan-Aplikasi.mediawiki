@@ -71,7 +71,7 @@ $ URL_PROJECT=https://github.com/MarketLeader/Tutorial-Buka-Toko.git
 $ git clone -b $NAMA_BRANCH --single-branch $URL_PROJECT
 ```
 
-Hal ini penting agar master Anda tetap sinkron dengan sumbernya sehingga begitu ada perubahan maka mudah untuk di update (merge). Dan jika perubahan yang Anda lakukan maka dorong perubahannya langsung ke upstream atau sumber originalnya nya (bukan ke master dari fork Anda). 
+Hal ini penting agar master Anda tetap sinkron dengan sumbernya sehingga begitu ada perubahan maka mudah untuk di update (merge). Dan jika perubahan yang ingin Anda lakukan maka dorong perubahannya langsung ke upstream atau sumber originalnya nya (bukan ke master dari fork Anda). 
 
 [[<img src=https://i.stack.imgur.com/LtFGa.png>|https://stackoverflow.com/a/9646323/4058484]]
 
