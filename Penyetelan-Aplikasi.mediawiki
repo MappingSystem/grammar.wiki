@@ -22,10 +22,10 @@ Dari sekian banyak langkah yang Anda lakukan ada baiknya mencatat apa saja yang 
 
 Pencatatan di [[GitHub Wiki|https://help.github.com/en/articles/about-wikis]] seperti ini dan [[GCP Build History|https://console.cloud.google.com/cloud-build/builds]] ini adalah cara yang memungkinkan Anda agar tidak kehilangan metoda apa saja yang sudah diterapkan.
 
-==Otomatisasi==
+==Cloud Builder==
 Dalam menyetel aplikasi sesuai dengan kebutuhan maka Anda akan membuat langkah yang berulang². Untuk itu jangan segan² untuk mempelajari cara otomatis dalam mengulangi langkah rutinitas karena itu akan sangat membantu Anda menghemat waktu.
 
-===Cloud Builder===
+===Otomatisasi===
 Contoh ''[[cloudbuild.yaml|https://cloud.google.com/cloud-build/docs/configuring-builds/create-basic-configuration]]'' 
 ```bash
 steps:
@@ -115,3 +115,5 @@ Fix access to private variant fields in API - #3773 by maarcingebala
 You are receiving this because you are subscribed to this thread.
 View it on GitHub or unsubscribe from all notifications for this repository.
 ```
+===Filter Email Update===
+===Update Master/Upstream===
