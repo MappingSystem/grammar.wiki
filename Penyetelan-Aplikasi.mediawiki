@@ -116,7 +116,9 @@ You are receiving this because you are subscribed to this thread.
 View it on GitHub or unsubscribe from all notifications for this repository.
 ```
 ===Filter Email===
-Kemudian kita gunakan [[email.parser.FeedParser|http://docs.python.org/2/library/email.parser.html#feedparser-api]] seperti dijelaskan cara kirim email ke [[python script|https://stackoverflow.com/a/14389780/4058484]] juga bisa pakai [[php://stdin|http://php.net/manual/en/features.commandline.io-streams.php]] sesuai [[php script|http://harrybailey.com/2009/02/send-or-pipe-an-email-to-a-php-script/]].
+Kemudian kita gunakan cara kirim email ke script sbb:
+* [[email.parser.FeedParser|http://docs.python.org/2/library/email.parser.html#feedparser-api]] lihat [[python script|https://stackoverflow.com/a/14389780/4058484]] atau
+* pakai [[php://stdin|http://php.net/manual/en/features.commandline.io-streams.php]] lihat [[php script|http://harrybailey.com/2009/02/send-or-pipe-an-email-to-a-php-script/]].
 
 ===Update Master===
 ```bash
