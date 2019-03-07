@@ -99,5 +99,6 @@ This branch is even with mirumee:master
 ```
 
 ===Otomatisasi Update===
-Secara umum GitHub tidak sediakan fasilitas untuk update otomatis ke upstream.
+Secara umum GitHub tidak sediakan fasilitas untuk update otomatis ke upstream. Kita hanya dapat melakukannya manual. Sejauh ini cara yang paling mungkin sesuai diskusi di ''[[stackoverflow|https://stackoverflow.com/a/38802129/4058484]]'' adalah via ''[[backstroke|https://github.com/1egoman/backstroke]]''.
+
 [[<img src=https://i.stack.imgur.com/gKtEX.png|https://stackoverflow.com/a/38171158/4058484]]
