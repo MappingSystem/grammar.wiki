@@ -167,8 +167,7 @@ Contents:
 ** [[Navigation|https://docs.getsaleor.com/en/latest/guides/navigation.html]]
 ** [[Taxes|https://docs.getsaleor.com/en/latest/guides/taxes.html]]
 ** [[ReCaptcha|https://docs.getsaleor.com/en/latest/guides/recaptcha.html]]
-** [[Email Configuration and Integration|]]
-* [[Indices and tables|https://docs.getsaleor.com/en/latest/guides/email_integration.html]]
+** [[Email Configuration and Integration|https://docs.getsaleor.com/en/latest/guides/email_integration.html]]
 
 
 ==Pengembangan==
