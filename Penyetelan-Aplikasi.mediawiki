@@ -83,7 +83,7 @@ Anda akan mudah update master Anda ke upstream ataupun buat cabang lain lagi tan
 
 Untuk lebih jelasnya silahkan simak ''[[artikel ini|https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html]]''.
 
-===Konflik Master===
+===Konflik di Master===
 Jika Anda mengalami konflik git dengan master dari sumbernya maka Anda dapat reset sbb:
 ```bash
 Chetabahana@Desktop MINGW32 /d/GitHub/MarketLeader
