@@ -1,6 +1,9 @@
 __TOC__
 
 ==Fiture Builder==
+Google Cloud Build memungkinkan Anda membuat bangunan cepat, konsisten, dan andal di semua bahasa. Secara otomatis membuat wadah atau artefak non-wadah saat melakukan komit ke repositori GitHub Anda. 
+
+Dapatkan kontrol penuh untuk menentukan alur kerja khusus untuk membangun, menguji, dan menggunakan berbagai lingkungan seperti VM, serverless, Kubernetes, atau Firebase.
 
 ===Keistimewaan===
 * Support Build dengan ''Docker'' dari ''Docker Hub'' atau ''Registry''
@@ -10,14 +13,14 @@ __TOC__
 * Dapat dijalankan secara lokal untuk ''debug'' sebelum mengirimkan ke cloud.
 
 ===Ragam Cara/Opsi===
-* Selesai dalam hitungan menit dengan trigger di ''GitHub'', ''Cloud Source'', atau ''Bitbucket''
+* Selesai dalam hitungan menit dengan trigger di ''[[GitHub|https://github.com/marketplace/google-cloud-build]]'', ''Cloud Source'', atau ''Bitbucket''
 * Build Kontainer ''Docker'' atau non-kontainer via ''Maven'', ''Gradle'', ''webpack'', ''Go'', atau ''Bazel''
 * Deploy ke ''Kubernetes'', ''App Engine'', ''Cloud Fuctions'', dan ''Firebase'' via ''Spinnaker'' pipelines
 * ''[[Kontrol via API|https://cloud.google.com/cloud-build/docs/api/reference/rest/]]'' atas langkah-langkah kustom membangun, menguji, dan menggunakan. 
 * Hak cipta dari create, view, source code diamankan oleh ''Google Cloud security''
 
 ==Implementasi==
-Lihat ''[[konfihursi build|https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts]]'' yg dapat ditrigger via ''[[manual|https://cloud.google.com/cloud-build/docs/running-builds/start-build-manually]]'' dan ''[[otomatis|https://cloud.google.com/cloud-build/docs/running-builds/automate-builds]]''
+Lihat ''[[konfigurasi build|https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts]]'' yg dapat ditrigger via ''[[manual|https://cloud.google.com/cloud-build/docs/running-builds/start-build-manually]]'' dan ''[[otomatis|https://cloud.google.com/cloud-build/docs/running-builds/automate-builds]]''.
 
 ===Non Kontainer===
 Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi ''[[non build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''.
