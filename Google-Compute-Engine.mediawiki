@@ -398,7 +398,7 @@ redis> get mykey
 redis> exit
 ```
 
-===Instal git===
+===Instal Git===
 Lihat ''[[Run Your Own Git Server|https://www.linux.com/learn/how-run-your-own-git-server]]''
 
 ===Upgrade===
