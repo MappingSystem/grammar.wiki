@@ -184,6 +184,9 @@ default-allow-ssh       default  INGRESS    1000      tcp:22                    
 mysql-remote-access     default  INGRESS    1000      tcp:3306                            False
 postgres-remote-access  default  INGRESS    1000      tcp:5432                            False
 redis-ingress           default  INGRESS    1000      tcp:6379                            False
+
+~$ gcloud compute firewall-rules describe default-allow-https --format="value(targetTags)"
+https-server
 ```
 
 ===Scan Ports===
