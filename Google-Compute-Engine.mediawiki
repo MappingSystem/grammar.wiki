@@ -171,6 +171,21 @@ NAME               NETWORK  DIRECTION  PRIORITY  ALLOW   DENY  DISABLED
 default-allow-ssh  default  INGRESS    1000      tcp:22        False
 ```
 
+Firewall List
+```bash
+$ gcloud compute firewall-rules list
+NAME                    NETWORK  DIRECTION  PRIORITY  ALLOW                         DENY  DISABLED
+default-allow-http      default  INGRESS    1000      tcp:80                              False
+default-allow-https     default  INGRESS    1000      tcp:443                             False
+default-allow-icmp      default  INGRESS    65534     icmp                                False
+default-allow-internal  default  INGRESS    65534     tcp:0-65535,udp:0-65535,icmp        False
+default-allow-rdp       default  INGRESS    65534     tcp:3389                            False
+default-allow-ssh       default  INGRESS    1000      tcp:22                              False
+mysql-remote-access     default  INGRESS    1000      tcp:3306                            False
+postgres-remote-access  default  INGRESS    1000      tcp:5432                            False
+redis-ingress           default  INGRESS    1000      tcp:6379                            False
+```
+
 Jika sudah bisa login via ssh, akan tertulis Welcome seperti berikut ini:
 ```bash
 Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-45-generic x86_64)
