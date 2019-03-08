@@ -32,4 +32,17 @@ Persisting to Workspace
 $ npm start 
 
 ```
-===Package===
+===Deploy===
+```bash
+#gcloud app deploy --version=v1-1
+env: standard
+runtime: nodejs10
+instance_class: F1
+
+env_variables:
+  BACKEND_URL: 'https://product-dot-chetabahana.appspot.com'
+
+handlers:
+  - url: /.*
+    script: auto
+```
