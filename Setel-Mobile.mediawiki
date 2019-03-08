@@ -19,7 +19,14 @@ $ npm run build
 Child webapp-webpack-plugin:
      1 asset
     Entrypoint favicon.png = e4fd59d214d218045643
-    [0] ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"/home/circleci/app/node_modules/.cache/webapp-webpack-plugin"}!./node_modules/webapp-webpack-plugin/src/loader.js?{"prefix":"images/favicons/","options":{"appName":"Saleor","appDescription":"Storefront for the Saleor e-commerce platform","display":"standalone","developerURL":null,"background":"#ddd","theme_color":"#333","version":"0.5.0","developerName":"Mirumee"},"path":"/"}!./src/images/favicon.png 1.06 MiB {0} [built]
+    [0] ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":
+"/home/circleci/app/node_modules/.cache/webapp-webpack-plugin"}!
+./node_modules/webapp-webpack-plugin/src/loader.js?{"prefix":
+"images/favicons/","options":{"appName":"Saleor","appDescription":
+"Storefront for the Saleor e-commerce platform","display":"standalone",
+"developerURL":null,"background":"#ddd","theme_color":"#333",
+"version":"0.5.0","developerName":"Mirumee"},"path":"/"}!
+./src/images/favicon.png 1.06 MiB {0} [built]
 Persisting to Workspace
 
 $ npm start 
