@@ -1,13 +1,27 @@
 __TOC__
+==Update
+Lihat [[fresh installation of laravel|https://github.com/JeffreyWay/laravel-mix/issues/623#issuecomment-289682729]]
+run composer install;
+run npm install;
+run npm install cross-env -D (read it from laravel/framework#18446);
+run npm run dev.
+
+
 ===Build===
 ```sh
-$ cd ~ && rm -rf saleor-storefront
-$ git clone https://github.com/mirumee/saleor-storefront.git && cd saleor-storefront
-
 $ BACKEND_URL="https://product-dot-chetabahana.appspot.com"
 $ export BACKEND_URL
 
+$ cd ~ && rm -rf saleor-storefront
+$ git clone https://github.com/mirumee/saleor-storefront.git && cd saleor-storefront
 $ sudo apt-get install -y libpng12-dev
+
+$ rm -rf node_modules
+$ rm package-lock.json yarn.lock
+$ npm cache clear --force
+	
+$ npm run dev
+$ npm install cross-env -D
 $ npm install webpack --save
 ....
 added 2465 packages from 1286 contributors and audited 40868 packages in 69.566s
