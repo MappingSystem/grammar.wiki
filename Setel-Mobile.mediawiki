@@ -36,6 +36,7 @@ $ npm start
 ```bash
 #gcloud app deploy --version=v1-1
 env: standard
+service: mobnile
 runtime: nodejs10
 instance_class: F1
 
