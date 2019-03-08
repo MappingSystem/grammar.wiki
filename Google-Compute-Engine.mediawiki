@@ -186,7 +186,7 @@ postgres-remote-access  default  INGRESS    1000      tcp:5432                  
 redis-ingress           default  INGRESS    1000      tcp:6379                            False
 ```
 
-===Scan Port===
+===Scan Ports===
 ```
 ~$ sudo apt install nmap
 ~$ nmap scanme.nmap.org
