@@ -46,7 +46,7 @@ Misi Saleor selalu untuk mentransformasikan bisnis dan memberikan teknologi kepa
 
 ==Konfigurasi==
 
-* '''PWA''': Pengguna akhir dapat berbelanja offline untuk pengalaman penjualan dan belanja yang lebih baik
+* '''[[PWA|https://github.com/mirumee/saleor-storefront]]''': Pengguna akhir dapat berbelanja offline untuk pengalaman penjualan dan belanja yang lebih baik
 * '''GraphQL API''': Akses semua data dari web atau klien seluler apa pun menggunakan teknologi terbaru
 * '''Headless commerce''': Bangun aplikasi seluler, sesuaikan tampilan toko dan proses eksternalisasi
 * '''UX dan UI''': Dirancang untuk pengalaman pengguna yang menyaingi bahkan platform komersial teratas
