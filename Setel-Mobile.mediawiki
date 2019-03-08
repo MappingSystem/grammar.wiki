@@ -8,7 +8,7 @@ $ BACKEND_URL="https://product-dot-chetabahana.appspot.com"
 $ export BACKEND_URL
 
 $ sudo apt-get install -y libpng12-dev
-$ npm run install webpack --save
+$ npm install webpack --save
 ....
 added 2465 packages from 1286 contributors and audited 40868 packages in 69.566s
 found 4 vulnerabilities (3 low, 1 moderate)
