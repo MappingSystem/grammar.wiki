@@ -2,8 +2,7 @@ __TOC__
 ===Build===
 ```sh
 $ cd ~ && rm -rf saleor-storefront
-$ git clone https://github.com/mirumee/saleor-storefront.git
-$ cd saleor-storefront
+$ git clone https://github.com/mirumee/saleor-storefront.git && cd saleor-storefront
 
 $ BACKEND_URL="https://product-dot-chetabahana.appspot.com"
 $ export BACKEND_URL
