@@ -186,6 +186,30 @@ postgres-remote-access  default  INGRESS    1000      tcp:5432                  
 redis-ingress           default  INGRESS    1000      tcp:6379                            False
 ```
 
+Scan Port
+```
+~$ sudo apt install nmap
+~$ nmap scanme.nmap.org
+Starting Nmap 7.60 ( https://nmap.org ) at 2019-03-08 07:23 UTC
+Nmap scan report for scanme.nmap.org (45.33.32.156)
+Host is up (0.042s latency).
+Not shown: 995 closed ports
+PORT      STATE    SERVICE
+22/tcp    open     ssh
+25/tcp    filtered smtp
+80/tcp    open     http
+9929/tcp  open     nping-echo
+31337/tcp open     Elite
+
+Nmap done: 1 IP address (1 host up) scanned in 1.91 seconds
+PORT     STATE  SERVICE
+22/tcp   open   ssh
+443/tcp  closed https
+
+```
+
+
+
 Jika sudah bisa login via ssh, akan tertulis Welcome seperti berikut ini:
 ```bash
 Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-45-generic x86_64)
