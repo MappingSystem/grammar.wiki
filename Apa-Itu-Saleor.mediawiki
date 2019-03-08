@@ -5,7 +5,7 @@ __TOC__
 [[Saleor|https://getsaleor.com/]] dapat diartikan sebagai sebuah ''[[Aplikasi e-Commerce - Open Source|https://github.com/mirumee/saleor]]'' dengan Etalase modular yang diklaim berkinerja tinggi dibangun dengan [[Apa-Itu-Saleor#python|Python]], [[Apa-Itu-Saleor#graphql|GraphQL]], [[Apa-Itu-Saleor#django|Django]], dan [[Apa-Itu-Saleor#reactjs|ReactJS]]
 * Demo: https://demo.getsaleor.com/
 * Sampel: https://www.prettygreen.com/
-* Tryout di: ''[[CircleCI|https://circleci.com/]]''. Gratis [[1 Container|httpd://github.com/mirumee/saleor/search?q=CircleCI&unscoped_q=CircleCI]], ''[[1 Projek|https://circleci.com/pricing/]]'' 
+* Tryout di: ''[[CircleCI|https://circleci.com/]]''. Gratis [[1 Container|https://github.com/mirumee/saleor/search?q=CircleCI&unscoped_q=CircleCI]], ''[[1 Projek|https://circleci.com/pricing/]]'' 
 
 [[<img src=https://www.prdistribution.com/assets/uploads/submissions/5d0a53740ee7b0c849bf998ec5abadf7953d9d87.jpg>|https://www.prdistribution.com/assets/uploads/submissions/5d0a53740ee7b0c849bf998ec5abadf7953d9d87.jpg]]
 
