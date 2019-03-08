@@ -171,7 +171,7 @@ NAME               NETWORK  DIRECTION  PRIORITY  ALLOW   DENY  DISABLED
 default-allow-ssh  default  INGRESS    1000      tcp:22        False
 ```
 
-Firewall List
+===Firewall List===
 ```bash
 $ gcloud compute firewall-rules list
 NAME                    NETWORK  DIRECTION  PRIORITY  ALLOW                         DENY  DISABLED
@@ -186,7 +186,7 @@ postgres-remote-access  default  INGRESS    1000      tcp:5432                  
 redis-ingress           default  INGRESS    1000      tcp:6379                            False
 ```
 
-Scan Port
+===Scan Port===
 ```
 ~$ sudo apt install nmap
 ~$ nmap scanme.nmap.org
@@ -208,8 +208,7 @@ PORT     STATE  SERVICE
 
 ```
 
-
-
+==Wellcome===
 Jika sudah bisa login via ssh, akan tertulis Welcome seperti berikut ini:
 ```bash
 Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-45-generic x86_64)
