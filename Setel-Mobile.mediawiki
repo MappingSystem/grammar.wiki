@@ -1,6 +1,6 @@
 __TOC__
 ===Build===
-```bash
+```sh
 $ cd ~ && rm -rf saleor-storefront
 $ https://github.com/mirumee/saleor-storefront.git && cd saleor-storefront
 
