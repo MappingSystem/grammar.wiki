@@ -27,6 +27,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
     * [[Instalasi di Kubernetes]]
     * [[Instalasi via HELM Charts]]
 * [[Penyetelan Aplikasi]]
+   * [[Setel Mobile]]
    * [[Setel Domain]]
    * [[Setel Database]]
    * [[Setel Penerusan]]
