@@ -208,7 +208,7 @@ PORT     STATE  SERVICE
 
 ```
 
-==Wellcome===
+===Wellcome===
 Jika sudah bisa login via ssh, akan tertulis Welcome seperti berikut ini:
 ```bash
 Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-45-generic x86_64)
