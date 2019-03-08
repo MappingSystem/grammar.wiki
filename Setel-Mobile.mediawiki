@@ -1,6 +1,9 @@
 __TOC__
 ===Build===
 ```bash
+$ cd ~ && rm -rf saleor-storefront
+$ https://github.com/mirumee/saleor-storefront.git && cd saleor-storefront
+
 $ BACKEND_URL="https://product-dot-chetabahana.appspot.com"
 $ export BACKEND_URL
 
@@ -10,10 +13,15 @@ $ npm install
 added 2465 packages from 1286 contributors and audited 40868 packages in 69.566s
 found 4 vulnerabilities (3 low, 1 moderate)
 
-npm run tslint
-npm run build
+$ npm run tslint
+$ npm run build
+...
+Child webapp-webpack-plugin:
+     1 asset
+    Entrypoint favicon.png = e4fd59d214d218045643
+    [0] ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"/home/circleci/app/node_modules/.cache/webapp-webpack-plugin"}!./node_modules/webapp-webpack-plugin/src/loader.js?{"prefix":"images/favicons/","options":{"appName":"Saleor","appDescription":"Storefront for the Saleor e-commerce platform","display":"standalone","developerURL":null,"background":"#ddd","theme_color":"#333","version":"0.5.0","developerName":"Mirumee"},"path":"/"}!./src/images/favicon.png 1.06 MiB {0} [built]
+Persisting to Workspace
 
-
-
+$ npm start 
 
 ```
