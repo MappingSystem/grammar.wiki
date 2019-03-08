@@ -20,12 +20,8 @@ $ rm -rf node_modules
 $ rm package-lock.json yarn.lock
 $ npm cache clear --force
 	
-$ npm run dev
 $ npm install cross-env -D
 $ npm install webpack --save
-....
-added 2465 packages from 1286 contributors and audited 40868 packages in 69.566s
-found 4 vulnerabilities (3 low, 1 moderate)
 
 $ npm run tslint
 $ npm run build --prod
