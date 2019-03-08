@@ -187,6 +187,8 @@ redis-ingress           default  INGRESS    1000      tcp:6379                  
 ```
 
 ===Scan Ports===
+Lihat ''[[Scan Tutorial|https://nmap.org/book/port-scanning-tutorial.html]]''
+
 ```
 ~$ sudo apt install nmap
 ~$ nmap scanme.nmap.org
