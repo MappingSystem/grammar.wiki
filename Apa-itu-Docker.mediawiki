@@ -6,16 +6,36 @@ __TOC__
 
 ===GCE Instance===
 
-* Lihat [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]]
+* Lihat [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
 
 ```bash
 $ sudo apt install docker.io
 $ docker --version
 Docker version 18.06.1-ce, build e68fc7a
+
 $ gcloud --version
 Google Cloud SDK 212.0.0 \ alpha/beta/core 2018.08.13 \ bq 2.0.34 \ gsutil 4.33
+
+$ gcloud auth login
+Do you want to continue (Y/n)?  y
+
+Go to the following link in your browser: https://accounts.google.com/o/oauth2/auth?xxxxxxxx
+Enter verification code: xxxxx
+WARNING: `gcloud auth login` no longer writes application default credentials.
+If you need to use ADC, see: gcloud auth application-default --help
+
 $ gcloud auth configure-docker
-Docker configuration file updated.
+WARNING: `docker-credential-gcloud` not in system PATH.
+gcloud's Docker credential helper can be configured but it will not work until this is corrected.
+gcloud credential helpers already registered correctly.
+
+$ which gcloud
+/usr/bin/gcloud
+
+$ readlink /usr/bin/gcloud
+../lib/google-cloud-sdk/bin/gcloud
+
+$ ln -s ../lib/google-cloud-sdk/bin/gcloud/docker-credential-gcr /usr/bin/
 $ gcloud components install docker-credential-gcr
 All components are up to date.
 $ docker-credential-gcr configure-docker
