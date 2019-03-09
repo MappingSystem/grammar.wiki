@@ -2,7 +2,7 @@ __TOC__
 
 ==Instal==
 https://github.com/facebook/create-react-app
-
+```
 my-app
 ├── README.md
 ├── node_modules
@@ -20,7 +20,7 @@ my-app
     ├── index.js
     ├── logo.svg
     └── serviceWorker.js
-
+```
 
 ===Update===
 '''
