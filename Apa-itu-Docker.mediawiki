@@ -71,6 +71,8 @@ gcloud's Docker credential helper can be configured but it will not work until c
 gcloud credential helpers already registered correctly.
 
 $ export GOPATH=$HOME
+$ sudo apt install golang-go
+$ sudo apt install gccgo-go 
 $ go get -u github.com/GoogleCloudPlatform/docker-credential-gcr
 $ sudo mv ./bin/docker-credential-gcr /usr/bin/docker-credential-gcr
 $ gcloud components install docker-credential-gcr
