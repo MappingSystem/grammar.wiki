@@ -15,14 +15,13 @@ $ gcloud --version
 Google Cloud SDK 212.0.0 \ alpha/beta/core 2018.08.13 \ bq 2.0.34 \ gsutil 4.33
 $ gcloud auth configure-docker
 Docker configuration file updated.
-```
-* [[Running Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
-```bash
+$ gcloud components install docker-credential-gcr
+All components are up to date.
 $ docker-credential-gcr configure-docker
-/home/username/.docker/config.json configured to use this credential helper
-for GCR registries
+/home/chetabahana/.docker/config.json configured to use this credential helper for GCR registries
 $ docker run --rm gcr.io/<your-project>/<your-image>
 ```
+
 
 ===Windows 32bit===
 Install
