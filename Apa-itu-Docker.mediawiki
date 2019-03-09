@@ -43,9 +43,10 @@ WARNING: `gcloud auth login` no longer writes application default credentials.
 If you need to use ADC, see: gcloud auth application-default --help
 ```
 
-* [[Application Default Credentials (ADC)|https://cloud.google.com/docs/authentication/production]]
-
-
+* [[Application Default Credentials (ADC)|https://cloud.google.com/docs/authentication/production#creating_a_service_account]]
+```
+export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.docker/[FILE_NAME].json"
+```
 
 * Lihat [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
 
