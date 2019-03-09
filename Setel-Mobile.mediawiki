@@ -1,11 +1,15 @@
 __TOC__
-==Update
+
+==Instal==
+
+===Update===
+'''
 Lihat [[fresh installation of laravel|https://github.com/JeffreyWay/laravel-mix/issues/623#issuecomment-289682729]]
 run composer install;
-run npm install;
-run npm install cross-env -D (read it from laravel/framework#18446);
-run npm run dev.
-
+npm install;
+npm install cross-env -D (read it from laravel/framework#18446);
+npm run dev <script>
+'''
 
 ===Build===
 Lihat
