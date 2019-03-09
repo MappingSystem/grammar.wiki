@@ -6,9 +6,15 @@ __TOC__
 
 ===GCE Instance===
 
-* Lihat [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
+Lihat 
+* [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
+* [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
 
 ```bash
+WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [chetabahana]
+Enter passphrase for key '/home/chetabahana/.ssh/google_compute_engine':****
+Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-46-generic x86_64)
+
 $ sudo apt install docker.io
 $ docker --version
 Docker version 18.06.1-ce, build e68fc7a
@@ -16,13 +22,31 @@ Docker version 18.06.1-ce, build e68fc7a
 $ gcloud --version
 Google Cloud SDK 212.0.0 \ alpha/beta/core 2018.08.13 \ bq 2.0.34 \ gsutil 4.33
 
-$ gcloud auth login
+$ gcloud components update
+ERROR: (gcloud.components.update) You cannot perform this action because this 
+Cloud SDK installation is managed by an external package manager.
+Please consider using a separate installation of the Cloud SDK created through 
+the default mechanism described at: https://cloud.google.com/sdk/
+
+$ export CLOUD_SDK_REPO="cloud-sdk-$(lsb_release -c -s)"
+$ echo "deb http://packages.cloud.google.com/apt $CLOUD_SDK_REPO main" | \
+    sudo tee -a /etc/apt/sources.list.d/google-cloud-sdk.list
+$ deb http://packages.cloud.google.com/apt cloud-sdk-bionic main
+$ curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+$ sudo apt-get update && sudo apt-get install google-cloud-sdk
+$ gcloud init
+To continue, you must log in. Would you like to log in (Y/n)? Y
 Do you want to continue (Y/n)?  y
-Go to the following link in your browser: https://accounts.google.com/o/oauth2/auth?xxxx
-Enter verification code: xxxxx
+..
+gcloud has now been configured!
+You can use [gcloud config] to change more gcloud settings.
+Your active configuration is: [default]
 
 WARNING: `gcloud auth login` no longer writes application default credentials.
 If you need to use ADC, see: gcloud auth application-default --help
+
+$ gcloud components install docker-credential-gcr
+All components are up to date.
 
 $ gcloud auth configure-docker
 WARNING: `docker-credential-gcloud` not in system PATH.
@@ -35,11 +59,10 @@ $ which gcloud
 $ readlink /usr/bin/gcloud
 ../lib/google-cloud-sdk/bin/gcloud
 
-$ ln -s ../lib/google-cloud-sdk/bin/gcloud/docker-credential-gcr /usr/bin/
-$ gcloud components install docker-credential-gcr
-All components are up to date.
-$ docker-credential-gcr configure-docker
+$ sudo ln -s /usr/lib/google-cloud-sdk/bin/docker-credential-gcloud /usr/bin/
+$ docker-credential-gcloud configure-docker
 /home/<your-project>/.docker/config.json configured to use this credential helper for GCR
+
 $ docker run --rm gcr.io/<your-project>/<your-image>
 *** uWSGI is running in multiple interpreter mode ***
 spawned uWSGI master process (pid: 1)
