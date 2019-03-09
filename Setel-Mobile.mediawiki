@@ -68,3 +68,9 @@ handlers:
   - url: /.*
     script: auto
 ```
+
+==Debug==
+===Entrypoint===
+```
+{"severity": "WARNING", "message": "Entrypoint "cross-env NODE_ENV=develop webpack-dev-server --history-api-fallback --watch --port 3000 --mode development" requires a shell program to be the parent process. This will make the program slower to start and may cause unexpected behavior when shutting down. To avoid this, remove any occurrences of "&", "|", ";", "=" in your command."}events.js:174
+```
