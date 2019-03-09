@@ -3,11 +3,8 @@ __TOC__
 [[Docker image|https://hub.docker.com/r/google/cloud-sdk/]] with all the components of the [[Google Cloud SDK|https://github.com/GoogleCloudPlatform/cloud-sdk-docker]]
 
 ===GCE Instance===
-Lihat
-* [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]]
-* [[Pulling images from a registry|https://cloud.google.com/container-registry/docs/pushing-and-pulling#pulling_images_from_a_registry]]
-* [[Running Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
-* [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
+
+* Lihat [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]]
 
 ```bash
 $ sudo apt install docker.io
@@ -18,6 +15,9 @@ Google Cloud SDK 212.0.0 \ alpha/beta/core 2018.08.13 \ bq 2.0.34 \ gsutil 4.33
 $ gcloud auth configure-docker
 Docker configuration file updated.
 ```
+* [[Pulling images from a registry|https://cloud.google.com/container-registry/docs/pushing-and-pulling#pulling_images_from_a_registry]]
+* [[Running Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
+* [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
 
 ===Windows 32bit===
 Install
