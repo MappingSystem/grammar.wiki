@@ -1,7 +1,7 @@
 __TOC__
 
 ==Instal==
-
+https://github.com/facebook/create-react-app
 ===Update===
 '''
 Lihat [[fresh installation of laravel|https://github.com/JeffreyWay/laravel-mix/issues/623#issuecomment-289682729]]
