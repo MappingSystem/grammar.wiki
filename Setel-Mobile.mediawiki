@@ -43,6 +43,7 @@ $ npm start
 
 ```
 ===Deploy===
+Lihat [[app.yaml Configuration File|https://cloud.google.com/appengine/docs/standard/nodejs/config/appref]]
 ```bash
 #gcloud app deploy --version=v1-1
 env: standard
