@@ -26,7 +26,7 @@ If you need to use ADC, see: gcloud auth application-default --help
 
 $ gcloud auth configure-docker
 WARNING: `docker-credential-gcloud` not in system PATH.
-gcloud's Docker credential helper can be configured but it will not work until this is corrected.
+gcloud's Docker credential helper can be configured but it will not work until corrected.
 gcloud credential helpers already registered correctly.
 
 $ which gcloud
