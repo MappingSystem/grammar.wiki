@@ -9,6 +9,7 @@ __TOC__
 * Lihat [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
 ```
 ```bash
+$ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "instance-sql"
 WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [chetabahana]
 Enter passphrase for key '/home/chetabahana/.ssh/google_compute_engine':****
 Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-46-generic x86_64)
