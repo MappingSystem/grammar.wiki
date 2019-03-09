@@ -83,5 +83,6 @@ events.js:174
 [[port 3000|https://github.com/mirumee/saleor-storefront/search?q=port+3000&unscoped_q=port+3000]] package.json baris [[ke 100|https://github.com/mirumee/saleor-storefront/blob/e11493e25027cf82360c91060ed7a8c23e2ad2ed/package.json#L100]]
 ```
 JSON
-    "start": "cross-env NODE_ENV=develop webpack-dev-server --history-api-fallback --watch --port 3000 --mode development"
+    "start": "cross-env NODE_ENV=develop webpack-dev-server --history-api-fallback -\
+-watch --port 3000 --mode development"
 ```
