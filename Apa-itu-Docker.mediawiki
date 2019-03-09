@@ -39,7 +39,7 @@ $ ln -s ../lib/google-cloud-sdk/bin/gcloud/docker-credential-gcr /usr/bin/
 $ gcloud components install docker-credential-gcr
 All components are up to date.
 $ docker-credential-gcr configure-docker
-/home/chetabahana/.docker/config.json configured to use this credential helper for GCR registries
+/home/<your-project>/.docker/config.json configured to use this credential helper for GCR
 $ docker run --rm gcr.io/<your-project>/<your-image>
 *** uWSGI is running in multiple interpreter mode ***
 spawned uWSGI master process (pid: 1)
