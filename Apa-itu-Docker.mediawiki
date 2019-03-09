@@ -1,6 +1,7 @@
 __TOC__
 ==Install Docker==
-[[Docker image|https://hub.docker.com/r/google/cloud-sdk/]] with all the components of the [[Google Cloud SDK|https://github.com/GoogleCloudPlatform/cloud-sdk-docker]]
+* [[Docker image|https://hub.docker.com/r/google/cloud-sdk/]] with all the components of the [[Google Cloud SDK|https://github.com/GoogleCloudPlatform/cloud-sdk-docker]]
+* [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
 
 ===GCE Instance===
 
@@ -17,7 +18,6 @@ Docker configuration file updated.
 ```
 * [[Pulling images from a registry|https://cloud.google.com/container-registry/docs/pushing-and-pulling#pulling_images_from_a_registry]]
 * [[Running Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
-* [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
 
 ===Windows 32bit===
 Install
