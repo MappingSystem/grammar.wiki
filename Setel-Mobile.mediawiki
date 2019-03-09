@@ -51,7 +51,6 @@ $ npm start
 ===Deploy===
 Lihat 
 * Konfigurasi File [[app.yaml|https://cloud.google.com/appengine/docs/standard/nodejs/config/appref]]
-* Gunakan [[process.env.port|https://medium.com/monplan/nodejs-on-app-engine-standard-c4092efc7eab]]
 * Gunakan [[npm run deploy|https://github.com/GoogleCloudPlatform/nodejs-docs-samples/tree/master/appengine/hello-world/standard]]
 
 ```bash
@@ -83,6 +82,7 @@ events.js:174
 Lihat:
 * [[port 3000|https://github.com/mirumee/saleor-storefront/search?q=port+3000&unscoped_q=port+3000]] package.json baris [[ke 100|https://github.com/mirumee/saleor-storefront/blob/e11493e25027cf82360c91060ed7a8c23e2ad2ed/package.json#L100]]
 * [[deploy react to gae|https://www.reddit.com/r/reactjs/comments/6oo9x0/trouble_deploying_react_app_to_google_app_engine/]]
+* Gunakan [[process.env.port|https://medium.com/monplan/nodejs-on-app-engine-standard-c4092efc7eab]]
 
 ```
 JSON
