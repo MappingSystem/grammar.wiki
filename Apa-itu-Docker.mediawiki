@@ -14,7 +14,7 @@ $ sudo apt install docker.io
 $ docker --version
 Docker version 18.06.1-ce, build e68fc7a
 $ gcloud --version
-Google Cloud SDK 212.0.0 \ alpha 2018.08.13 \ beta 2018.08.13 \ bq 2.0.34 \ core 2018.08.13 \ gsutil 4.33
+Google Cloud SDK 212.0.0 \ alpha/beta/core 2018.08.13 \ bq 2.0.34 \ gsutil 4.33
 $ gcloud auth configure-docker
 Docker configuration file updated.
 ```
