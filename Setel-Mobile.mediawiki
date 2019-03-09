@@ -2,6 +2,26 @@ __TOC__
 
 ==Instal==
 https://github.com/facebook/create-react-app
+
+my-app
+├── README.md
+├── node_modules
+├── package.json
+├── .gitignore
+├── public
+│   ├── favicon.ico
+│   ├── index.html
+│   └── manifest.json
+└── src
+    ├── App.css
+    ├── App.js
+    ├── App.test.js
+    ├── index.css
+    ├── index.js
+    ├── logo.svg
+    └── serviceWorker.js
+
+
 ===Update===
 '''
 Lihat [[fresh installation of laravel|https://github.com/JeffreyWay/laravel-mix/issues/623#issuecomment-289682729]]
