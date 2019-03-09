@@ -4,6 +4,7 @@ __TOC__
 
 ===GCE Instance===
 Lihat
+* [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]]
 * [[Pulling images from a registry|https://cloud.google.com/container-registry/docs/pushing-and-pulling#pulling_images_from_a_registry]]
 * [[Running Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
 * [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
