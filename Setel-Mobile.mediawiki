@@ -84,6 +84,7 @@ Lihat:
 * [[deploy react to gae|https://www.reddit.com/r/reactjs/comments/6oo9x0/trouble_deploying_react_app_to_google_app_engine/]]
 * Gunakan [[process.env.port|https://medium.com/monplan/nodejs-on-app-engine-standard-c4092efc7eab]]
 * [[nodejs8-standard-environment|https://stackoverflow.com/questions/52195854/how-to-configure-a-google-app-engine-nodejs8-standard-environment-for-react-app]]
+* [[next.js|https://stackoverflow.com/a/53655095/4058484]]
 ```
 JSON
     "start": "cross-env NODE_ENV=develop webpack-dev-server --history-api-fallback -\
