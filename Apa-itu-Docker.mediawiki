@@ -78,11 +78,7 @@ $ sudo mv ./bin/docker-credential-gcr /usr/bin/docker-credential-gcr
 $ gcloud components install docker-credential-gcr
 /home/<your-project>/.docker/config.json configured to use this credential helper for GCR
 
-$ sudo cat <<EOF >> ~/.bashrc
-export GOPATH=$HOME
-export SECRET_KEY=[DJANGO_SECRET_KEY]
-EOF
-$ source ~/.bash_profile
+$ sudo docker run --env-file ~/.env.list ubuntu bash
 $ sudo docker run --rm gcr.io/<your-project>/<your-image>
 uwsgi socket 0 bound to TCP address :8000 fd 3
 *** uWSGI is running in multiple interpreter mode ***
