@@ -18,9 +18,9 @@ Google Cloud SDK 212.0.0 \ alpha/beta/core 2018.08.13 \ bq 2.0.34 \ gsutil 4.33
 
 $ gcloud auth login
 Do you want to continue (Y/n)?  y
-
 Go to the following link in your browser: https://accounts.google.com/o/oauth2/auth?xxxx
 Enter verification code: xxxxx
+
 WARNING: `gcloud auth login` no longer writes application default credentials.
 If you need to use ADC, see: gcloud auth application-default --help
 
