@@ -1,14 +1,14 @@
 __TOC__
 ==Install==
+[[Docker image|https://hub.docker.com/r/google/cloud-sdk/
+]] with all the components of the [[Google Cloud SDK|https://github.com/GoogleCloudPlatform/cloud-sdk-docker]]
 
 ===GCE Instance===
-https://hub.docker.com/r/google/cloud-sdk/
-https://github.com/GoogleCloudPlatform/cloud-sdk-docker
-Docker image with all the components of the Google Cloud SDK 
+```bash
+$ sudo apt install docker.io
+```
 
 ===Windows 32bit===
-Perfect1 Docker is now running in 32bit Windows, here is my step:
-
 Install
 * Windows 10 Universal C Runtime > [[WindowsUCRT|https://www.microsoft.com/en-us/download/confirmation.aspx?id=50410]]
 * VirtualBox (Old Builds): VirtualBox > [[VirtualBox-5.2.4-119785-Win.exe|https://download.virtualbox.org/virtualbox/5.2.4/VirtualBox-5.2.4-119785-Win.exe]] 
