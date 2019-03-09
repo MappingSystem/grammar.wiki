@@ -8,6 +8,8 @@ run npm run dev.
 
 
 ===Build===
+Lihat
+* [[npm install express --save|https://medium.com/monplan/nodejs-on-app-engine-standard-c4092efc7eab]]
 ```sh
 $ BACKEND_URL="https://product-dot-chetabahana.appspot.com"
 $ export BACKEND_URL
@@ -43,7 +45,10 @@ $ npm start
 
 ```
 ===Deploy===
-Lihat [[app.yaml Configuration File|https://cloud.google.com/appengine/docs/standard/nodejs/config/appref]]
+Lihat 
+* Konfigurasi File [[app.yaml|https://cloud.google.com/appengine/docs/standard/nodejs/config/appref]]
+* Gunakan [[process.env.port|https://medium.com/monplan/nodejs-on-app-engine-standard-c4092efc7eab]]
+
 ```bash
 #gcloud app deploy --version=v1-1
 env: standard
