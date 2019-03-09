@@ -250,6 +250,9 @@ Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-brow
 ```
 
 ==Install==
+Lihat:
+* Setel [[variabel lingkungan|https://stackoverflow.com/a/55072517/4058484]]
+
 ===Instal Apache2===
 Lihat [[Setting Up LAMP|https://cloud.google.com/community/tutorials/setting-up-lamp]]
 ```bash
