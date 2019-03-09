@@ -34,13 +34,16 @@ $ echo "deb http://packages.cloud.google.com/apt $CLOUD_SDK_REPO main" | \
 $ deb http://packages.cloud.google.com/apt cloud-sdk-bionic main
 $ curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
 $ sudo apt-get update && sudo apt-get install google-cloud-sdk
+Setting up google-cloud-sdk (237.0.0-0) ...
+
 $ gcloud init
 To continue, you must log in. Would you like to log in (Y/n)? Y
 Do you want to continue (Y/n)?  y
 ..
-gcloud has now been configured!
-You can use [gcloud config] to change more gcloud settings.
-Your active configuration is: [default]
+Your Google Cloud SDK is configured and ready to use!
+$ gcloud --version
+Google Cloud SDK 237.0.0 \ alpha/beta/core 2019.03.01 bq 2.0.42 \ 
+gsutil 4.37 \ kubectl 2019.03.01
 
 WARNING: `gcloud auth login` no longer writes application default credentials.
 If you need to use ADC, see: gcloud auth application-default --help
