@@ -48,6 +48,7 @@ $ npm start
 Lihat 
 * Konfigurasi File [[app.yaml|https://cloud.google.com/appengine/docs/standard/nodejs/config/appref]]
 * Gunakan [[process.env.port|https://medium.com/monplan/nodejs-on-app-engine-standard-c4092efc7eab]]
+* Gunakan [[npm run deploy|https://github.com/GoogleCloudPlatform/nodejs-docs-samples/tree/master/appengine/hello-world/standard]]
 
 ```bash
 #gcloud app deploy --version=v1-1
