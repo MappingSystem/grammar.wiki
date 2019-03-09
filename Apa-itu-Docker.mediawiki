@@ -45,7 +45,13 @@ If you need to use ADC, see: gcloud auth application-default --help
 
 * [[Application Default Credentials (ADC)|https://cloud.google.com/docs/authentication/production#creating_a_service_account]]
 ```
-export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.docker/[FILE_NAME].json"
+$ sudo cat <<EOF >> ~/.bashrc
+# enviromment variables for ADC 
+# ref: https://cloud.google.com/docs/authentication/production
+export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.credentials/[FILE_NAME].json"
+EOF
+$ export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.credentials/[FILE_NAME].json"
+$ env
 ```
 
 * Lihat [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
