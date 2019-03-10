@@ -306,15 +306,24 @@ Options:
   -w, --workdir string                 Working directory inside the container
 ```
 
+==Otomatisasi==
+===Compose===
+
 ===Dockerfile===
 
 
-===Docker Tools===
+==Docker Tools==
+===Docker Engine===
 * Docker Engine for running the docker commands
+===Docker Machine===
 * Docker Machine for running docker-machine commands
+===Docker Compose===
 * Docker Compose for running the docker-compose commands
+===Kitematic===
 * Kitematic, the Docker GUI, a shell preconfigured for a Docker command-line environment
+===VirtualBox===
 * Oracle VirtualBox
+===Hub===
 
 
 ==''Referensi''==
