@@ -313,16 +313,16 @@ Options:
 
 
 ==Perangkat==
-===Docker Engine===
+===Engine===
 * Docker Engine for running the docker commands
-===Docker Machine===
+===Machine===
 * Docker Machine for running docker-machine commands
-===Docker Compose===
+===Compose===
 * Docker Compose for running the docker-compose commands
-===Kitematic===
-* Kitematic, the Docker GUI, a shell preconfigured for a Docker command-line environment
 ===VirtualBox===
 * Oracle VirtualBox
+===Kitematic===
+* Kitematic, the Docker GUI, a shell preconfigured for a Docker command-line environment
 
 ==Penyimpanan==
 ===Hub===
