@@ -212,7 +212,7 @@ PORT     STATE  SERVICE
 443/tcp  closed https
 
 ```
-Lihat ''[[How to open PORT : 443}https://www.digitalocean.com/community/questions/how-to-open-port-443]]''
+Lihat ''[[How to open PORT : 443|https://www.digitalocean.com/community/questions/how-to-open-port-443]]''
 
 
 ===Wellcome===
