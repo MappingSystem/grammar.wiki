@@ -79,8 +79,7 @@ $ sudo mv ./bin/docker-credential-gcr /usr/bin/docker-credential-gcr
 $ gcloud components install docker-credential-gcr
 /home/<your-project>/.docker/config.json configured to use this credential helper for GCR
 
-$ sudo docker run --env-file ~/.env.list ubuntu bash
-$ sudo docker run --rm gcr.io/<your-project>/<your-image>
+$ sudo docker run --rm gcr.io/<your-project>/<your-image> --env-file ~/.env.list ubuntu bash
 uwsgi socket 0 bound to TCP address :8000 fd 3
 *** uWSGI is running in multiple interpreter mode ***
 spawned uWSGI master process (pid: 1)
@@ -118,6 +117,9 @@ Output:
 * docker-machine.exe version 0.16.0, build 702c267f
 ```
 ==Manual Perintah==
+```
+$ sudo docker run --rm gcr.io/<your-project>/<your-image> --env-file ~/.env.list ubuntu bash
+```
 ===Perintah Utama===
 ```
 Usage:  docker [OPTIONS] COMMAND
@@ -195,7 +197,7 @@ Commands:
 
 ```
 
-===Opsi Perintah run===
+===Opsi Perintah <code>run</code>===
 ```
 $ docker run --help
 
