@@ -4,8 +4,8 @@ __TOC__
 * Docker Dokumentasi: [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
 
-===Windows32===
-Install
+===Local PC===
+Install di Windows32
 * Windows 10 Universal C Runtime > [[WindowsUCRT|https://www.microsoft.com/en-us/download/confirmation.aspx?id=50410]]
 * VirtualBox (Old Builds): VirtualBox > [[VirtualBox-5.2.4-119785-Win.exe|https://download.virtualbox.org/virtualbox/5.2.4/VirtualBox-5.2.4-119785-Win.exe]] 
 * Windows Management Framework 4.0 > [[Windows6.1-KB2819745-x86-MultiPkg|https://www.microsoft.com/en-us/download/details.aspx?id=40855]]
