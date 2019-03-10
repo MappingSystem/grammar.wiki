@@ -4,6 +4,32 @@ __TOC__
 * Docker Dokumentasi: [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
 
+===Windows32===
+Install
+* Windows 10 Universal C Runtime > [[WindowsUCRT|https://www.microsoft.com/en-us/download/confirmation.aspx?id=50410]]
+* VirtualBox (Old Builds): VirtualBox > [[VirtualBox-5.2.4-119785-Win.exe|https://download.virtualbox.org/virtualbox/5.2.4/VirtualBox-5.2.4-119785-Win.exe]] 
+* Windows Management Framework 4.0 > [[Windows6.1-KB2819745-x86-MultiPkg|https://www.microsoft.com/en-us/download/details.aspx?id=40855]]
+* Installing PowerShell Core on Windows > [[PowerShell-6.1.2-win-x86|https://docs.microsoft.com/en-us/powershell/scripting/install/installing-windows-powershell?view=powershell-6]]
+
+Run on Powershell 'As Administrator'
+* iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))
+* choco install docker-machine -y
+* docker-machine rm default
+* docker-machine create --driver virtualbox default
+* docker-machine env  
+```
+SET DOCKER_TLS_VERIFY=1<br>
+SET DOCKER_HOST=tcp://192.168.99.100:2376<br>
+SET DOCKER_CERT_PATH=C:\Users\Chetabahana\.docker\machine\machines\default<br>
+SET DOCKER_MACHINE_NAME=default<br>
+SET COMPOSE_CONVERT_WINDOWS_PATHS=true<br><br>
+```
+* docker-machine version
+
+Output:
+```
+* docker-machine.exe version 0.16.0, build 702c267f
+```
 
 ===GCE Instance===
 
@@ -90,32 +116,6 @@ spawned uWSGI worker 4 (pid: 11, cores: 1)
 ```
 
 
-===Windows 32bit===
-Install
-* Windows 10 Universal C Runtime > [[WindowsUCRT|https://www.microsoft.com/en-us/download/confirmation.aspx?id=50410]]
-* VirtualBox (Old Builds): VirtualBox > [[VirtualBox-5.2.4-119785-Win.exe|https://download.virtualbox.org/virtualbox/5.2.4/VirtualBox-5.2.4-119785-Win.exe]] 
-* Windows Management Framework 4.0 > [[Windows6.1-KB2819745-x86-MultiPkg|https://www.microsoft.com/en-us/download/details.aspx?id=40855]]
-* Installing PowerShell Core on Windows > [[PowerShell-6.1.2-win-x86|https://docs.microsoft.com/en-us/powershell/scripting/install/installing-windows-powershell?view=powershell-6]]
-
-Run on Powershell 'As Administrator'
-* iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))
-* choco install docker-machine -y
-* docker-machine rm default
-* docker-machine create --driver virtualbox default
-* docker-machine env  
-```
-SET DOCKER_TLS_VERIFY=1<br>
-SET DOCKER_HOST=tcp://192.168.99.100:2376<br>
-SET DOCKER_CERT_PATH=C:\Users\Chetabahana\.docker\machine\machines\default<br>
-SET DOCKER_MACHINE_NAME=default<br>
-SET COMPOSE_CONVERT_WINDOWS_PATHS=true<br><br>
-```
-* docker-machine version
-
-Output:
-```
-* docker-machine.exe version 0.16.0, build 702c267f
-```
 ==Dockerfile==
 ```
 $ docker run --rm gcr.io/chetabahana/saleor --env-file ~/.env.list ubuntu bash
