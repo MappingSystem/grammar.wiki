@@ -124,7 +124,7 @@ Maka:
 * Perintah Utama adalah <code>run</code>
 * Opsi Perintah <code>run</code> yg dipakai <code>--rm</code> dan <code>--env-file</code>
 
-===Command===
+===Perintah===
 ```
 $ docker --help
 Usage:  docker [OPTIONS] COMMAND
@@ -202,7 +202,7 @@ Commands:
 
 ```
 
-===Options===
+===Opsi Perintah===
  <code>run</code>
 ```
 $ docker run --help
