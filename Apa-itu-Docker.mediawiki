@@ -31,8 +31,8 @@ Output:
 * docker-machine.exe version 0.16.0, build 702c267f
 ```
 
-===GCE Instance===
-
+===Instance===
+GCE Instance
 * Lihat [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
 
 ```bash
