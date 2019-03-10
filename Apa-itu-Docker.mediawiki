@@ -126,6 +126,7 @@ Maka:
 
 ===Perintah Utama===
 ```
+$ docker --help
 Usage:  docker [OPTIONS] COMMAND
 
 A self-sufficient runtime for containers
@@ -204,7 +205,6 @@ Commands:
 ===Opsi Perintah <code>run</code>===
 ```
 $ docker run --help
-
 Usage:  docker run [OPTIONS] IMAGE [COMMAND] [ARG...]
 
 Run a command in a new container
