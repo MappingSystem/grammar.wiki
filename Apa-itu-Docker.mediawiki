@@ -312,7 +312,7 @@ Options:
 ===Dockerfile===
 
 
-==Docker Tools==
+==Perangkat==
 ===Docker Engine===
 * Docker Engine for running the docker commands
 ===Docker Machine===
@@ -323,7 +323,10 @@ Options:
 * Kitematic, the Docker GUI, a shell preconfigured for a Docker command-line environment
 ===VirtualBox===
 * Oracle VirtualBox
+
+==Penyimpanan==
 ===Hub===
+===Registry===
 
 
 ==''Referensi''==
