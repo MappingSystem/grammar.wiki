@@ -1,5 +1,5 @@
 __TOC__
-==Install Docker==
+==Install==
 * [[Docker image|https://hub.docker.com/r/google/cloud-sdk/]] with all components of [[Google Cloud SDK|https://github.com/GoogleCloudPlatform/cloud-sdk-docker]]
 * Docker Dokumentasi: [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
