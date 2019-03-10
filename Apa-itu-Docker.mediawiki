@@ -326,8 +326,8 @@ Options:
 * Kitematic, the Docker GUI, a shell preconfigured for a Docker command-line environment
 
 ==Penyimpanan==
-===Hub===
 ===Registry===
+===Hub===
 
 
 ==''Referensi''==
