@@ -117,7 +117,7 @@ Output:
 ```
 * docker-machine.exe version 0.16.0, build 702c267f
 ```
-==Manual==
+==Manual Perintah==
 ===Perintah Utama===
 ```
 Usage:  docker [OPTIONS] COMMAND
