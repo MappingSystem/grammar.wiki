@@ -249,6 +249,8 @@ Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-brow
 ~$ sudo chown -R user:user /home/user
 ```
 
+===Disk===
+Pastikan Anda sudah bisa login dengan ''[[Google-Compute-Engine#Wellcome|koneksi ssh]]'' ke instance jika Anda ingin merubah disk. Ada beberapa opsi yang bisa dilakukan untuk lakukan perubahan dengan disk Anda.
 ==Install==
 Lihat:
 * Setel [[variabel lingkungan|https://stackoverflow.com/a/55072517/4058484]]
