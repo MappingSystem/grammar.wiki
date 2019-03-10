@@ -4,6 +4,120 @@ __TOC__
 * Docker Dokumentasi: [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
 ```
+
+===GCE Instance===
+
+* Lihat [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
+```
+```bash
+$ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "instance-sql"
+WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [chetabahana]
+Enter passphrase for key '/home/chetabahana/.ssh/google_compute_engine':****
+Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-46-generic x86_64)
+
+$ gcloud --version
+Google Cloud SDK 212.0.0 \ alpha/beta/core 2018.08.13 \ bq 2.0.34 \ gsutil 4.33
+
+$ gcloud components update
+ERROR: (gcloud.components.update) You cannot perform this action because this 
+Cloud SDK installation is managed by an external package manager.
+Please consider using a separate installation of the Cloud SDK created through 
+the default mechanism described at: https://cloud.google.com/sdk/
+
+$ export CLOUD_SDK_REPO="cloud-sdk-$(lsb_release -c -s)"
+$ echo "deb http://packages.cloud.google.com/apt $CLOUD_SDK_REPO main" | \
+    sudo tee -a /etc/apt/sources.list.d/google-cloud-sdk.list
+$ deb http://packages.cloud.google.com/apt cloud-sdk-bionic main
+$ curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+$ sudo apt-get update && sudo apt-get install google-cloud-sdk
+Setting up google-cloud-sdk (237.0.0-0) ...
+
+$ gcloud init
+To continue, you must log in. Would you like to log in (Y/n)? Y
+Do you want to continue (Y/n)?  y
+..
+Your Google Cloud SDK is configured and ready to use!
+$ gcloud --version
+Google Cloud SDK 237.0.0 \ alpha/beta/core 2019.03.01 bq 2.0.42 \ 
+gsutil 4.37 \ kubectl 2019.03.01
+
+WARNING: `gcloud auth login` no longer writes application default credentials.
+If you need to use ADC, see: gcloud auth application-default --help
+```
+
+* [[Application Default Credentials (ADC)|https://cloud.google.com/docs/authentication/production#creating_a_service_account]]
+```
+$ sudo cat <<EOF >> ~/.bashrc
+# enviromment variables for ADC 
+# ref: https://cloud.google.com/docs/authentication/production
+export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.credentials/[FILE_NAME].json"
+EOF
+$ export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.credentials/[FILE_NAME].json"
+$ env
+```
+
+* Lihat [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
+
+```
+$ sudo apt install docker.io
+$ docker --version
+Docker version 18.06.1-ce, build e68fc7a
+
+$ gcloud components install docker-credential-gcr
+All components are up to date.
+
+$ gcloud auth configure-docker
+WARNING: `docker-credential-gcloud` not in system PATH.
+gcloud's Docker credential helper can be configured but it will not work until corrected.
+gcloud credential helpers already registered correctly.
+
+$ export GOPATH=$HOME
+$ sudo apt install golang-go
+$ sudo apt install gccgo-go 
+$ go get -u github.com/GoogleCloudPlatform/docker-credential-gcr
+$ sudo mv ./bin/docker-credential-gcr /usr/bin/docker-credential-gcr
+$ gcloud components install docker-credential-gcr
+/home/<your-project>/.docker/config.json configured to use this credential helper for GCR
+
+$ sudo docker run --env-file ~/.env.list ubuntu bash
+$ sudo docker run --rm gcr.io/<your-project>/<your-image>
+uwsgi socket 0 bound to TCP address :8000 fd 3
+*** uWSGI is running in multiple interpreter mode ***
+spawned uWSGI master process (pid: 1)
+spawned uWSGI worker 1 (pid: 8, cores: 1)
+spawned uWSGI worker 2 (pid: 9, cores: 1)
+spawned uWSGI worker 3 (pid: 10, cores: 1)
+spawned uWSGI worker 4 (pid: 11, cores: 1)
+```
+
+
+===Windows 32bit===
+Install
+* Windows 10 Universal C Runtime > [[WindowsUCRT|https://www.microsoft.com/en-us/download/confirmation.aspx?id=50410]]
+* VirtualBox (Old Builds): VirtualBox > [[VirtualBox-5.2.4-119785-Win.exe|https://download.virtualbox.org/virtualbox/5.2.4/VirtualBox-5.2.4-119785-Win.exe]] 
+* Windows Management Framework 4.0 > [[Windows6.1-KB2819745-x86-MultiPkg|https://www.microsoft.com/en-us/download/details.aspx?id=40855]]
+* Installing PowerShell Core on Windows > [[PowerShell-6.1.2-win-x86|https://docs.microsoft.com/en-us/powershell/scripting/install/installing-windows-powershell?view=powershell-6]]
+
+Run on Powershell 'As Administrator'
+* iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))
+* choco install docker-machine -y
+* docker-machine rm default
+* docker-machine create --driver virtualbox default
+* docker-machine env  
+
+SET DOCKER_TLS_VERIFY=1<br>
+SET DOCKER_HOST=tcp://192.168.99.100:2376<br>
+SET DOCKER_CERT_PATH=C:\Users\Chetabahana\.docker\machine\machines\default<br>
+SET DOCKER_MACHINE_NAME=default<br>
+SET COMPOSE_CONVERT_WINDOWS_PATHS=true<br><br>
+
+* docker-machine version
+
+Output:
+* docker-machine.exe version 0.16.0, build 702c267f
+
+
+===Ringkasan COMMAND===
 Usage:  docker [OPTIONS] COMMAND
 
 A self-sufficient runtime for containers
@@ -183,119 +297,8 @@ Options:
   -w, --workdir string                 Working directory inside the container
 ```
 
-===GCE Instance===
 
-* Lihat [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
-```
-```bash
-$ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "instance-sql"
-WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [chetabahana]
-Enter passphrase for key '/home/chetabahana/.ssh/google_compute_engine':****
-Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-46-generic x86_64)
-
-$ gcloud --version
-Google Cloud SDK 212.0.0 \ alpha/beta/core 2018.08.13 \ bq 2.0.34 \ gsutil 4.33
-
-$ gcloud components update
-ERROR: (gcloud.components.update) You cannot perform this action because this 
-Cloud SDK installation is managed by an external package manager.
-Please consider using a separate installation of the Cloud SDK created through 
-the default mechanism described at: https://cloud.google.com/sdk/
-
-$ export CLOUD_SDK_REPO="cloud-sdk-$(lsb_release -c -s)"
-$ echo "deb http://packages.cloud.google.com/apt $CLOUD_SDK_REPO main" | \
-    sudo tee -a /etc/apt/sources.list.d/google-cloud-sdk.list
-$ deb http://packages.cloud.google.com/apt cloud-sdk-bionic main
-$ curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
-$ sudo apt-get update && sudo apt-get install google-cloud-sdk
-Setting up google-cloud-sdk (237.0.0-0) ...
-
-$ gcloud init
-To continue, you must log in. Would you like to log in (Y/n)? Y
-Do you want to continue (Y/n)?  y
-..
-Your Google Cloud SDK is configured and ready to use!
-$ gcloud --version
-Google Cloud SDK 237.0.0 \ alpha/beta/core 2019.03.01 bq 2.0.42 \ 
-gsutil 4.37 \ kubectl 2019.03.01
-
-WARNING: `gcloud auth login` no longer writes application default credentials.
-If you need to use ADC, see: gcloud auth application-default --help
-```
-
-* [[Application Default Credentials (ADC)|https://cloud.google.com/docs/authentication/production#creating_a_service_account]]
-```
-$ sudo cat <<EOF >> ~/.bashrc
-# enviromment variables for ADC 
-# ref: https://cloud.google.com/docs/authentication/production
-export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.credentials/[FILE_NAME].json"
-EOF
-$ export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.credentials/[FILE_NAME].json"
-$ env
-```
-
-* Lihat [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
-
-```
-$ sudo apt install docker.io
-$ docker --version
-Docker version 18.06.1-ce, build e68fc7a
-
-$ gcloud components install docker-credential-gcr
-All components are up to date.
-
-$ gcloud auth configure-docker
-WARNING: `docker-credential-gcloud` not in system PATH.
-gcloud's Docker credential helper can be configured but it will not work until corrected.
-gcloud credential helpers already registered correctly.
-
-$ export GOPATH=$HOME
-$ sudo apt install golang-go
-$ sudo apt install gccgo-go 
-$ go get -u github.com/GoogleCloudPlatform/docker-credential-gcr
-$ sudo mv ./bin/docker-credential-gcr /usr/bin/docker-credential-gcr
-$ gcloud components install docker-credential-gcr
-/home/<your-project>/.docker/config.json configured to use this credential helper for GCR
-
-$ sudo docker run --env-file ~/.env.list ubuntu bash
-$ sudo docker run --rm gcr.io/<your-project>/<your-image>
-uwsgi socket 0 bound to TCP address :8000 fd 3
-*** uWSGI is running in multiple interpreter mode ***
-spawned uWSGI master process (pid: 1)
-spawned uWSGI worker 1 (pid: 8, cores: 1)
-spawned uWSGI worker 2 (pid: 9, cores: 1)
-spawned uWSGI worker 3 (pid: 10, cores: 1)
-spawned uWSGI worker 4 (pid: 11, cores: 1)
-```
-
-
-===Windows 32bit===
-Install
-* Windows 10 Universal C Runtime > [[WindowsUCRT|https://www.microsoft.com/en-us/download/confirmation.aspx?id=50410]]
-* VirtualBox (Old Builds): VirtualBox > [[VirtualBox-5.2.4-119785-Win.exe|https://download.virtualbox.org/virtualbox/5.2.4/VirtualBox-5.2.4-119785-Win.exe]] 
-* Windows Management Framework 4.0 > [[Windows6.1-KB2819745-x86-MultiPkg|https://www.microsoft.com/en-us/download/details.aspx?id=40855]]
-* Installing PowerShell Core on Windows > [[PowerShell-6.1.2-win-x86|https://docs.microsoft.com/en-us/powershell/scripting/install/installing-windows-powershell?view=powershell-6]]
-
-Run on Powershell 'As Administrator'
-* iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))
-* choco install docker-machine -y
-* docker-machine rm default
-* docker-machine create --driver virtualbox default
-* docker-machine env  
-
-SET DOCKER_TLS_VERIFY=1<br>
-SET DOCKER_HOST=tcp://192.168.99.100:2376<br>
-SET DOCKER_CERT_PATH=C:\Users\Chetabahana\.docker\machine\machines\default<br>
-SET DOCKER_MACHINE_NAME=default<br>
-SET COMPOSE_CONVERT_WINDOWS_PATHS=true<br><br>
-
-* docker-machine version
-
-
-Output:
-* docker-machine.exe version 0.16.0, build 702c267f
-
-Docker tools:
+===Docker tools===
 * Docker Machine for running docker-machine commands
 * Docker Engine for running the docker commands
 * Docker Compose for running the docker-compose commands
