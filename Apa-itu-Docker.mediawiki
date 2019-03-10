@@ -311,7 +311,7 @@ Options:
 
 ===Dockerfile===
 
-===Compose yaml===
+===File yaml===
 
 ==Perangkat==
 ===Engine===
