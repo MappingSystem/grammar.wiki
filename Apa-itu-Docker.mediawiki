@@ -124,7 +124,7 @@ Maka:
 * Perintah Utama adalah <code>run</code>
 * Opsi Perintah <code>run</code> yg dipakai <code>--rm</code> dan <code>--env-file</code>
 
-===Perintah Utama===
+===Perintah===
 ```
 $ docker --help
 Usage:  docker [OPTIONS] COMMAND
