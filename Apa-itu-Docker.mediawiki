@@ -118,7 +118,7 @@ Output:
 * docker-machine.exe version 0.16.0, build 702c267f
 ```
 ==COMMAND==
-===Ringkasan COMMAND===
+===Ringkasan===
 ```
 Usage:  docker [OPTIONS] COMMAND
 
