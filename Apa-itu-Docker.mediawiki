@@ -116,7 +116,7 @@ Output:
 ```
 * docker-machine.exe version 0.16.0, build 702c267f
 ```
-==Manual Perintah==
+==Dockerfile==
 ```
 $ docker run --rm gcr.io/chetabahana/saleor --env-file ~/.env.list ubuntu bash
 ```
@@ -306,14 +306,13 @@ Options:
   -w, --workdir string                 Working directory inside the container
 ```
 
-
-==Tools==
-* Docker Machine for running docker-machine commands
+==Docker Tools==
 * Docker Engine for running the docker commands
+* Docker Machine for running docker-machine commands
 * Docker Compose for running the docker-compose commands
-* Kitematic, the Docker GUI
-* a shell preconfigured for a Docker command-line environment
+* Kitematic, the Docker GUI, a shell preconfigured for a Docker command-line environment
 * Oracle VirtualBox
+
 
 ==''Referensi''==
 * https://chocolatey.org/install
