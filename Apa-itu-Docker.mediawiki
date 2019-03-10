@@ -118,7 +118,7 @@ Output:
 * docker-machine.exe version 0.16.0, build 702c267f
 ```
 ==COMMAND==
-===Ringkasan===
+===Perintah Utama===
 ```
 Usage:  docker [OPTIONS] COMMAND
 
@@ -194,7 +194,8 @@ Commands:
   wait        Block until one or more containers stop, then print their exit codes
 
 ```
-Kusus untuk <code>docker run</code>
+
+===Opsi Perintah run===
 ```
 $ docker run --help
 
@@ -300,7 +301,7 @@ Options:
 ```
 
 
-===Docker tools===
+==Docker tools==
 * Docker Machine for running docker-machine commands
 * Docker Engine for running the docker commands
 * Docker Compose for running the docker-compose commands
@@ -308,7 +309,7 @@ Options:
 * a shell preconfigured for a Docker command-line environment
 * Oracle VirtualBox
 
-See also:
+==''Referensi''==
 * https://chocolatey.org/install
 * https://github.com/chocolatey/choco/issues/991
 * https://github.com/docker/toolbox/issues/453
