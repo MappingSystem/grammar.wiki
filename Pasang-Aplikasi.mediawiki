@@ -80,7 +80,7 @@ Ada 3 jenis produk utama yaitu ''[[Google Application Engine (GAE)|https://cloud
 * GKE adalah jenis untuk aplikasi yang dibundel dalam suatu kontainer sehingga dapat dijalankan kedalam satu atau lebih GCE secara bersamaan.
 
 Jika Anda sulit paham ''[[membedakan antara ketiga jenis|https://cloud.google.com/docs/choosing-a-compute-option]]'' tersebut, dapat dianalogikan seperti misalnya taruhlah kita berperan sebagai penyewa properti, maka:
-<br>
+<br><br>
 * GAE adalah seperti sewa kamar dengan jenis ikut aturan empunya rumah, 
 * GCE adalah seperti sewa rumah atau apartemen sehingga penyewa bisa atur kamar² dan ruang lainnya sesukanya, dan
 * GKE adalah seperti sewa kompleks dengan rumah² atau gedung dengan apartemen² yang semuanya bisa dikelola dengan satu aturan.
