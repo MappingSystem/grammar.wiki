@@ -3,12 +3,12 @@ __TOC__
 * [[Docker image|https://hub.docker.com/r/google/cloud-sdk/]] with all components of [[Google Cloud SDK|https://github.com/GoogleCloudPlatform/cloud-sdk-docker]]
 * Docker Dokumentasi: [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
-```
+
 
 ===GCE Instance===
 
 * Lihat [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
-```
+
 ```bash
 $ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "instance-sql"
 WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [chetabahana]
@@ -115,9 +115,10 @@ SET COMPOSE_CONVERT_WINDOWS_PATHS=true<br><br>
 
 Output:
 * docker-machine.exe version 0.16.0, build 702c267f
-
+```
 
 ===Ringkasan COMMAND===
+```
 Usage:  docker [OPTIONS] COMMAND
 
 A self-sufficient runtime for containers
