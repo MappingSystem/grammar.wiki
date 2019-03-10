@@ -215,7 +215,7 @@ PORT     STATE  SERVICE
 ```
 Lihat ''[[How to open PORT : 443|https://www.digitalocean.com/community/questions/how-to-open-port-443]]''
 
-===Login SSH===
+===Login Ssh===
 Jika sudah bisa login via ssh, akan tertulis Welcome seperti berikut ini:
 ```bash
 Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-45-generic x86_64)
