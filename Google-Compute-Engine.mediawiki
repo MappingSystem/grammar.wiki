@@ -241,6 +241,10 @@ Last login: Thu Mar  7 11:35:14 2019 from 173.194.93.97
 groups: cannot find name for group ID 1107890316
 chetabahana_gmail_com@instance:~$ 
 ```
+Dengan melakukan koneksi ssh seperti ini maka Anda dapat lakukan banyak hal dengan instance antara lain:
+
+* instalasi dan update component
+* ubah atau tambah ukuran booting  dan external ''[[Google-Compute-Engine#Disk|disk]]''
 
 ===Home===
 Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
