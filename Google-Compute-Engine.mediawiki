@@ -477,6 +477,27 @@ tcp6       0      0 :::22         :::*            LISTEN 1065/sshd
 tcp6       0      0 :::5432       :::*            LISTEN 902/postgres
 ```
 
+==Issue==
+Setiap Anda update server atau component sebaiknya Anda cek startup atau booting nya
+
+===Error NXDOMAIN===
+Stop Instance, tunggu sampai berhenti, lalu start dan konek ke port-1
+```
+$ gcloud compute connect-to-serial-port <nama-instance> --zone=<nama-zone>
+```
+Cek error berikut
+```
+instance systemd-resolved[882]: Server returned error NXDOMAIN, mitigating potential DNS violation DVE-2018-0001, retrying transaction with reduced feature level UDP.
+```
+Ini dikarenakan ada konfigurasi lama solusi Lihat
+* Cara cari solusi: [[Googling: [SOLVED] Server returned error NXDOMAIN|https://www.google.com/search?newwindow=1&safe=active&q=%5BSOLVED%5D+Server+returned+error+NXDOMAIN&nirf=%5BRESOLVED%5D+Server+returned+error+NXDOMAIN]]
+* [[Server returned error NXDOMAIN|https://askubuntu.com/questions/1058750/new-alert-keeps-showing-up-server-returned-error-nxdomain-mitigating-potential]]
+* [[Domain resolving with NXDOMAIN or incorrect IP address|https://support.opendns.com/hc/en-us/articles/227986767-Domain-resolving-with-NXDOMAIN-or-incorrect-IP-address]]
+* [[[SOLVED]Ubuntu 18.04 systemd-resolved error NXDOMAIN|https://askubuntu.com/questions/1115882/ubuntu-18-04-systemd-resolved-error-nxdomain]]
+* [[[SOLVED]Problems with DNS name resolution|https://ubuntuforums.org/showthread.php?t=2371249]]
+
+
+
 ==ToDo==
 * https://serverfault.com/questions/895580/open-443-on-google-compute-instance
 * Ubuntu's Kubernetes 1.14 distributions can bypass Docker and use containerd
