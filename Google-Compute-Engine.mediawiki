@@ -29,7 +29,7 @@ GPU (''[[Graphics Processing Unit|https://en.wikipedia.org/wiki/Graphics_process
 
 ==Instance==
 [[<img src=https://cloud.google.com/vpc/images/private-services-access-sql.svg?hl=in>|https://cloud.google.com/vpc/docs/private-access-options]]
-
+===Pilih==
 ===Buat===
 Lihat ''[[Tutorial|https://cloud.google.com/community/tutorials/setting-up-postgres]]''
 # Di Cloud Platform Console, buka halaman VM Instances.
@@ -540,7 +540,17 @@ $ sudo ln -fs /run/systemd/resolve/resolv.conf /etc/resolv.conf
 $ ls -l /etc/resolv.conf
 lrwxrwxrwx 1 root root 32 Mar 11 /etc/resolv.conf -> /run/systemd/resolve/resolv.conf
 ```
-Stop instance dan cek kembali seperti langkah semula.
+Stop instance dan cek kembali seperti langkah semula.<br>
+Jika ternyata masih ada Warning seperti ini
+```
+Mar 11 04:02:57 instance resolvconf[341]: /etc/resolvconf/update.d/libc: 
+Warning: /etc/resolv.conf is not a symbolic link to /run/resolvconf/resolv.conf
+```
+Maka lalukan peintah berikut..
+```
+$ sudo dpkg-reconfigure resolvconf
+ls -l /etc/resolv.conf
+```
 
 ==ToDo==
 * https://serverfault.com/questions/895580/open-443-on-google-compute-instance
