@@ -182,6 +182,21 @@ gcloud container clusters create $CLUSTER \
 ```
 Jalankan
 ```bash
+kubectl get deployments --all-namespaces
+kubectl delete deployment chetabahana-web
+
+kubectl run chetabahana-web --image=gcr.io/${PROJECT_ID}/chetabahana-app:v1.0.0 --port 8080  --env="key=value"
+kubectl get pods
+
+kubectl delete service chetabahana-web
+kubectl expose deployment chetabahana-web --type=LoadBalancer --port 80 --target-port 8080
+kubectl get service
+
+kubectl scale deployment chetabahana-web --replicas=3
+kubectl get deployment chetabahana-web
+kubectl get pods
+
+
 gcloud compute instances list
 ```
 Output
