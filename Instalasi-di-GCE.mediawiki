@@ -462,10 +462,10 @@ $ export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.credentials/[FILE_NAME].jso
 $ env
 ```
 
-* Lihat [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
 
 ===Docker===
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
+* [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
 * [[Docker image|https://hub.docker.com/r/google/cloud-sdk/]] with all components of [[Google Cloud SDK|https://github.com/GoogleCloudPlatform/cloud-sdk-docker]]
 * Docker Dokumentasi: [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
 
