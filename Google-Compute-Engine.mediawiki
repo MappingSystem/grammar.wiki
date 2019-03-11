@@ -264,7 +264,7 @@ Pastikan Anda sudah bisa ''[[Google-Compute-Engine#Login_Ssh|koneksi ssh]]'' ke 
 * Koneksi dengan [[Cloud Storage|https://cloud.google.com/compute/docs/disks/gcs-buckets]]
 
 Catatan untuk Koneksi dengan Cloud Storage:
-
+<br><br>
 * Google Cloud Storage adalah opsi penyimpanan yang fleksibel. Bucket dapat diskalakan dan digunakan sebagai penyimpanan objek secara umum termasuk dengan [[Google-App-Engine|Google App Engine]].
 
 * Jika ingin agar bucket yang dipasang berperilaku mirip dengan disk yang persisten, Anda dapat menggunakan ''[[FUSE|https://cloud.google.com/storage/docs/gcs-fuse]]''. Tersedia gratis, tetapi penyimpanan, I/O, dll mengikuti [[Harga Storage|https://cloud.google.com/storage/pricing]].
