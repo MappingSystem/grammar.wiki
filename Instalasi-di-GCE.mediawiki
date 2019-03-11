@@ -420,14 +420,9 @@ You can change it by running [gcloud config set compute/zone NAME].
 Your project default Compute Engine region has been set to [us-east1].
 You can change it by running [gcloud config set compute/region NAME].
 ```
-
-===Docker===
-
+Update
 ```bash
-$ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "instance-sql"
-WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [chetabahana]
-Enter passphrase for key '/home/chetabahana/.ssh/google_compute_engine':****
-Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-46-generic x86_64)
+
 
 $ gcloud --version
 Google Cloud SDK 212.0.0 \ alpha/beta/core 2018.08.13 \ bq 2.0.34 \ gsutil 4.33
