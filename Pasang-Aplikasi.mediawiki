@@ -58,11 +58,15 @@ gcloud config set project [PROJECT_ID]
 gcloud config set compute/region asia-northeast1
 ```
 Catatan:
-* Mulai Tahun 2019/2020 pelanggan di Indonesia ''[[bisa setel|https://console.cloud.google.com/compute/settings]]'' region ''[[Jakarta|https://cloud.google.com/compute/docs/regions-zones/#announced]]''.
 * Di akun kita bisa daftarkan sampai 24 projects, bahkan bisa ''[[request|https://support.google.com/code/contact/project_quota_increase]]'' bila kurang.
 * Khusus Google App Engine (GAE) layanan bersifat regional, hanya untuk ''[[lokasi tertentu|https://cloud.google.com/appengine/docs/locations]]''
 
-===Memilih Region/Zone===
+===Pemilihan Region/Zone===
+```python
+gcloud config set compute/region asia-northeast1
+
+```
+* Mulai Tahun 2019/2020 pelanggan di Indonesia ''[[bisa setel|https://console.cloud.google.com/compute/settings]]'' region ''[[Jakarta|https://cloud.google.com/compute/docs/regions-zones/#announced]]''.
 
 ==Langkah Pasang==
 Berikut kita akan bahas tentang cara pemasangan instalasi di Google Cloud.
