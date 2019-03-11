@@ -79,12 +79,15 @@ Untuk koneksi
 * Setel ''[[Cakupan|https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#changeserviceaccountandscopes]]'' Akun Layanan ke Izinkan akses penuh ke semua API Cloud
 
 ```txt
-gcloud compute --project=chetabahana instances create compute --zone=us-east1-b \
---machine-type=f1-micro --subnet=default --network-tier=PREMIUM --metadata=enable-oslogin=true \
---maintenance-policy=MIGRATE --service-account=project-owner@chetabahana.iam.gserviceaccount.com \
---scopes=https://www.googleapis.com/auth/cloud-platform --tags=http-server \
---image=ubuntu-1404-trusty-v20190226 --image-project=ubuntu-os-cloud --boot-disk-size=30GB \
---no-boot-disk-auto-delete --boot-disk-type=pd-standard --boot-disk-device-name=compute
+gcloud compute --project=chetabahana instances create compute \
+--zone=us-east1-b --subnet=default --network-tier=PREMIUM \
+--machine-type=f1-micro --tags=http-server \
+--metadata=enable-oslogin=true --maintenance-policy=MIGRATE \
+--service-account=project-owner@chetabahana.iam.gserviceaccount.com \
+--scopes=https://www.googleapis.com/auth/cloud-platform \
+--image=ubuntu-1404-trusty-v20190226 --image-project=ubuntu-os-cloud \
+--boot-disk-device-name=compute --no-boot-disk-auto-delete \
+--boot-disk-type=pd-standard --boot-disk-size=30GB
 ```
 
 ===Periksa===
