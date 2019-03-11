@@ -498,9 +498,9 @@ Cara cari solusi: [[Googling: [SOLVED] Server returned error NXDOMAIN|https://ww
 
 Arternatif solusinya antara lain sbb
 * [[Server returned error NXDOMAIN|https://askubuntu.com/questions/1058750/new-alert-keeps-showing-up-server-returned-error-nxdomain-mitigating-potential]]
+* [[[SOLVED]Problems with DNS name resolution|https://ubuntuforums.org/showthread.php?t=2371249]]
 * [[Domain resolving with NXDOMAIN or incorrect IP address|https://support.opendns.com/hc/en-us/articles/227986767-Domain-resolving-with-NXDOMAIN-or-incorrect-IP-address]]
 * [[[SOLVED]Ubuntu 18.04 systemd-resolved error NXDOMAIN|https://askubuntu.com/questions/1115882/ubuntu-18-04-systemd-resolved-error-nxdomain]]
-* [[[SOLVED]Problems with DNS name resolution|https://ubuntuforums.org/showthread.php?t=2371249]]
 
 
 
