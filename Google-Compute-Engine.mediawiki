@@ -344,6 +344,8 @@ NAME   MAJ:MIN RM SIZE RO TYPE MOUNTPOINT
 sda      8:0    0  30G  0 disk 
 └─sda1   8:1    0  30G  0 part /
 ```
+
+===Booting===
 Beberapa sistem akan otomatis resizing saat booting. JIka belum pernah booting lakukan langkah berikut
 * Tambahkan [[Google-Compute-Engine#Snapshot|Snapshot (Cuplikan)]] sebelum restart
 *  Restart Server
@@ -358,6 +360,7 @@ System load: 0.24              Memory usage: 9%   Processes:       61
 Usage of /:  4.1% of 29.50GB   Swap usage:   0%   Users logged in: 0
 ```
 
+===Opsi Lain===
 Selain ''[[tambah atau resize lokal HDD|https://cloud.google.com/compute/docs/disks/add-persistent-disk]]''.ada [[beberapa opsi|https://cloud.google.com/compute/docs/disks/]] yang bisa dilakukan sbb:
 
 * Lokal SSD
