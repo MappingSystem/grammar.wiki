@@ -385,7 +385,6 @@ Catatan untuk Koneksi dengan Cloud Storage:
 
 
 ===Docker===
-* Lihat [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
 
 ```bash
 $ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "instance-sql"
@@ -469,3 +468,5 @@ spawned uWSGI worker 3 (pid: 10, cores: 1)
 spawned uWSGI worker 4 (pid: 11, cores: 1)
 ```
 
+==''Referensi''==
+* [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
