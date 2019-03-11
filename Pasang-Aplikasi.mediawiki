@@ -62,12 +62,15 @@ Catatan:
 * Khusus Google App Engine (GAE) layanan bersifat regional, hanya untuk ''[[lokasi tertentu|https://cloud.google.com/appengine/docs/locations]]''
 
 ===Pemilihan Region/Zone===
-```python
-gcloud config set compute/region asia-northeast1
-```
+Direncanakan mulai Tahun 2019/2020 pelanggan di Indonesia ''[[bisa setel|https://console.cloud.google.com/compute/settings]]'' region ''[[Jakarta|https://cloud.google.com/compute/docs/regions-zones/#announced]]''.
+
 * Dari semua region, layanan terlengkap ada di ''[[asia-northeast1 (Tokyo)|https://cloud.google.com/about/locations/?region=asia-pacific#region]]''
 * Free Tier untuk GCE hanya di region us, layanan terlengkap di ''[[us-east1 (South Carolina)|https://cloud.google.com/about/locations/?region=americas#region]]''
-* Direncanakan mulai Tahun 2019/2020 pelanggan di Indonesia ''[[bisa setel|https://console.cloud.google.com/compute/settings]]'' region ''[[Jakarta|https://cloud.google.com/compute/docs/regions-zones/#announced]]''.
+
+```txt
+gcloud config set compute/region asia-northeast1
+gcloud config set compute/zone asia-northeast1
+```
 
 ==Langkah Pasang==
 Berikut kita akan bahas tentang cara pemasangan instalasi di Google Cloud.
