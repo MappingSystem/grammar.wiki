@@ -55,7 +55,7 @@ ubuntu-16.04 ×4453
 ubuntu-18.04 ×1002
 ```
 
-Rating tertinggi adalah ''Ubuntu 14.04''. Jenis ini yang akan lita pilih
+Rating tertinggi adalah ''[[Ubuntu 14.04|http://releases.ubuntu.com/14.04/]]''. Jenis ini yang akan kita pilih
 
 ===Pasang===
 Lihat ''[[Tutorial|https://cloud.google.com/community/tutorials/setting-up-postgres]]''
