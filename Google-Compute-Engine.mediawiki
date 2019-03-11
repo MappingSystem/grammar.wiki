@@ -89,7 +89,6 @@ $ gcloud compute --project=chetabahana instances create compute \
 --boot-disk-device-name=compute --no-boot-disk-auto-delete \
 --boot-disk-type=pd-standard --boot-disk-size=30GB
 
-$ gcloud compute disks snapshot compute
 ```
 
 ===Periksa===
@@ -310,7 +309,24 @@ Dengan koneksi ssh seperti ini maka Anda dapat lakukan banyak hal antara lain:
 * instalasi, update, atau ubah setelan component
 * ubah atau tambah ukuran booting dan external ''[[Google-Compute-Engine#Disk|disk]]''
 
-===Resize===
+===Home===
+Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
+```bash
+~$ sudo cp -r /home/user_gmail_com/. /home/user
+~$ sudo chown -R user:user /home/user
+```
+==Setelan==
+Jika Anda pakai jenis f1-micro dengan US region maka Anda bisa manfaatkan fasilitas [[Google-Compute-Engine#Free|Free Tier]] yaitu 30GB Persistent Disk dan 5GB Snapshot.
+
+===Snapshot===
+Lihat [[Creating persistent disk snapshots|https://cloud.google.com/compute/docs/disks/create-snapshots?hl=in]]
+```
+$ gcloud compute disks snapshot compute
+```
+
+===Disk===
+Pastikan Anda sudah bisa ''[[Google-Compute-Engine#Login_Ssh|koneksi ssh]]'' ke instance jika Anda ingin merubah ''[[disk|https://console.cloud.google.com/compute/disks]]'' Anda. Lihat partisi sbb:
+
 ```
 $ df -h
 Filesystem      Size  Used Avail Use% Mounted on
@@ -321,18 +337,20 @@ none            4.0K     0  4.0K   0% /sys/fs/cgroup
 none            5.0M     0  5.0M   0% /run/lock
 none            295M     0  295M   0% /run/shm
 none            100M     0  100M   0% /run/user
-```
-===Home===
-Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
-```bash
-~$ sudo cp -r /home/user_gmail_com/. /home/user
-~$ sudo chown -R user:user /home/user
-```
-==Setelan==
-Jika Anda pakai jenis f1-micro dengan US region maka Anda bisa manfaatkan fasilitas [[Google-Compute-Engine#Free|Free Tier]] yaitu 30GB Persistent Disk dan 5GB Snapshot.
 
-===Disk===
-Pastikan Anda sudah bisa ''[[Google-Compute-Engine#Login_Ssh|koneksi ssh]]'' ke instance jika Anda ingin merubah ''[[disk|https://console.cloud.google.com/compute/disks]]'' Anda. Selain ''[[tambah atau resize lokal HDD|https://cloud.google.com/compute/docs/disks/add-persistent-disk]]'' ada [[beberapa opsi|https://cloud.google.com/compute/docs/disks/]] yang bisa dilakukan sbb:
+$ sudo lsblk
+NAME   MAJ:MIN RM SIZE RO TYPE MOUNTPOINT
+sda      8:0    0  30G  0 disk 
+└─sda1   8:1    0  30G  0 part /
+```
+
+```
+
+
+```
+
+
+Selain ''[[tambah atau resize lokal HDD|https://cloud.google.com/compute/docs/disks/add-persistent-disk]]''.ada [[beberapa opsi|https://cloud.google.com/compute/docs/disks/]] yang bisa dilakukan sbb:
 
 * Lokal SSD
 * Zonal HDD atau SSD
@@ -346,9 +364,6 @@ Catatan untuk Koneksi dengan Cloud Storage:
 * Jika ingin agar bucket yang dipasang berperilaku mirip dengan disk yang persisten, Anda dapat menggunakan ''[[FUSE|https://cloud.google.com/storage/docs/gcs-fuse]]''. Tersedia gratis, tetapi penyimpanan, I/O, dll mengikuti [[Harga Storage|https://cloud.google.com/storage/pricing]].
 
 * Selain komunikasi antara layanan di cloud, kita juga bisa gunakan buket untuk pasang ''[[Kontainer Openshif|https://docs.openshift.com/container-platform/3.11/install_config/configuring_gce.html#configuring-gce-storage_configuring-for-GCE]]'' dari ''[[Ansible|https://www.ansible.com/]]'' yang juga tersedia secara ''[[open source|https://github.com/ansible/ansible]]''.
-
-===Snapshot===
-Lihat [[Creating persistent disk snapshots|https://cloud.google.com/compute/docs/disks/create-snapshots?hl=in]]
 
 ==Install==
 Lihat:
