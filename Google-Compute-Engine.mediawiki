@@ -36,6 +36,7 @@ Ada banyak macam server di GCE, kita akan pilih seperti ini
 * Masukkan semua brand server yang ditawarkan
 
 Saat dokumentasi ini dibuat, hasilnya adalah sbb:
+
 ```txt
 ubuntu ×44156
 centos ×10208
@@ -48,7 +49,11 @@ suse ×430
 mint ×426
 ```
 
-Rating paling tinggi adalah brand <code>Ubuntu</code>. Jenis Ubuntu yang ditawarkan juga ada beberapa macam. Kita masukkan lagi ke kotak <code>search tag</code> nya
+Rating paling tinggi adalah brand <code>Ubuntu</code>. 
+* Jenis Ubuntu yang ditawarkan juga ada beberapa macam. 
+* Kita masukkan lagi ke kotak <code>search tag</code> nya,
+Saat dokumentasi ini dibuat, hasilnya adalah sbb:
+
 ```txt
 ubuntu-14.04 ×4826
 ubuntu-16.04 ×4453
