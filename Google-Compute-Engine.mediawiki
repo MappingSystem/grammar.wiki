@@ -502,6 +502,16 @@ Arternatif solusinya antara lain sbb
 * [[Domain resolving with NXDOMAIN or incorrect IP address|https://support.opendns.com/hc/en-us/articles/227986767-Domain-resolving-with-NXDOMAIN-or-incorrect-IP-address]]
 * [[[SOLVED]Ubuntu 18.04 systemd-resolved error NXDOMAIN|https://askubuntu.com/questions/1115882/ubuntu-18-04-systemd-resolved-error-nxdomain]]
 
+Dari alrenatif di atas salah satu langkah yang bisa dilakukan adalah sbb
+```
+$  ls -l /etc/resolv.conf
+lrwxrwxrwx 1 root root 29 Feb  9 20:48 /etc/resolv.conf -> ../run/resolvconf/resolv.conf
+$ test -e /run/systemd/resolve/resolv.conf && echo file exists || echo file not found
+file exists
+$ ln -fs /etc/resolv.conf /run/systemd/resolve/resolv.conf
+
+$  ls -l /etc/resolv.conf
+```
 
 
 ==ToDo==
