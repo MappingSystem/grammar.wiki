@@ -55,7 +55,6 @@ gcloud init
 gcloud auth login
 gcloud components update
 gcloud config set project [PROJECT_ID]
-gcloud config set compute/region asia-northeast1
 ```
 Catatan:
 * Di akun kita bisa daftarkan sampai 24 projects, bahkan bisa ''[[request|https://support.google.com/code/contact/project_quota_increase]]'' bila kurang.
