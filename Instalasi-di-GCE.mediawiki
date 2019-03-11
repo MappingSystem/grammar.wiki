@@ -492,6 +492,7 @@ $ gcloud components install docker-credential-gcr
 ```
 
 ===Saleor===
+```
 $ docker run --rm gcr.io/chetabahana/saleor --env-file ~/.env.list ubuntu bash
 uwsgi socket 0 bound to TCP address :8000 fd 3
 *** uWSGI is running in multiple interpreter mode ***
