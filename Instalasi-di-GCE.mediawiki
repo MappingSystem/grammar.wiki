@@ -384,8 +384,7 @@ Catatan untuk Koneksi dengan Cloud Storage:
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
 
 
-===Instance===
-GCE Instance
+===Docker===
 * Lihat [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
 
 ```bash
@@ -457,7 +456,9 @@ $ go get -u github.com/GoogleCloudPlatform/docker-credential-gcr
 $ sudo mv ./bin/docker-credential-gcr /usr/bin/docker-credential-gcr
 $ gcloud components install docker-credential-gcr
 /home/<your-project>/.docker/config.json configured to use this credential helper for GCR
+```
 
+===Saleor===
 $ docker run --rm gcr.io/chetabahana/saleor --env-file ~/.env.list ubuntu bash
 uwsgi socket 0 bound to TCP address :8000 fd 3
 *** uWSGI is running in multiple interpreter mode ***
