@@ -267,7 +267,7 @@ Catatan untuk Koneksi dengan Cloud Storage:
 
 * Google Cloud Storage adalah opsi penyimpanan yang fleksibel. Bucket dapat diskalakan dan digunakan sebagai penyimpanan umum termasuk dengan [[Google-App-Engine|Google App Engine]].
 
-* Anda dapat menggunakan ''[[Google Cloud Storage FUSE|https://cloud.google.com/storage/docs/gcs-fuse]]'' agar bucket yang dipasang berperilaku mirip dengan disk yang persisten meskipun bucket Cloud Storage adalah penyimpanan objek. Tersedia secara gratis, tetapi penyimpanan, metadata, dan I/O mengikuti [[Harga Cloud Storage|https://cloud.google.com/storage/pricing]].
+* Meskipun bucket adalah penyimpanan objek, Anda dapat menggunakan ''[[Google Cloud Storage FUSE|https://cloud.google.com/storage/docs/gcs-fuse]]'' agar bucket yang dipasang berperilaku mirip dengan disk yang persisten. Tersedia secara gratis, tetapi penyimpanan, metadata, dan I/O mengikuti [[Harga Cloud Storage|https://cloud.google.com/storage/pricing]].
 
 
 
