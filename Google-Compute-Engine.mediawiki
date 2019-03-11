@@ -37,22 +37,22 @@ Ada banyak macam server di GCE, kita akan pilih seperti ini
 
 Saat dokumentasi ini dibuat, hasilnya adalah sbb:
 ```txt
-ubuntu× 44156
-centos× 10208
-debian× 7686
-redhat× 2821
-fedora× 2139
-windows-server× 739
-coreos× 574
-suse× 430
-mint× 426
+ubuntu ×44156
+centos ×10208
+debian ×7686
+redhat ×2821
+fedora ×2139
+windows-server ×739
+coreos ×574
+suse ×430
+mint ×426
 ```
 
 Rating paling tinggi adalah brand <code>Ubuntu</code>. Jenis Ubuntu yang ditawarkan juga ada beberapa macam. Kita masukkan lagi ke kotak <code>search tag</code> nya
 ```txt
-ubuntu-14.04× 4826
-ubuntu-16.04× 4453
-ubuntu-18.04× 1002
+ubuntu-14.04 ×4826
+ubuntu-16.04 ×4453
+ubuntu-18.04 ×1002
 ```
 
 Rating tertinggi adalah ''Ubuntu 14.04''. Jenis ini yang akan lita pilih
