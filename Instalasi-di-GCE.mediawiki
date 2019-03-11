@@ -1,0 +1,380 @@
+__TOC__
+==Layanan==
+===Free===
+* 1 instance VM ''[[f1-mikro|https://cloud.google.com/compute/pricing#sharedcore]]'' non-preemptible per bulan di salah satu wilayah AS berikut:
+** Oregon: us-west1
+** Iowa: us-central1
+** Carolina Selatan: us-east1
+* 30 GB penyimpanan ''[[disk persisten standar|https://cloud.google.com/compute/docs/disks/?hl=in#performance]]'' per bulan.
+* 5 GB penyimpanan ''[[snapshot|https://codelabs.developers.google.com/codelabs/cpo200-snapshots/#0]]'' per bulan.
+* Batas Lalu Lintas Jaringan:
+** Anda harus menggunakan ''[[Tingkat Premium|https://cloud.google.com/network-tiers/pricing?hl=in]]''. Anda tidak dapat menggunakan Tier Standar.
+** Lalu lintas harus dikirim dari wilayah GCP di Amerika Utara.
+** Anda dapat mengirim hingga 1GB lalu lintas keluar, secara agregat, ke wilayah kecuali untuk yang di Oceania dan Cina
+===Billing===
+Anda dapat menemukan informasi harga dengan opsi berikut:
+
+* Lihat perkiraan biaya mesin virtual Anda  di ''[[Google Cloud Platform Console|https://console.cloud.google.com/?hl=in]]'' dan Perkirakan total biaya proyek Anda dengan ''[[Google Cloud Pricing Calculator|https://cloud.google.com/products/calculator/?hl=in]]''.
+* Contoh kalkulasi 1 (satu) Instance ''[[f1-micro + 10GB Disk Standar|https://cloud.google.com/products/calculator/#id=dde5844f-f3c1-4d31-99d0-32f0fcb42f4a]]'' tagihannya USD 3.88/bulan. Edit dan centang kotak ''Always Free'' akan menjadi US$ 0.00/bulan.
+* Optimasi tentang billing GCE bersama komponen² lainnya akan kita ulas secara detil pada ''[[sesi akhir|https://github.com/MarketLeader/Toko-Chetabahana/wiki/Optimasi-Biaya]]'' dari dokumentasi ini.
+
+===Ketentuan===
+Batas instance f1-mikro Selalu Gratis Anda adalah berdasarkan waktu, bukan oleh instance. 
+
+Penggunaan yang layak dari '''semua instans f1-mikro Anda setiap bulan adalah gratis hingga Anda telah menggunakan jumlah jam yang sama dengan total jam pada bulan ini'''. Perhitungan penggunaan digabungkan di seluruh wilayah yang didukung.
+
+Compute Engine menawarkan diskon untuk penggunaan mesin virtual yang berkelanjutan. Penggunaan Selalu Gratis Anda tidak menjadi faktor dalam penggunaan berkelanjutan.
+
+GPU (''[[Graphics Processing Unit|https://en.wikipedia.org/wiki/Graphics_processing_unit]]'') dan TPU ''[[(Tensor Processing Unit|https://en.wikipedia.org/wiki/Tensor_processing_unit]]'') tidak termasuk dalam penawaran Selalu Gratis. Anda akan dikenai biaya untuk GPU dan TPU yang Anda tambahkan ke instance.
+
+==Instance==
+[[<img src=https://cloud.google.com/vpc/images/private-services-access-sql.svg?hl=in>|https://cloud.google.com/vpc/docs/private-access-options]]
+
+===Pilihan===
+Ada banyak macam server di GCE, kita akan pilih seperti ini
+* Buka situs https://stackoverflow.com/tags
+* Masukkan semua brand server yang ditawarkan
+
+Saat dokumentasi ini dibuat, hasilnya adalah sbb:
+
+```txt
+ubuntu ×44156
+centos ×10208
+debian ×7686
+redhat ×2821
+fedora ×2139
+windows-server ×739
+coreos ×574
+suse ×430
+mint ×426
+```
+
+Rating paling tinggi adalah brand <code>Ubuntu</code>. 
+* Jenis Ubuntu yang ditawarkan juga ada beberapa macam. 
+* Kita masukkan lagi ke kotak <code>search tag</code> nya,
+Saat dokumentasi ini dibuat, hasilnya adalah sbb:
+
+```txt
+ubuntu-14.04 ×4826
+ubuntu-16.04 ×4453
+ubuntu-18.04 ×1002
+```
+
+Rating tertinggi adalah ''[[Ubuntu 14.04|http://releases.ubuntu.com/14.04/]]''. Jenis ini yang akan kita pilih
+
+===Pasang===
+Lihat ''[[Tutorial|https://cloud.google.com/community/tutorials/setting-up-postgres]]''
+# Di Cloud Platform Console, buka halaman VM Instances.
+# Klik tombol Buat instance.
+# Beri Nama untuk instance yang sedang dibuat.
+# Di bagian Boot disk, klik Ubah untuk mulai mengonfigurasi disk boot Anda.
+# Di tab gambar prakonfigurasi, pilih Ubuntu 14.04 LTS.
+# Di bagian Tipe disk boot, pilih Disk persisten standar.
+# Isi MetaData <code>enable-oslogin</code> nilai <code>TRUE</code>
+# Di bagian Firewall, pilih Izinkan lalu lintas HTTP dan Izinkan lalu lintas HTTPS.
+# Klik tombol Buat untuk membuat instance.
+
+Untuk koneksi 
+* Buat ''[[Akun Layanan|https://cloud.google.com/compute/docs/access/service-accounts]]'' untuk ''[[Akses GCE|https://cloud.google.com/compute/docs/access/granting-access-to-resources]]''
+* Setel ''[[Cakupan|https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#changeserviceaccountandscopes]]'' Akun Layanan ke Izinkan akses penuh ke semua API Cloud
+
+```txt
+$ gcloud compute --project=chetabahana instances create compute \
+--zone=us-east1-b --subnet=default --network-tier=PREMIUM \
+--machine-type=f1-micro --tags=http-server \
+--metadata=enable-oslogin=true --maintenance-policy=MIGRATE \
+--service-account=project-owner@chetabahana.iam.gserviceaccount.com \
+--scopes=https://www.googleapis.com/auth/cloud-platform \
+--image=ubuntu-1404-trusty-v20190226 --image-project=ubuntu-os-cloud \
+--boot-disk-device-name=compute --no-boot-disk-auto-delete \
+--boot-disk-type=pd-standard --boot-disk-size=30GB
+
+```
+
+===Periksa===
+Lihat ''[[Meta Data?|https://cloud.google.com/compute/docs/instances/managing-instance-access]]'' dan ''[[General Tips|https://cloud.google.com/compute/docs/troubleshooting/general-tips#ssherrors]]''
+```bash
+~$ gcloud compute instances list
+NAME          ZONE           MACHINE_TYPE  PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP   STATUS
+instance-sql  us-central1-a  f1-micro                   10.128.0.4   35.194.16.84  RUNNING
+
+~$ gcloud compute instances list --format json
+[
+  {
+    "canIpForward": false,
+    "cpuPlatform": "Intel Sandy Bridge",
+    "creationTimestamp": "2019-02-21T08:57:38.676-08:00",
+    "deletionProtection": false,
+    "description": "",
+    "disks": [
+      {
+        "autoDelete": true,
+        "boot": true,
+        "deviceName": "instance-sql",
+        "guestOsFeatures": [
+          {
+            "type": "VIRTIO_SCSI_MULTIQUEUE"
+          }
+        ],
+        "index": 0,
+        "interface": "SCSI",
+        "kind": "compute#attachedDisk",
+        "licenses": [
+          "https://www.googleapis.com/compute/v1/projects/ubuntu-os-cloud/global/licenses/ubuntu-1404-trusty"
+        ],
+        "mode": "READ_WRITE",
+        "source": "https://www.googleapis.com/compute/v1/projects/chetabahana/zones/us-central1-a/disks/instance-sql",
+        "type": "PERSISTENT"
+      }
+    ],
+    "id": "4843447287751599726",
+    "kind": "compute#instance",
+    "labelFingerprint": "42WmSpB8rSM=",
+    "machineType": "https://www.googleapis.com/compute/v1/projects/chetabahana/zones/us-central1-a/machineTypes/f1-micro",
+    "metadata": {
+      "fingerprint": "I033w7VW8Ic=",
+      "items": [
+        {
+          "key": "enable-oslogin",
+          "value": "TRUE"
+        },
+        {
+          "key": "ssh-keys",
+          "value":      '''
+     '''
+     '''
+        "networkIP": "10.128.0.4",
+        "subnetwork": "https://www.googleapis.com/compute/v1/projects/chetabahana/regions/us-central1/subnetworks/default"
+      }
+    ],
+    "scheduling": {
+      "automaticRestart": true,
+      "onHostMaintenance": "MIGRATE",
+      "preemptible": false
+    },
+    "selfLink": "https://www.googleapis.com/compute/v1/projects/chetabahana/zones/us-central1-c/instances/instance-sql",
+    "serviceAccounts": [
+      {
+        "email": "376585259515-compute@developer.gserviceaccount.com",
+        "scopes": [
+          "https://www.googleapis.com/auth/devstorage.read_only",
+          "https://www.googleapis.com/auth/logging.write",
+          "https://www.googleapis.com/auth/monitoring.write",
+          "https://www.googleapis.com/auth/servicecontrol",
+          "https://www.googleapis.com/auth/service.management.readonly",
+          "https://www.googleapis.com/auth/trace.append"
+        ]
+      }
+    ],
+    "startRestricted": false,
+    "status": "RUNNING",
+    "tags": {
+      "fingerprint": "6smc4R4d39I=",
+      "items": [
+        "http-server",
+        "https-server"
+      ]
+    },
+    "zone": "https://www.googleapis.com/compute/v1/projects/chetabahana/zones/us-central1-c"
+  }
+]
+```
+
+===OS Login===
+Lihat ''[[Enable OS Login|https://cloud.google.com/compute/docs/instances/managing-instance-access#enable_oslogin]]''
+```bash
+~$ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "instance-sql"
+WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [chetabahana]
+```
+
+==Koneksi==
+===Timeout 255===
+```bash
+ssh: connect to host 35.222.19.23 port 22: Connection timed out
+ERROR: (gcloud.compute.ssh) [/usr/bin/ssh] exited with return code [255].
+```
+
+Lihat cara ''[[cek Instant|https://stackoverflow.com/a/49012827/4058484]]''
+```bash
+$ gcloud compute instances describe instance-sql --zone us-central1-c --project chetabahana
+$ gcloud compute instances get-serial-port-output instance-sql --zone us-central1-c --project chetabahana
+$ gcloud compute firewall-rules list --project chetabahana
+$ gcloud compute firewall-rules list --project chetabahana \
+NAME NETWORK DIRECTION PRIORITY ALLOW default-allow-ssh default INGRESS 65534 tcp:22
+$ gcloud compute firewall-rules update --priority 1000 default-allow-ssh
+ERROR: (gcloud.compute.firewall-rules.update) Could not fetch resource:
+ - The resource 'projects/chetabahana/global/firewalls/default-allow-ssh' was not found
+```
+
+===Setel Firewall===
+Lihat ''[[Using Firewall Rules|https://cloud.google.com/vpc/docs/using-firewalls]]'' dan ''[[troubleshooting-ssh|https://cloud.google.com/compute/docs/troubleshooting/troubleshooting-ssh]]''
+```bash
+~$ gcloud compute firewall-rules create default-allow-ssh --allow tcp:22
+Creating firewall...⠧Created [https://www.googleapis.com/compute/v1/projects/chetabahana/global/firewalls/default-allow-ssh].
+Creating firewall...done.
+NAME               NETWORK  DIRECTION  PRIORITY  ALLOW   DENY  DISABLED
+default-allow-ssh  default  INGRESS    1000      tcp:22        False
+```
+
+===Firewall List===
+```bash
+$ gcloud compute firewall-rules list
+NAME                    NETWORK  DIRECTION  PRIORITY  ALLOW                         DENY  DISABLED
+default-allow-http      default  INGRESS    1000      tcp:80                              False
+default-allow-https     default  INGRESS    1000      tcp:443                             False
+default-allow-icmp      default  INGRESS    65534     icmp                                False
+default-allow-internal  default  INGRESS    65534     tcp:0-65535,udp:0-65535,icmp        False
+default-allow-rdp       default  INGRESS    65534     tcp:3389                            False
+default-allow-ssh       default  INGRESS    1000      tcp:22                              False
+mysql-remote-access     default  INGRESS    1000      tcp:3306                            False
+postgres-remote-access  default  INGRESS    1000      tcp:5432                            False
+redis-ingress           default  INGRESS    1000      tcp:6379                            False
+
+~$ gcloud compute firewall-rules describe default-allow-https --format="value(targetTags)"
+https-server
+```
+
+===Scan Ports===
+Lihat ''[[Scan Tutorial|https://nmap.org/book/port-scanning-tutorial.html]]''
+
+```
+~$ sudo apt install nmap
+~$ nmap scanme.nmap.org
+Starting Nmap 7.60 ( https://nmap.org ) at 2019-03-08 07:23 UTC
+Nmap scan report for scanme.nmap.org (45.33.32.156)
+Host is up (0.042s latency).
+Not shown: 995 closed ports
+PORT      STATE    SERVICE
+22/tcp    open     ssh
+25/tcp    filtered smtp
+80/tcp    open     http
+9929/tcp  open     nping-echo
+31337/tcp open     Elite
+
+Nmap done: 1 IP address (1 host up) scanned in 1.91 seconds
+PORT     STATE  SERVICE
+22/tcp   open   ssh
+443/tcp  closed https
+
+```
+Lihat ''[[How to open PORT : 443|https://www.digitalocean.com/community/questions/how-to-open-port-443]]''
+
+===Login Ssh===
+Jika sudah bisa login via ssh, akan tertulis Welcome seperti berikut ini:
+```bash
+onnected, host fingerprint: ssh-rsa 0 XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX
+Welcome to Ubuntu 14.04.5 LTS (GNU/Linux 4.4.0-142-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com/
+
+  System information as of Mon Mar 11 17:28:33 UTC 2019
+
+  System load: 0.16              Memory usage: 10%   Processes:       60
+  Usage of /:  11.8% of 9.81GB   Swap usage:   0%    Users logged in: 0
+
+  Graph this data and manage this system at:
+    https://landscape.canonical.com/
+
+  Get cloud support with Ubuntu Advantage Cloud Guest:
+    http://www.ubuntu.com/business/services/cloud
+
+0 packages can be updated.
+0 updates are security updates.
+
+Your Hardware Enablement Stack (HWE) is supported until April 2019.
+
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+Creating directory '/home/chetabahana_gmail_com'.
+groups: cannot find name for group ID 1107890316
+chetabahana_gmail_com@compute:~$ 
+
+```
+Dengan koneksi ssh seperti ini maka Anda dapat lakukan banyak hal antara lain:
+
+* instalasi, update, atau ubah setelan component
+* ubah atau tambah ukuran booting dan external ''[[Google-Compute-Engine#Disk|disk]]''
+
+===Home===
+Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
+```bash
+~$ sudo cp -r /home/user_gmail_com/. /home/user
+~$ sudo chown -R user:user /home/user
+```
+==Setelan==
+Jika Anda pakai jenis f1-micro dengan US region maka Anda bisa manfaatkan fasilitas [[Google-Compute-Engine#Free|Free Tier]] yaitu 30GB Persistent Disk dan 5GB Snapshot.
+
+===Snapshot===
+Lihat [[Creating persistent disk snapshots|https://cloud.google.com/compute/docs/disks/create-snapshots?hl=in]]
+```
+$ gcloud compute disks snapshot compute
+```
+
+===Cek Disk===
+Pastikan Anda sudah bisa ''[[Google-Compute-Engine#Login_Ssh|koneksi ssh]]'' ke instance jika Anda ingin merubah ''[[disk|https://console.cloud.google.com/compute/disks]]'' Anda. 
+Lihat partisi sbb:
+
+```
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+udev            277M  4.0K  277M   1% /dev
+tmpfs            59M  256K   59M   1% /run
+/dev/sda1        30G  1.3G   27G   5% /
+none            4.0K     0  4.0K   0% /sys/fs/cgroup
+none            5.0M     0  5.0M   0% /run/lock
+none            295M     0  295M   0% /run/shm
+none            100M     0  100M   0% /run/user
+
+$ sudo lsblk
+NAME   MAJ:MIN RM SIZE RO TYPE MOUNTPOINT
+sda      8:0    0  30G  0 disk 
+└─sda1   8:1    0  30G  0 part /
+```
+
+===Resizing===
+Beberapa sistem akan otomatis resizing saat booting. 
+
+JIka belum pernah booting lakukan langkah berikut
+* Tambahkan [[Google-Compute-Engine#Snapshot|Snapshot (Cuplikan)]] sebelum restart
+*  Restart Server
+```
+$ gcloud compute disks snapshot compute
+$ gcloud compute instances stop compute
+$ gcloud compute instances start compute
+```
+Cek welcome
+```
+System load: 0.24              Memory usage: 9%   Processes:       61
+Usage of /:  4.1% of 29.50GB   Swap usage:   0%   Users logged in: 0
+```
+
+===Opsi Lain===
+Selain ''[[tambah atau resize lokal HDD|https://cloud.google.com/compute/docs/disks/add-persistent-disk]]''.ada [[beberapa opsi|https://cloud.google.com/compute/docs/disks/]] yang bisa dilakukan sbb:
+
+* Lokal SSD
+* Zonal HDD atau SSD
+* Regional HDD atau SSD
+* Koneksi dengan [[Cloud Storage|https://cloud.google.com/compute/docs/disks/gcs-buckets]]
+
+Catatan untuk Koneksi dengan Cloud Storage:
+<br><br>
+* Google Cloud Storage adalah opsi penyimpanan yang fleksibel. Bucket dapat diskalakan dan digunakan sebagai penyimpanan objek secara umum termasuk dengan [[Google-App-Engine|Google App Engine]].
+
+* Jika ingin agar bucket yang dipasang berperilaku mirip dengan disk yang persisten, Anda dapat menggunakan ''[[FUSE|https://cloud.google.com/storage/docs/gcs-fuse]]''. Tersedia gratis, tetapi penyimpanan, I/O, dll mengikuti [[Harga Storage|https://cloud.google.com/storage/pricing]].
+
+* Selain komunikasi antara layanan di cloud, kita juga bisa gunakan buket untuk pasang ''[[Kontainer Openshif|https://docs.openshift.com/container-platform/3.11/install_config/configuring_gce.html#configuring-gce-storage_configuring-for-GCE]]'' dari ''[[Ansible|https://www.ansible.com/]]'' yang juga tersedia secara ''[[open source|https://github.com/ansible/ansible]]''.
+
