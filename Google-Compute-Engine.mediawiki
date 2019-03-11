@@ -78,6 +78,14 @@ Untuk koneksi
 * Buat ''[[Akun Layanan|https://cloud.google.com/compute/docs/access/service-accounts]]'' untuk ''[[Akses GCE|https://cloud.google.com/compute/docs/access/granting-access-to-resources]]''
 * Setel ''[[Cakupan|https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#changeserviceaccountandscopes]]'' Akun Layanan ke Izinkan akses penuh ke semua API Cloud
 
+```txt
+gcloud compute --project=chetabahana instances create compute --zone=us-east1-b \
+--machine-type=f1-micro --subnet=default --network-tier=PREMIUM --metadata=enable-oslogin=true \
+--maintenance-policy=MIGRATE --service-account=project-owner@chetabahana.iam.gserviceaccount.com \
+--scopes=https://www.googleapis.com/auth/cloud-platform --tags=http-server \
+--image=ubuntu-1404-trusty-v20190226 --image-project=ubuntu-os-cloud --boot-disk-size=30GB \
+--no-boot-disk-auto-delete --boot-disk-type=pd-standard --boot-disk-device-name=compute
+```
 
 ===Periksa===
 Lihat ''[[Meta Data?|https://cloud.google.com/compute/docs/instances/managing-instance-access]]'' dan ''[[General Tips|https://cloud.google.com/compute/docs/troubleshooting/general-tips#ssherrors]]''
