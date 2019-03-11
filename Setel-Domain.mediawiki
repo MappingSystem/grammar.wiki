@@ -1,7 +1,8 @@
 __TOC__
 
 ==Cek Setelan==
-https://viewdns.info/
+* https://viewdns.info/
+* https://dnsspy.io/scan
 
 Daftarkan aplikasi Anda untuk Google Cloud DNS API di Google Cloud Platform
 Google Cloud Platform memungkinkan Anda untuk mengelola aplikasi dan memantau penggunaan API.
