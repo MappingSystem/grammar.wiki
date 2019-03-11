@@ -66,10 +66,10 @@ Direncanakan mulai Tahun 2019/2020 pelanggan di Indonesia ''[[bisa setel|https:/
 
 * Dari semua region, layanan terlengkap ada di ''[[asia-northeast1 (Tokyo)|https://cloud.google.com/about/locations/?region=asia-pacific#region]]''
 * Free Tier untuk GCE hanya di region us, layanan terlengkap di ''[[us-east1 (South Carolina)|https://cloud.google.com/about/locations/?region=americas#region]]''
-
+Dengan pertimbangan optimasi biaya vs layanan maka untuk projek ini disetel sbb:
 ```txt
-gcloud config set compute/region asia-northeast1
-gcloud config set compute/zone asia-northeast1
+gcloud config set compute/region us-east1
+gcloud config set compute/zone us-east1-b
 ```
 
 ==Langkah Pasang==
