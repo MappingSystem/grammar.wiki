@@ -64,8 +64,9 @@ Catatan:
 ===Pemilihan Region/Zone===
 ```python
 gcloud config set compute/region asia-northeast1
-
 ```
+* Dari semua region, layanan terlengkap ada di ''[[asia-northeast1 (Tokyo)|https://cloud.google.com/about/locations/?region=asia-pacific#region]]''
+* Untuk GCE fasilitas Free Tier hanya untuk region us, layanan terlengkap ada di region ''[[us-east1 )South Carolina)|https://cloud.google.com/about/locations/?region=americas#region]]''
 * Mulai Tahun 2019/2020 pelanggan di Indonesia ''[[bisa setel|https://console.cloud.google.com/compute/settings]]'' region ''[[Jakarta|https://cloud.google.com/compute/docs/regions-zones/#announced]]''.
 
 ==Langkah Pasang==
