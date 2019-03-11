@@ -481,7 +481,7 @@ tcp6       0      0 :::5432       :::*            LISTEN 902/postgres
 Setiap Anda update server atau component sebaiknya Anda cek startup atau booting nya
 
 ===Error NXDOMAIN===
-Stop Instance, tunggu sampai berhenti, lalu start dan konek ke port-1
+Stop Instance, tunggu sampai berhenti, lalu start dan konek ke serial-port
 ```
 $ gcloud compute connect-to-serial-port <nama-instance> --zone=<nama-zone>
 ```
