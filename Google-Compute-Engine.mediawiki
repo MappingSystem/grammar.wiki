@@ -243,7 +243,7 @@ chetabahana_gmail_com@instance:~$
 ```
 Dengan koneksi ssh seperti ini maka Anda dapat lakukan banyak hal antara lain:
 
-* instalasi dan update component
+* instalasi, update, atau ubah setelan component
 * ubah atau tambah ukuran booting  dan external ''[[Google-Compute-Engine#Disk|disk]]''
 
 ===Home===
