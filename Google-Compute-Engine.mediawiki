@@ -244,7 +244,8 @@ chetabahana_gmail_com@instance:~$
 Dengan koneksi ssh seperti ini maka Anda dapat lakukan banyak hal antara lain:
 
 * instalasi, update, atau ubah setelan component
-* ubah atau tambah ukuran booting dan external ''[[Google-Compute-Engine#Disk|
+* ubah atau tambah ukuran booting dan external ''[[Google-Compute-Engine#Disk|disk]]''
+
 ===Home===
 Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
 ```bash
