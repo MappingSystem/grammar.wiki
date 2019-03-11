@@ -381,6 +381,9 @@ Catatan untuk Koneksi dengan Cloud Storage:
 ==Install==
 
 ===Gcloud===
+* [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
+* [[Docker image|https://hub.docker.com/r/google/cloud-sdk/]] with all components of [[Google Cloud SDK|https://github.com/GoogleCloudPlatform/cloud-sdk-docker]]
+
 ```
 gcloud init
 Welcome! This command will take you through the configuration of gcloud.
@@ -465,8 +468,6 @@ $ env
 
 ===Docker===
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
-* [[Authentication methods|https://cloud.google.com/container-registry/docs/advanced-authentication]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
-* [[Docker image|https://hub.docker.com/r/google/cloud-sdk/]] with all components of [[Google Cloud SDK|https://github.com/GoogleCloudPlatform/cloud-sdk-docker]]
 * Docker Dokumentasi: [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
 
 ```
