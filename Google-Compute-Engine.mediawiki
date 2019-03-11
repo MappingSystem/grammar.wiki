@@ -247,7 +247,7 @@ Dengan koneksi ssh seperti ini maka Anda dapat lakukan banyak hal antara lain:
 * ubah atau tambah ukuran booting dan external ''[[Google-Compute-Engine#Disk|disk]]''
 
 ===Snapshot===
-===Cuplikan===
+
 ===Home===
 Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
 ```bash
