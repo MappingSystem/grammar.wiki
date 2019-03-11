@@ -29,12 +29,39 @@ GPU (''[[Graphics Processing Unit|https://en.wikipedia.org/wiki/Graphics_process
 
 ==Instance==
 [[<img src=https://cloud.google.com/vpc/images/private-services-access-sql.svg?hl=in>|https://cloud.google.com/vpc/docs/private-access-options]]
+
 ===Pilih===
+Ada banyak macam server di GCE, kita akan pilih seperti ini
+* Buka situs https://stackoverflow.com/tags
+* Masukkan semua brand server yang ditawarkan
+
+Saat dokumentasi ini dibuat, hasilnya adalah sbb:
+```txt
+ubuntu× 44156
+centos× 10208
+debian× 7686
+redhat× 2821
+fedora× 2139
+windows-server× 739
+coreos× 574
+suse× 430
+mint× 426
+```
+
+Rating paling tinggi adalah brand <code>Ubuntu</code>. Jenis Ubuntu yang ditawarkan juga ada beberapa macam. Kita masukkan lagi ke kotak <code>search tag</code> nya
+```txt
+ubuntu-14.04× 4826
+ubuntu-16.04× 4453
+ubuntu-18.04× 1002
+```
+
+Rating tertinggi adalah ''Ubuntu 14.04''. Jenis ini yang akan lita pilih
+
 ===Pasang===
 Lihat ''[[Tutorial|https://cloud.google.com/community/tutorials/setting-up-postgres]]''
 # Di Cloud Platform Console, buka halaman VM Instances.
 # Klik tombol Buat instance.
-# Atur Nama untuk postgres-tutorial.
+# Beri Nama untuk instance yang sedang dibuat.
 # Di bagian Boot disk, klik Ubah untuk mulai mengonfigurasi disk boot Anda.
 # Di tab gambar prakonfigurasi, pilih Ubuntu 14.04 LTS.
 # Di bagian Tipe disk boot, pilih Disk persisten standar.
