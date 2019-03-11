@@ -261,28 +261,47 @@ Lihat ''[[How to open PORT : 443|https://www.digitalocean.com/community/question
 ===Login Ssh===
 Jika sudah bisa login via ssh, akan tertulis Welcome seperti berikut ini:
 ```bash
-Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-45-generic x86_64)
- * Documentation:  https://help.ubuntu.com
- * Management:     https://landscape.canonical.com
- * Support:        https://ubuntu.com/advantage
-  System information as of Thu Mar  7 15:09:56 UTC 2019
-  System load:  0.08              Processes:           97
-  Usage of /:   33.1% of 9.81GB   Users logged in:     1
-  Memory usage: 68%               IP address for eth0: 10.128.0.4
-  Swap usage:   0%
- * Ubuntu's Kubernetes 1.14 distributions can bypass Docker and use containerd
-   directly, see https://bit.ly/ubuntu-containerd or try it now with
-     snap install microk8s --channel=1.14/beta --classic
+onnected, host fingerprint: ssh-rsa 0 XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX
+Welcome to Ubuntu 14.04.5 LTS (GNU/Linux 4.4.0-142-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com/
+
+  System information as of Mon Mar 11 17:28:33 UTC 2019
+
+  System load: 0.16              Memory usage: 10%   Processes:       60
+  Usage of /:  11.8% of 9.81GB   Swap usage:   0%    Users logged in: 0
+
+  Graph this data and manage this system at:
+    https://landscape.canonical.com/
+
   Get cloud support with Ubuntu Advantage Cloud Guest:
     http://www.ubuntu.com/business/services/cloud
- * Canonical Livepatch is available for installation.
-   - Reduce system reboots and improve kernel security. Activate at:
-     https://ubuntu.com/livepatch
-14 packages can be updated.
-8 updates are security updates.
-Last login: Thu Mar  7 11:35:14 2019 from 173.194.93.97
+
+0 packages can be updated.
+0 updates are security updates.
+
+Your Hardware Enablement Stack (HWE) is supported until April 2019.
+
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+Creating directory '/home/chetabahana_gmail_com'.
 groups: cannot find name for group ID 1107890316
-chetabahana_gmail_com@instance:~$ 
+chetabahana_gmail_com@compute:~$ 
+
 ```
 Dengan koneksi ssh seperti ini maka Anda dapat lakukan banyak hal antara lain:
 
