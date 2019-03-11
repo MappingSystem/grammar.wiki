@@ -30,7 +30,7 @@ GPU (''[[Graphics Processing Unit|https://en.wikipedia.org/wiki/Graphics_process
 ==Instance==
 [[<img src=https://cloud.google.com/vpc/images/private-services-access-sql.svg?hl=in>|https://cloud.google.com/vpc/docs/private-access-options]]
 
-===Pilih===
+===Pilihan===
 Ada banyak macam server di GCE, kita akan pilih seperti ini
 * Buka situs https://stackoverflow.com/tags
 * Masukkan semua brand server yang ditawarkan
