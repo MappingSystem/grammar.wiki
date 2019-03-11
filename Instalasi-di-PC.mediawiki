@@ -126,25 +126,31 @@ docker build -t gcr.io/${PROJECT_ID}/tutorial-app:v1 .
 docker push gcr.io/${PROJECT_ID}/tutorial-app:v1
 ```
 
-===Di Local PC===
-```dos
-gcloud components update
-gcloud components install beta
+===Local PC===
+Install di Windows32
+* Windows 10 Universal C Runtime > [[WindowsUCRT|https://www.microsoft.com/en-us/download/confirmation.aspx?id=50410]]
+* VirtualBox (Old Builds): VirtualBox > [[VirtualBox-5.2.4-119785-Win.exe|https://download.virtualbox.org/virtualbox/5.2.4/VirtualBox-5.2.4-119785-Win.exe]] 
+* Windows Management Framework 4.0 > [[Windows6.1-KB2819745-x86-MultiPkg|https://www.microsoft.com/en-us/download/details.aspx?id=40855]]
+* Installing PowerShell Core on Windows > [[PowerShell-6.1.2-win-x86|https://docs.microsoft.com/en-us/powershell/scripting/install/installing-windows-powershell?view=powershell-6]]
 
-gcloud config set compute/region asia-southeast1
-gcloud config set compute/zone asia-southeast1-a
-gcloud config list
+Run on Powershell 'As Administrator'
+* iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))
+* choco install docker-machine -y
+* docker-machine rm default
+* docker-machine create --driver virtualbox default
+* docker-machine env  
+```
+SET DOCKER_TLS_VERIFY=1<br>
+SET DOCKER_HOST=tcp://192.168.99.100:2376<br>
+SET DOCKER_CERT_PATH=C:\Users\Chetabahana\.docker\machine\machines\default<br>
+SET DOCKER_MACHINE_NAME=default<br>
+SET COMPOSE_CONVERT_WINDOWS_PATHS=true<br><br>
+```
 
-@FOR /f "delims=" %i in ('gcloud config get-value project') DO set PROJECT_ID=%i
-echo %PROJECT_ID%
-echo %SECRET_KEY%
-
-cd C:\Users\Chetabahana\Development\GitHub
-if exist Tutorial-Buka-Toko ( rmdir /s /q Tutorial-Buka-Toko )
-git clone https://github.com/MarketLeader/Tutorial-Buka-Toko --branch Chetabahana --single-branch     
-
-cd Tutorial-Buka-Toko
-python -m pip install -r requirements.txt
+Output:
+```
+* docker-machine version
+* docker-machine.exe version 0.16.0, build 702c267f
 
 docker-machine start default 
 docker-machine env
@@ -160,28 +166,6 @@ docker run --rm -p 8080:8080 gcr.io/%PROJECT_ID%/chetabahana-app:v1.0.0
 
 curl http://localhost:8080
 docker push gcr.io/%PROJECT_ID%/chetabahana-app:v1.0.0
-```
-===Di Cloud Shell===
-```bash
-gcloud config set compute/region asia-southeast1
-gcloud config set compute/zone asia-southeast1-a
-gcloud config list
-
-export PROJECT_ID="$(gcloud config get-value project -q)"
-
-kubectl get deployments --all-namespaces
-kubectl delete deployment chetabahana-web
-
-kubectl run chetabahana-web --image=gcr.io/${PROJECT_ID}/chetabahana-app:v1.0.0 --port 8080  --env="key=value"
-kubectl get pods
-
-kubectl delete service chetabahana-web
-kubectl expose deployment chetabahana-web --type=LoadBalancer --port 80 --target-port 8080
-kubectl get service
-
-kubectl scale deployment chetabahana-web --replicas=3
-kubectl get deployment chetabahana-web
-kubectl get pods
 ```
 
 ==''Referensi''==
