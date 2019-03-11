@@ -346,7 +346,9 @@ sda      8:0    0  30G  0 disk
 ```
 
 ===Resizing===
-Beberapa sistem akan otomatis resizing saat booting. JIka belum pernah booting lakukan langkah berikut
+Beberapa sistem akan otomatis resizing saat booting. 
+
+JIka belum pernah booting lakukan langkah berikut
 * Tambahkan [[Google-Compute-Engine#Snapshot|Snapshot (Cuplikan)]] sebelum restart
 *  Restart Server
 ```
