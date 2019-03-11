@@ -256,7 +256,7 @@ Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-brow
 Jika Anda pakai jenis f1-micro dengan US region maka Anda bisa manfaatkan fasilitas [[Google-Compute-Engine#Free|Free Tier]] yaitu 30GB Persistent Disk dan 5GB Snapshot.
 
 ===Disk===
-Pastikan Anda sudah bisa login dengan ''[[Google-Compute-Engine#Login_Ssh|koneksi ssh]]'' ke instance jika Anda ingin merubah ''[[disk|https://console.cloud.google.com/compute/disks]]'' Anda. Ada beberapa opsi yang bisa dilakukan untuk lakukan perubahan dengan disk Anda.
+Pastikan Anda sudah bisa ''[[Google-Compute-Engine#Login_Ssh|koneksi ssh]]'' ke instance jika Anda ingin merubah ''[[disk|https://console.cloud.google.com/compute/disks]]'' Anda. Ada [[beberapa opsi|https://cloud.google.com/compute/docs/disks/]] yang bisa dilakukan untuk lakukan perubahan dengan disk Anda.
 
 ===Snapshot===
 
