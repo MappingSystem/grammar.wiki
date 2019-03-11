@@ -29,8 +29,8 @@ GPU (''[[Graphics Processing Unit|https://en.wikipedia.org/wiki/Graphics_process
 
 ==Instance==
 [[<img src=https://cloud.google.com/vpc/images/private-services-access-sql.svg?hl=in>|https://cloud.google.com/vpc/docs/private-access-options]]
-===Pilih==
-===Buat===
+===Pilih===
+===Pasang===
 Lihat ''[[Tutorial|https://cloud.google.com/community/tutorials/setting-up-postgres]]''
 # Di Cloud Platform Console, buka halaman VM Instances.
 # Klik tombol Buat instance.
