@@ -487,7 +487,9 @@ $ gcloud compute connect-to-serial-port <nama-instance> --zone=<nama-zone>
 ```
 Cek error berikut
 ```
-instance systemd-resolved[882]: Server returned error NXDOMAIN, mitigating potential DNS violation DVE-2018-0001, retrying transaction with reduced feature level UDP.
+instance systemd-resolved[882]: Server returned error NXDOMAIN, \
+mitigating potential DNS violation DVE-2018-0001, \
+retrying transaction with reduced feature level UDP.
 ```
 
 Ini dikarenakan ada konfigurasi lama yang masih aktif.
