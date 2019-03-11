@@ -79,7 +79,7 @@ Untuk koneksi
 * Setel ''[[Cakupan|https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#changeserviceaccountandscopes]]'' Akun Layanan ke Izinkan akses penuh ke semua API Cloud
 
 ```txt
-gcloud compute --project=chetabahana instances create compute \
+$ gcloud compute --project=chetabahana instances create compute \
 --zone=us-east1-b --subnet=default --network-tier=PREMIUM \
 --machine-type=f1-micro --tags=http-server \
 --metadata=enable-oslogin=true --maintenance-policy=MIGRATE \
@@ -88,6 +88,8 @@ gcloud compute --project=chetabahana instances create compute \
 --image=ubuntu-1404-trusty-v20190226 --image-project=ubuntu-os-cloud \
 --boot-disk-device-name=compute --no-boot-disk-auto-delete \
 --boot-disk-type=pd-standard --boot-disk-size=30GB
+
+$ gcloud compute disks snapshot compute
 ```
 
 ===Periksa===
@@ -308,6 +310,18 @@ Dengan koneksi ssh seperti ini maka Anda dapat lakukan banyak hal antara lain:
 * instalasi, update, atau ubah setelan component
 * ubah atau tambah ukuran booting dan external ''[[Google-Compute-Engine#Disk|disk]]''
 
+===Resize===
+```
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+udev            277M  4.0K  277M   1% /dev
+tmpfs            59M  256K   59M   1% /run
+/dev/sda1        30G  1.3G   27G   5% /
+none            4.0K     0  4.0K   0% /sys/fs/cgroup
+none            5.0M     0  5.0M   0% /run/lock
+none            295M     0  295M   0% /run/shm
+none            100M     0  100M   0% /run/user
+```
 ===Home===
 Lihat cara ''[[ganti nama user|https://cloud.google.com/compute/docs/ssh-in-browser#changing_the_default_username]]''
 ```bash
