@@ -269,7 +269,7 @@ Catatan untuk Koneksi dengan Cloud Storage:
 
 * Jika ingin agar bucket yang dipasang berperilaku mirip dengan disk yang persisten, Anda dapat menggunakan ''[[FUSE|https://cloud.google.com/storage/docs/gcs-fuse]]''. Tersedia gratis, tetapi penyimpanan, I/O, dll mengikuti [[Harga Storage|https://cloud.google.com/storage/pricing]].
 
-
+* Selain komunikasi antara layanan di cloud, kita juga bisa gunakan buket untuk pasang ''[[Kontainer Openshif|https://docs.openshift.com/container-platform/3.11/install_config/configuring_gce.html#configuring-gce-storage_configuring-for-GCE]] untuk dari ''[[Ansible|https://www.ansible.com/]].
 
 
 
