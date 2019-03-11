@@ -62,6 +62,8 @@ Catatan:
 * Di akun kita bisa daftarkan sampai 24 projects, bahkan bisa ''[[request|https://support.google.com/code/contact/project_quota_increase]]'' bila kurang.
 * Khusus Google App Engine (GAE) layanan bersifat regional, hanya untuk ''[[lokasi tertentu|https://cloud.google.com/appengine/docs/locations]]''
 
+===Memilih Region/Zone===
+
 ==Langkah Pasang==
 Berikut kita akan bahas tentang cara pemasangan instalasi di Google Cloud.
 ===Jenis Layanan===
