@@ -304,6 +304,7 @@ Catatan untuk Koneksi dengan Cloud Storage:
 * Selain komunikasi antara layanan di cloud, kita juga bisa gunakan buket untuk pasang ''[[Kontainer Openshif|https://docs.openshift.com/container-platform/3.11/install_config/configuring_gce.html#configuring-gce-storage_configuring-for-GCE]]'' dari ''[[Ansible|https://www.ansible.com/]]'' yang juga tersedia secara ''[[open source|https://github.com/ansible/ansible]]''.
 
 ===Snapshot===
+Lihat [[Creating persistent disk snapshots|https://cloud.google.com/compute/docs/disks/create-snapshots?hl=in]]
 
 ==Install==
 Lihat:
