@@ -467,7 +467,7 @@ $ env
 
 ===Docker===
 * Install on Ubuntu 14.04 LTS[[Ubuntu 14.04 LTS|https://docs.docker.com/cs-engine/1.12/#install-on-ubuntu-1404-lts-or-1604-lts]]
-* [[Docker is automatically configured to start on boot using upstart|https://stackoverflow.com/a/49802878/4058484]]
+* Docker otomatis [[start on boot using upstart|https://stackoverflow.com/a/49802878/4058484]]
 
 ```
 $ sudo apt install docker.io
