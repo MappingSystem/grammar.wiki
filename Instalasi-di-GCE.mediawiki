@@ -382,33 +382,6 @@ Catatan untuk Koneksi dengan Cloud Storage:
 * Metode [[Authentication|https://cloud.google.com/container-registry/docs/advanced-authentication]], Urutan [[gcr-credentials|https://github.com/GoogleCloudPlatform/docker-credential-gcr#gcr-credentials]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
 * Docker Dokumentasi: [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
 
-Alternatif-1: Via [[Application Default Credentials (ADC)|https://cloud.google.com/docs/authentication/production#creating_a_service_account]]
-```
-$ sudo cat <<EOF >> ~/.bashrc
-# enviromment variables for ADC 
-# ref: https://cloud.google.com/docs/authentication/production
-export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.credentials/[FILE_NAME].json"
-EOF
-$ export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.credentials/[FILE_NAME].json"
-$ env
-```
-
-# Alternatif-2: via [[access token|https://cloud.google.com/container-registry/docs/advanced-authentication#access_token]]
-```
-$ gcloud auth print-access-token | docker login -u oauth2accesstoken \
---password-stdin https://[HOSTNAME]
-$ docker login -u oauth2accesstoken -p "$(gcloud auth print-access-token)" \
-https://[HOSTNAME]
-```
-
-# Alternatif-3: via [[JSON key file|https://cloud.google.com/container-registry/docs/advanced-authentication#json_key_file]]
-```
-cat keyfile.json | docker login -u _json_key --password-stdin https://[HOSTNAME]
-docker login -u _json_key -p "$(cat keyfile.json)" https://[HOSTNAME]
-```
-
-# Alternatif-4: via [[Instalasi-di-GCE#Docker|Docker credential helper]]
-
 ===Gcloud===
 
 ```
@@ -480,6 +453,33 @@ gsutil 4.37 \ kubectl 2019.03.01
 WARNING: `gcloud auth login` no longer writes application default credentials.
 If you need to use ADC, see: gcloud auth application-default --help
 ```
+
+Alternatif-1: Via [[Application Default Credentials (ADC)|https://cloud.google.com/docs/authentication/production#creating_a_service_account]]
+```
+$ sudo cat <<EOF >> ~/.bashrc
+# enviromment variables for ADC 
+# ref: https://cloud.google.com/docs/authentication/production
+export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.credentials/[FILE_NAME].json"
+EOF
+$ export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.credentials/[FILE_NAME].json"
+$ env
+```
+
+# Alternatif-2: via [[access token|https://cloud.google.com/container-registry/docs/advanced-authentication#access_token]]
+```
+$ gcloud auth print-access-token | docker login -u oauth2accesstoken \
+--password-stdin https://[HOSTNAME]
+$ docker login -u oauth2accesstoken -p "$(gcloud auth print-access-token)" \
+https://[HOSTNAME]
+```
+
+# Alternatif-3: via [[JSON key file|https://cloud.google.com/container-registry/docs/advanced-authentication#json_key_file]]
+```
+cat keyfile.json | docker login -u _json_key --password-stdin https://[HOSTNAME]
+docker login -u _json_key -p "$(cat keyfile.json)" https://[HOSTNAME]
+```
+
+# Alternatif-4: via [[Instalasi-di-GCE#Docker|Docker credential helper]]
 
 ===Docker===
 * Install on [[Ubuntu 14.04 LTS|https://docs.docker.com/cs-engine/1.12/#install-on-ubuntu-1404-lts-or-1604-lts]]
