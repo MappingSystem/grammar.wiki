@@ -79,6 +79,7 @@ Untuk koneksi
 * Setel ''[[Cakupan|https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#changeserviceaccountandscopes]]'' Akun Layanan ke Izinkan akses penuh ke semua API Cloud
 
 ```txt
+$ gcloud iam service-accounts create project-owner --display-name "project-owner"
 $ gcloud compute --project=chetabahana instances create compute \
 --zone=us-east1-b --subnet=default --network-tier=PREMIUM \
 --machine-type=f1-micro --tags=http-server \
