@@ -465,7 +465,7 @@ $ export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.credentials/[FILE_NAME].jso
 $ env
 ```
 
-# Alternatif-2: via [[access token|https://cloud.google.com/container-registry/docs/advanced-authentication#access_token]]
+Alternatif-2: via [[access token|https://cloud.google.com/container-registry/docs/advanced-authentication#access_token]]
 ```
 $ gcloud auth print-access-token | docker login -u oauth2accesstoken \
 --password-stdin https://[HOSTNAME]
@@ -473,13 +473,13 @@ $ docker login -u oauth2accesstoken -p "$(gcloud auth print-access-token)" \
 https://[HOSTNAME]
 ```
 
-# Alternatif-3: via [[JSON key file|https://cloud.google.com/container-registry/docs/advanced-authentication#json_key_file]]
+Alternatif-3: via [[JSON key file|https://cloud.google.com/container-registry/docs/advanced-authentication#json_key_file]]
 ```
 cat keyfile.json | docker login -u _json_key --password-stdin https://[HOSTNAME]
 docker login -u _json_key -p "$(cat keyfile.json)" https://[HOSTNAME]
 ```
 
-# Alternatif-4: via [[Instalasi-di-GCE#Docker|Docker credential helper]]
+Alternatif-4: via [[Instalasi-di-GCE#Docker|Docker credential helper]]
 
 ===Docker===
 * Install on [[Ubuntu 14.04 LTS|https://docs.docker.com/cs-engine/1.12/#install-on-ubuntu-1404-lts-or-1604-lts]]
