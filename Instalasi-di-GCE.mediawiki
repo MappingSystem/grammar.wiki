@@ -573,19 +573,8 @@ $ echo "https://gcr.io" | docker-credential-gcr get
 $ docker pull gcr.io/chetabahana/saleor
 Using default tag: latest
 latest: Pulling from chetabahana/saleor
-6ae821421a7d: Pull complete 
-759f8891d8a3: Pull complete 
-6e316fa27cc6: Pull complete 
-d8f53da79476: Pull complete 
-f3ee38e94fd7: Pull complete 
-87e96265e96e: Pull complete 
-1b7b9bc897b5: Pull complete 
-75e43e8b6b7c: Pull complete 
-138c623e43f2: Pull complete 
-af69e5b54bbe: Pull complete 
-60ae3f1ab8cf: Pull complete 
-9eae369048c9: Pull complete 
-4fa344079df8: Pull complete 
+..
+..
 0e70bac05ebc: Pull complete 
 72319531ef24: Pull complete 
 Digest: sha256:5fcba6227555ac7f9e743238314b777df0dbad4c27279b8546641f2702e62433
