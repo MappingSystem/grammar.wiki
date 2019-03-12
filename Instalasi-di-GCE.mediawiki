@@ -473,7 +473,10 @@ $ env
 $ sudo apt install docker.io
 $ docker --version
 Docker version 18.06.1-ce, build e68fc7a
+```
 
+Alternatif-1: via Google Cloud
+```
 $ gcloud components install docker-credential-gcr
 All components are up to date.
 
@@ -482,6 +485,12 @@ WARNING: `docker-credential-gcloud` not in system PATH.
 gcloud's Docker credential helper can be configured but it will not work until corrected.
 gcloud credential helpers already registered correctly.
 
+$ echo "https://gcr.io" | docker-credential-gcr get
+{"ServerURL":"","Username":"_dcgcr_1_5_0_token","Secret":"xxx.c.XXxxXX_c-XXxXX-XXxxXX_w"}
+```
+
+Alternatif-2: via Google go
+```
 $ export GOPATH=$HOME/go
 $ sudo apt install golang-go
 $ sudo apt install gccgo-go 
@@ -496,6 +505,18 @@ $ make
 $ sudo mv ./bin/docker-credential-gcr /usr/bin/docker-credential-gcr
 $ gcloud components install docker-credential-gcr
 /home/<your-project>/.docker/config.json configured to use this credential helper for GCR
+```
+
+Alternatif-3: via [[curl -fsSL|https://cloud.google.com/container-registry/docs/advanced-authentication#standalone_docker_credential_helper]]
+```
+$ VERSION=1.5.0
+$ OS=linux  # or "darwin" for OSX, "windows" for Windows.
+$ ARCH=amd64  # or "386" for 32-bit OSs
+$ URL=https://github.com/GoogleCloudPlatform/docker-credential-gcr/releases/download/v
+$ curl -fsSL "${URL}${VERSION}/docker-credential-gcr_${OS}_${ARCH}-${VERSION}.tar.gz" \
+  | tar xz --to-stdout ./docker-credential-gcr > docker-credential-gcr
+$ sudo mv docker-credential-gcr /usr/bin/
+$ sudo chmod +x /usr/bin/docker-credential-gcr
 ```
 
 ===Saleor===
