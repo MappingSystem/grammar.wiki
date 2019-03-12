@@ -586,6 +586,11 @@ latest: Pulling from chetabahana/saleor
 72319531ef24: Pull complete 
 Digest: sha256:5fcba6227555ac7f9e743238314b777df0dbad4c27279b8546641f2702e62433
 Status: Downloaded newer image for gcr.io/chetabahana/saleor:latest
+
+$ docker images
+REPOSITORY                  TAG      IMAGE ID       CREATED       SIZE
+gcr.io/chetabahana/saleor   latest   03c65b553b45   4 weeks ago   619.5 MB
+
 ```
 Run Manual
 ```
