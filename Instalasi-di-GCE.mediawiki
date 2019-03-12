@@ -482,7 +482,7 @@ WARNING: `docker-credential-gcloud` not in system PATH.
 gcloud's Docker credential helper can be configured but it will not work until corrected.
 gcloud credential helpers already registered correctly.
 
-$ export GOPATH=$HOME
+$ export GOPATH=$HOME/go
 $ sudo apt install golang-go
 $ sudo apt install gccgo-go 
 $ go get -u github.com/GoogleCloudPlatform/docker-credential-gcr
