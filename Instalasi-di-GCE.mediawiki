@@ -420,7 +420,8 @@ You can change it by running [gcloud config set compute/zone NAME].
 Your project default Compute Engine region has been set to [us-east1].
 You can change it by running [gcloud config set compute/region NAME].
 ```
-Update
+
+Update di [[Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
 ```bash
 
 $ gcloud --version
