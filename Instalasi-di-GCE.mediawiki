@@ -475,7 +475,7 @@ $ docker --version
 Docker version 18.06.1-ce, build e68fc7a
 ```
 
-Alternatif-1: via Google Cloud
+Alternatif-1: via [[Google Cloud|https://cloud.google.com/container-registry/docs/advanced-authentication#gcloud_as_a_docker_credential_helper]]
 ```
 $ gcloud components install docker-credential-gcr
 All components are up to date.
@@ -489,7 +489,7 @@ $ echo "https://gcr.io" | docker-credential-gcr get
 {"ServerURL":"","Username":"_dcgcr_1_5_0_token","Secret":"xxx.c.XXxxXX_c-XXxXX-XXxxXX_w"}
 ```
 
-Alternatif-2: via Google go
+Alternatif-2: via [[Google go|https://github.com/GoogleCloudPlatform/docker-credential-gcr#gcr-credentials]]
 ```
 $ export GOPATH=$HOME/go
 $ sudo apt install golang-go
