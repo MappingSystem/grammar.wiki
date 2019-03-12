@@ -479,14 +479,6 @@ Alternatif-1: via [[Google Cloud|https://cloud.google.com/container-registry/doc
 ```
 $ gcloud components install docker-credential-gcr
 All components are up to date.
-
-$ gcloud auth configure-docker
-WARNING: `docker-credential-gcloud` not in system PATH.
-gcloud's Docker credential helper can be configured but it will not work until corrected.
-gcloud credential helpers already registered correctly.
-
-$ echo "https://gcr.io" | docker-credential-gcr get
-{"ServerURL":"","Username":"_dcgcr_1_5_0_token","Secret":"xxx.c.XXxxXX_c-XXxXX-XXxxXX_w"}
 ```
 
 Alternatif-2: via [[Google go|https://github.com/GoogleCloudPlatform/docker-credential-gcr#gcr-credentials]]
@@ -517,6 +509,40 @@ $ curl -fsSL "${URL}${VERSION}/docker-credential-gcr_${OS}_${ARCH}-${VERSION}.ta
   | tar xz --to-stdout ./docker-credential-gcr > docker-credential-gcr
 $ sudo mv docker-credential-gcr /usr/bin/
 $ sudo chmod +x /usr/bin/docker-credential-gcr
+```
+Jalankan Credential
+```
+$ docker-credential-gcr help
+Usage: docker-credential-gcr <flags> <subcommand> <subcommand args>
+
+Subcommands:
+        clear            remove all stored credentials
+        commands         list all command names
+        help             describe subcommands and their syntax
+        version          print the version of the binary to stdout
+
+Subcommands for Config:
+        config           configure the credential helper
+        configure-docker  configures the Docker client to use docker-credential-gcr
+
+Subcommands for Docker credential store API:
+        erase            erase any stored credentials for the server specified via stdin
+        get              for the server specified via stdin, return the stored credentials via stdout
+        list             list all stored credentials
+        store            for the specified server, store the credentials provided via stdin
+
+Subcommands for GCR authentication:
+        gcr-login        log in to GCR
+        gcr-logout       log out from GCR
+
+$ gcloud auth configure-docker
+WARNING: `docker-credential-gcloud` not in system PATH.
+gcloud's Docker credential helper can be configured but it will not work until corrected.
+gcloud credential helpers already registered correctly.
+
+$ echo "https://gcr.io" | docker-credential-gcr get
+{"ServerURL":"","Username":"_dcgcr_1_5_0_token","Secret":"xxx.c.XXxxXX_c-XXxXX-XXxxXX_w"}
+
 ```
 
 ===Saleor===
