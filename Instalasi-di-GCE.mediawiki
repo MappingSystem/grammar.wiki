@@ -576,6 +576,7 @@ $ echo "https://gcr.io" | docker-credential-gcr get
 ===Saleor===
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
 Pulling
+* Deploy a [[registry server|https://docs.docker.com/registry/deploying/]]
 ```
 $ docker pull gcr.io/chetabahana/saleor
 Using default tag: latest
@@ -596,7 +597,7 @@ $ docker rmi gcr.io/chetabahana/saleor
 
 ```
 Run Manual
-* Docker file and compose.yaml
+* Gunakan [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]
 * Connect Localhost from [[inside docker|https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach?rq=1]]
 
 ```
