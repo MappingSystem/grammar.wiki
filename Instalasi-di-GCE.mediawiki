@@ -423,7 +423,6 @@ You can change it by running [gcloud config set compute/region NAME].
 Update
 ```bash
 
-
 $ gcloud --version
 Google Cloud SDK 212.0.0 \ alpha/beta/core 2018.08.13 \ bq 2.0.34 \ gsutil 4.33
 
@@ -478,7 +477,8 @@ Docker version 18.06.1-ce, build e68fc7a
 Alternatif-1: via [[Google Cloud|https://cloud.google.com/container-registry/docs/advanced-authentication#gcloud_as_a_docker_credential_helper]]
 ```
 $ gcloud components install docker-credential-gcr
-All components are up to date.
+/home/<your-project>/.docker/config.json configured to use this credential helper for GCR
+
 ```
 
 Alternatif-2: via [[Google go|https://github.com/GoogleCloudPlatform/docker-credential-gcr#gcr-credentials]]
@@ -493,10 +493,7 @@ $ find / -iname "make" 2>/dev/null
 $ sudo apt-get install make
 $ cd $GOPATH/src/github.com/GoogleCloudPlatform/docker-credential-gcr
 $ make
-
 $ sudo mv ./bin/docker-credential-gcr /usr/bin/docker-credential-gcr
-$ gcloud components install docker-credential-gcr
-/home/<your-project>/.docker/config.json configured to use this credential helper for GCR
 ```
 
 Alternatif-3: via [[curl -fsSL|https://cloud.google.com/container-registry/docs/advanced-authentication#standalone_docker_credential_helper]]
