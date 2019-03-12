@@ -63,7 +63,7 @@ ubuntu-18.04 ×1002
 Rating tertinggi adalah ''[[Ubuntu 14.04|http://releases.ubuntu.com/14.04/]]''. Jenis ini yang akan kita pilih
 
 ===Pasang===
-Lihat ''[[Tutorial|https://cloud.google.com/community/tutorials/setting-up-postgres]]''
+Lihat ''[[Creating and Configuring Instances|https://cloud.google.com/container-optimized-os/docs/how-to/create-configure-instance#using_cloud-init]]''
 # Di Cloud Platform Console, buka halaman VM Instances.
 # Klik tombol Buat instance.
 # Beri Nama untuk instance yang sedang dibuat.
@@ -575,7 +575,7 @@ $ echo "https://gcr.io" | docker-credential-gcr get
 
 ===Saleor===
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
-
+Pulling
 ```
 $ docker pull gcr.io/chetabahana/saleor
 Using default tag: latest
@@ -586,7 +586,9 @@ latest: Pulling from chetabahana/saleor
 72319531ef24: Pull complete 
 Digest: sha256:5fcba6227555ac7f9e743238314b777df0dbad4c27279b8546641f2702e62433
 Status: Downloaded newer image for gcr.io/chetabahana/saleor:latest
-
+```
+Run Manual
+```
 $ docker run --rm --env SECRET_KEY=[DJANGO_SECRET_KEY] -p 8000:8000 saleor
 uwsgi socket 0 bound to TCP address :8000 fd 3
 *** uWSGI is running in multiple interpreter mode ***
@@ -595,6 +597,35 @@ spawned uWSGI worker 1 (pid: 8, cores: 1)
 spawned uWSGI worker 2 (pid: 9, cores: 1)
 spawned uWSGI worker 3 (pid: 10, cores: 1)
 spawned uWSGI worker 4 (pid: 11, cores: 1)
+```
+Run as Service via [[cloud-configs|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance#starting_a_docker_container_via_cloud-config]]
+```
+#cloud-configs
+
+users:
+- name: cloudservice
+  uid: 2000
+
+write_files:
+- path: /etc/systemd/system/cloudservice.service
+  permissions: 0644
+  owner: root
+  content: |
+    [Unit]
+    Description=Start a simple docker container
+    Wants=gcr-online.target
+    After=gcr-online.target
+
+    [Service]
+    Environment="HOME=/home/cloudservice"
+    ExecStartPre=/usr/bin/docker-credential-gcr configure-docker
+    ExecStart=/usr/bin/docker run --rm -u 2000 --name=saleor gcr.io/chetabahana/saleor 8000
+    ExecStop=/usr/bin/docker stop mycloudservice
+    ExecStopPost=/usr/bin/docker rm mycloudservice
+
+runcmd:
+- systemctl daemon-reload
+- systemctl start cloudservice.service
 ```
 
 ==''Referensi''==
