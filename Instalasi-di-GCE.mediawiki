@@ -524,7 +524,8 @@ Subcommands for Config:
 
 Subcommands for Docker credential store API:
         erase            erase any stored credentials for the server specified via stdin
-        get              for the server specified via stdin, return the stored credentials via stdout
+        get              for the server specified via stdin, return the stored credentials 
+                         via stdout
         list             list all stored credentials
         store            for the specified server, store the credentials provided via stdin
 
