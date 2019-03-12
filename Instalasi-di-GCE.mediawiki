@@ -80,6 +80,11 @@ Untuk koneksi
 
 ```txt
 $ gcloud iam service-accounts create project-owner --display-name "project-owner"
+$ gcloud projects add-iam-policy-binding chetabahana --role roles/project.owner \
+--member serviceAccount:project-owner@chetabahana.iam.gserviceaccount.com
+$ gcloud iam service-accounts keys create key.json \
+--iam-account project-owner@chetabahana.iam.gserviceaccount.com
+
 $ gcloud compute --project=chetabahana instances create compute \
 --zone=us-east1-b --subnet=default --network-tier=PREMIUM \
 --machine-type=f1-micro --tags=http-server \
