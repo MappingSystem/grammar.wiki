@@ -600,9 +600,18 @@ Run Manual
 * Gunakan [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]
 * Connect Localhost from [[inside docker|https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach?rq=1]]
 
+Tambahkan Nilai Variable Lingkungan ke dalam File
 ```
-$ docker run  -p 8000:8000 --rm --env SECRET_KEY=[DJANGO_SECRET_KEY] \
-  --restart=always --user saleor:saleor saleor 
+$ cat <<EOF >>~/.docker/common.env
+SECRET_KEY=[DJANGO_SECRET_KEY]
+EOF
+$ sudo nano ~/.docker/common.env
+```
+
+Jalankan Kontainer untuk Image
+```
+$ docker run --rm -p 8000:8000 --user saleor:saleor --restart=unless-stopped \
+--env-file ~/.docker/common.env gcr.io/chetabahana/saleor:latest 
 
 [uWSGI] getting INI configuration from /app/saleor/wsgi/uwsgi.ini
 [uwsgi-static] added mapping for /static => /app/static
@@ -637,15 +646,33 @@ spawned uWSGI worker 1 (pid: 9, cores: 1)
 spawned uWSGI worker 2 (pid: 10, cores: 1)
 spawned uWSGI worker 3 (pid: 11, cores: 1)
 spawned uWSGI worker 4 (pid: 12, cores: 1)
+```
 
-sudo netstat -plnt
+Buka shell bay. Cek running service:  
+```
+$ sudo netstat -plnt
 Active Internet connections (only servers)
 Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
 tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      1526/sshd
 tcp6       0      0 :::22                   :::*                    LISTEN      1526/sshd
 tcp6       0      0 :::8000                 :::*                    LISTEN      1725/docker-proxy
-
 ```
+
+List container
+```
+$ docker ps
+CONTAINER ID IMAGE  COMMAND                CREATED      STATUS      PORTS                  NAMES 
+7b6f445c1c6f saleor "uwsgi --ini /app/sal" 12 hours ago Up 11 hours 0.0.0.0:8000->8000/tcp lonely_bartik
+```
+
+List image
+```
+docker images
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+saleor              latest              03c65b553b45        4 weeks ago         619.5 MB
+```
+
+
 Run as Service via [[cloud-configs|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance#starting_a_docker_container_via_cloud-config]]
 ```
 #cloud-configs
