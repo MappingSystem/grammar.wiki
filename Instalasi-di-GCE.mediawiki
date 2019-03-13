@@ -644,10 +644,9 @@ Deleted: sha256:0a07e81f5da36e4cd6c89d9bc3af643345e56bb2ed74cc8772e42ec0d393aee3
 ```
 
 ===Paket===
-* [[Docker-compose|https://docs.getsaleor.com/en/latest/customization/docker.html]]: Cara [[install|https://docs.docker.com/compose/install/]] dan [[pakai|https://docs.docker.com/compose/gettingstarted/]]
-* Saleor: [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]
-
 Install docker-compose
+* [[Docker-compose|https://docs.getsaleor.com/en/latest/customization/docker.html]]: Cara [[install|https://docs.docker.com/compose/install/]] dan [[pakai|https://docs.docker.com/compose/gettingstarted/]]
+
 ```
 $ sudo curl -L "https://github.com/docker/compose/releases/download/1.23.2/\
 docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
@@ -657,6 +656,8 @@ docker-compose version 1.23.2, build 1110ad01
 ```
 
 Install paket
+* Saleor: [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]m dan [[docker-compose.override.yml|https://github.com/mirumee/saleor/blob/master/docker-compose.override.yml]]
+
 ```
 $ wget -c https://github.com/mirumee/saleor/archive/demo/2.4.0.tar.gz && \
 tar -xzf 2.4.0.tar.gz && cd saleor-demo-2.4.0
