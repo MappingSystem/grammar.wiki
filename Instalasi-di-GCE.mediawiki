@@ -457,7 +457,8 @@ $ OS=linux  # or "darwin" for OSX, "windows" for Windows.
 $ ARCH=amd64  # or "386" for 32-bit OSs
 $ URL=https://github.com/GoogleCloudPlatform/docker-credential-gcr/releases/download/v
 $ curl -fsSL "${URL}${VERSION}/docker-credential-gcr_${OS}_${ARCH}-${VERSION}.tar.gz" \
-  | tar xz --to-stdout ./docker-credential-gcr > docker-credential-gcr
+  | tar xz --to-stdout ./docker-credential-gcr \
+  > ~/docker-credential-gcr && chmod +x ~/docker-credential-gcr
 $ sudo mv docker-credential-gcr /usr/bin/
 $ sudo chmod +x /usr/bin/docker-credential-gcr
 ```
@@ -657,15 +658,13 @@ docker-compose version 1.23.2, build 1110ad01
 
 Install paket
 ```
-$ docker ps
-CONTAINER ID IMAGE  COMMAND                PORTS                  NAMES 
-7b6f445c1c6f saleor "uwsgi --ini /app/sal" 0.0.0.0:8000->8000/tcp lonely_bartik
-$ docker stop 7b6f445c1c6f
-7b6f445c1c6f
-
-$ curl -fsSL "https://github.com/mirumee/saleor/archive/demo/2.4.0.tar.gz" \
-  | tar xz --to-stdout ./saleor-2.4.0 > saleor-2.4.0 && cd saleor-2.4.0
-
+$ wget -c https://github.com/mirumee/saleor/archive/demo/2.4.0.tar.gz && \
+tar -xzf 2.4.0.tar.gz && cd saleor-demo-2.4.0
+~/saleor-demo-2.4.0$ docker-compose build
+~/saleor-demo-2.4.0$ docker-compose run --rm web python3 manage.py migrate
+~/saleor-demo-2.4.0$ docker-compose run --rm web python3 manage.py collectstatic
+~/saleor-demo-2.4.0$ docker-compose run --rm web python3 manage.py populatedb --createsuperuser
+~/saleor-demo-2.4.0$ docker-compose up
 ```
 
 ==''Referensi''==
