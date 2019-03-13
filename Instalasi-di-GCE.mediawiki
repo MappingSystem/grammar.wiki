@@ -663,7 +663,9 @@ CONTAINER ID IMAGE  COMMAND                PORTS                  NAMES
 $ docker stop 7b6f445c1c6f
 7b6f445c1c6f
 
-https://github.com/mirumee/saleor/archive/demo/2.4.0.tar.gz
+$ curl -fsSL "https://github.com/mirumee/saleor/archive/demo/2.4.0.tar.gz" \
+  | tar xz --to-stdout ./saleor-2.4.0 > saleor-2.4.0 && cd saleor-2.4.0
+
 ```
 
 ==''Referensi''==
