@@ -630,7 +630,7 @@ spawned uWSGI worker 4 (pid: 12, cores: 1)
 Buka shell baru.<br>
 Cek running service:  
 ```
-$ netstat -plnt
+$ sudo netstat -plnt
 Active Internet connections (only servers)
 Proto Recv-Q Send-Q Local Address Foreign Address State  PID/Program name
 tcp        0      0 0.0.0.0:22    0.0.0.0:*       LISTEN 1526/sshd
@@ -654,10 +654,20 @@ CONTAINER ID IMAGE  COMMAND                PORTS                  NAMES
 
 Shell kedalam container
 ```
-$ docker exec -it lonely_bartik /bin/bash
-saleor@id:/app# which python
-/usr/bin/python3
-saleor@id:exit
+$ docker exec -it 7b6f445c1c6f /bin/bash
+saleor@7b6f445c1c6f:/app$ ls
+CHANGELOG.md          Procfile                     deployment         manage.py          
+requirements_dev.txt  static                       tslint.json        Dockerfile    
+README.md             docker-compose.override.yml  media              runtime.txt
+templates             webpack-bundle.json          LICENSE            apollo.config.js
+docker-compose.yml    package-lock.json  saleor    tests              webpack.config.js
+Pipfile               app.json                     docs               package.json       
+scripts               tox.ini                      webpack.d.ts       Pipfile.lock  
+common.env            locale                       requirements.txt   setup.cfg             
+tsconfig.json
+
+saleor@7b6f445c1c6f:/app$ python --version
+Python 3.6.8
 ```
 
 Stop dan delete container/image
