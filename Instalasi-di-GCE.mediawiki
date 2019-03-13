@@ -575,30 +575,9 @@ $ echo "https://gcr.io" | docker-credential-gcr get
 ```
 
 ===Saleor===
-* Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
-* Deploy a [[registry server|https://docs.docker.com/registry/deploying/]]
-
-Pulling
-```
-$ docker pull gcr.io/chetabahana/saleor
-Using default tag: latest
-latest: Pulling from chetabahana/saleor
-..
-..
-0e70bac05ebc: Pull complete 
-72319531ef24: Pull complete 
-Digest: sha256:5fcba6227555ac7f9e743238314b777df0dbad4c27279b8546641f2702e62433
-Status: Downloaded newer image for gcr.io/chetabahana/saleor:latest
-
-$ docker images
-REPOSITORY                  TAG      IMAGE ID       CREATED       SIZE
-gcr.io/chetabahana/saleor   latest   03c65b553b45   4 weeks ago   619.5 MB
-```
-
-Tambahkan Nilai Variable Lingkungan ke dalam File
+Tambahkan Nilai Variable Lingkungan
 * Gunakan [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]
 * Connect Localhost from [[inside docker|https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach?rq=1]]
-
 ```
 $ cat <<EOF >>~/.docker/common.env
 SECRET_KEY=[DJANGO_SECRET_KEY]
@@ -607,6 +586,8 @@ $ sudo nano ~/.docker/common.env
 ```
 
 Jalankan Kontainer
+* Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
+* Deploy a [[registry server|https://docs.docker.com/registry/deploying/]]
 ```
 $ docker run --rm -p 8000:8000 --user saleor:saleor --restart=unless-stopped \
 --env-file ~/.docker/common.env gcr.io/chetabahana/saleor:latest 
@@ -657,12 +638,39 @@ tcp6       0      0 :::22         :::*            LISTEN 1526/sshd
 tcp6       0      0 :::8000       :::*            LISTEN 1725/docker-proxy
 ```
 
+List Image
+```
+$ docker images
+REPOSITORY                  TAG      IMAGE ID       CREATED       SIZE
+gcr.io/chetabahana/saleor   latest   03c65b553b45   4 weeks ago   619.5 MB
+```
+
 List container
 ```
 $ docker ps
 CONTAINER ID IMAGE  COMMAND                PORTS                  NAMES 
 7b6f445c1c6f saleor "uwsgi --ini /app/sal" 0.0.0.0:8000->8000/tcp lonely_bartik
 ```
+
+Stop dan delete container/image
+```
+$ docker stop 7b6f445c1c6f
+7b6f445c1c6f
+
+$ docker rm 7b6f445c1c6f
+7b6f445c1c6f
+
+$ docker rmi gcr.io/chetabahana/saleor
+Untagged: gcr.io/chetabahana/saleor:latest
+Deleted: sha256:03c65b553b455bb7f1b7b15c02d17ea8172b3b062d32ec1636fd76d6dff99f47
+Deleted: sha256:021acbd51ad6a477eb3d9af7cf8b17d5ea5fc0c65618fec33ece7f1b0d283f1e
+..
+..
+Deleted: sha256:82390739c0ae496a11a303d8dd90354e95026f6eff294abb7002ee75ac1da04e
+Deleted: sha256:0a07e81f5da36e4cd6c89d9bc3af643345e56bb2ed74cc8772e42ec0d393aee3
+
+```
+
 
 ==''Referensi''==
 * [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
