@@ -509,7 +509,7 @@ Jalankan Kontainer
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
 * Deploy a [[registry server|https://docs.docker.com/registry/deploying/]]
 ```
-$ docker run --rm -p 8000:8000 --user saleor:saleor --restart=unless-stopped \
+$ docker run --rm -p 8000:8000 --user saleor:saleor --restart unless-stopped \
 --env-file ~/.docker/common.env gcr.io/chetabahana/saleor:latest 
 
 [uWSGI] getting INI configuration from /app/saleor/wsgi/uwsgi.ini
