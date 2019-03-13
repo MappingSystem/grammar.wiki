@@ -173,11 +173,127 @@ beta_settings:
 ```
 
 ==Database==
-Koneksi ke Database bisa dilakukan secara langsung maupun dilakukan via Cloud Proxy seperti terlihat di bagan berikut.
 
+===Cloud SQL===
+
+Untuk jalankan Cloud SQL perlu Aktifkan ''[[Billing|https://console.cloud.google.com/project/_/settings]]'' dan ''[[SQL Admin API|https://console.cloud.google.com/flows/enableapi]]''
+
+```bash
+$ gcloud sql connect instance-postgres --user=saleor
+saleor >\q
+$ gcloud sql instances describe instance-postgres
+backendType: SECOND_GEN
+connectionName: chetabahana:us-central1:instance-postgres
+databaseVersion: POSTGRES_9_6
+etag: 326a754445644907a9c2fc3954599c801ffbdd802bab1fadcefadcc5ad3045ce
+gceZone: us-central1-c
+instanceType: CLOUD_SQL_INSTANCE
+ipAddresses:
+- ipAddress: 10.59.224.3
+  type: PRIVATE
+kind: sql#instance
+name: instance-postgres
+project: chetabahana
+region: us-central1
+selfLink: https://www.googleapis.com/sql/v1beta4/projects/chetabahana/instances/
+instance-postgres
+serverCaCert:
+  cert: |-
+    -----BEGIN CERTIFICATE-----
+    ...
+    ...
+    -----END CERTIFICATE-----
+  certSerialNumber: '0'
+  commonName: C=US,O=Google\, Inc,CN=Google Cloud SQL Server CA
+  createTime: '2019-02-25T18:07:19.716000+00:00'
+  expirationTime: '2029-02-22T18:08:19.716000+00:00'
+  instance: instance-postgres
+  kind: sql#sslCert
+  sha1Fingerprint: c1eb9bca950838b0fa8474211f80d5f2142866c9
+serviceAccountEmailAddress: hvbaq25vvnfp5bh2caeedqanyq@speckle-umbrella-pg-8.iam
+.gserviceaccount.com
+settings:
+  activationPolicy: NEVER
+  availabilityType: ZONAL
+  backupConfiguration:
+    binaryLogEnabled: false
+    enabled: true
+    kind: sql#backupConfiguration
+    replicationLogArchivingEnabled: false
+    startTime: 23:00
+  dataDiskSizeGb: '10'
+  dataDiskType: PD_SSD
+  ipConfiguration:
+    ipv4Enabled: false
+    privateNetwork: projects/chetabahana/global/networks/default
+  kind: sql#settings
+  locationPreference:
+    kind: sql#locationPreference
+    zone: us-central1-c
+  maintenanceWindow:
+    day: 0
+    hour: 0
+    kind: sql#maintenanceWindow
+  pricingPlan: PER_USE
+  replicationType: SYNCHRONOUS
+  settingsVersion: '14'
+  storageAutoResize: true
+  storageAutoResizeLimit: '0'
+  tier: db-custom-1-3840
+  userLabels:
+    component: database
+state: RUNNABLE
+```
+Lihat ''[[Connecting from App Engine|https://cloud.google.com/sql/docs/postgres/connect-app-engine#connecting_the_flexible_environment_to]]''. Supaya GAE Flexible bisa connect via localhost <code>127.0.0.1:5243</code>, copy dan isikan nilai <code>connectionName</code> di atas ke  <code>app.yaml</code> sbb:
+```bash
+beta_settings:
+  cloud_sql_instances: chetabahana:us-central1:instance-postgres=tcp:5432
+```
+
+Privat/Publik IP
+```bash
+$ gcloud sql connect instance-postgres
+Whitelisting your IP for incoming connection for 5 minutes...done.
+ERROR: (gcloud.sql.connect) It seems your client does not have ipv6 connectivity and the database instance does not have an ipv4 address. Please request an ipv4 address for this database instance.
+```
+Selajutnya Instance kita "Muat Ulang" lalu kita Aktifkan Public IP dan pilih jaringan yang muncul
+```bash
+sql connect at time 2019-02-26 10:42:41.811213+00:00
+```
+
+Simpan perubahan dan ulang koneksi
+```bash
+~$ gcloud sql connect instance-postgres
+Whitelisting your IP for incoming connection for 5 minutes...done.
+Connecting to database with SQL user [postgres].Password for user postgres:
+psql (9.6.10)
+SSL connection (protocol: TLSv1.2, cipher: ECDHE-RSA-AES128-GCM-SHA256, bits: 128, compression: off)
+Type "help" for help.
+postgres=> \q
+
+~$ gcloud sql connect instance-postgres --user=saleor
+Whitelisting your IP for incoming connection for 5 minutes...done.
+Connecting to database with SQL user [saleor].Password for user saleor:
+psql: FATAL:  database "saleor" does not exist
+
+```
+Tes Koneksi
+Koneksi ke Database bisa dilakukan secara langsung maupun dilakukan via Cloud Proxy seperti terlihat di bagan berikut.
 [[<img src=https://cloud.google.com/sql/images/proxyconnection.svg>|https://cloud.google.com/sql/docs/postgres/sql-proxy]]
 
-===GCE===
+```bash
+get https://dl.google.com/cloudsql/cloud_sql_proxy.linux.amd64 -O cloud_sql_proxy
+chmod +x cloud_sql_proxy
+./cloud_sql_proxy -instances="chetabahana:us-central1:instance-postgres"=tcp:5432
+
+virtualenv env
+source env/bin/activate
+pip install -r requirements.txt
+
+psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
+```
+
+===Opsi GCE===
 Lihat [[install-and-use-postgresql|https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-16-04]]
 ```bash
 (.venv) ~/MYAPP$ sudo apt-get update
@@ -277,123 +393,8 @@ Running migrations:
 ```
 
 
-===Cloud SQL===
-Untuk jalankan Cloud SQL perlu Aktifkan ''[[Billing|https://console.cloud.google.com/project/_/settings]]'' dan ''[[SQL Admin API|https://console.cloud.google.com/flows/enableapi]]''
-
-```bash
-$ gcloud sql connect instance-postgres --user=saleor
-saleor >\q
-$ gcloud sql instances describe instance-postgres
-backendType: SECOND_GEN
-connectionName: chetabahana:us-central1:instance-postgres
-databaseVersion: POSTGRES_9_6
-etag: 326a754445644907a9c2fc3954599c801ffbdd802bab1fadcefadcc5ad3045ce
-gceZone: us-central1-c
-instanceType: CLOUD_SQL_INSTANCE
-ipAddresses:
-- ipAddress: 10.59.224.3
-  type: PRIVATE
-kind: sql#instance
-name: instance-postgres
-project: chetabahana
-region: us-central1
-selfLink: https://www.googleapis.com/sql/v1beta4/projects/chetabahana/instances/
-instance-postgres
-serverCaCert:
-  cert: |-
-    -----BEGIN CERTIFICATE-----
-    ...
-    ...
-    -----END CERTIFICATE-----
-  certSerialNumber: '0'
-  commonName: C=US,O=Google\, Inc,CN=Google Cloud SQL Server CA
-  createTime: '2019-02-25T18:07:19.716000+00:00'
-  expirationTime: '2029-02-22T18:08:19.716000+00:00'
-  instance: instance-postgres
-  kind: sql#sslCert
-  sha1Fingerprint: c1eb9bca950838b0fa8474211f80d5f2142866c9
-serviceAccountEmailAddress: hvbaq25vvnfp5bh2caeedqanyq@speckle-umbrella-pg-8.iam
-.gserviceaccount.com
-settings:
-  activationPolicy: NEVER
-  availabilityType: ZONAL
-  backupConfiguration:
-    binaryLogEnabled: false
-    enabled: true
-    kind: sql#backupConfiguration
-    replicationLogArchivingEnabled: false
-    startTime: 23:00
-  dataDiskSizeGb: '10'
-  dataDiskType: PD_SSD
-  ipConfiguration:
-    ipv4Enabled: false
-    privateNetwork: projects/chetabahana/global/networks/default
-  kind: sql#settings
-  locationPreference:
-    kind: sql#locationPreference
-    zone: us-central1-c
-  maintenanceWindow:
-    day: 0
-    hour: 0
-    kind: sql#maintenanceWindow
-  pricingPlan: PER_USE
-  replicationType: SYNCHRONOUS
-  settingsVersion: '14'
-  storageAutoResize: true
-  storageAutoResizeLimit: '0'
-  tier: db-custom-1-3840
-  userLabels:
-    component: database
-state: RUNNABLE
-```
-Lihat ''[[Connecting from App Engine|https://cloud.google.com/sql/docs/postgres/connect-app-engine#connecting_the_flexible_environment_to]]''. Supaya GAE Flexible bisa connect via localhost <code>127.0.0.1:5243</code>, copy dan isikan nilai <code>connectionName</code> di atas ke  <code>app.yaml</code> sbb:
-```bash
-beta_settings:
-  cloud_sql_instances: chetabahana:us-central1:instance-postgres=tcp:5432
-```
-
-Privat/Publik IP
-```bash
-$ gcloud sql connect instance-postgres
-Whitelisting your IP for incoming connection for 5 minutes...done.
-ERROR: (gcloud.sql.connect) It seems your client does not have ipv6 connectivity and the database instance does not have an ipv4 address. Please request an ipv4 address for this database instance.
-```
-Selajutnya Instance kita "Muat Ulang" lalu kita Aktifkan Public IP dan pilih jaringan yang muncul
-```bash
-sql connect at time 2019-02-26 10:42:41.811213+00:00
-```
-Simpan perubahan dan ulang koneksi
-```bash
-~$ gcloud sql connect instance-postgres
-Whitelisting your IP for incoming connection for 5 minutes...done.
-Connecting to database with SQL user [postgres].Password for user postgres:
-psql (9.6.10)
-SSL connection (protocol: TLSv1.2, cipher: ECDHE-RSA-AES128-GCM-SHA256, bits: 128, compression: off)
-Type "help" for help.
-postgres=> \q
-
-~$ gcloud sql connect instance-postgres --user=saleor
-Whitelisting your IP for incoming connection for 5 minutes...done.
-Connecting to database with SQL user [saleor].Password for user saleor:
-psql: FATAL:  database "saleor" does not exist
-
-```
-Tes Koneksi
-Lihat ''[[|]]''
-```bash
-get https://dl.google.com/cloudsql/cloud_sql_proxy.linux.amd64 -O cloud_sql_proxy
-chmod +x cloud_sql_proxy
-./cloud_sql_proxy -instances="chetabahana:us-central1:instance-postgres"=tcp:5432
-
-virtualenv env
-source env/bin/activate
-pip install -r requirements.txt
-
-psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
-```
-
-
 ==Debug Instance==
+
 ===Enable Debug===
 Lihat ''[[Debugging an Instance|https://cloud.google.com/appengine/docs/flexible/python/debugging-an-instance]]'' (Hanya bekerja pada type ''[[GAE Flexible|https://cloud.google.com/sdk/gcloud/reference/app/instances/enable-debug]]'').
 ```bash
