@@ -537,6 +537,7 @@ $ curl -fsSL "${URL}${VERSION}/docker-credential-gcr_${OS}_${ARCH}-${VERSION}.ta
 $ sudo mv docker-credential-gcr /usr/bin/
 $ sudo chmod +x /usr/bin/docker-credential-gcr
 ```
+
 Jalankan Credential
 ```
 $ docker-credential-gcr help
@@ -575,8 +576,9 @@ $ echo "https://gcr.io" | docker-credential-gcr get
 
 ===Saleor===
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
-Pulling
 * Deploy a [[registry server|https://docs.docker.com/registry/deploying/]]
+
+Pulling
 ```
 $ docker pull gcr.io/chetabahana/saleor
 Using default tag: latest
@@ -591,16 +593,12 @@ Status: Downloaded newer image for gcr.io/chetabahana/saleor:latest
 $ docker images
 REPOSITORY                  TAG      IMAGE ID       CREATED       SIZE
 gcr.io/chetabahana/saleor   latest   03c65b553b45   4 weeks ago   619.5 MB
-
-$ docker tag gcr.io/chetabahana/saleor saleor
-$ docker rmi gcr.io/chetabahana/saleor
-
 ```
-Run Manual
+
+Tambahkan Nilai Variable Lingkungan ke dalam File
 * Gunakan [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]
 * Connect Localhost from [[inside docker|https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach?rq=1]]
 
-Tambahkan Nilai Variable Lingkungan ke dalam File
 ```
 $ cat <<EOF >>~/.docker/common.env
 SECRET_KEY=[DJANGO_SECRET_KEY]
@@ -608,7 +606,7 @@ EOF
 $ sudo nano ~/.docker/common.env
 ```
 
-Jalankan Kontainer untuk Image
+Jalankan Kontainer
 ```
 $ docker run --rm -p 8000:8000 --user saleor:saleor --restart=unless-stopped \
 --env-file ~/.docker/common.env gcr.io/chetabahana/saleor:latest 
@@ -648,7 +646,8 @@ spawned uWSGI worker 3 (pid: 11, cores: 1)
 spawned uWSGI worker 4 (pid: 12, cores: 1)
 ```
 
-Buka shell bay. Cek running service:  
+Buka shell baru.<br>
+Cek running service:  
 ```
 $ sudo netstat -plnt
 Active Internet connections (only servers)
@@ -663,44 +662,6 @@ List container
 $ docker ps
 CONTAINER ID IMAGE  COMMAND                PORTS                  NAMES 
 7b6f445c1c6f saleor "uwsgi --ini /app/sal" 0.0.0.0:8000->8000/tcp lonely_bartik
-```
-
-List image
-```
-docker images
-REPOSITORY TAG    IMAGE ID     CREATED     SIZE
-saleor     latest 03c65b553b45 4 weeks ago 619.5 MB
-```
-
-
-Run as Service via [[cloud-configs|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance#starting_a_docker_container_via_cloud-config]]
-```
-#cloud-configs
-
-users:
-- name: cloudservice
-  uid: 2000
-
-write_files:
-- path: /etc/systemd/system/cloudservice.service
-  permissions: 0644
-  owner: root
-  content: |
-    [Unit]
-    Description=Start a simple docker container
-    Wants=gcr-online.target
-    After=gcr-online.target
-
-    [Service]
-    Environment="HOME=/home/cloudservice"
-    ExecStartPre=/usr/bin/docker-credential-gcr configure-docker
-    ExecStart=/usr/bin/docker run --rm -u 2000 --name=saleor gcr.io/chetabahana/saleor 8000
-    ExecStop=/usr/bin/docker stop mycloudservice
-    ExecStopPost=/usr/bin/docker rm mycloudservice
-
-runcmd:
-- systemctl daemon-reload
-- systemctl start cloudservice.service
 ```
 
 ==''Referensi''==
