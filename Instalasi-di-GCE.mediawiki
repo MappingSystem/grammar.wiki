@@ -663,7 +663,8 @@ tar -xzf 2.4.0.tar.gz && cd saleor-demo-2.4.0
 ~/saleor-demo-2.4.0$ docker-compose build
 ~/saleor-demo-2.4.0$ docker-compose run --rm web python3 manage.py migrate
 ~/saleor-demo-2.4.0$ docker-compose run --rm web python3 manage.py collectstatic
-~/saleor-demo-2.4.0$ docker-compose run --rm web python3 manage.py populatedb --createsuperuser
+~/saleor-demo-2.4.0$ docker-compose run --rm web python3 manage.py populatedb
+~/saleor-demo-2.4.0$ docker-compose run --rm web python3 manage.py reatesuperuser
 ~/saleor-demo-2.4.0$ docker-compose up
 ```
 
