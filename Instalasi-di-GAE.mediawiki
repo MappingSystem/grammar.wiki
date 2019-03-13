@@ -293,7 +293,7 @@ pip install -r requirements.txt
 psql "host=127.0.0.1 sslmode=disable user=saleor dbname=saleor"
 ```
 
-===Opsi GCE===
+===Opsi via GCE===
 Lihat [[install-and-use-postgresql|https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-16-04]]
 ```bash
 (.venv) ~/MYAPP$ sudo apt-get update
@@ -420,7 +420,7 @@ Setelah semua OK kembalikan ke normal
 $ gcloud app instances disable-debug
 ```
 
-===Akses SSH===
+===Akses via SSH===
 Akses SSH di ''[[Halaman Instance|https://console.cloud.google.com/appengine/instances]]'', pilih servisnya. 
 ```bash
 chetabahana_gmail_com@aef-product-v1--3-39p9:~$ sudo docker ps
