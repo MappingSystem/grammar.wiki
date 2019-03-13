@@ -643,7 +643,7 @@ Deleted: sha256:0a07e81f5da36e4cd6c89d9bc3af643345e56bb2ed74cc8772e42ec0d393aee3
 ```
 
 ===Paket===
-* Docker-compose: [[install|https://docs.docker.com/compose/install/]] dan [[Get started|https://docs.docker.com/compose/gettingstarted/]]
+* [[Docker-compose|https://docs.getsaleor.com/en/latest/customization/docker.html]]: Cara [[install|https://docs.docker.com/compose/install/]] dan [[pakai|https://docs.docker.com/compose/gettingstarted/]]
 * Saleor: [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]
 
 ```
