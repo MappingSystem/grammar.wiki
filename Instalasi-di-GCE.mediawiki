@@ -307,7 +307,7 @@ Catatan untuk Koneksi dengan Cloud Storage:
 ==Install==
 
 ===Postgres===
-Cara instal database untuk Aplikasi Saleor adalah sama dengan yang sudah dibahas di GAE. Lihat [[Instalasi-di-GAE#Database|cara install database untuk opsi GAE]].
+Cara instal database untuk Aplikasi Saleor pada sesi opsi GCE adalah sama dengan yang sudah dibahas di GAE. Lihat [[Instalasi-di-GAE#Database|cara install database untuk opsi GAE]].
 
 ===Gcloud===
 * Metode [[Authentication|https://cloud.google.com/container-registry/docs/advanced-authentication]], Urutan [[gcr-credentials|https://github.com/GoogleCloudPlatform/docker-credential-gcr#gcr-credentials]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
