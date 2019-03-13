@@ -652,6 +652,14 @@ CONTAINER ID IMAGE  COMMAND                PORTS                  NAMES
 7b6f445c1c6f saleor "uwsgi --ini /app/sal" 0.0.0.0:8000->8000/tcp lonely_bartik
 ```
 
+Shell kedalam container
+```
+$ docker exec -it lonely_bartik /bin/bash
+saleor@id:/app# which python
+/usr/bin/python3
+saleor@id:exit
+```
+
 Stop dan delete container/image
 ```
 $ docker stop 7b6f445c1c6f
