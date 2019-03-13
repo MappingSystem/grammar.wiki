@@ -666,8 +666,22 @@ scripts               tox.ini                      webpack.d.ts       Pipfile.lo
 common.env            locale                       requirements.txt   setup.cfg
 tsconfig.json
 
-saleor@7b6f445c1c6f:/app$ python --version
-Python 3.6.8
+saleor@7b6f445c1c6f:/app$ env
+PYTHONUNBUFFERED=1
+PROCESSES=4
+LANG=C.UTF-8
+HOSTNAME=b24153bab33c
+GPG_KEY=0D96DF4D4110E5C43FBFB17F2D347EA6AA65421D
+SECRET_KEY=[DJANGO_SECRET_KEY]
+PWD=/app
+STATIC_URL=/static/
+HOME=/home/saleor
+PORT=8000
+PYTHON_VERSION=3.6.8
+SHLVL=1
+PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+PYTHON_PIP_VERSION=19.0.1
+_=/usr/bin/env
 ```
 
 Stop dan delete container/image
