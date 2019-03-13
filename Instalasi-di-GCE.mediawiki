@@ -682,6 +682,8 @@ SHLVL=1
 PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 PYTHON_PIP_VERSION=19.0.1
 _=/usr/bin/env
+
+saleor@7b6f445c1c6f:/app$ exit
 ```
 
 Stop dan delete container/image
