@@ -652,24 +652,24 @@ Buka shell bay. Cek running service:
 ```
 $ sudo netstat -plnt
 Active Internet connections (only servers)
-Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
-tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      1526/sshd
-tcp6       0      0 :::22                   :::*                    LISTEN      1526/sshd
-tcp6       0      0 :::8000                 :::*                    LISTEN      1725/docker-proxy
+Proto Recv-Q Send-Q Local Address Foreign Address State  PID/Program name
+tcp        0      0 0.0.0.0:22    0.0.0.0:*       LISTEN 1526/sshd
+tcp6       0      0 :::22         :::*            LISTEN 1526/sshd
+tcp6       0      0 :::8000       :::*            LISTEN 1725/docker-proxy
 ```
 
 List container
 ```
 $ docker ps
-CONTAINER ID IMAGE  COMMAND                CREATED      STATUS      PORTS                  NAMES 
-7b6f445c1c6f saleor "uwsgi --ini /app/sal" 12 hours ago Up 11 hours 0.0.0.0:8000->8000/tcp lonely_bartik
+CONTAINER ID IMAGE  COMMAND                PORTS                  NAMES 
+7b6f445c1c6f saleor "uwsgi --ini /app/sal" 0.0.0.0:8000->8000/tcp lonely_bartik
 ```
 
 List image
 ```
 docker images
-REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
-saleor              latest              03c65b553b45        4 weeks ago         619.5 MB
+REPOSITORY TAG    IMAGE ID     CREATED     SIZE
+saleor     latest 03c65b553b45 4 weeks ago 619.5 MB
 ```
 
 
