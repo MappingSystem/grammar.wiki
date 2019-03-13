@@ -668,5 +668,10 @@ tar -xzf 2.4.0.tar.gz && cd saleor-demo-2.4.0
 ~/saleor-demo-2.4.0$ docker-compose up
 ```
 
+Stop dan Delete
+```
+~/saleor-demo-2.4.0$ docker-compose down
+```
+
 ==''Referensi''==
 * [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
