@@ -640,8 +640,8 @@ Deleted: sha256:0a07e81f5da36e4cd6c89d9bc3af643345e56bb2ed74cc8772e42ec0d393aee3
 ```
 
 ===Paket===
-Install docker-compose
-* [[Docker-compose|https://docs.getsaleor.com/en/latest/customization/docker.html]]: Cara [[install|https://docs.docker.com/compose/install/]] 
+Docker Compose
+* Cara [[install|https://docs.docker.com/compose/install/]] 
 
 ```
 $ sudo curl -L "https://github.com/docker/compose/releases/download/1.23.2/\
@@ -651,9 +651,8 @@ $ docker-compose --version
 docker-compose version 1.23.2, build 1110ad01
 ```
 
-File yml
-* Saleor: [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]m dan [[docker-compose.override.yml|https://github.com/mirumee/saleor/blob/master/docker-compose.override.yml]]
 Buat file di <code>~/.docker/docker-compose.yml</code> isi sbb:
+* Saleor: [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]m dan [[docker-compose.override.yml|https://github.com/mirumee/saleor/blob/master/docker-compose.override.yml]]
 ```
 version: '2'
 
@@ -716,7 +715,9 @@ EOF
 ```
 
 Compose
-* [[Get started with Docker Compose|https://docs.docker.com/compose/gettingstarted/]]
+* Docker: [[Get started with Docker Compose|https://docs.docker.com/compose/gettingstarted/]]
+* Saleor: [[Docker-compose|https://docs.getsaleor.com/en/latest/customization/docker.html]]: 
+
 ```
 $ cd ~/.docker
 ~/.docker$ ls
