@@ -620,9 +620,9 @@ PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 PYTHON_PIP_VERSION=19.0.1
 _=/usr/bin/env
 
-saleor@7b6f445c1c6f:/app$ python3 manage.py collectstatic
+saleor@7b6f445c1c6f:/app$ python3 manage.py migrate
 saleor@7b6f445c1c6f:/app$ python3 manage.py populatedb
-saleor@7b6f445c1c6f:/app$ python3 manage.py reatesuperuser
+saleor@7b6f445c1c6f:/app$ python3 manage.py createsuperuser
 saleor@7b6f445c1c6f:/app$ exit
 ```
 
@@ -739,7 +739,7 @@ saleor@<container_id>:/app$ python manage.py createsuperuser
 
 Stop dan Delete
 ```
-~/.docker$ docker-compose down
+~/.docker$ docker-compose down --volumes
 ```
 
 ==''Referensi''==
