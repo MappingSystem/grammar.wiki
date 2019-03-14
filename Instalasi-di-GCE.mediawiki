@@ -511,13 +511,7 @@ Buat Variable Lingkungan
 ```
 $ cat <<EOF >>~/.docker/common.env
 SECRET_KEY=[DJANGO_SECRET_KEY]
-DEFAULT_FROM_EMAIL=admin@chetabahana.com
-DATABASE_URL=postgres://saleor:saleor@db/saleor
-CELERY_BROKER_URL=redis://redis:6379/1
-CACHE_URL=redis://redis:6379/0
-JWT_VERIFY_EXPIRATION=True
-OPENEXCHANGERATES_API_KEY
-VATLAYER_ACCESS_KEY
+ALLOWED_HOSTS=[EXTERNAL_IP]
 EOF
 $ sudo nano ~/.docker/common.env
 ```
@@ -620,15 +614,10 @@ PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 PYTHON_PIP_VERSION=19.0.1
 _=/usr/bin/env
 
+saleor@7b6f445c1c6f:/app$ python3 manage.py collectstatic
+saleor@7b6f445c1c6f:/app$ python3 manage.py populatedb
+saleor@7b6f445c1c6f:/app$ python3 manage.py reatesuperuser
 saleor@7b6f445c1c6f:/app$ exit
-```
-
-Tambah Variable Lingkungan
-```
-$ cat <<EOF >>~/.docker/common.env
-ALLOWED_HOSTS=[EXTERNAL_IP]
-EOF
-$ docker restart 7b6f445c1c6f
 ```
 
 Stop dan delete container/image
@@ -662,9 +651,9 @@ $ docker-compose --version
 docker-compose version 1.23.2, build 1110ad01
 ```
 
-docker-compose.yml
+File yml
 * Saleor: [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]m dan [[docker-compose.override.yml|https://github.com/mirumee/saleor/blob/master/docker-compose.override.yml]]
-Buat file di <code>~/.docker</code> dengan nama <code>docker-compose.yml</code> isi sbb:
+Buat file di <code>~/.docker/docker-compose.yml</code> isi sbb:
 ```
 version: '2'
 
@@ -712,8 +701,23 @@ networks:
 
 ```
 
-Install paket
+Tambah Variable Lingkungan
+```
+$ cat <<EOF >>~/.docker/common.env
+DEFAULT_FROM_EMAIL=admin@chetabahana.com
+DATABASE_URL=postgres://saleor:saleor@db/saleor
+CELERY_BROKER_URL=redis://redis:6379/1
+CACHE_URL=redis://redis:6379/0
+JWT_VERIFY_EXPIRATION=True
+OPENEXCHANGERATES_API_KEY
+VATLAYER_ACCESS_KEY
+EOF
+```
 
+
+
+
+Install paket
 ```
 $ cd ~/.docker
 ~/.docker$ ls
