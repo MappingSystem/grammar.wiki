@@ -730,7 +730,7 @@ $ cd ~/.docker
 ~/.docker$ ls
 common.env  config.json  docker-compose.yml
 ~/.docker$ docker-compose up
-~/.docker$ docker exec -it <container_id> /bin/bash
+~/.docker$ docker exec -it docker_product_1 /bin/bash
 saleor@<container_id>:/app$ python manage.py migrate
 saleor@<container_id>:/app$ python manage.py populatedb
 saleor@<container_id>:/app$ python manage.py createsuperuser
