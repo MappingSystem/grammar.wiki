@@ -664,7 +664,7 @@ services:
     networks:
       - backend-tier
     ports:
-      - 8000:8000
+      - 80:8000
     depends_on:
       - db
       - redis
