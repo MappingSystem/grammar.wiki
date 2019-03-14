@@ -60,7 +60,7 @@ ubuntu-16.04 ×4453
 ubuntu-18.04 ×1002
 ```
 
-Rating tertinggi adalah ''[[Ubuntu 14.04|http://releases.ubuntu.com/14.04/]]''. Jenis ini yang akan kita pilih
+Rating tertinggi adalah ''[[Ubuntu 14.04|http://releases.ubuntu.com/14.04/]]''. Namun menurut [[dokumentasi saleor linux|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#debian-ubuntu]] minimal Ubuntu 16.04. Jenis ini yang akan kita pilih.
 
 ===Pasang===
 Lihat ''[[Creating and Configuring Instances|https://cloud.google.com/container-optimized-os/docs/how-to/create-configure-instance#using_cloud-init]]''
