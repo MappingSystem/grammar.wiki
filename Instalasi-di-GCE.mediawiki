@@ -652,6 +652,7 @@ docker-compose version 1.23.2, build 1110ad01
 ```
 
 Buat file di <code>~/.docker/docker-compose.yml</code> isi sbb:
+* Docker: [[version 3|https://docs.docker.com/compose/compose-file/]]
 * Saleor: [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]m dan [[docker-compose.override.yml|https://github.com/mirumee/saleor/blob/master/docker-compose.override.yml]]
 ```
 version: '2'
@@ -715,8 +716,8 @@ EOF
 ```
 
 Compose
-* Docker: [[Get started with Docker Compose|https://docs.docker.com/compose/gettingstarted/]]
-* Saleor: [[Docker-compose|https://docs.getsaleor.com/en/latest/customization/docker.html]]: 
+* Docker: [[Get started|https://docs.docker.com/compose/gettingstarted/]]
+* Saleor: [[Docker-compose|https://docs.getsaleor.com/en/latest/customization/docker.html]] 
 
 ```
 $ cd ~/.docker
