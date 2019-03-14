@@ -729,10 +729,12 @@ Compose
 $ cd ~/.docker
 ~/.docker$ ls
 common.env  config.json  docker-compose.yml
-~/.docker$ docker-compose run --rm product python3 manage.py migrate
-~/.docker$ docker-compose run --rm product python3 manage.py populatedb
-~/.docker$ docker-compose run --rm product python3 manage.py createsuperuser
-~/.docker$ docker-compose --rm up
+~/.docker$ docker-compose up
+~/.docker$ docker exec -it <container_id> /bin/bash
+saleor@<container_id>:/app$ python manage.py migrate
+saleor@<container_id>:/app$ python manage.py populatedb
+saleor@<container_id>:/app$ python manage.py createsuperuser
+
 ```
 
 Stop dan Delete
