@@ -110,9 +110,11 @@ NAME     ZONE        MACHINE_TYPE  PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP   STATU
 backend  us-east1-b  f1-micro                   10.142.0.3   34.73.69.232  RUNNING
 ```
 
-Instance bisa dihapus dan ganti yang lain tapi disk tidak terhapus. Pasang lagi sbb:
+Bisa [[lepas dan pasang disk|https://cloud.google.com/compute/docs/disks/detach-reattach-boot-disk]] sbb:
 ```
-gcloud compute --project=chetabahana instances create backend --zone=us-east1-b --machine-type=f1-micro --subnet=default --network-tier=PREMIUM --metadata=oslogin=true --maintenance-policy=MIGRATE --service-account=project-owner@chetabahana.iam.gserviceaccount.com --scopes=https://www.googleapis.com/auth/cloud-platform --tags=http-server --disk=name=compute,device-name=compute,mode=rw,boot=yes
+$ gcloud compute instances stop backend
+$ gcloud compute instances detach-disk backend --disk=backend
+$ gcloud compute instances attach-disk backend --disk=backend --boot
 ```
 
 ===OS Login===
