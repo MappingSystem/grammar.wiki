@@ -97,10 +97,9 @@ $ gcloud compute --project=chetabahana instances create backend \
 
 WARNING: You have selected a disk size of under [200GB]. This may result in poor I/O 
 For more information, see: https://developers.google.com/compute/docs/disks#performance.
-WARNING: Some requests generated warnings: Disk size: '30 GB' is larger than image size: '10 GB'. 
-You might need to resize the root repartition manually if the operating system does not 
-support automatic resizing. See 
-https://cloud.google.com/compute/docs/disks/persistent-disks#repartitionrootpd for details.
+WARNING: Some generated warnings: Disk size: '30 GB' is larger than image size: '10 GB'. 
+Resize root repartition manually if the operating system not support automatic resizing.
+https://cloud.google.com/compute/docs/disks/persistent-disks#repartitionrootpd
 
 NAME     ZONE        MACHINE_TYPE  PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP   STATUS
 backend  us-east1-b  f1-micro                   10.142.0.3   34.73.69.232  RUNNING
