@@ -689,12 +689,13 @@ Deleted: sha256:0a07e81f5da36e4cd6c89d9bc3af643345e56bb2ed74cc8772e42ec0d393aee3
 ===Paket===
 Docker Compose
 * Cara [[install|https://docs.docker.com/compose/install/]] 
-
+* [[Prerequisites|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#prerequisites]]
 ```
 $ sudo apt-get update
 $ curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 $ sudo apt-get install -y nodejs
 $ sudo npm install -g npm@latest
+$ sudo apt-get install gtk2.0
 
 $ sudo curl -L "https://github.com/docker/compose/releases/download/1.23.2/\
 docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
