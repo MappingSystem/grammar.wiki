@@ -692,6 +692,8 @@ Docker Compose
 * [[Prerequisites|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#prerequisites]]
 ```
 $ sudo apt-get update
+
+$ sudo apt install python-pip
 $ curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 $ sudo apt-get install -y nodejs
 $ sudo npm install -g npm@latest
