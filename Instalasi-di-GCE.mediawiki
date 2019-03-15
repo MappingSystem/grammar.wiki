@@ -521,7 +521,10 @@ $ cat /home/chetabahana_gmail_com/.docker/config.json
 
 $ echo "https://gcr.io" | docker-credential-gcr get
 {"ServerURL":"","Username":"_dcgcr_1_5_0_token","Secret":"xxx.c.XXxxXX_c-XXxXX-XXxxXX_w"}
+```
 
+Akun Docker
+* Buat akun di ''[[Docker Hub|https://cloud.docker.com/login]]
 $ sudo docker login --username=<username> --password=<password>
 WARNING! Using --password via the CLI is insecure. Use --password-stdin.
 WARNING! Your password will be stored unencrypted in /home/<user>/.docker/config.json.
