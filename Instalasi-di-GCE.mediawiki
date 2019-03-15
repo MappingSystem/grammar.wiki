@@ -431,7 +431,7 @@ $ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 $ sudo apt-get update
 sudo apt-get install docker-ce
 $ docker --version
-Docker version 18.06.1-ce, build e68fc7a
+Docker version 18.09.3, build 774a1f4
 ```
 
 Alternatif-1: via [[Google Cloud|https://cloud.google.com/container-registry/docs/advanced-authentication#gcloud_as_a_docker_credential_helper]]
