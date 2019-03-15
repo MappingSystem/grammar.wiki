@@ -692,12 +692,20 @@ Docker Compose
 * [[Prerequisites|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#prerequisites]]
 ```
 $ sudo apt-get update
+$ sudo apt-get install gtk2.0
+
+$ python --version
+Python 2.7.15rc1
+$ python3 --version
+Python 3.6.7
 
 $ sudo apt install python-pip
+$ sudo -H pip install pipdate
+$ sudo -H pipdate
+
 $ curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 $ sudo apt-get install -y nodejs
 $ sudo npm install -g npm@latest
-$ sudo apt-get install gtk2.0
 
 $ sudo curl -L "https://github.com/docker/compose/releases/download/1.23.2/\
 docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
