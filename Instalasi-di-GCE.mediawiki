@@ -477,7 +477,6 @@ Google Container Registry Docker credential helper 1.5.0
 
 Jalankan Credential
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
-* [[docker login|https://docs.docker.com/engine/reference/commandline/login/]]
 ```
 $ docker-credential-gcr help
 Usage: docker-credential-gcr <flags> <subcommand> <subcommand args>
@@ -524,7 +523,8 @@ $ echo "https://gcr.io" | docker-credential-gcr get
 ```
 
 Akun Docker
-* Buat akun di ''[[Docker Hub|https://cloud.docker.com/login]]
+* [[docker login|https://docs.docker.com/engine/reference/commandline/login/]]
+* Buat akun di ''[[Docker Hub|https://cloud.docker.com/login]]''
 ```
 $ sudo docker login --username=<username> --password=<password>
 WARNING! Using --password via the CLI is insecure. Use --password-stdin.
