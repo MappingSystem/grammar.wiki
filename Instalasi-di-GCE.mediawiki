@@ -97,7 +97,7 @@ $ gcloud compute --project=chetabahana instances create backend \
 --service-account=project-owner@chetabahana.iam.gserviceaccount.com \
 --scopes=https://www.googleapis.com/auth/cloud-platform \
 --image=ubuntu-1604-xenial-v20190306 --image-project=ubuntu-os-cloud \
---boot-disk-device-name=backend --no-boot-disk-auto-delete \
+--boot-disk-device-name=compute --no-boot-disk-auto-delete \
 --boot-disk-type=pd-standard --boot-disk-size=30GB
 
 WARNING: You have selected a disk size of under [200GB]. This may result in poor I/O 
@@ -113,8 +113,8 @@ backend  us-east1-b  f1-micro                   10.142.0.3   34.73.69.232  RUNNI
 Bisa [[lepas dan pasang disk|https://cloud.google.com/compute/docs/disks/detach-reattach-boot-disk]] sbb:
 ```
 $ gcloud compute instances stop backend
-$ gcloud compute instances detach-disk backend --disk=backend
-$ gcloud compute instances attach-disk backend --disk=backend --boot
+$ gcloud compute instances detach-disk backend --disk=compute
+$ gcloud compute instances attach-disk backend --disk=compute --boot
 ```
 
 ===OS Login===
