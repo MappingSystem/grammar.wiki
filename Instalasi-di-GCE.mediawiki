@@ -466,7 +466,8 @@ $ curl -fsSL "${URL}${VERSION}/docker-credential-gcr_${OS}_${ARCH}-${VERSION}.ta
   | tar xz --to-stdout ./docker-credential-gcr \
   > ~/docker-credential-gcr && chmod +x ~/docker-credential-gcr
 $ sudo mv docker-credential-gcr /usr/bin/
-$ sudo chmod +x /usr/bin/docker-credential-gcr
+$ docker-credential-gcr version
+Google Container Registry Docker credential helper 1.5.0
 ```
 
 Jalankan Credential
