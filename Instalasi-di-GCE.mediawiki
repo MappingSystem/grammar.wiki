@@ -472,7 +472,7 @@ Google Container Registry Docker credential helper 1.5.0
 
 Jalankan Credential
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
-
+* [[docker login|https://docs.docker.com/engine/reference/commandline/login/]]
 ```
 $ docker-credential-gcr help
 Usage: docker-credential-gcr <flags> <subcommand> <subcommand args>
