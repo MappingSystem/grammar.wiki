@@ -519,7 +519,7 @@ $ echo "https://gcr.io" | docker-credential-gcr get
 
 $ sudo docker login --username=<username> --password=<password>
 WARNING! Using --password via the CLI is insecure. Use --password-stdin.
-WARNING! Your password will be stored unencrypted in /home/chetabahana_gmail_com/.docker/config.json.
+WARNING! Your password will be stored unencrypted in /home/<user>/.docker/config.json.
 Configure a credential helper to remove this warning. See
 https://docs.docker.com/engine/reference/commandline/login/#credentials-store
 Login Succeeded
@@ -541,6 +541,7 @@ $ cat /home/chetabahana_gmail_com/.docker/config.json
                 "staging-k8s.gcr.io": "gcr",
                 "us.gcr.io": "gcr"
         }
+
 ```
 
 ===Saleor===
