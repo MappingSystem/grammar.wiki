@@ -85,14 +85,14 @@ $ gcloud projects add-iam-policy-binding chetabahana --role roles/project.owner 
 $ gcloud iam service-accounts keys create key.json \
 --iam-account project-owner@chetabahana.iam.gserviceaccount.com
 
-$ gcloud compute --project=chetabahana instances create compute \
+$ gcloud compute --project=chetabahana instances create backend \
 --zone=us-east1-b --subnet=default --network-tier=PREMIUM \
 --machine-type=f1-micro --tags=http-server \
 --metadata=enable-oslogin=true --maintenance-policy=MIGRATE \
 --service-account=project-owner@chetabahana.iam.gserviceaccount.com \
 --scopes=https://www.googleapis.com/auth/cloud-platform \
 --image=ubuntu-1604-xenial-v20190306 --image-project=ubuntu-os-cloud \
---boot-disk-device-name=compute --no-boot-disk-auto-delete \
+--boot-disk-device-name=backend --no-boot-disk-auto-delete \
 --boot-disk-type=pd-standard --boot-disk-size=30GB
 
 ```
