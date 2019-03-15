@@ -421,28 +421,30 @@ docker login -u _json_key -p "$(cat keyfile.json)" https://[HOSTNAME]
 ```
 
 Alternatif-4: via [[Instalasi-di-GCE#Docker|Docker credential helper]]
-unyuk opsi ini kita perlu instal ''[[Instalasi-di-GCE#Docker|docker]]'' terlebih dahulu
+untuk opsi ini kita perlu instal ''[[Instalasi-di-GCE#Docker|docker]]'' terlebih dahulu
 
 ===Docker===
 * Install [[Containers on Compute Engine|https://cloud.google.com/compute/docs/containers/]]
 * Install on [[Ubuntu 14.04 LTS or 16.04 LTS|https://docs.docker.com/cs-engine/1.12/#install-on-ubuntu-1404-lts-or-1604-lts]] dan [[upgrade|https://askubuntu.com/a/1026310/486942]]
+
+Install [[docker client|https://github.com/docker/cli]]
 ```
-$ sudo apt-get remove --purge docker docker-engine docker.io
-$ sudo add-apt-repository \
-    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
-    $(lsb_release -cs) \
-    stable"
-$ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-$ sudo apt-get update
-sudo apt-get install docker-ce
-$ docker --version
-Docker version 18.09.3, build 774a1f4
+$ sudo apt install docker.io
+$ docker version
+Client:
+ Version:           18.09.2
+ API version:       1.39
+ Go version:        go1.10.4
+ Git commit:        6247962
+ Built:             Tue Feb 26 23:52:23 2019
+ OS/Arch:           linux/amd64
+ Experimental:      false
 ```
+
 
 Docker credential - Alternatif-1: via [[Google Cloud|https://cloud.google.com/container-registry/docs/advanced-authentication#gcloud_as_a_docker_credential_helper]]
 ```
 $ gcloud components install docker-credential-gcr
-/home/<your-project>/.docker/config.json configured to use this credential helper for GCR
 
 ```
 
@@ -551,6 +553,21 @@ $ cat /home/chetabahana_gmail_com/.docker/config.json
                 "us.gcr.io": "gcr"
         }
 
+```
+
+Jika sudah terkoneksi maka kita Instal Docker Engine 
+* [[Community Edition (CE)|https://docs.docker.com/install/]]
+```
+$ sudo apt-get remove --purge docker docker-engine docker.io
+$ sudo add-apt-repository \
+    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+    $(lsb_release -cs) \
+    stable"
+$ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+$ sudo apt-get update
+sudo apt-get install docker-ce
+$ docker --version
+Docker version 18.09.3, build 774a1f4
 ```
 
 ===Saleor===
