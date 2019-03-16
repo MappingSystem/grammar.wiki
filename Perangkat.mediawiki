@@ -1,0 +1,41 @@
+Pada sesi ini kita akan bahas tentang bagaimana menyiapkan perangkat yang kita perlukan untuk menjalankan bisnis eCommerce.
+__TOC__
+
+===Mendaftar Akun===
+Cara yang paling umum dilakukan di Google adalah dengan mendaptar akun email via GMail. 
+
+Setelah Anda mendapatkan Akun maka dengan Akun tersebut Anda bisa menggunakan semua fasilitas yang tersedia di layanan Google.
+
+===Banyak Akun Google===
+Jika Anda mempunyai akun lebih dari satu maka sebaiknya Anda keluar atau logout dari semua Akun.  Kemudian masuk atau login kembali di salah satu Akun yang akan Anda gunakan dalam proyek yang akan Anda buat di Google. 
+
+Hal ini penting dilakukan karena Google akan memilih untuk menampilkan salah satu akun Anda yang paling pertama masuk. 
+
+Setelah Anda login dengan akun yang Anda pilih maka Anda bisa masuk kembali ke akun Anda lainnya di Google.
+===Mendaftarkan Project===
+Untuk mulai project kita bisa setel ''PROJECT_ID'' di ''[[Console|https://console.cloud.google.com/]]'' atau di ''[[Cloud Shell|https://cloud.google.com/blog/products/gcp/introducing-open-in-cloud-shell-a-new-way-to-create-frictionless-tutorials]]'' maupun di PC Via ''[[GCloud SDK|https://cloud.google.com/sdk/docs/quickstart-windows?hl=in]]'' dengan perintah <code>gcloud init</code> sebagai berikut:
+```python
+gcloud init
+gcloud auth login
+gcloud components update
+gcloud config set project [PROJECT_ID]
+```
+Catatan:
+* Di akun kita bisa daftarkan sampai 24 projects, bahkan bisa ''[[request|https://support.google.com/code/contact/project_quota_increase]]'' bila kurang.
+* Khusus Google App Engine (GAE) layanan bersifat regional, hanya untuk ''[[lokasi tertentu|https://cloud.google.com/appengine/docs/locations]]''
+
+===Pemilihan Region/Zone===
+Direncanakan mulai Tahun 2019/2020 pelanggan di Indonesia ''[[bisa setel|https://console.cloud.google.com/compute/settings]]'' region ''[[Jakarta|https://cloud.google.com/compute/docs/regions-zones/#announced]]''.
+
+* Dari semua region, layanan terlengkap ada di ''[[asia-northeast1 (Tokyo)|https://cloud.google.com/about/locations/?region=asia-pacific#region]]''
+* Free Tier untuk GCE hanya di region us, layanan terlengkap di ''[[us-east1 (South Carolina)|https://cloud.google.com/about/locations/?region=americas#region]]''
+Dengan pertimbangan optimasi biaya vs layanan maka untuk projek ini disetel sbb:
+```txt
+gcloud config set compute/region us-east1
+gcloud config set compute/zone us-east1-b
+```
+
+Berikutnya kita akan bahas secara detil tentang perangkat² ini..
+
+==Referensi==
+* [[Google Developers - Codelab|https://codelabs.developers.google.com/]]
