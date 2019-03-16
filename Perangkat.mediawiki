@@ -1,6 +1,7 @@
 Pada sesi ini kita akan bahas tentang bagaimana menyiapkan perangkat yang kita perlukan untuk menjalankan bisnis eCommerce.
 __TOC__
 
+===Akun Google===
 ===Mendaftar Akun===
 Cara yang paling umum dilakukan di Google adalah dengan mendaptar akun email via GMail. 
 
