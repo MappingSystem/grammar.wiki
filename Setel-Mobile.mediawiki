@@ -112,5 +112,5 @@ JSON
 ```
 
 ==Falcon==
-
+Untuk tampilan aplikasi diluar Saleor kita pakai DEITY Falcon. Prinsipnya hampir sama yaitu merupkan pustaka agnostik platform, berdiri sendiri tetapi modular untuk digunakan dengan mudah membangun situs web PWA yang terpisah. Lihat repositori di sini
 * [[<img src=https://falcon.deity.io/docs/assets/falcon-schema.png>|https://falcon.deity.io/docs/getting-started/intro]]
