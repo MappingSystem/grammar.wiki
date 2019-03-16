@@ -1,6 +1,6 @@
 __TOC__
 
-==Instal==
+==Saleor==
 https://github.com/facebook/create-react-app
 ```
 my-app
@@ -110,3 +110,7 @@ JSON
     "start": "cross-env NODE_ENV=develop webpack-dev-server --history-api-fallback -\
 -watch --port 3000 --mode development"
 ```
+
+==Falcon==
+
+* [[<img src=https://falcon.deity.io/docs/assets/falcon-schema.png>|https://falcon.deity.io/docs/getting-started/intro]]
