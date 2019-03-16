@@ -119,7 +119,7 @@ Prinsipnya hampir sama yaitu merupakan pustaka agnostik platform, berdiri sendir
 * [[<img src=https://falcon.deity.io/docs/assets/falcon-schema.png>|https://falcon.deity.io/docs/getting-started/intro]]
 
 Fitur
-* Fleksibel - Memungkinkan Anda membangun situs web apa pun; e-commerce, blog, portofolio, apa saja
+* Fleksibel - Memungkinkan untuk situs web apa pun; e-commerce, blog, portofolio, apa saja
 * Integrable - Memungkinkan Anda untuk mengintegrasikan segala jenis sumber data dengannya
 * Andal - Anda tidak perlu khawatir tentang lalu lintas tinggi dan skalabilitas
 * Extensible - Memungkinkan Anda untuk memperpanjang proyek Anda dengan sebanyak mungkin fitur kustom 
