@@ -88,8 +88,8 @@ handlers:
     script: auto
 ```
 
-==Debug==
-===Entrypoint===
+===Debug===
+====Entrypoint====
 ```
 {"severity": "WARNING", "message": "Entrypoint "cross-env NODE_ENV=develop \
 webpack-dev-server --history-api-fallback --watch --port 3000 --mode development" \
