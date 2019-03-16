@@ -45,7 +45,7 @@ Falcon Server sendiri tidak menyediakan data apa pun, melainkan bertindak sebaga
 Sebagai contoh, wordpress-api dibuat sebagai lapisan transport untuk ekstensi-blog. 
 <br><br>
 Berarti bahwa kelas wordpress-api harus memberikan semua Kueri dan Mutasi yang diperlukan yang ditentukan dalam skema-ekstensi GraphQL blog dan cocok dengan tipe GraphQL-nya.
-
+<br><br>
 Ekstensi Falcon tidak peduli bagaimana data ini sedang diambil dan pra / pasca diproses oleh Falcon API, penting untuk "memenuhi" definisi skema. 
 
 
