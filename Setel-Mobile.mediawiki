@@ -112,5 +112,15 @@ JSON
 ```
 
 ==Falcon==
-Untuk tampilan aplikasi diluar Saleor kita pakai ''[[DEITY Falcon|https://github.com/deity-io/falcon]]''. Prinsipnya hampir sama yaitu merupkan pustaka agnostik platform, berdiri sendiri tetapi modular untuk digunakan dengan mudah membangun situs web PWA yang terpisah.
+Untuk tampilan aplikasi diluar Saleor kita pakai ''[[DEITY Falcon|https://github.com/deity-io/falcon]]'' dibangun dengan NodeJS, GraphQL, React, Apollo, Koa. Webpack. dan Jest. 
+
+Prinsipnya hampir sama yaitu merupakan pustaka agnostik platform, berdiri sendiri tetapi modular untuk digunakan dengan mudah membangun situs web PWA yang terpisah.
+
 * [[<img src=https://falcon.deity.io/docs/assets/falcon-schema.png>|https://falcon.deity.io/docs/getting-started/intro]]
+
+Fitur
+* Fleksibel - Memungkinkan Anda membangun situs web apa pun; e-commerce, blog, portofolio, apa saja
+* Integrable - Memungkinkan Anda untuk mengintegrasikan segala jenis sumber data dengannya
+* Andal - Anda tidak perlu khawatir tentang lalu lintas tinggi dan skalabilitas
+* Extensible - Memungkinkan Anda untuk memperpanjang proyek Anda dengan sebanyak mungkin fitur kustom 
+
