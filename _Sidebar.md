@@ -35,7 +35,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Setel Charts]]
    * [[Setel Mobile]]
         * [[Saleor]]
-        * [[Non Saleor]
+        * [[Non Saleor]]
    * [[Setel Domain]]
    * [[Setel Database]]
    * [[Setel Penerusan]]
