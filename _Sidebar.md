@@ -21,6 +21,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
     * [[Apa itu Docker]]
     * [[Apa Itu Kubernetes]]
     * [[Apa Itu HELM Charts]]
+* [[Perangkat]]
 * [[Pasang Aplikasi]]
     * [[Instalasi di PC]]
     * [[Instalasi di GAE]]
