@@ -80,6 +80,7 @@ WARNING: `gcloud auth login` no longer writes application default credentials.
 If you need to use ADC, see: gcloud auth application-default --help
 ```
 
+===Cedentials===
 Alternatif-1: Via [[Application Default Credentials (ADC)|https://cloud.google.com/docs/authentication/production#creating_a_service_account]]
 ```
 $ sudo cat <<EOF >> ~/.bashrc
@@ -120,7 +121,9 @@ untuk opsi ini kita perlu instal ''[[Instalasi-di-GCE#Docker|docker]]'' terlebih
 * Install [[Containers on Compute Engine|https://cloud.google.com/compute/docs/containers/]]
 * Install on [[Ubuntu 14.04 LTS or 16.04 LTS|https://docs.docker.com/cs-engine/1.12/#install-on-ubuntu-1404-lts-or-1604-lts]] dan [[upgrade|https://askubuntu.com/a/1026310/486942]]
 
-Install [[docker client|https://github.com/docker/cli]]
+===docker client===
+* [[cli|https://github.com/docker/cli]]
+
 ```
 $ sudo apt install docker.io
 $ docker version
@@ -134,14 +137,14 @@ Client:
  Experimental:      false
 ```
 
-
-Docker credential - Alternatif-1: via [[Google Cloud|https://cloud.google.com/container-registry/docs/advanced-authentication#gcloud_as_a_docker_credential_helper]]
+===Docker credential===
+Alternatif-1: via [[Google Cloud|https://cloud.google.com/container-registry/docs/advanced-authentication#gcloud_as_a_docker_credential_helper]]
 ```
 $ gcloud components install docker-credential-gcr
 
 ```
 
-Docker credential - Alternatif-2: via [[Google go|https://github.com/GoogleCloudPlatform/docker-credential-gcr#gcr-credentials]]
+Alternatif-2: via [[Google go|https://github.com/GoogleCloudPlatform/docker-credential-gcr#gcr-credentials]]
 ```
 $ export GOPATH=$HOME/go
 $ sudo apt install golang-go
@@ -156,7 +159,7 @@ $ make
 $ sudo mv ./bin/docker-credential-gcr /usr/bin/docker-credential-gcr
 ```
 
-Docker credential - Alternatif-3: via [[curl -fsSL|https://cloud.google.com/container-registry/docs/advanced-authentication#standalone_docker_credential_helper]]
+Alternatif-3: via [[curl -fsSL|https://cloud.google.com/container-registry/docs/advanced-authentication#standalone_docker_credential_helper]]
 ```
 $ VERSION=1.5.0
 $ OS=linux  # or "darwin" for OSX, "windows" for Windows.
@@ -170,7 +173,7 @@ $ docker-credential-gcr version
 Google Container Registry Docker credential helper 1.5.0
 ```
 
-Jalankan Credential
+===Jalankan Credential===
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
 ```
 $ docker-credential-gcr help
@@ -217,7 +220,7 @@ $ echo "https://gcr.io" | docker-credential-gcr get
 {"ServerURL":"","Username":"_dcgcr_1_5_0_token","Secret":"xxx.c.XXxxXX_c-XXxXX-XXxxXX_w"}
 ```
 
-Akun Docker
+===Akun Docker===
 * [[docker login|https://docs.docker.com/engine/reference/commandline/login/]]
 * Buat akun di ''[[Docker Hub|https://cloud.docker.com/login]]''
 ```
@@ -268,7 +271,7 @@ Docker version 18.09.3, build 774a1f4
 Lihat
 * Connect Localhost from [[inside docker|https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach?rq=1]]
 
-Buat Variable Lingkungan
+===Variable Lingkungan===
 
 ```
 $ cat <<EOF >>~/.docker/common.env
@@ -278,7 +281,7 @@ EOF
 $ sudo nano ~/.docker/common.env
 ```
 
-Jalankan Kontainer
+===Jalankan Kontainer===
 * Deploy a [[registry server|https://docs.docker.com/registry/deploying/]]
 * Memilih [[Restart policy|https://stackoverflow.com/a/55137036/4058484]] dan otomatis [[start on boot using upstart|https://stackoverflow.com/a/49802878/4058484]]
 ```
@@ -320,8 +323,8 @@ spawned uWSGI worker 3 (pid: 11, cores: 1)
 spawned uWSGI worker 4 (pid: 12, cores: 1)
 ```
 
+===Cek running service=== 
 Buka shell baru.<br>
-Cek running service:  
 ```
 $ sudo netstat -plnt
 Active Internet connections (only servers)
