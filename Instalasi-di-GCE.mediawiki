@@ -1,14 +1,15 @@
-__TOC__
-==Install==
 Instalasi Saleor di sesi GCE ini bisa dilakukan per komponen atau sekaligus dalam ''[[Instalasi-di-GCE#Paket|satu paket berikut database dll]]''. Kita akan bahas secara masing² komponen terlebih dahulu.
 
-===Postgres===
+__TOC__
+
+==Postgres==
 Secara komponen, instal database Postgres untuk Aplikasi Saleor pada sesi GCE ini dapat dilakukan sama seperti yang sudah dibahas di sesi GAE. Lihat [[Instalasi-di-GAE#Database|cara install database untuk opsi GAE]].
 
-===Gcloud===
+==Gcloud==
 * Metode [[Authentication|https://cloud.google.com/container-registry/docs/advanced-authentication]], Urutan [[gcr-credentials|https://github.com/GoogleCloudPlatform/docker-credential-gcr#gcr-credentials]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
 * Docker Dokumentasi: [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
 
+===Inisialisasi===
 ```
 gcloud init
 Welcome! This command will take you through the configuration of gcloud.
@@ -46,7 +47,9 @@ Your project default Compute Engine region has been set to [us-east1].
 You can change it by running [gcloud config set compute/region NAME].
 ```
 
-Update di [[Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
+===Update===
+*  [[Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
+
 ```bash
 
 $ gcloud --version
@@ -113,7 +116,7 @@ docker login -u _json_key -p "$(cat keyfile.json)" https://[HOSTNAME]
 Alternatif-4: via [[Instalasi-di-GCE#Docker|Docker credential helper]]
 untuk opsi ini kita perlu instal ''[[Instalasi-di-GCE#Docker|docker]]'' terlebih dahulu
 
-===Docker===
+==Docker==
 * Install [[Containers on Compute Engine|https://cloud.google.com/compute/docs/containers/]]
 * Install on [[Ubuntu 14.04 LTS or 16.04 LTS|https://docs.docker.com/cs-engine/1.12/#install-on-ubuntu-1404-lts-or-1604-lts]] dan [[upgrade|https://askubuntu.com/a/1026310/486942]]
 
@@ -260,7 +263,7 @@ $ docker --version
 Docker version 18.09.3, build 774a1f4
 ```
 
-===Saleor===
+==Saleor==
 
 Lihat
 * Connect Localhost from [[inside docker|https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach?rq=1]]
@@ -398,7 +401,7 @@ Deleted: sha256:0a07e81f5da36e4cd6c89d9bc3af643345e56bb2ed74cc8772e42ec0d393aee3
 
 ```
 
-===Paket===
+==Paket==
 Docker Compose
 * Cara [[install|https://docs.docker.com/compose/install/]] 
 * [[Prerequisites|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#prerequisites]]
