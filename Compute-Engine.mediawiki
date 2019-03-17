@@ -96,7 +96,7 @@ $ gcloud compute --project=chetabahana instances create backend \
 --metadata=enable-oslogin=true --maintenance-policy=MIGRATE \
 --service-account=project-owner@chetabahana.iam.gserviceaccount.com \
 --scopes=https://www.googleapis.com/auth/cloud-platform \
---image=ubuntu-1604-xenial-v20190306 --image-project=ubuntu-os-cloud \
+--image=ubuntu-1804-bionic-v20190307 --image-project=ubuntu-os-cloud \
 --boot-disk-device-name=backend --no-boot-disk-auto-delete \
 --boot-disk-type=pd-standard --boot-disk-size=30GB
 
