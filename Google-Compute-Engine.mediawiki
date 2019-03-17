@@ -190,7 +190,6 @@ $ sudo apt-get update
 
 ===Service===
 ```bash
-$ sudo apt-get install netcat
 $ sudo netstat -plnt
 Active Internet connections (only servers)
 Proto Recv-Q Send-Q Local Address Foreign Address State  PID/Program name    
