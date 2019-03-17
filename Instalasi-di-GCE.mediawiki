@@ -11,7 +11,7 @@ Secara komponen, instal database Postgres untuk Aplikasi Saleor pada sesi GCE in
 
 ===Inisialisasi===
 ```
-gcloud init
+$ gcloud init
 Welcome! This command will take you through the configuration of gcloud.
 
 Your current configuration has been set to: [default]
@@ -125,7 +125,7 @@ untuk opsi ini kita perlu instal ''[[Instalasi-di-GCE#Docker|docker]]'' terlebih
 * [[cli|https://github.com/docker/cli]]
 
 ```
-$ sudo apt install docker.io
+$ sudo snap install docker
 $ docker version
 Client:
  Version:           18.09.2
