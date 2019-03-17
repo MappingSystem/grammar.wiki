@@ -122,8 +122,8 @@ untuk opsi ini kita perlu instal ''[[Instalasi-di-GCE#Docker|docker]]'' terlebih
 * Install on [[Ubuntu 14.04 LTS or 16.04 LTS|https://docs.docker.com/cs-engine/1.12/#install-on-ubuntu-1404-lts-or-1604-lts]] dan [[upgrade|https://askubuntu.com/a/1026310/486942]]
 
 ===docker client===
-* [[cli|https://github.com/docker/cli]]
-
+* [[docker cli|https://github.com/docker/cli]]
+* [[docker sbap|https://github.com/docker/docker-snap]] dan [[join the docker group|https://superuser.com/a/853682/505363]]
 ```
 $ sudo snap install docker
 $ sudo docker version
@@ -145,6 +145,17 @@ Server:
   Built:            Mon Oct  1 14:25:33 2018
   OS/Arch:          linux/amd64
   Experimental:     false
+
+$ sudo snap connect docker:home
+$ sudo addgroup --system docker
+$ newgrp docker
+
+$ sudo gpasswd -a ${USER} docker
+Adding user chetabahana_gmail_com to group docker
+$ sudo systemctl restart snap.docker.dockerd
+$ exec su -l $USER #logout dan login lagi..
+$ id
+uid=1107890316(chetabahana_gmail_com) gid=1107890316 groups=1107890316,117(docker)
 ```
 
 ===Docker credential===
