@@ -156,7 +156,7 @@ $ gcloud components install docker-credential-gcr
 
 Alternatif-2: via [[Google go|https://github.com/GoogleCloudPlatform/docker-credential-gcr#gcr-credentials]]
 ```
-$ export GOPATH=$HOME/go
+$ export GOPATH=$HOME/.go
 $ sudo apt install golang-go
 $ sudo apt install gccgo-go 
 $ go get -u github.com/GoogleCloudPlatform/docker-credential-gcr
