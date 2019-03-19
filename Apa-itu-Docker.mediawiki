@@ -1,9 +1,13 @@
-Pada sesi ini kita kan bahas secara detil tentang ''[[Saleor|https://www.docker.com/]]''.
+Pada sesi ini kita kan bahas secara detil tentang ''[[Docker|https://www.docker.com/]]''.
 __TOC__
 
-[[Docker|https://en.wikipedia.org/wiki/Docker_(software)]] adalah program komputer yang melakukan virtualisasi tingkat sistem operasi. Ini pertama kali dirilis pada 2013 dan dikembangkan oleh [[Docker, Inc|https://en.wikipedia.org/wiki/Docker,_Inc.]]. Docker digunakan untuk menjalankan paket perangkat lunak yang disebut wadah.
-
 ==Arsitektur==
+
+[[Docker|https://en.wikipedia.org/wiki/Docker_(software)]] adalah program komputer yang melakukan virtualisasi tingkat sistem operasi. Ini pertama kali dirilis pada 2013 dan dikembangkan oleh [[Docker, Inc|https://en.wikipedia.org/wiki/Docker,_Inc.]]. Docker digunakan untuk menjalankan paket perangkat lunak yang disebut [[wadah|https://en.wikipedia.org/wiki/Container_(virtualization)]].
+
+Wadah diisolasi dari satu sama lain dan bundel aplikasi mereka sendiri, alat, perpustakaan dan file konfigurasi; mereka dapat berkomunikasi satu sama lain melalui saluran. 
+
+Semua kontainer dijalankan oleh kernel sistem operasi tunggal dan karenanya lebih ringan dari mesin virtual. Wadah dibuat dari gambar yang menentukan konten tepatnya. Gambar sering dibuat dengan menggabungkan dan memodifikasi gambar standar yang diunduh dari repositori publik.
 
 ==Jalankan==
 ```
