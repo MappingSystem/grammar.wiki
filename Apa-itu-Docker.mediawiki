@@ -108,6 +108,23 @@ Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar 
 ** [[Overview of Docker editions|https://docs.docker.com/install/overview/]]
 ** Docker CE
 *** [[About Docker CE|https://docs.docker.com/install/]]
+*** Cloud
+*** Linux
+*** MacOS
+*** Microsoft Windows
+*** Docker Toolbox (legacy)
+*** Release notes
+** Docker EE
+*** About Docker EE
+*** Linux
+*** Microsoft Windows Server
+*** Release notes
+** Compatibility between Docker versions
+*** CE-EE Node Activate
+*** Migrate to Docker 1.10
+*** Breaking changes
+*** Deprecated Docker features
+*** FAQ
 
 ===Manual===
 ===Glossary===
