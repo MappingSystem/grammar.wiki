@@ -119,7 +119,7 @@ untuk opsi ini kita perlu instal ''[[Instalasi-di-GCE#Docker|docker]]'' terlebih
 
 ==Docker==
 * Install [[Containers on Compute Engine|https://cloud.google.com/compute/docs/containers/]]
-* Install on [[Ubuntu 14.04 LTS or 16.04 LTS|https://docs.docker.com/cs-engine/1.12/#install-on-ubuntu-1404-lts-or-1604-lts]] dan [[upgrade|https://askubuntu.com/a/1026310/486942]]
+* Install [[Docker CE for Ubuntu|https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce]] dan [[upgrade|https://docs.docker.com/install/linux/docker-ce/ubuntu/#upgrade-docker-ce]]
 
 ===Instal Docker - Ubuntu===
 * [[steps for Linux|https://docs.docker.com/install/linux/linux-postinstall/]] dan [[tutorial|https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04]]
