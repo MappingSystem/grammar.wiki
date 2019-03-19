@@ -100,6 +100,15 @@ Utilitas docker node CLI memungkinkan pengguna untuk menjalankan berbagai perint
 Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar pembaruan dapat dilakukan, sebagian besar simpul Swarm harus menyetujui pembaruan tersebut.
 
 ==Dokumentasi==
+[[Dokumentasi|https://docs.docker.com/]] bisa di download [[disini|https://docs.docker.com/docsarchive/]]
+
+Contents:
+
+* Get Docker
+** [[Overview of Docker editions|https://docs.docker.com/install/overview/]]
+** Docker CE
+*** [[About Docker CE|https://docs.docker.com/install/]]
+
 
 ==Menjalankan==
 ```
