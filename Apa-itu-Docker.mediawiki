@@ -29,14 +29,14 @@ Pendaftaran via Docker ID. Dapat bersifat publik atau pribadi.
 
 
 ==Konfigurasi==
-===Docker Engine===
-[[<img src=https://www.docker.com/sites/default/files/d8/styles/large/public/2018-11/secure-plat-temp.png?itok=m8-yYHv3>|https://www.docker.com/sites/default/files/d8/styles/large/public/2018-11/secure-plat-temp.png?itok=m8-yYHv3]]
-
 Docker tersedia dalam dua edisi:
 
 * Docker Community Edition (CE) sangat ideal untuk pengembang individu dan tim kecil yang ingin memulai dengan Docker dan bereksperimen dengan aplikasi berbasis wadah.
 
 * Docker Enterprise Edition (EE) dirancang untuk pengembangan perusahaan dan tim TI yang membangun, mengirim, dan menjalankan aplikasi bisnis penting dalam produksi pada skala besar.
+
+===Docker Engine===
+[[<img src=https://www.docker.com/sites/default/files/d8/styles/large/public/2018-11/secure-plat-temp.png?itok=m8-yYHv3>|https://www.docker.com/sites/default/files/d8/styles/large/public/2018-11/secure-plat-temp.png?itok=m8-yYHv3]]
 
 ===Docker Compose===
 Adalah alat untuk mendefinisikan dan menjalankan aplikasi Docker multi-kontainer menggunakan ''[[file YAML|https://en.wikipedia.org/wiki/YAML]]'' untuk mengkonfigurasi layanan aplikasi dan melakukan proses penciptaan dan memulai semua wadah dengan satu perintah. 
