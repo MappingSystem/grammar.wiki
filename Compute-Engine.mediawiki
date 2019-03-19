@@ -1,7 +1,7 @@
 __TOC__
 ==Layanan==
 ===Free===
-* 1 instance VM ''[[f1-mikro|https://cloud.google.com/compute/pricing#sharedcore]]'' '''non-[[preemptible|https://cloud.google.com/compute/docs/instances/preemptible]]''' per bulan di salah satu wilayah AS berikut:
+* 1 instance VM ''[[f1-mikro|https://cloud.google.com/compute/pricing#sharedcore]]'' '''non-[[preemptible|https://translate.google.com/translate?sl=en&tl=id&u=https%3A%2F%2Fcloud.google.com%2Fcompute%2Fdocs%2Finstances%2Fpreemptible]]''' per bulan di salah satu wilayah AS berikut:
 ** Oregon: us-west1
 ** Iowa: us-central1
 ** Carolina Selatan: us-east1
