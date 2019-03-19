@@ -37,37 +37,45 @@ Docker tersedia dalam dua edisi:
 
 * Docker [[Enterprise Edition (EE)|https://www.docker.com/products/docker-enterprise]] dirancang untuk pengembangan perusahaan dan tim TI yang membangun, mengirim, dan menjalankan aplikasi bisnis penting dalam produksi pada skala besar.
 
+<table>
+  <thead>
+    <tr>
+      <th>Capabilities</th>
+      <th>Docker Engine - Community</th>
+      <th>Docker Engine - Enterprise</th>
+      <th>Docker Enterprise</th>
+    </tr>
   </thead>
   <tbody>
     <tr>
-      <td style="text-align: left">Container engine and built in orchestration, networking, security</td>
-      <td style="text-align: center"><img src="v" alt="yes" style="height: 14px; margin: 0 auto"></td>
-      <td style="text-align: center"><img src="v" alt="yes" style="height: 14px; margin: 0 auto"></td>
-      <td style="text-align: center"><img src="v" alt="yes" style="height: 14px; margin: 0 auto"></td>
+      <td>Container engine and built in orchestration, networking, security</td>
+      <td>v</td>
+      <td>v</td>
+      <td>v</td>
     </tr>
     <tr>
-      <td style="text-align: left">Certified infrastructure, plugins and ISV containers</td>
-      <td style="text-align: center">&nbsp;</td>
-      <td style="text-align: center"><img src="v" alt="yes" style="height: 14px; margin: 0 auto"></td>
-      <td style="text-align: center"><img src="v" alt="yes" style="height: 14px; margin: 0 auto"></td>
+      <td>Certified infrastructure, plugins and ISV containers</td>
+      <td>&nbsp;</td>
+      <td>v</td>
+      <td>v</td>
     </tr>
     <tr>
-      <td style="text-align: left">Image management</td>
-      <td style="text-align: center">&nbsp;</td>
-      <td style="text-align: center">&nbsp;</td>
-      <td style="text-align: center"><img src="v" alt="yes" style="height: 14px; margin: 0 auto"></td>
+      <td>Image management</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>v</td>
     </tr>
     <tr>
-      <td style="text-align: left">Container app management</td>
-      <td style="text-align: center">&nbsp;</td>
-      <td style="text-align: center">&nbsp;</td>
-      <td style="text-align: center"><img src="v" alt="yes" style="height: 14px; margin: 0 auto"></td>
+      <td>Container app management</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>v</td>
     </tr>
     <tr>
-      <td style="text-align: left">Image security scanning</td>
-      <td style="text-align: center">&nbsp;</td>
-      <td style="text-align: center">&nbsp;</td>
-      <td style="text-align: center"><img src="v" alt="yes" style="height: 14px; margin: 0 auto"></td>
+      <td>Image security scanning</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>v</td>
     </tr>
   </tbody>
 </table>
