@@ -125,6 +125,8 @@ WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [ch
 ```
 
 ==Koneksi==
+* Initial [[Server Setup|https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-18-04]] with Ubuntu 18.04
+
 ===Timeout 255===
 ```bash
 ssh: connect to host 35.222.19.23 port 22: Connection timed out
