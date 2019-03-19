@@ -30,18 +30,31 @@ Pendaftaran via Docker ID. Dapat bersifat publik atau pribadi.
 
 
 ==Konfigurasi==
-===Engine===
+===Perangkat===
 * Docker Engine for running the docker commands
-===Machine===
 * Docker Machine for running docker-machine commands
-===Compose===
-* Docker Compose for running the docker-compose commands
+====Docker Compose====
+Adalah alat untuk mendefinisikan dan menjalankan aplikasi Docker multi-kontainer menggunakan ''[[file YAML|https://en.wikipedia.org/wiki/YAML]]'' untuk mengkonfigurasi layanan aplikasi dan melakukan proses penciptaan dan memulai semua wadah dengan satu perintah. 
+
+Utilitas CLI-compose docker memungkinkan pengguna untuk menjalankan perintah pada beberapa kontainer sekaligus, misalnya, membangun gambar, penskalaan kontainer, menjalankan kontainer yang dihentikan, dan banyak lagi. 
+
+Perintah yang terkait dengan manipulasi gambar, atau opsi interaktif pengguna, tidak relevan di Docker Compose karena mereka menangani satu wadah. 
+
+File <code>docker-compose.yml</code> digunakan untuk mendefinisikan layanan aplikasi dan menyertakan berbagai opsi konfigurasi. Misalnya, opsi build mendefinisikan opsi konfigurasi seperti jalur Dockerfile, opsi perintah memungkinkan seseorang untuk menimpah (override) perintah Docker default, dan banyak lagi.
+
+* Docker Swarm
 ===VirtualBox===
 * Oracle VirtualBox
 ===Kitematic===
 * Kitematic, the Docker GUI, a shell preconfigured for a Docker command-line environment
 
+
+===Dookumentasi===
+
+
 ==Pengembangan==
+===Edisi===
+
 ```
 $ docker run --rm gcr.io/chetabahana/saleor --env-file ~/.env.list ubuntu bash
 ```
