@@ -81,9 +81,6 @@ Docker tersedia dalam dua edisi:
 </table>
 
 
-
-
-
 ===Docker Compose===
 Adalah alat untuk mendefinisikan dan menjalankan aplikasi Docker multi-kontainer menggunakan ''[[file YAML|https://en.wikipedia.org/wiki/YAML]]'' untuk mengkonfigurasi layanan aplikasi dan melakukan proses penciptaan dan memulai semua wadah dengan satu perintah. 
 
@@ -102,7 +99,7 @@ Utilitas docker node CLI memungkinkan pengguna untuk menjalankan berbagai perint
 
 Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar pembaruan dapat dilakukan, sebagian besar simpul Swarm harus menyetujui pembaruan tersebut.
 
-==Dookumentasi==
+==Dokumentasi==
 
 ==Menjalankan==
 ```
