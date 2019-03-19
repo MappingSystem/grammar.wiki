@@ -102,13 +102,17 @@ Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar 
 ==Dokumentasi==
 [[Dokumentasi|https://docs.docker.com/]] bisa di download [[disini|https://docs.docker.com/docsarchive/]]
 
-Contents:
+===Guides===
 
 * Get Docker
 ** [[Overview of Docker editions|https://docs.docker.com/install/overview/]]
 ** Docker CE
 *** [[About Docker CE|https://docs.docker.com/install/]]
 
+===Manual===
+===Glossary===
+===Reference===
+===Samples===
 
 ==Menjalankan==
 ```
