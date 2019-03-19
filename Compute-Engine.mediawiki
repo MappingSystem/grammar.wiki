@@ -125,7 +125,7 @@ WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [ch
 ```
 Tanpa OS Login
 ```
-sudo cat cat /etc/passwd
+~$ sudo cat cat /etc/passwd
 root:x:0:0:root:/root:/bin/bash
 ...
 ...
