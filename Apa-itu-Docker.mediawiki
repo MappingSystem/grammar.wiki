@@ -9,8 +9,18 @@ Wadah diisolasi dari satu sama lain dan bundel aplikasi mereka sendiri, alat, pe
 
 Semua kontainer dijalankan oleh kernel sistem operasi tunggal dan karenanya lebih ringan dari mesin virtual. Wadah dibuat dari gambar yang menentukan konten tepatnya. Gambar sering dibuat dengan menggabungkan dan memodifikasi gambar standar yang diunduh dari repositori publik.
 
-
 ==Konfigurasi==
+===Engine===
+* Docker Engine for running the docker commands
+===Machine===
+* Docker Machine for running docker-machine commands
+===Compose===
+* Docker Compose for running the docker-compose commands
+===VirtualBox===
+* Oracle VirtualBox
+===Kitematic===
+* Kitematic, the Docker GUI, a shell preconfigured for a Docker command-line environment
+
 ==Jalankan==
 ```
 $ docker run --rm gcr.io/chetabahana/saleor --env-file ~/.env.list ubuntu bash
@@ -207,18 +217,6 @@ Options:
 ===File yaml===
 
 ===Dockerfile===
-
-==Perangkat==
-===Engine===
-* Docker Engine for running the docker commands
-===Machine===
-* Docker Machine for running docker-machine commands
-===Compose===
-* Docker Compose for running the docker-compose commands
-===VirtualBox===
-* Oracle VirtualBox
-===Kitematic===
-* Kitematic, the Docker GUI, a shell preconfigured for a Docker command-line environment
 
 ==Penyimpanan==
 ===Registry===
