@@ -14,7 +14,7 @@ Daemon Docker, disebut dockerd, adalah proses persisten yang mengelola kontainer
 
 ===Objects===
 Objek utama objek Docker adalah gambar, wadah, dan layanan. 
-
+[[<img src=https://www.docker.com/sites/default/files/d8/styles/large/public/2018-11/Docker-Website-2018-Diagrams-071618-V4_c-Docker-Orchestration-page-firs-panel%20copy.png>|https://www.docker.com/sites/default/files/d8/styles/large/public/2018-11/Docker-Website-2018-Diagrams-071618-V4_c-Docker-Orchestration-page-firs-panel%20copy.png]]
 * Wadah Docker adalah lingkungan berstandar, terbungkus yang menjalankan aplikasi. Wadah dikelola menggunakan Docker API atau CLI.
 * Gambar Docker adalah templat baca-saja yang digunakan untuk membuat wadah. Gambar digunakan untuk menyimpan dan mengirimkan aplikasi.
 * Layanan Docker memungkinkan penskalaan ditingkatkan di beberapa daemon Docker. Hasilnya dikenal sebagai swarm, yaitu seperangkat daemon yang berkomunikasi melalui Docker API.
@@ -33,7 +33,7 @@ Pendaftaran via Docker ID. Dapat bersifat publik atau pribadi.
 ===Perangkat===
 * Docker Engine for running the docker commands
 * Docker Machine for running docker-machine commands
-====Docker Compose====
+===Docker Compose===
 Adalah alat untuk mendefinisikan dan menjalankan aplikasi Docker multi-kontainer menggunakan ''[[file YAML|https://en.wikipedia.org/wiki/YAML]]'' untuk mengkonfigurasi layanan aplikasi dan melakukan proses penciptaan dan memulai semua wadah dengan satu perintah. 
 
 Utilitas CLI-compose docker memungkinkan pengguna untuk menjalankan perintah pada beberapa kontainer sekaligus, misalnya, membangun gambar, penskalaan kontainer, menjalankan kontainer yang dihentikan, dan banyak lagi. 
@@ -42,7 +42,7 @@ Perintah yang terkait dengan manipulasi gambar, atau opsi interaktif pengguna, t
 
 File <code>docker-compose.yml</code> digunakan untuk mendefinisikan layanan aplikasi dan menyertakan berbagai opsi konfigurasi. Misalnya, opsi build mendefinisikan opsi konfigurasi seperti jalur Dockerfile, opsi perintah memungkinkan seseorang untuk menimpah (override) perintah Docker default, dan banyak lagi.
 
-====Docker Swarm====
+===Docker Swarm===
 Menyediakan fungsionalitas pengelompokan asli untuk wadah Docker, yang mengubah sekelompok mesin Docker menjadi mesin Docker virtual tunggal. Di Docker 1.12 dan lebih tinggi, mode Swarm terintegrasi dengan Docker Engine. 
 
 Utilitas swarm CLI memungkinkan pengguna untuk menjalankan wadah Swarm, membuat token penemuan, daftar node dalam cluster, dan banyak lagi. 
