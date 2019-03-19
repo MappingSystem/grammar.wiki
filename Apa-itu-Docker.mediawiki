@@ -20,7 +20,7 @@ Objek utama objek Docker adalah gambar, wadah, dan layanan.
 * Layanan Docker memungkinkan penskalaan ditingkatkan di beberapa daemon Docker. Hasilnya dikenal sebagai swarm, yaitu seperangkat daemon yang berkomunikasi melalui Docker API.
 
 ===Registry===
-Registri Docker adalah repositori untuk gambar Docker. Klien Docker terhubung ke pendaftar untuk mengunduh ("pull") gambar untuk digunakan atau mengunggah ("push") gambar yang telah mereka buat. Registri utama adalah [[Docker Hub|httpd://www.docker.com/products/docker-hub]] dan [[Docker Cloud|https://docs.docker.com/v17.12/docker-cloud/getting-started/intro_cloud/]].
+Registri Docker adalah repositori untuk gambar Docker. Klien Docker terhubung ke pendaftar untuk mengunduh ("pull") gambar untuk digunakan atau mengunggah ("push") gambar yang telah mereka buat. Registri utama adalah [[Docker Hub|https://www.docker.com/products/docker-hub]] dan [[Docker Cloud|https://docs.docker.com/v17.12/docker-cloud/getting-started/intro_cloud/]].
 
 * [[Docker Hub|https://hub.docker.com/]] adalah registri default tempat Docker mencari gambar. Registri [[Docker Hub|https://docs.docker.com/docker-hub/]] juga memungkinkan pembuatan notifikasi berdasarkan peristiwa.
 
