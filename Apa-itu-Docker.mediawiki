@@ -102,18 +102,9 @@ Utilitas docker node CLI memungkinkan pengguna untuk menjalankan berbagai perint
 
 Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar pembaruan dapat dilakukan, sebagian besar simpul Swarm harus menyetujui pembaruan tersebut.
 
-===VirtualBox===
-* Oracle VirtualBox
-===Kitematic===
-* Kitematic, the Docker GUI, a shell preconfigured for a Docker command-line environment
+==Dookumentasi==
 
-
-===Dookumentasi===
-
-
-==Pengembangan==
-===Edisi===
-
+==Menjalankan==
 ```
 $ docker run --rm gcr.io/chetabahana/saleor --env-file ~/.env.list ubuntu bash
 ```
