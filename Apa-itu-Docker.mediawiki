@@ -33,53 +33,10 @@ Pendaftaran via Docker ID. Dapat bersifat publik atau pribadi.
 
 Docker tersedia dalam dua edisi:
 
-* Docker [[Community Edition (CE)|https://www.docker.com/products/docker-engine]] sangat ideal untuk pengembang individu dan tim kecil yang ingin memulai dengan Docker dan bereksperimen dengan aplikasi berbasis wadah.
+* Docker [[Community Edition (CE)|https://www.docker.com/products/docker-engine]] sangat ideal untuk pengembang individu dan tim kecil yang ingin memulai dengan Docker dan bereksperimen dengan aplikasi berbasis wadah (Free}.
 
 * Docker [[Enterprise Edition (EE)|https://www.docker.com/products/docker-enterprise]] dirancang untuk pengembangan perusahaan dan tim TI yang membangun, mengirim, dan menjalankan aplikasi bisnis skala besar.
 <img src=https://static01.m-square.com.au/wp-content/uploads/2017/03/i1.wp.com14aa59d4-ea1f-42fb-b328-e-9b69cb38d92fd3e1865efa0fe53d7f4c998453df.png>
-<table>
-  <thead>
-    <tr>
-      <th>Capabilities</th>
-      <th>Docker Engine - Community</th>
-      <th>Docker Engine - Enterprise</th>
-      <th>Docker Enterprise</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Container engine and built in orchestration, networking, security</td>
-      <td>v</td>
-      <td>v</td>
-      <td>v</td>
-    </tr>
-    <tr>
-      <td>Certified infrastructure, plugins and ISV containers</td>
-      <td>&nbsp;</td>
-      <td>v</td>
-      <td>v</td>
-    </tr>
-    <tr>
-      <td>Image management</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>v</td>
-    </tr>
-    <tr>
-      <td>Container app management</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>v</td>
-    </tr>
-    <tr>
-      <td>Image security scanning</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>v</td>
-    </tr>
-  </tbody>
-</table>
-
 
 ===Docker Compose===
 Adalah alat untuk mendefinisikan dan menjalankan aplikasi Docker multi-kontainer menggunakan ''[[file YAML|https://en.wikipedia.org/wiki/YAML]]'' untuk mengkonfigurasi layanan aplikasi dan melakukan proses penciptaan dan memulai semua wadah dengan satu perintah. 
