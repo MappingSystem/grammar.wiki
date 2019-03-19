@@ -27,7 +27,7 @@ Semua kontainer dijalankan oleh kernel sistem operasi tunggal dan karenanya lebi
 ===Kitematic===
 * Kitematic, the Docker GUI, a shell preconfigured for a Docker command-line environment
 
-==Oengembangan==
+==Pengembangan==
 ```
 $ docker run --rm gcr.io/chetabahana/saleor --env-file ~/.env.list ubuntu bash
 ```
