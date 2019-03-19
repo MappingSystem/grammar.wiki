@@ -123,6 +123,15 @@ Lihat ''[[Enable OS Login|https://cloud.google.com/compute/docs/instances/managi
 ~$ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "instance-sql"
 WARNING: Using OS Login user [chetabahana_gmail_com] instead of default user [chetabahana]
 ```
+Tanpa OS Login
+```
+sudo cat cat /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+...
+...
+ubuntu:x:1000:1000:Ubuntu:/home/ubuntu:/bin/bash
+chetabahana:x:1001:1002::/home/chetabahana:/bin/bash
+```
 
 ==Koneksi==
 * [[Connecting to instances|https://cloud.google.com/compute/docs/instances/connecting-to-instance]]
