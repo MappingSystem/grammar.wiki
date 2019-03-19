@@ -273,9 +273,257 @@ Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar 
 *** View the docs archives
 *** Docs hackathon results
 ===Manual===
-===Glossary===
+*Docker Enterprise Edition
+***About Docker EE
+***Try Docker EE on the cloud
+***Supported platforms
+***Deploy Docker EE standard
+***Backup Docker EE
+***Upgrade Docker EE
+***Docker EE Architecture
+***Manage usage data collection
+***Docker EE Engine
+***Universal Control Plane
+***Docker Trusted Registry
+***Get support
+***Docker Compose
+***Overview of Docker Compose
+***Install Compose
+***Getting started
+***Compose (docker-compose) CLI reference
+***Compose file reference
+***Docker stacks and distributed application bundles
+***Using Compose with Swarm
+***Environment file
+***Environment variables in Compose
+***Extend services in Compose
+***Networking in Compose
+***Using Compose in production
+***Link environment variables (deprecated)
+***Control startup order
+***Sample apps with Compose
+***Docker Compose release notes
+***Docker Desktop for Mac
+***Docker Desktop for Windows
+***Getting started
+***Install Docker Desktop for Windows
+***Deploy on Kubernetes
+***Networking
+***Migrate Docker Toolbox
+***Logs and troubleshooting
+***FAQs
+***Open source licensing
+***Stable release notes
+***Edge release notes
+***Docker ID accounts
+***Docker Machine
+***Docker Hub
+***Quickstart
+***Repositories
+***Official Images
+***Teams & Organizations
+***Webhooks
+***Slack Integration
+***Upgrading your plan
+***Automated Builds
+***Publisher & Certified Content
+***Open-source projects
+***Docker Notary
+***Docker Registry
+***Release notes
+***Overview
+***Docker EE and CE
+***CS Docker Engine
+***Docker (1.13 and earlier)
+***Docker Desktop for Mac
+***Docker Desktop for Windows
+***Docker Compose
+***Docker for AWS
+***Docker for Azure
+***Docker Machine release notes
+***Docker Swarm release notes
+***Superseded products and tools
+***Commercially supported Docker Engine
+***Docker Swarm (standalone)
+
 ===Reference===
+***File formats
+***Dockerfile reference
+***Compose file reference
+***Command-Line Interfaces (CLIs)
+***Docker CLI (docker)
+***Daemon CLI (dockerd)
+***Machine (docker-machine) CLI
+***Compose (docker-compose) CLI
+***DTR CLI
+***UCP CLI
+***Application Programming Interfaces (APIs)
+***Docker Engine API
+***DTR API
+***UCP API
+***Registry API
+***Drivers and specifications
+***Image specification
+***Machine drivers
+***Registry token authentication
+***Registry storage drivers
+***Compliance control references
+***NIST 800-53
+
 ===Samples===
+***Library references
+***adminer
+***aerospike
+***alpine
+***alt
+***amazoncorretto
+***amazonlinux
+***arangodb
+***backdrop
+***bash
+***bonita
+***buildpack-deps
+***busybox
+***cassandra
+***centos
+***chronograf
+***cirros
+***clearlinux
+***clefos
+***clojure
+***composer
+***consul
+***convertigo
+***couchbase
+***couchdb
+***crate
+***crux
+***debian
+***docker
+***drupal
+***eclipse-mosquitto
+***eggdrop
+***elasticsearch
+***elixir
+***erlang
+***euleros
+***express-gateway
+***fedora
+***flink
+***fsharp
+***gazebo
+***gcc
+***geonetwork
+***ghost
+***golang
+***gradle
+***groovy
+***haproxy
+***haskell
+***haxe
+***hello-seattle
+***hello-world
+***hola-mundo
+***httpd
+***hylang
+***ibmjava
+***influxdb
+***irssi
+***jetty
+***joomla
+***jruby
+***julia
+***kaazing-gateway
+***kapacitor
+***kibana
+***known
+***kong
+***lightstreamer
+***logstash
+***mageia
+***mariadb
+***matomo
+***maven
+***mediawiki
+***memcached
+***mongo-express
+***mongo
+***mono
+***mysql
+***nats-streaming
+***nats
+***neo4j
+***neurodebian
+***nextcloud
+***nginx
+***node
+***notary
+***nuxeo
+***odoo
+***open-liberty
+***openjdk
+***opensuse
+***oraclelinux
+***orientdb
+***percona
+***perl
+***photon
+***php-zendserver
+***php
+***plone
+***postfixadmin
+***postgres
+***pypy
+***python
+***r-base
+***rabbitmq
+***rakudo-star
+***rapidoid
+***redis
+***redmine
+***registry
+***rethinkdb
+***rocket.chat
+***ros
+***ruby
+***rust
+***scratch
+***sentry
+***silverpeas
+***sl
+***solr
+***sonarqube
+***sourcemage
+***spiped
+***storm
+***swarm
+***swift
+***swipl
+***teamspeak
+***telegraf
+***thrift
+***tomcat
+***tomee
+***traefik
+***ubuntu
+***vault
+***websphere-liberty
+***wordpress
+***xwiki
+***yourls
+***znc
+***zookeeper
+***Sample applications
+***Samples home
+***apt-cacher-ng
+***.NET Core application
+***ASP.NET Core + SQL Server on Linux
+***CouchDB
+***Django and PostgreSQL
+***PostgreSQL
+***Rails and PostgreSQL
+***Riak
+***SSHd
 
 ==Menjalankan==
 ```
