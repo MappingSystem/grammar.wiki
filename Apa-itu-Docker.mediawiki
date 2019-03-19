@@ -8,7 +8,7 @@ __TOC__
 Wadah diisolasi dari satu sama lain dan bundel aplikasi mereka sendiri, alat, perpustakaan dan file konfigurasi; mereka dapat berkomunikasi satu sama lain melalui saluran dijalankan oleh kernel sistem operasi tunggal dan karenanya lebih ringan dari mesin virtual. 
 
 Wadah dibuat dari gambar yang menentukan konten tepatnya. Gambar sering dibuat dengan menggabungkan dan memodifikasi gambar standar yang diunduh dari repositori publik.
-[[<img src=https://www.docker.com/sites/default/files/d8/styles/large/public/2018-11/Docker-Website-2018-Diagrams-071618-V4_c-Docker-Orchestration-page-firs-panel%20copy.png>|https://www.docker.com/sites/default/files/d8/styles/large/public/2018-11/Docker-Website-2018-Diagrams-071618-V4_c-Docker-Orchestration-page-firs-panel%20copy.png]]
+[[<img src=https://docs.docker.com/engine/images/architecture.svg>|https://docs.docker.com/engine/docker-overview/]]
 ===Software===
 Daemon Docker, disebut dockerd, adalah proses persisten yang mengelola kontainer Docker dan menangani objek kontainer. Daemon mendengarkan permintaan yang dikirim melalui Docker Engine API. Program klien Docker, yang disebut docker, menyediakan antarmuka baris perintah yang memungkinkan pengguna untuk berinteraksi dengan daemon Docker.
 
@@ -36,7 +36,7 @@ Docker tersedia dalam dua edisi:
 * Docker [[Enterprise Edition (EE)|https://www.docker.com/products/docker-enterprise]] dirancang untuk pengembangan perusahaan dan tim TI yang membangun, mengirim, dan menjalankan aplikasi bisnis penting dalam produksi pada skala besar.
 
 ===Docker Engine===
-[[<img src=https://www.docker.com/sites/default/files/d8/styles/large/public/2018-11/secure-plat-temp.png?itok=m8-yYHv3>|https://www.docker.com/sites/default/files/d8/styles/large/public/2018-11/secure-plat-temp.png?itok=m8-yYHv3]]
+[[<img src=https://docs.docker.com/engine/images/engine-components-flow.png>|https://docs.docker.com/engine/images/engine-components-flow.png]]
 
 ===Docker Compose===
 Adalah alat untuk mendefinisikan dan menjalankan aplikasi Docker multi-kontainer menggunakan ''[[file YAML|https://en.wikipedia.org/wiki/YAML]]'' untuk mengkonfigurasi layanan aplikasi dan melakukan proses penciptaan dan memulai semua wadah dengan satu perintah. 
