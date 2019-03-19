@@ -66,7 +66,7 @@ Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar 
 ** Docker CE
 *** [[About Docker CE|https://docs.docker.com/install/]]
 *** Cloud
-*** Linux
+*** [[Linux|https://docs.docker.com/install/linux/linux-postinstall/]]
 *** MacOS
 *** Microsoft Windows
 *** Docker Toolbox (legacy)
