@@ -29,9 +29,9 @@ Pendaftaran via Docker ID. Dapat bersifat publik atau pribadi.
 
 
 ==Konfigurasi==
-===Perangkat===
-* Docker Engine for running the docker commands
-* Docker Machine for running docker-machine commands
+===Docker Engine===
+[[<img src=https://www.docker.com/sites/default/files/d8/styles/large/public/2018-11/secure-plat-temp.png?itok=m8-yYHv3>|https://www.docker.com/sites/default/files/d8/styles/large/public/2018-11/secure-plat-temp.png?itok=m8-yYHv3]]
+
 ===Docker Compose===
 Adalah alat untuk mendefinisikan dan menjalankan aplikasi Docker multi-kontainer menggunakan ''[[file YAML|https://en.wikipedia.org/wiki/YAML]]'' untuk mengkonfigurasi layanan aplikasi dan melakukan proses penciptaan dan memulai semua wadah dengan satu perintah. 
 
