@@ -29,14 +29,56 @@ Pendaftaran via Docker ID. Dapat bersifat publik atau pribadi.
 
 
 ==Konfigurasi==
+===Docker Engine===
+
 Docker tersedia dalam dua edisi:
 
 * Docker [[Community Edition (CE)|https://www.docker.com/products/docker-engine]] sangat ideal untuk pengembang individu dan tim kecil yang ingin memulai dengan Docker dan bereksperimen dengan aplikasi berbasis wadah.
 
 * Docker [[Enterprise Edition (EE)|https://www.docker.com/products/docker-enterprise]] dirancang untuk pengembangan perusahaan dan tim TI yang membangun, mengirim, dan menjalankan aplikasi bisnis penting dalam produksi pada skala besar.
 
-===Docker Engine===
-[[<img src=https://docs.docker.com/engine/images/engine-components-flow.png>|https://docs.docker.com/engine/images/engine-components-flow.png]]
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Capabilities</th>
+      <th style="text-align: center">Docker Engine - Community</th>
+      <th style="text-align: center">Docker Engine - Enterprise</th>
+      <th style="text-align: center">Docker Enterprise</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">Container engine and built in orchestration, networking, security</td>
+      <td style="text-align: center"><img src="https://docs.docker.com/install/images/green-check.svg" alt="yes" style="height: 14px; margin: 0 auto"></td>
+      <td style="text-align: center"><img src="https://docs.docker.com/install/images/green-check.svg" alt="yes" style="height: 14px; margin: 0 auto"></td>
+      <td style="text-align: center"><img src="https://docs.docker.com/install/images/green-check.svg" alt="yes" style="height: 14px; margin: 0 auto"></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Certified infrastructure, plugins and ISV containers</td>
+      <td style="text-align: center">&nbsp;</td>
+      <td style="text-align: center"><img src="https://docs.docker.com/install/images/green-check.svg" alt="yes" style="height: 14px; margin: 0 auto"></td>
+      <td style="text-align: center"><img src="https://docs.docker.com/install/images/green-check.svg" alt="yes" style="height: 14px; margin: 0 auto"></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Image management</td>
+      <td style="text-align: center">&nbsp;</td>
+      <td style="text-align: center">&nbsp;</td>
+      <td style="text-align: center"><img src="https://docs.docker.com/install/images/green-check.svg" alt="yes" style="height: 14px; margin: 0 auto"></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Container app management</td>
+      <td style="text-align: center">&nbsp;</td>
+      <td style="text-align: center">&nbsp;</td>
+      <td style="text-align: center"><img src="https://docs.docker.com/install/images/green-check.svg" alt="yes" style="height: 14px; margin: 0 auto"></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Image security scanning</td>
+      <td style="text-align: center">&nbsp;</td>
+      <td style="text-align: center">&nbsp;</td>
+      <td style="text-align: center"><img src="https://docs.docker.com/install/images/green-check.svg" alt="yes" style="height: 14px; margin: 0 auto"></td>
+    </tr>
+  </tbody>
+</table>
 
 ===Docker Compose===
 Adalah alat untuk mendefinisikan dan menjalankan aplikasi Docker multi-kontainer menggunakan ''[[file YAML|https://en.wikipedia.org/wiki/YAML]]'' untuk mengkonfigurasi layanan aplikasi dan melakukan proses penciptaan dan memulai semua wadah dengan satu perintah. 
