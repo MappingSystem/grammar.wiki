@@ -35,7 +35,7 @@ Docker tersedia dalam dua edisi:
 
 * Docker [[Community Edition (CE)|https://www.docker.com/products/docker-engine]] sangat ideal untuk pengembang individu dan tim kecil yang ingin memulai dengan Docker dan bereksperimen dengan aplikasi berbasis wadah (Free}.
 
-* Docker [[Enterprise Edition (EE)|https://www.docker.com/products/docker-enterprise]] dirancang untuk pengembangan perusahaan dan tim TI yang membangun, mengirim, dan menjalankan aplikasi bisnis skala besar.
+* Docker [[Enterprise Edition (EE)|https://www.docker.com/products/docker-enterprise]] dirancang untuk pengembangan perusahaan dan tim TI yang membangun, mengirim, dan menjalankan aplikasi bisnis skala besar (Basic, Standard & Advance).
 <img src=https://static01.m-square.com.au/wp-content/uploads/2017/03/i1.wp.com14aa59d4-ea1f-42fb-b328-e-9b69cb38d92fd3e1865efa0fe53d7f4c998453df.png>
 
 ===Docker Compose===
