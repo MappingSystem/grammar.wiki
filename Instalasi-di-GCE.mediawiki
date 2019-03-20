@@ -273,7 +273,7 @@ This message shows that your installation appears to be working correctly.
 ```
 
 ===Docker credential===
-====Alternatif-1: Via Application Default Credentials====
+====Opsi-1: Via Aplikasi====
 * [[Application Default Credentials (ADC)|https://cloud.google.com/docs/authentication/production#creating_a_service_account]]
 ```
 $ sudo cat <<EOF >> ~/.bashrc
@@ -285,7 +285,7 @@ $ export GOOGLE_APPLICATION_CREDENTIALS="/home/user/.credentials/[FILE_NAME].jso
 $ env
 ```
 
-====Alternatif-2: via access token====
+====Opsi-2: via Access Token====
 * [[access token|https://cloud.google.com/container-registry/docs/advanced-authentication#access_token]]
 ```
 $ gcloud auth print-access-token | docker login -u oauth2accesstoken \
@@ -303,26 +303,21 @@ $ docker login -u oauth2accesstoken -p $ACCESS_TOKEN https://gcr.io
 $ docker run … gcr.io/YOUR_PROJECT/YOUR_IMAGE
 ```
 
-====Alternatif-3: via JSON key file====
+====Opsi-3: via JSON key file====
 * [[JSON key file|https://cloud.google.com/container-registry/docs/advanced-authentication#json_key_file]]
 ```
 cat keyfile.json | docker login -u _json_key --password-stdin https://[HOSTNAME]
 docker login -u _json_key -p "$(cat keyfile.json)" https://[HOSTNAME]
 ```
 
-====Alternatif-4: Docker credential helper====
-* [[Instalasi-di-GCE#Docker|Docker credential helper]]
-untuk opsi ini kita perlu instal ''[[Instalasi-di-GCE#Docker|docker]]'' terlebih dahulu
-
-
-
-Alternatif-1: via [[Google Cloud|https://cloud.google.com/container-registry/docs/advanced-authentication#gcloud_as_a_docker_credential_helper]]
+====Opsi-4: Credential Helper====
+* Alternatif-1: via [[Google Cloud|https://cloud.google.com/container-registry/docs/advanced-authentication#gcloud_as_a_docker_credential_helper]]
 ```
 $ gcloud components install docker-credential-gcr
 
 ```
 
-Alternatif-2: via [[Google go|https://github.com/GoogleCloudPlatform/docker-credential-gcr#gcr-credentials]]
+* Alternatif-2: via [[Google go|https://github.com/GoogleCloudPlatform/docker-credential-gcr#gcr-credentials]]
 ```
 $ export GOPATH=$HOME/.go
 $ sudo apt install golang-go
@@ -337,7 +332,7 @@ $ make
 $ sudo mv ./bin/docker-credential-gcr /usr/bin/docker-credential-gcr
 ```
 
-Alternatif-3: via [[curl -fsSL|https://cloud.google.com/container-registry/docs/advanced-authentication#standalone_docker_credential_helper]]
+* Alternatif-3: via [[curl -fsSL|https://cloud.google.com/container-registry/docs/advanced-authentication#standalone_docker_credential_helper]]
 ```
 $ VERSION=1.5.0
 $ OS=linux  # or "darwin" for OSX, "windows" for Windows.
