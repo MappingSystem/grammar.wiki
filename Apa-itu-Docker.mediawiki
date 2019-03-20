@@ -229,6 +229,7 @@ Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar 
 ** Documentation archive
 *** View the docs archives
 *** Docs hackathon results
+
 ===Manual===
 * Docker Enterprise Edition
 ** About Docker EE
@@ -244,22 +245,22 @@ Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar 
 ** Docker Trusted Registry
 ** Get support
 * Docker Compose
-** Overview of Docker Compose
-** Install Compose
-** Getting started
+** [[Overview of Docker Compose|https://docs.docker.com/compose/overview/]]
+** [[Install Compose|https://docs.docker.com/compose/install/]]
+** [[Getting started|https://docs.docker.com/compose/gettingstarted/]]
 ** Compose (docker-compose) CLI reference
-** Compose file reference
-** Docker stacks and distributed application bundles
-** Using Compose with Swarm
-** Environment file
-** Environment variables in Compose
-** Extend services in Compose
-***Networking in Compose
-***Using Compose in production
-***Link environment variables (deprecated)
-** Control startup order
-** Sample apps with Compose
-** Docker Compose release notes
+** [[Compose file reference|https://docs.docker.com/compose/reference/overview/]]
+** [[Docker stacks and distributed application bundles|https://docs.docker.com/compose/bundles/]]
+** [[Using Compose with Swarm|https://docs.docker.com/compose/swarm/]]
+** [[Environment file|https://docs.docker.com/compose/env-file/]]
+** [[Environment variables in Compose|https://docs.docker.com/compose/environment-variables/]]
+** [[Extend services in Compose|https://docs.docker.com/compose/extends/]]
+*** [[Networking in Compose|https://docs.docker.com/compose/networking/]]
+*** [[Using Compose in production|https://docs.docker.com/compose/production/]]
+*** [[Link environment variables (deprecated)|https://docs.docker.com/compose/link-env-deprecated/]]
+** [[Control startup order|https://docs.docker.com/compose/startup-order/]]
+** [[Sample apps with Compose|https://docs.docker.com/compose/samples-for-compose/]]
+** [[Docker Compose release notes|https://docs.docker.com/release-notes/docker-compose/]]
 * Docker Desktop for Mac
 * Docker Desktop for Windows
 ** Getting started
