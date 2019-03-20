@@ -1,1 +1,3 @@
 https://github.com/MarketLeader/docker
+
+https://stackoverflow.com/a/48030992/4058484
