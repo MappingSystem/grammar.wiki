@@ -243,46 +243,37 @@ PORT     STATE  SERVICE
 Jika sudah bisa login via ssh, akan tertulis Welcome seperti berikut ini:
 ```bash
 onnected, host fingerprint: ssh-rsa 0 XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX
-Welcome to Ubuntu 14.04.5 LTS (GNU/Linux 4.4.0-142-generic x86_64)
+Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-1028-gcp x86_64)
 
- * Documentation:  https://help.ubuntu.com/
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
 
-  System information as of Mon Mar 11 17:28:33 UTC 2019
+  System information as of Wed Mar 20 01:22:51 UTC 2019
 
-  System load: 0.16              Memory usage: 10%   Processes:       60
-  Usage of /:  11.8% of 9.81GB   Swap usage:   0%    Users logged in: 0
+  System load:  0.0               Processes:           90
+  Usage of /:   5.1% of 28.90GB   Users logged in:     0
+  Memory usage: 39%               IP address for ens4: 10.142.0.10
+  Swap usage:   0%
 
-  Graph this data and manage this system at:
-    https://landscape.canonical.com/
+ * Ubuntu's Kubernetes 1.14 distributions can bypass Docker and use containerd
+   directly, see https://bit.ly/ubuntu-containerd or try it now with
+
+     snap install microk8s --channel=1.14/beta --classic
 
   Get cloud support with Ubuntu Advantage Cloud Guest:
     http://www.ubuntu.com/business/services/cloud
 
-0 packages can be updated.
-0 updates are security updates.
+ * Canonical Livepatch is available for installation.
+   - Reduce system reboots and improve kernel security. Activate at:
+     https://ubuntu.com/livepatch
 
-Your Hardware Enablement Stack (HWE) is supported until April 2019.
-
-
-The programs included with the Ubuntu system are free software;
-the exact distribution terms for each program are described in the
-individual files in /usr/share/doc/*/copyright.
-
-Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
-applicable law.
+22 packages can be updated.
+3 updates are security updates.
 
 
-The programs included with the Ubuntu system are free software;
-the exact distribution terms for each program are described in the
-individual files in /usr/share/doc/*/copyright.
-
-Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
-applicable law.
-
-Creating directory '/home/chetabahana_gmail_com'.
-groups: cannot find name for group ID 1107890316
-chetabahana_gmail_com@compute:~$ 
-
+Last login: Tue Mar 19 22:31:20 2019 from 35.186.150.205
+chetabahana@backend:~$ 
 ```
 Dengan koneksi ssh seperti ini maka Anda dapat lakukan banyak hal antara lain:
 
