@@ -304,31 +304,32 @@ Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar 
 ** Docker Swarm (standalone)
 
 ===Reference===
-***File formats
-***Dockerfile reference
-***Compose file reference
-***Command-Line Interfaces (CLIs)
-***Docker CLI (docker)
-***Daemon CLI (dockerd)
-***Machine (docker-machine) CLI
-***Compose (docker-compose) CLI
-***DTR CLI
-***UCP CLI
-***Application Programming Interfaces (APIs)
-***Docker Engine API
-***DTR API
-***UCP API
-***Registry API
-***Drivers and specifications
-***Image specification
-***Machine drivers
-***Registry token authentication
-***Registry storage drivers
-***Compliance control references
+* File formats
+** Dockerfile reference
+** Compose file reference
+** Command-Line Interfaces (CLIs)
+** Docker CLI (docker)
+** Daemon CLI (dockerd)
+** Machine (docker-machine) CLI
+** Compose (docker-compose) CLI
+** DTR CLI
+** UCP CLI
+* Application Programming Interfaces (APIs)
+** Docker Engine API
+** DTR API
+** UCP API
+** Registry API
+* Drivers and specifications
+** Image specification
+** Machine drivers
+** Registry token authentication
+** Registry storage drivers
+* Compliance control references
 ***NIST 800-53
 
 ===Samples===
-***Library references
+* Tutorial labs
+** Library references
 ***adminer
 ***aerospike
 ***alpine
@@ -470,7 +471,7 @@ Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar 
 ***yourls
 ***znc
 ***zookeeper
-***Sample applications
+** Sample applications
 ***Samples home
 ***apt-cacher-ng
 ***.NET Core application
