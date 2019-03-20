@@ -311,6 +311,7 @@ docker login -u _json_key -p "$(cat keyfile.json)" https://[HOSTNAME]
 ```
 
 ====Opsi-4: Credential Helper====
+Credential Helper bisa di install dengan beberapa cara berikut ini:
 * Alternatif-1: via [[Google Cloud|https://cloud.google.com/container-registry/docs/advanced-authentication#gcloud_as_a_docker_credential_helper]]
 ```
 $ gcloud components install docker-credential-gcr
@@ -346,7 +347,7 @@ $ docker-credential-gcr version
 Google Container Registry Docker credential helper 1.5.0
 ```
 
-===Jalankan Credential===
+Menjalankan Credential adalah seperti berikut ini:
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
 ```
 $ docker-credential-gcr help
