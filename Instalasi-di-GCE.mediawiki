@@ -122,7 +122,7 @@ untuk opsi ini kita perlu instal ''[[Instalasi-di-GCE#Docker|docker]]'' terlebih
 * Install [[Containers on Compute Engine|https://cloud.google.com/compute/docs/containers/]]
 * Install [[Docker CE for Ubuntu|https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce]] dan [[upgrade|https://docs.docker.com/install/linux/docker-ce/ubuntu/#upgrade-docker-ce]]
 
-===Instal - Ubuntu===
+===Instal (Ubuntu)===
 * [[steps for Linux|https://docs.docker.com/install/linux/linux-postinstall/]] dan [[tutorial|https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04]]
 * [[join the docker group|https://superuser.com/a/853682/505363]], [[swich groups|https://superuser.com/questions/272061/reload-a-linux-users-group-assignments-without-logging-out#354475]] dan [[edit manual|https://www.tldp.org/LDP/sag/html/adduser.html]]
 ```
