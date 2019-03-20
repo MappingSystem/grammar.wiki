@@ -66,6 +66,10 @@ $ echo "deb http://packages.cloud.google.com/apt $CLOUD_SDK_REPO main" | \
     sudo tee -a /etc/apt/sources.list.d/google-cloud-sdk.list
 deb http://packages.cloud.google.com/apt cloud-sdk-bionic main
 $ curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+% Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100  1326  100  1326    0     0  15975      0 --:--:-- --:--:-- --:--:-- 15975
+OK
 $ sudo apt-get update && sudo apt-get install google-cloud-sdk
 Setting up google-cloud-sdk (237.0.0-0) ...
 
@@ -125,24 +129,95 @@ untuk opsi ini kita perlu instal ''[[Instalasi-di-GCE#Docker|docker]]'' terlebih
 * [[steps for Linux|https://docs.docker.com/install/linux/linux-postinstall/]] dan [[tutorial|https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04]]
 * [[join the docker group|https://superuser.com/a/853682/505363]], [[swich groups|https://superuser.com/questions/272061/reload-a-linux-users-group-assignments-without-logging-out#354475]] dan [[edit manual|https://www.tldp.org/LDP/sag/html/adduser.html]]
 ```
-$ sudo snap install docker
+$ sudo apt-get update
+$ sudo apt-get install \
+    apt-transport-https \
+    ca-certificates \
+    curl \
+    gnupg-agent \
+    software-properties-common
+$ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+$ sudo apt-key fingerprint 0EBFCD88
+pub   rsa4096 2017-02-22 [SCEA]
+      9DC8 5822 9FC7 DD38 854A  E2D8 8D81 803C 0EBF CD88
+uid           [ unknown] Docker Release (CE deb) <docker@docker.com>
+sub   rsa4096 2017-02-22 [S]
+$ sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   $(lsb_release -cs) \
+   stable"
+
+$ sudo apt-get update
+$ sudo apt-get install docker-ce docker-ce-cli containerd.io
+$ apt-cache madison docker-ce
+apt-cache madison docker-ce
+ docker-ce | 5:18.09.3~3-0~ubuntu-bionic | https://download.docker.com/linux/ubuntu bionic/stable amd64 Packages
+ docker-ce | 5:18.09.2~3-0~ubuntu-bionic | https://download.docker.com/linux/ubuntu bionic/stable amd64 Packages
+ docker-ce | 5:18.09.1~3-0~ubuntu-bionic | https://download.docker.com/linux/ubuntu bionic/stable amd64 Packages
+ docker-ce | 5:18.09.0~3-0~ubuntu-bionic | https://download.docker.com/linux/ubuntu bionic/stable amd64 Packages
+ docker-ce | 18.06.3~ce~3-0~ubuntu | https://download.docker.com/linux/ubuntu bionic/stable amd64 Packages
+ docker-ce | 18.06.2~ce~3-0~ubuntu | https://download.docker.com/linux/ubuntu bionic/stable amd64 Packages
+ docker-ce | 18.06.1~ce~3-0~ubuntu | https://download.docker.com/linux/ubuntu bionic/stable amd64 Packages
+ docker-ce | 18.06.0~ce~3-0~ubuntu | https://download.docker.com/linux/ubuntu bionic/stable amd64 Packages
+ docker-ce | 18.03.1~ce~3-0~ubuntu | https://download.docker.com/linux/ubuntu bionic/stable amd64 Packages
+
+$ VERSION_STRING="5:18.09.3~3-0~ubuntu-bionic"
+$ sudo apt-get install docker-ce=$VERSION_STRING docker-ce-cli=$VERSION_STRING containerd.io
+Building dependency tree       
+Reading state information... Done
+containerd.io is already the newest version (1.2.4-1).
+docker-ce-cli is already the newest version (5:18.09.3~3-0~ubuntu-bionic).
+docker-ce is already the newest version (5:18.09.3~3-0~ubuntu-bionic).
+The following package was automatically installed and is no longer required:
+  grub-pc-bin
+Use 'sudo apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 23 not upgraded.
+
+$ sudo docker run hello-world
+Unable to find image 'hello-world:latest' locally
+latest: Pulling from library/hello-world
+1b930d010525: Pull complete
+Digest: sha256:2557e3c07ed1e38f26e389462d03ed943586f744621577a99efb77324b0fe535
+Status: Downloaded newer image for hello-world:latest
+
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+
+To generate this message, Docker took the following steps:
+ 1. The Docker client contacted the Docker daemon.
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
+   (amd64)
+ 3. The Docker daemon created a new container from that image which runs the
+    executable that produces the output you are currently reading.
+ 4. The Docker daemon streamed that output to the Docker client, which sent it
+    to your terminal.
+
+To try something more ambitious, you can run an Ubuntu container with:
+ $ docker run -it ubuntu bash
+
+Share images, automate workflows, and more with a free Docker ID:
+ https://hub.docker.com/
+
+For more examples and ideas, visit:
+ https://docs.docker.com/get-started/
+
 $ sudo docker version
 Client:
- Version:           18.06.1-ce
- API version:       1.38
- Go version:        go1.10.4
- Git commit:        e68fc7a
- Built:             Mon Oct  1 14:25:31 2018
+ Version:           18.09.3
+ API version:       1.39
+ Go version:        go1.10.8
+ Git commit:        774a1f4
+ Built:             Thu Feb 28 06:53:11 2019
  OS/Arch:           linux/amd64
  Experimental:      false
 
-Server:
+Server: Docker Engine - Community
  Engine:
-  Version:          18.06.1-ce
-  API version:      1.38 (minimum version 1.12)
-  Go version:       go1.10.4
-  Git commit:       e68fc7a
-  Built:            Mon Oct  1 14:25:33 2018
+  Version:          18.09.3
+  API version:      1.39 (minimum version 1.12)
+  Go version:       go1.10.8
+  Git commit:       774a1f4
+  Built:            Thu Feb 28 05:59:55 2019
   OS/Arch:          linux/amd64
   Experimental:     false
 
