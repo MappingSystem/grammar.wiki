@@ -82,7 +82,11 @@ If you need to use ADC, see: gcloud auth application-default --help
 ```
 
 ==Docker==
-* Install [[Containers on Compute Engine|https://cloud.google.com/compute/docs/containers/]]
+* [[Containers on Compute Engine|https://cloud.google.com/compute/docs/containers/]]
+
+===Akun Docker===
+* Buat akun di ''[[Docker Hub|https://cloud.docker.com/login]]'' dan [[docker login|https://docs.docker.com/engine/reference/commandline/login/]]
+Jika sudah terkoneksi maka kita Instal Docker Engine 
 
 ===Instal (Ubuntu)===
 * Docker CE: [[Install|https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce]] dan [[upgrade|https://docs.docker.com/install/linux/docker-ce/ubuntu/#upgrade-docker-ce]]
@@ -392,12 +396,7 @@ $ cat /home/chetabahana_gmail_com/.docker/config.json
 
 $ echo "https://gcr.io" | docker-credential-gcr get
 {"ServerURL":"","Username":"_dcgcr_1_5_0_token","Secret":"xxx.c.XXxxXX_c-XXxXX-XXxxXX_w"}
-```
 
-===Akun Docker===
-* [[docker login|https://docs.docker.com/engine/reference/commandline/login/]]
-* Buat akun di ''[[Docker Hub|https://cloud.docker.com/login]]''
-```
 $ sudo docker login --username=<username> --password=<password>
 WARNING! Using --password via the CLI is insecure. Use --password-stdin.
 WARNING! Your password will be stored unencrypted in /home/<user>/.docker/config.json.
@@ -423,21 +422,6 @@ $ cat /home/chetabahana_gmail_com/.docker/config.json
                 "us.gcr.io": "gcr"
         }
 
-```
-
-Jika sudah terkoneksi maka kita Instal Docker Engine 
-* [[Community Edition (CE)|https://docs.docker.com/install/]]
-```
-$ sudo apt-get remove --purge docker docker-engine docker.io
-$ sudo add-apt-repository \
-    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
-    $(lsb_release -cs) \
-    stable"
-$ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-$ sudo apt-get update
-sudo apt-get install docker-ce
-$ docker --version
-Docker version 18.09.3, build 774a1f4
 ```
 
 ==Saleor==
