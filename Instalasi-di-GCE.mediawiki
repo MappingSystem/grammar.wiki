@@ -449,7 +449,12 @@ $ cat /home/chetabahana_gmail_com/.docker/config.json
 Lihat
 * Connect Localhost from [[inside docker|https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach?rq=1]]
 
-===Variable Lingkungan===
+
+===Kontainer Tunggal===
+* Deploy a [[registry server|https://docs.docker.com/registry/deploying/]]
+* Memilih [[Restart policy|https://stackoverflow.com/a/55137036/4058484]] dan otomatis [[start on boot using upstart|https://stackoverflow.com/a/49802878/4058484]]
+
+===Setel Lingkungan===
 
 ```
 $ cat <<EOF >>~/.docker/common.env
@@ -459,9 +464,7 @@ EOF
 $ sudo nano ~/.docker/common.env
 ```
 
-===Kontainer Tunggal===
-* Deploy a [[registry server|https://docs.docker.com/registry/deploying/]]
-* Memilih [[Restart policy|https://stackoverflow.com/a/55137036/4058484]] dan otomatis [[start on boot using upstart|https://stackoverflow.com/a/49802878/4058484]]
+===Jalankan Image===
 ```
 $ docker run --rm -p 8000:8000 --user saleor:saleor --restart unless-stopped \
 --env-file ~/.docker/common.env gcr.io/chetabahana/saleor:latest 
