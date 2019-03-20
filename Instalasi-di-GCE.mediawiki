@@ -284,6 +284,21 @@ chetabahana adm dialout cdrom floppy audio dip video plugdev lxd netdev docker u
 $ id
 uid=1001(chetabahana) gid=1002(chetabahana) groups=1002(chetabahana),4(adm),20(dialout),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev),108(lxd),114(netdev),999(docker),1000(ubuntu),1001(google-sudoers)
 
+$ sudo netstat -lntp | grep dockerd
+tcp        0      0 127.0.0.1:2375          0.0.0.0:*               LISTEN      997/dockerd
+$ sudo service docker status
+● docker.service - Docker Application Container Engine
+   Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
+  Drop-In: /etc/systemd/system/docker.service.d
+           └─override.conf
+   Active: active (running) since Wed 2019-03-20 03:44:38 UTC; 7min ago
+     Docs: https://docs.docker.com
+ Main PID: 997 (dockerd)
+    Tasks: 10
+   CGroup: /system.slice/docker.service
+           └─997 /usr/bin/dockerd -H fd:// -H tcp://127.0.0.1:2375
+
+
 $ docker run hello-world
 Hello from Docker!
 This message shows that your installation appears to be working correctly.
