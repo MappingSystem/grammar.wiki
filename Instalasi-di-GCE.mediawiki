@@ -454,7 +454,7 @@ Lihat
 * Deploy a [[registry server|https://docs.docker.com/registry/deploying/]]
 * Memilih [[Restart policy|https://stackoverflow.com/a/55137036/4058484]] dan otomatis [[start on boot using upstart|https://stackoverflow.com/a/49802878/4058484]]
 
-===Setel Lingkungan===
+====Setel Lingkungan====
 
 ```
 $ cat <<EOF >>~/.docker/common.env
@@ -464,7 +464,7 @@ EOF
 $ sudo nano ~/.docker/common.env
 ```
 
-===Jalankan Image===
+====Jalankan Image====
 ```
 $ docker run --rm -p 8000:8000 --user saleor:saleor --restart unless-stopped \
 --env-file ~/.docker/common.env gcr.io/chetabahana/saleor:latest 
@@ -504,6 +504,7 @@ spawned uWSGI worker 3 (pid: 11, cores: 1)
 spawned uWSGI worker 4 (pid: 12, cores: 1)
 ```
 Buka shell baru dan cek seperti berikut ini:<br>
+
 ====Cek running service====
 ```
 $ sudo netstat -plnt
