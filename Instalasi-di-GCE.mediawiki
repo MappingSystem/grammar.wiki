@@ -120,11 +120,10 @@ untuk opsi ini kita perlu instal ''[[Instalasi-di-GCE#Docker|docker]]'' terlebih
 
 ==Docker==
 * Install [[Containers on Compute Engine|https://cloud.google.com/compute/docs/containers/]]
-* Install [[Docker CE for Ubuntu|https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce]] dan [[upgrade|https://docs.docker.com/install/linux/docker-ce/ubuntu/#upgrade-docker-ce]]
 
 ===Instal (Ubuntu)===
-* [[steps for Linux|https://docs.docker.com/install/linux/linux-postinstall/]] dan [[tutorial|https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04]]
-* [[join the docker group|https://superuser.com/a/853682/505363]], [[swich groups|https://superuser.com/questions/272061/reload-a-linux-users-group-assignments-without-logging-out#354475]] dan [[edit manual|https://www.tldp.org/LDP/sag/html/adduser.html]]
+* Install [[Docker CE for Ubuntu|https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce]] dan [[upgrade|https://docs.docker.com/install/linux/docker-ce/ubuntu/#upgrade-docker-ce]]
+
 ```
 $ sudo apt-get update
 $ sudo apt-get install \
@@ -169,6 +168,28 @@ The following package was automatically installed and is no longer required:
   grub-pc-bin
 Use 'sudo apt autoremove' to remove it.
 0 upgraded, 0 newly installed, 0 to remove and 23 not upgraded.
+
+$ sudo systemctl status docker
+● docker.service - Docker Application Container Engine
+   Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
+   Active: active (running) since Wed 2019-03-20 01:54:50 UTC; 30min ago
+     Docs: https://docs.docker.com
+ Main PID: 18325 (dockerd)
+    Tasks: 10
+   CGroup: /system.slice/docker.service
+           └─18325 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+
+Mar 20 01:54:49 backend dockerd[18325]: time="2019-03-20T01:54:49.614089530Z" level=warning msg="Your kernel does not support cgroup rt period"
+Mar 20 01:54:49 backend dockerd[18325]: time="2019-03-20T01:54:49.614220150Z" level=warning msg="Your kernel does not support cgroup rt runtime"
+Mar 20 01:54:49 backend dockerd[18325]: time="2019-03-20T01:54:49.617422121Z" level=info msg="Loading containers: start."
+Mar 20 01:54:49 backend dockerd[18325]: time="2019-03-20T01:54:49.884034372Z" level=info msg="Default bridge (docker0) is assigned with an IP address 172.17.0.0/16. Daemo
+Mar 20 01:54:49 backend dockerd[18325]: time="2019-03-20T01:54:49.968757602Z" level=info msg="Loading containers: done."
+Mar 20 01:54:50 backend dockerd[18325]: time="2019-03-20T01:54:50.662925224Z" level=info msg="Docker daemon" commit=774a1f4 graphdriver(s)=overlay2 version=18.09.3
+Mar 20 01:54:50 backend dockerd[18325]: time="2019-03-20T01:54:50.663937811Z" level=info msg="Daemon has completed initialization"
+Mar 20 01:54:50 backend systemd[1]: Started Docker Application Container Engine.
+Mar 20 01:54:50 backend dockerd[18325]: time="2019-03-20T01:54:50.700503144Z" level=info msg="API listen on /var/run/docker.sock"
+Mar 20 02:03:50 backend dockerd[18325]: time="2019-03-20T02:03:50.240822803Z" level=info msg="ignoring event" module=libcontainerd namespace=moby topic=/tasks/delete type
+lines 6-19/19 (END)
 
 $ sudo docker run hello-world
 Unable to find image 'hello-world:latest' locally
@@ -219,8 +240,20 @@ Server: Docker Engine - Community
   Experimental:     false
 ```
 ===Non Root User===
+* [[steps for Linux|https://docs.docker.com/install/linux/linux-postinstall/]] dan [[tutorial|https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04#step-2-%E2%80%94-executing-the-docker-command-without-sudo-optional]]
+* [[join the docker group|https://superuser.com/a/853682/505363]], [[swich groups|https://superuser.com/questions/272061/reload-a-linux-users-group-assignments-without-logging-out#354475]] dan [[edit manual|https://www.tldp.org/LDP/sag/html/adduser.html]]
+
 ```
-$ sudo snap connect docker:home
+$ docker version
+Got permission denied while trying to connect to the Docker daemon socket at 
+unix:///var/run/docker.sock: Get http://%2Fvar%2Frun%2Fdocker.sock/v1.39/version: 
+dial unix /var/run/docker.sock: connect: permission denied
+
+$ echo $USER
+chetabahana
+ id
+uid=1001(chetabahana) gid=1002(chetabahana) groups=1002(chetabahana),4(adm),20(dialout),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev),108(lxd),114(netdev),1000(ubuntu),1001(google-sudoers)
+
 $ sudo addgroup --system docker
 $ newgrp docker
 
