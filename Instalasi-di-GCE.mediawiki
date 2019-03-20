@@ -426,6 +426,9 @@ $ cat /home/chetabahana_gmail_com/.docker/config.json
         "auths": {
                 "https://index.docker.io/v1/": {
                         "auth": XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+                },
+                "r.cfcr.io": {
+                        "auth": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX="
                 }
         },
         "HttpHeaders": {
