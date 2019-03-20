@@ -122,8 +122,8 @@ untuk opsi ini kita perlu instal ''[[Instalasi-di-GCE#Docker|docker]]'' terlebih
 * Install [[Containers on Compute Engine|https://cloud.google.com/compute/docs/containers/]]
 
 ===Instal (Ubuntu)===
-* Install [[Docker CE for Ubuntu|https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce]] dan [[upgrade|https://docs.docker.com/install/linux/docker-ce/ubuntu/#upgrade-docker-ce]]
-* Configure and troubleshoot [[daemon|https://docs.docker.com/config/daemon/]] 
+* Docker CE: [[Install|https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce]] dan [[upgrade|https://docs.docker.com/install/linux/docker-ce/ubuntu/#upgrade-docker-ce]]
+* Docker daemon [[Configure and troubleshoot|https://docs.docker.com/config/daemon/]] 
 
 ```
 $ sudo apt-get update
