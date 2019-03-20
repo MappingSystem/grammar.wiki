@@ -86,8 +86,8 @@ If you need to use ADC, see: gcloud auth application-default --help
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
 
 ===Akun Docker===
-* Buat akun di ''[[Docker Hub|https://cloud.docker.com/login]]'' dan 
-* [[docker login|https://docs.docker.com/engine/reference/commandline/login/]]
+* Buat akun di ''[[Docker Hub|https://cloud.docker.com/login]]'' dan [[Codefresh|https://g.codefresh.io/user/settings]]
+* [[docker login|https://docs.docker.com/engine/reference/commandline/login/]] dan [[pull image from-codefresh|https://codefresh.io/docs/docs/docker-registries/codefresh-registry/#pull-image-from-codefresh-registry]] 
 Jika sudah terkoneksi maka kita Instal Docker Engine 
 
 ===Instal (Ubuntu)===
@@ -272,6 +272,25 @@ $ sudo service docker status
 $ docker run hello-world
 Hello from Docker!
 This message shows that your installation appears to be working correctly.
+
+$ sudo usermod -g docker ${USER
+#logout dan login lagi..
+
+$ id
+uid=1001(chetabahana) gid=999(docker) groups=999(docker),...
+$ ls -alR
+.:
+total 40
+drwxr-xr-x 6 chetabahana docker 4096 Mar 20 01:44 .
+drwxr-xr-x 5 root        root   4096 Mar 19 20:59 ..
+-rw------- 1 chetabahana docker 2376 Mar 20 04:59 .bash_history
+-rw-r--r-- 1 chetabahana docker  220 Apr  4  2018 .bash_logout
+-rw-r--r-- 1 chetabahana docker 3771 Apr  4  2018 .bashrc
+drwx------ 2 chetabahana docker 4096 Mar 19 21:02 .cache
+drwxrwxr-x 3 chetabahana docker 4096 Mar 20 01:44 .config
+drwx------ 3 chetabahana docker 4096 Mar 19 21:02 .gnupg
+-rw-r--r-- 1 chetabahana docker  807 Apr  4  2018 .profile
+drwx------ 2 chetabahana docker 4096 Mar 19 22:30 .ssh
 ```
 
 ===Docker credential===
@@ -377,21 +396,6 @@ Subcommands for GCR authentication:
         gcr-login        log in to GCR
         gcr-logout       log out from GCR
 
-$ sudo usermod -g docker ${USER
-$ ls -alR
-.:
-total 40
-drwxr-xr-x 6 chetabahana docker 4096 Mar 20 01:44 .
-drwxr-xr-x 5 root        root   4096 Mar 19 20:59 ..
--rw------- 1 chetabahana docker 2376 Mar 20 04:59 .bash_history
--rw-r--r-- 1 chetabahana docker  220 Apr  4  2018 .bash_logout
--rw-r--r-- 1 chetabahana docker 3771 Apr  4  2018 .bashrc
-drwx------ 2 chetabahana docker 4096 Mar 19 21:02 .cache
-drwxrwxr-x 3 chetabahana docker 4096 Mar 20 01:44 .config
-drwx------ 3 chetabahana docker 4096 Mar 19 21:02 .gnupg
--rw-r--r-- 1 chetabahana docker  807 Apr  4  2018 .profile
-drwx------ 2 chetabahana docker 4096 Mar 19 22:30 .ssh
-
 $ docker-credential-gcr configure-docker
 /home/chetabahana_gmail_com/.docker/config.json successfully configured
 
@@ -409,7 +413,8 @@ $ cat /home/chetabahana_gmail_com/.docker/config.json
 $ echo "https://gcr.io" | docker-credential-gcr get
 {"ServerURL":"","Username":"_dcgcr_1_5_0_token","Secret":"xxx.c.XXxxXX_c-XXxXX-XXxxXX_w"}
 
-$ sudo docker login --username=<username> --password=<password>
+$ docker login --username=<username> --password=<password>
+$ docker login r.cfcr.io -u <username> -p <ACCESS_TOKEN>
 WARNING! Using --password via the CLI is insecure. Use --password-stdin.
 WARNING! Your password will be stored unencrypted in /home/<user>/.docker/config.json.
 Configure a credential helper to remove this warning. See
