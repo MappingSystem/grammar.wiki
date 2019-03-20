@@ -261,10 +261,23 @@ groupadd: group 'docker' already exists
 $ sudo usermod -aG docker ${USER}
 Adding user chetabahana to group docker
 
+$ sudo systemctl enable docker
+Synchronizing state of docker.service with SysV service script with /lib/systemd/systemd-sysv-install.
+Executing: /lib/systemd/systemd-sysv-install enable docker
 $ systemctl list-unit-files
 docker.service enabled
-$ sudo systemctl restart docker
-$ exec su -l $USER #logout dan login lagi..
+$ sudo systemctl edit docker.service
+[Service]
+ExecStart=
+ExecStart=/usr/bin/dockerd -H fd:// -H tcp://127.0.0.1:2375
+$ sudo systemctl daemon-reload
+$ sudo systemctl restart docker.service
+$ sudo systemctl is-active docker
+active
+$ sudo netstat -lntp | grep dockerd
+tcp        0      0 127.0.0.1:2375          0.0.0.0:*               LISTEN      2929/dockerd
+
+#logout dan login lagi..
 
 $ groups
 chetabahana adm dialout cdrom floppy audio dip video plugdev lxd netdev docker ubuntu google-sudoers
