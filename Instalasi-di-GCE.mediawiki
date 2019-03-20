@@ -581,8 +581,7 @@ Deleted: sha256:0a07e81f5da36e4cd6c89d9bc3af643345e56bb2ed74cc8772e42ec0d393aee3
 
 ```
 
-===Paket===
-====Docker Compose====
+===Docker Compose===
 * Cara [[install|https://docs.docker.com/compose/install/]] 
 * [[Prerequisites|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#prerequisites]]
 ```
@@ -618,7 +617,7 @@ $ sudo service docker status
 $ sudo docker info
 
 ```
-
+====File yaml====
 Buat file di <code>~/.docker/docker-compose.yml</code> isi sbb:
 * Docker: [[version 3|https://docs.docker.com/compose/compose-file/]]
 * Saleor: [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]m dan [[docker-compose.override.yml|https://github.com/mirumee/saleor/blob/master/docker-compose.override.yml]]
