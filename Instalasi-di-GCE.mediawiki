@@ -241,8 +241,8 @@ Server: Docker Engine - Community
 ```
 
 ===Non Root User===
-* [[steps for Linux|https://docs.docker.com/install/linux/linux-postinstall/]] dan [[tutorial|https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04#step-2-%E2%80%94-executing-the-docker-command-without-sudo-optional]]
-* [[join the docker group|https://superuser.com/a/853682/505363]], [[swich groups|https://superuser.com/questions/272061/reload-a-linux-users-group-assignments-without-logging-out#354475]] dan [[edit manual|https://www.tldp.org/LDP/sag/html/adduser.html]]
+* [[Steps for Linux|https://docs.docker.com/install/linux/linux-postinstall/]], Configure[[daemon|https://docs.docker.com/config/daemon/]] dan [[Tutorial|https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04#step-2-%E2%80%94-executing-the-docker-command-without-sudo-optional]]
+* Join the [[docker group|https://superuser.com/a/853682/505363]], reload to [[switch groups without-logging out|https://superuser.com/questions/272061/reload-a-linux-users-group-assignments-without-logging-out#354475]] dan [[edit manual|https://www.tldp.org/LDP/sag/html/adduser.html]]
 ```
 $ docker run hello-world
 Got permission denied while trying to connect to the Docker daemon socket at 
