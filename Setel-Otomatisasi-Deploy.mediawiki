@@ -5,3 +5,5 @@ https://stackoverflow.com/a/48030992/4058484
 https://cloud.google.com/sdk/gcloud/reference/compute/ssh
 
 https://cloud.google.com/cloud-build/docs/securing-builds/set-service-account-permissions
+
+http://howtoinstallthisapp.blogspot.com/2018/01/django-not-able-to-run-collectstatic-on.html
