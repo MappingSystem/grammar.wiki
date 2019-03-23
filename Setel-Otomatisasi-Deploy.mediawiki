@@ -12,6 +12,31 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 * Step-7: Update git disetel untuk aktifkan ''[[Google-Cloud-Builders|Cloud Build]]'' ke instance secara ''[[continuous delivery|https://cloud.google.com/kubernetes-engine/docs/tutorials/gitops-cloud-build]]''.
 [[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-flow.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-flow.svg]]
 
+===Step=5===
+Lihat:
+* https://docs.getsaleor.com/en/latest/customization/docker.html
+* https://docs.getsaleor.com/en/latest/customization/tests.html
+* https://docs.getsaleor.com/en/latest/customization/i18n.html							   
+```
+docker-compose config --version
+docker-compose run web python --version
+docker-compose run --rm web python -m pip install -r requirements_dev.txt
+
+docker-compose run --rm web python manage.py migrate
+docker-compose run --rm web python manage.py collectstatic --noinput
+docker-compose run --rm web python manage.py populatedb --createsuperuser
+docker-compose run --rm web python manage.py create_thumbnails
+
+docker-compose run --rm web tx pull --all
+docker-compose run --rm web python manage.py compilemessages
+docker-compose run --rm web python manage.py makemessages -l en --extension=email,html,mjml,py,txt --ignore="templates/templated_email/compiled/*"
+docker-compose run --rm web python manage.py makemessages -l en -d djangojs --ignore="_build/*" --ignore="node_modules/*" --ignore="saleor/static/assets/*"
+
+docker-compose run web py.test
+docker-compose run web tox
+docker-compose up -d
+```
+
 ==''Referensi''==
 * https://github.com/MarketLeader/docker
 * https://stackoverflow.com/a/48030992/4058484
