@@ -684,6 +684,15 @@ Type "help" for help.
 
 saleor=# exit
 bash-4.4# exit
+
+$ sudo apt-get install postgresql-client
+$ psql postgres://saleor:saleor@localhost/saleor
+psql (11.1)
+Type "help" for help.
+
+saleor=# exit
+bash-4.4# exit
+
 $ docker exec -it ced26f0d66d1 bash
 bash-4.4# psql postgres://saleor:saleor@localhost/saleor
 psql (11.1)
@@ -706,8 +715,6 @@ saleor=# SELECT pg_reload_conf();
 ----------------
  t
 (1 row)
-
-
 
 $ netstat -nlt
 Active Internet connections (only servers)
