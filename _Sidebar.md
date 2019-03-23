@@ -19,7 +19,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
 * [[Beranda|Home]]
     * [[Apa Itu Saleor]]
     * [[Apa itu Docker]]
-    * [[Apa Itu Kubernetes]]
+    * [[Apa Itu Codefresh]]
     * [[Apa Itu HELM Charts]]
 * [[Perangkat]]
     * [[Local PC]]
