@@ -666,7 +666,34 @@ saleor@<container_id>:/app$ python manage.py populatedb
 saleor@<container_id>:/app$ python manage.py createsuperuser
 
 ```
+====Expose Kontainer====
+* [[How to EXPOSE Port on running container|https://forums.docker.com/t/how-to-expose-port-on-running-container/3252/12]]
+```
+$ docker ps
+CONTAINER ID        IMAGE                       COMMAND                  CREATED             STATUS              PORTS                    NAMES
+d76b1865b8fb        chetabahana/saleor:latest   "uwsgi --ini /app/sa…"   About an hour ago   Up 35 minutes       0.0.0.0:8000->8000/tcp   backend_web_1
+ced26f0d66d1        postgres:11.1-alpine        "docker-entrypoint.s…"   2 hours ago         Up 35 minutes       0.0.0.0:5432->5432/tcp   backend_db_1
+chetabahana@backend:~$ docker exec -it ced26f0d66d1 bash
+bash-4.4# psql -U postgres
+psql: FATAL:  role "postgres" does not exist
+bash-4.4# psql -h localhost -p 5432 -U postgres
+psql: FATAL:  role "postgres" does not exist
+bash-4.4# psql -h localhost -p 5432 -U saleor
+psql (11.1)
+Type "help" for help.
 
+saleor=#exit
+
+$ netstat -nlt
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State
+tcp        0      0 127.0.0.1:2375          0.0.0.0:*               LISTEN
+tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN
+tcp6       0      0 :::22                   :::*                    LISTEN
+tcp6       0      0 :::5432                 :::*                    LISTEN
+tcp6       0      0 :::8000                 :::*                    LISTEN
+```
 ====Stop dan Delete====
 ```
 ~/.docker$ docker-compose down --volumes
