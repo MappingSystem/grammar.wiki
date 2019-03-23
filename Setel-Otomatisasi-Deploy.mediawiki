@@ -1,6 +1,6 @@
 __TOC__
 
-==Langkah==
+==Umum==
 Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di sumber code (upstream) maupun custom design/chart di cabang yang kita buat dari master fork repository.
 [[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg]]
 * Step-1: Pantau perubahan di ''[[sumber saleor|https://github.com/mirumee/saleor]]'' sebagai upstream dari [[master|https://github.com/MarketLeader/Tutorial-Buka-Toko]] dan [[cabang|https://github.com/MarketLeader/Tutorial-Buka-Toko/tree/Chetabahana]].
@@ -40,6 +40,28 @@ docker-compose up -d
 ===Step-6===
 Dengan menyetel variable lingkungan di file ''[[app.yaml|https://cloud.google.com/appengine/docs/standard/python3/config/appref]]'' maka file yang ditampung dapat di ''[[Instalasi-di-GAE#via-build-image|deploy di App Engine]]''. Oleh karena itu repository ini sebaiknya ''[[dibuat private|https://github.blog/2019-01-07-new-year-new-github/]]'' sehingga dapat menyimpan file atau kunci rahasia seperti [[SECRET_KEY|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]] untuk jalankan ''[[Apa-Itu-Saleor#Django|Django]]'' dalam aplikasi ''Saleor''.
 
+
+==Khusus==
+===Boot Disk===
+```
+docker-compose down --volumes
+sudo umount /dev/disk/by-id/google-backend
+gcloud compute instances stop backend
+gcloud compute instances detach-disk backend --device-name=backend
+
+gcloud compute instances attach-disk compute --disk=backend --boot
+gcloud compute instances start compute
+run compose.sh
+docker-compose down
+sudo umount /dev/disk/by-id/google-backend
+gcloud compute instances stop compute
+gcloud compute instances detach-disk compute --device-name=backend
+
+gcloud compute instances attach-disk backend --disk=backend --boot
+gcloud compute instances start backend
+run git.sh
+docker-compose up -d
+```
 ==''Referensi''==
 * https://github.com/MarketLeader/docker
 * https://stackoverflow.com/a/48030992/4058484
