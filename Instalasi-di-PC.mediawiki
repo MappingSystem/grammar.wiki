@@ -7,7 +7,8 @@ Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/in
 * Version 10 or later
 * PostgreSQL version 9.4 or above
 
-===Install==
+===Install===
+```
 $ sudo apt-get update
 $ sudo apt-get install gtk2.0
 
@@ -27,7 +28,7 @@ shared-mime-info
 $ curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 $ sudo apt-get install -y nodejs
 $ sudo npm install -g npm@latest
-
+```
 ===Database===
 Create a PostgreSQL user<br>
 Create a PostgreSQL database
