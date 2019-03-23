@@ -7,7 +7,7 @@ Secara garis besar otomatisasi dilakukan sbb:
 * Step-3: Update dari master disetel sebagai trigger ''[[Docker Hub|https://docs.docker.com/docker-hub/builds/]]'' untuk membuat image.
 * Step-4: ''[[Docker Hub|https://docs.docker.com/docker-hub/webhooks/]]'' disetel untuk ''[[kirim trigger|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/]]'' ke ''[[Codefresh|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/]]'' begitu image berhasil dibuat.
 * Step-5: ''[[Codefresh pipeline|https://codefresh.io/docs/docs/codefresh-yaml/steps/]]'' disetel untuk ''[[ambil (pull image) dari Docker|https://codefresh.io/docs/docs/docker-registries/codefresh-registry/]]'' dan ''[[membuat image lokal|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/running-pipelines-locally/]]'' berdasarkan ''[[Setel-Charts|custom design/charts]]'' yang hasilnya ''[[dikirim (push) ke GCR|https://codefresh.io/docs/docs/docker-registries/external-docker-registries/google-container-registry/]]''.
-* Step-6: Penerimaan di ''[[GCR|https://cloud.google.com/container-registry/]]'' disetel secara ''[[continuous delivery|https://cloud.google.com/kubernetes-engine/docs/tutorials/gitops-cloud-build]]'' via ''[[GCB|https://cloud.google.com/cloud-build/]]'' ke instance GCE/GKE.
+* Step-6: Penerimaan di ''[[GCR|https://cloud.google.com/container-registry/]]'' disetel secara ''[[continuous delivery|https://cloud.google.com/kubernetes-engine/docs/tutorials/gitops-cloud-build]]'' via ''[[GCB|https://cloud.google.com/cloud-build/]]'' ke instance.
 
 [[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg]]
 
