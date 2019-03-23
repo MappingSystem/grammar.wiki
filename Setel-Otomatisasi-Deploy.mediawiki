@@ -12,7 +12,7 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 * Step-7: Update git disetel untuk aktifkan ''[[Google-Cloud-Builders|Cloud Build]]'' ke instance secara ''[[continuous delivery|https://cloud.google.com/kubernetes-engine/docs/tutorials/gitops-cloud-build]]''.
 [[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-flow.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-flow.svg]]
 
-===Step=5===
+===Step-5===
 Lihat:
 * https://docs.getsaleor.com/en/latest/customization/docker.html
 * https://docs.getsaleor.com/en/latest/customization/tests.html
