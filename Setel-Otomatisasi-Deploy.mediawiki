@@ -6,7 +6,7 @@ Secara garis besar otomatisasi dilakukan sbb:
 * Step-2: Perubahan mendasar di upstream terutama ''[[publikasi release terbaru|https://help.github.com/en/articles/watching-and-unwatching-releases-for-a-repository]]'' akan dijadikan triger supaya ''[[Penyetelan-Aplikasi#force-update-master|update master]]'' sesuai ''[[id dari commitnya|https://github.com/mirumee/saleor/releases]]''.
 * Step-3: Update dari master disetel sebagai trigger ''[[Docker Hub|https://docs.docker.com/docker-hub/builds/]]'' untuk membuat image.
 * Step-4: ''[[Docker Hub|https://docs.docker.com/docker-hub/webhooks/]]'' disetel untuk ''[[kirim trigger|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/]]'' ke ''[[Codefresh|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/]]'' begitu image berhasil dibuat.
-* Step-5: Codefresh akan mengambil (pull image) kemudian ''[[membuat image lokal|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/running-pipelines-locally/]]'' berdasarkan custom template dan design yang hasilnya ''[[dikirim (push) ke GCR|https://codefresh.io/docs/docs/docker-registries/external-docker-registries/google-container-registry/]]''.
+* Step-5: Codefresh akan ''mengambil (pull image)'' untuk ''[[membuat image lokal|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/running-pipelines-locally/]]'' berdasarkan custom template dan design yang hasilnya ''[[dikirim (push) ke GCR|https://codefresh.io/docs/docs/docker-registries/external-docker-registries/google-container-registry/]]''.
 * Step-7: Penerimaan gambar di gcr.io disetel untuk compose gambar berikut test dan deploy ke instance.
 
 ==''Referensi''==
