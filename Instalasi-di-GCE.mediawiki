@@ -697,6 +697,17 @@ bash-4.4# psql -U saleor -c 'SHOW config_file'
 (1 row)bash-4.4# cd /var/lib/postgresql/data
 bash-4.4# sed 's/host all all all md5/host all all 0.0.0.0\/0 md5/' pg_hba.conf > pg_hba.conf.changed && mv pg_hba.conf.changed pg_hba.conf
 bash-4.4# cat pg_hba.conf
+bash-4.4# psql -U saleor
+psql (11.1)
+Type "help" for help.
+
+saleor=# SELECT pg_reload_conf();
+ pg_reload_conf
+----------------
+ t
+(1 row)
+
+
 
 $ netstat -nlt
 Active Internet connections (only servers)
