@@ -1,5 +1,15 @@
 __TOC__
 
+==Langkah==
+Secara garis besar otomatisasi dilakukan sbb:
+* Step-1: Pantau perubahan di sumber yaitu mirume/saleor sebagai upstream dari master.
+* Step-2: Perubahan mendasar terutama publikasi release terbaru akan dijadikan triger supaya master diupdate sesuai id dari commitnya.
+* Step-3: Update dari master akan mentrigger docker.hub untuk membuat image.
+* Step-4: Docker disetel untuk kirim trigger ke codefresh.io begitu image berhasil dibuat.
+* Step-5: Codefresh akan mengambil image dari docker.io kemudian membuat image baru berdasarkan custom template dan design.
+* Step-6: Begitu image selesai maka codefresh disetel untuk kirim (push) ke gcr.io via pipeline.
+* Step-7: Penerimaan gambar di gcr.io disetel untuk compose gambar berikut test dan deploy ke instance.
+
 ==''Referensi''==
 * https://github.com/MarketLeader/docker
 * https://stackoverflow.com/a/48030992/4058484
