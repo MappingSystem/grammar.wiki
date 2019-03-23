@@ -13,6 +13,7 @@ Secara garis besar otomatisasi dilakukan sbb:
 * https://github.com/MarketLeader/docker
 * https://stackoverflow.com/a/48030992/4058484
 * https://cloud.google.com/sdk/gcloud/reference/compute/ssh
+* https://cloud.google.com/cloud-build/docs/access-private-github-repos
 * https://cloud.google.com/cloud-build/docs/securing-builds/set-service-account-permissions
 * http://howtoinstallthisapp.blogspot.com/2018/01/django-not-able-to-run-collectstatic-on.html
 * https://github.com/suecharo/SAPPORO#what-does-useful-for-continuous-testing-of-workflows-mean
