@@ -2,7 +2,7 @@ __TOC__
 
 ==Langkah==
 Secara garis besar otomatisasi dilakukan sbb:
-* Step-1: Pantau perubahan di sumber yaitu mirume/saleor sebagai upstream dari master.
+* Step-1: Pantau perubahan di ''[[sumber saleor|https://github.com/mirumee/saleor]]'' sebagai upstream dari [[master|https://github.com/MarketLeader/Tutorial-Buka-Toko]].
 * Step-2: Perubahan mendasar terutama publikasi release terbaru akan dijadikan triger supaya master diupdate sesuai id dari commitnya.
 * Step-3: Update dari master akan mentrigger docker.hub untuk membuat image.
 * Step-4: Docker disetel untuk kirim trigger ke codefresh.io begitu image berhasil dibuat.
