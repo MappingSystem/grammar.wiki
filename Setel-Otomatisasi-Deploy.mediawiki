@@ -38,9 +38,7 @@ docker-compose up -d
 ```
 
 ===Step-6===
-Dengan menyetel variable lingkungan di file app.yaml maka file yang ditampung dapat di ''[[Instalasi-di-GAE#via-build-image|deploy di App Engine]]''.
-
-Oleh karena itu repository ini sebaiknya dibuat secara private sehingga dapat menyimpan file atau kunci rahasia seperti SECRET_KEY untuk aplikasi Django.
+Dengan menyetel variable lingkungan di file app.yaml maka file yang ditampung dapat di ''[[Instalasi-di-GAE#via-build-image|deploy di App Engine]]''. Oleh karena itu repository ini sebaiknya dibuat secara private sehingga dapat menyimpan file atau kunci rahasia seperti [[SECRET_KEY|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]] untuk jalankan ''Django'' dalam aplikasi ''Saleor''.
 
 ==''Referensi''==
 * https://github.com/MarketLeader/docker
