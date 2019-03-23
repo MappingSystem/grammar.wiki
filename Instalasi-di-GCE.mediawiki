@@ -735,3 +735,4 @@ tcp6       0      0 :::8000                 :::*                    LISTEN
 
 ==''Referensi''==
 * [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
+* [[Using Firewall Rules|https://cloud.google.com/vpc/docs/using-firewalls]]
