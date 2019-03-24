@@ -157,6 +157,8 @@ Buat [[Firewall|https://cloud.google.com/community/tutorials/setting-up-redis#op
 ```bash
 redis-cli -h [REDIS_IPV4_ADDRESS] ping
 PONG
+$ curl -w '\n' http://[REDIS_IPV4_ADDRESS]:6379/ping
+{"ping":"PONG"}
 ```
 
 Firewall
