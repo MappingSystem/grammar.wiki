@@ -668,6 +668,8 @@ saleor@<container_id>:/app$ python manage.py createsuperuser
 ```
 ====Expose Kontainer====
 * [[How to EXPOSE Port on running container|https://forums.docker.com/t/how-to-expose-port-on-running-container/3252/12]]
+* [[Edit files with Docker Containers|https://ligerlearn.com/how-to-edit-files-within-docker-containers/]]
+
 ```
 $ docker ps
 CONTAINER ID        IMAGE                       COMMAND                  CREATED             STATUS              PORTS                    NAMES
@@ -734,6 +736,5 @@ tcp6       0      0 :::8000                 :::*                    LISTEN
 ```
 
 ==''Referensi''==
-* [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
 * [[Using Firewall Rules|https://cloud.google.com/vpc/docs/using-firewalls]]
-* [[Edit files with Docker Cntainers|https://ligerlearn.com/how-to-edit-files-within-docker-containers/]]
+* [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
