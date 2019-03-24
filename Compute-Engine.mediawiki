@@ -194,6 +194,11 @@ Creating firewall...⠧Created [https://www.googleapis.com/compute/v1/projects/c
 Creating firewall...done.
 NAME               NETWORK  DIRECTION  PRIORITY  ALLOW   DENY  DISABLED
 default-allow-ssh  default  INGRESS    1000      tcp:22        False
+
+# gcloud compute instances add-tags [INSTANCE-NAME] --zone [ZONE] --tags [TAGS]
+$ gcloud compute instances add-tags backend --tags postgres-server
+
+
 ```
 
 ===Firewall List===
