@@ -75,6 +75,13 @@ Sebelum memasang aplikasi sebaiknya Anda pelajari terlebih dahulu tentang biaya 
 ===Opsi Penyimpanan===
 Untuk Aplikasi Saleor opsi penyimpanan dilakukan di ''[[Amazon S3|https://saleor.readthedocs.io/en/latest/deployment/s3.html]]''. Karena kita pilih pasang di Google Cloud maka dalam proyek ini [[Google-Cloud-Storage|Google Cloud Storage]] akan digunakan via ''[[Django File Api|https://django-storages.readthedocs.io/en/latest/backends/gcloud.html]]''.
 
+Harga Cloud Storage didasarkan pada komponen-komponen berikut:
+
+* Penyimpanan data: menyimpan data dalam buckets.
+* Penggunaan jaringan: mengakses dan memindahkan data dalam buckets.
+* Penggunaan operasi: melakukan tindakan dalam Penyimpanan Cloud.
+* Biaya pengambilan dan penghapusan awal: hanya berlaku untuk data yang disimpan di kelas Penyimpanan Nearline atau Coldline Storage.
+
 ==Status Penagihan==
 Karena semua opsi bisa dilakukan maka Anda bisa mulai bekerja dengan budget minim sekalipun. Namun tentu saja akan ada konsekuensi terhadap kerentanan layanan. 
 
