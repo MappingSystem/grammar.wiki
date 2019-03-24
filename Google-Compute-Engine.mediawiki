@@ -108,7 +108,11 @@ $ gcloud compute instances add-tags instance-sql --tags postgres-server
 $ gcloud compute firewall-rules create "postgres-remote-access" \
     --allow tcp:5432 --source-tags "postgres-client" \
     --target-tags "postgres-server"
-$ psql "host=[IPV4_ADDRESS] sslmode=disable dbname=saleor user=saleor"
+$ psql "host=[IPV4_ADDRESS] port=5432 Modesto=disable dbname=saleor user=saleor"
+$ psql -h [IPV4_ADDRESS] -p 5432 -U saleor
+
+$ psql postgresql://saleor:saleor@[IPV4_ADDRESS]:5432/saleor
+$ psql postgres://saleor:saleor@[IPV4_ADDRESS]/saleor
 ```
 
 ===Instal MySQL===
@@ -295,4 +299,3 @@ ls -l /etc/resolv.conf
 * [[GCP Free Tier|https://cloud.google.com/free/docs/gcp-free-tier?hl=in]]
 * [[Always Free Products|https://cloud.google.com/free/?hl=in]]
 * [[Google Compute Engine Pricing|https://cloud.google.com/compute/pricing?hl=in]]
-
