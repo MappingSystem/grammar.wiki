@@ -72,7 +72,9 @@ Sebelum memasang aplikasi sebaiknya Anda pelajari terlebih dahulu tentang biaya 
 ** Type shared (db-f1-micro and db-g1-small) ''[[tidak tersedia|https://cloud.google.com/sql/pricing#2nd-gen-instance-pricing]]''
 ** Cara pasang dan koneksi ikuti Dokumentasi ''[[MySQL|https://cloud.google.com/sql/docs/mysql/configure-private-ip]]'' dan ''[[Postgres|https://cloud.google.com/sql/docs/postgres/configure-private-ip]]''
 
-===Status Penagihan===
+===Opsi Penyimpanan===
+
+==Status Penagihan==
 Karena semua opsi bisa dilakukan maka Anda bisa mulai bekerja dengan budget minim sekalipun. Namun tentu saja akan ada konsekuensi terhadap kerentanan layanan. 
 
 Actual total biaya harian bisa Anda cek di ''Status Penagihan'' via ''[[Dasbor Aplikasi|https://console.cloud.google.com/appengine]]''. Namun dikarenakan oleh cara penghitungan perkiraannya, jumlah biaya resource individual mungkin tidak sama persis dengan jumlah total yang ditampilkan.
