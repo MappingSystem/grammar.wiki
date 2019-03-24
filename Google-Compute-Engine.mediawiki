@@ -165,6 +165,8 @@ $ (printf "PING\r\n";) | nc localhost 6379
 +PONG
 $ curl -w '\n' http://[REDIS_IPV4_ADDRESS]:6379/ping
 {"ping":"PONG"}
+$ exec 3<>/dev/tcp/127.0.0.1/6379 && echo -e "PING\r\n" >&3 && head -c 7 <&3
++PONG
 ```
 
 Firewall
