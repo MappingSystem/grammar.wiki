@@ -36,5 +36,11 @@ Redis. To fix this issue run the command 'echo never > /sys/kernel/mm/transparen
 hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the 
 setting after a reboot. Redis must be restarted after THP is disabled.
 redis_1 | 1:M 21 Mar 2019 00:51:04.423 * Ready to accept connections
+```
 
+===Solusi===
+```
+$ docker ps
+CONTAINER ID  IMAGE             COMMAND                 PORTS                    
+d66073a577ee  redis:5.0-alpine  "docker-entrypoint.s…"  0.0.0.0:6379->6379/tcp 
 ```
