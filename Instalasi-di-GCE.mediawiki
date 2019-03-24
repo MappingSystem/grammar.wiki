@@ -695,6 +695,9 @@ Type "help" for help.
 saleor=# exit
 bash-4.4# exit
 
+$ docker run -e POSTGRES_PASSWORD=saleor -d -p 5432:5432 postgres:11.1-alpine
+$ docker run --rm -P -p 127.0.0.1:5432:5432 -e POSTGRES_PASSWORD="saleor" --name pg postgres:11.1-alpine
+
 $ docker exec -it ced26f0d66d1 bash
 bash-4.4# psql postgres://saleor:saleor@localhost/saleor
 psql (11.1)
