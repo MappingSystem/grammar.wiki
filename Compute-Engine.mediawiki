@@ -346,8 +346,10 @@ Selain ''[[tambah atau resize lokal HDD|https://cloud.google.com/compute/docs/di
 * Regional HDD atau SSD
 * Koneksi dengan [[Cloud Storage|https://cloud.google.com/compute/docs/disks/gcs-buckets]]
 
-Catatan untuk Koneksi dengan Cloud Storage:
+Catatan untuk Koneksi dengan Cloud Storage (GCR):
 <br><br>
+* Untuk Aplikasi Saleor opsi penyimpanan dilakukan di ''[[Amazon S3|https://saleor.readthedocs.io/en/latest/deployment/s3.html]]''. Karena kita pilih pasang di Google Cloud maka dalam proyek ini GCR akan digunakan via ''[[Django File Api|https://django-storages.readthedocs.io/en/latest/backends/gcloud.html]]''.
+
 * Google Cloud Storage adalah opsi penyimpanan yang fleksibel. Bucket dapat diskalakan dan digunakan sebagai penyimpanan objek secara umum termasuk dengan [[Google-App-Engine|Google App Engine]].
 
 * Jika ingin agar bucket yang dipasang berperilaku mirip dengan disk yang persisten, Anda dapat menggunakan ''[[FUSE|https://cloud.google.com/storage/docs/gcs-fuse]]''. Tersedia gratis, tetapi penyimpanan, I/O, dll mengikuti [[Harga Storage|https://cloud.google.com/storage/pricing]].
