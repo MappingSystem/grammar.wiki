@@ -159,8 +159,10 @@ $ ps -f -u redis
 ```
 Buat [[Firewall|https://cloud.google.com/community/tutorials/setting-up-redis#open-the-network-port-optional]] dan cek redis
 ```bash
-redis-cli -h [REDIS_IPV4_ADDRESS] ping
+$ redis-cli -h [REDIS_IPV4_ADDRESS] ping
 PONG
+$ (printf "PING\r\n";) | nc localhost 6379 
++PONG
 $ curl -w '\n' http://[REDIS_IPV4_ADDRESS]:6379/ping
 {"ping":"PONG"}
 ```
