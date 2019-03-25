@@ -280,8 +280,9 @@ Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-1028-gcp x86_64)
 
 Last login: Tue Mar 19 22:31:20 2019 from 35.186.150.205
 chetabahana@backend:~$ id
-uid=1001(chetabahana) gid=1002(chetabahana) groups=1002(chetabahana),4(adm),20(dialout),24(cdrom),25(floppy),29(audio),30(dip),
-44(video),46(plugdev),108(lxd),114(netdev),1000(ubuntu),1001(google-sudoers)
+uid=1001(chetabahana) gid=1002(chetabahana) groups=1002(chetabahana),4(adm),
+20(dialout),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev),
+108(lxd),114(netdev),1000(ubuntu),1001(google-sudoers)
 ```
 Dengan koneksi ssh seperti ini maka Anda dapat lakukan banyak hal antara lain:
 
