@@ -769,8 +769,6 @@ tcp6       0      0 :::8000                 :::*                    LISTEN
 ~/.docker$ docker-compose down --volumes
 ```
 
-===Setel Aplikasi===
-[[Penyetelan Aplikasi]]
 ==''Referensi''==
 * [[Using Firewall Rules|https://cloud.google.com/vpc/docs/using-firewalls]]
 * [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
