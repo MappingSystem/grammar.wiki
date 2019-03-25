@@ -62,7 +62,7 @@ google-cloud-sdk-datalab google-cloud-sdk-app-engine-java
 
 Karena itu kita harus melakukan instalasi terpisah agar dapat dijalankan didalam script oleh Cloud Builder. Lihat caranya di ''[[Instalasi-di-GCE#Separasi|Separasi]]''
 
-===Script===
+===Shell Script===
 ~/.docker/git.sh
 ```
 whoami
