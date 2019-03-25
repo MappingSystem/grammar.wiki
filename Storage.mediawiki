@@ -30,6 +30,7 @@ exit
 ```
 Login dan Cek grup
 
+===Jalankan==
 ```
 gcsfuse --help
 NAME:
