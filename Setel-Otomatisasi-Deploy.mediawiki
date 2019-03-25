@@ -43,7 +43,7 @@ Dengan menyetel variable lingkungan di file ''[[app.yaml|https://cloud.google.co
 
 ==Internal==
 ===Gcloud===
-Walaupun gcloud sudah tersedia namun untuk GCE/GKE tidak dapat digunakan.
+Gcloud dapat digunakan untuk shell ssh, namun untuk gcloud dalam script nya kita harus pakai yang ada dalam instance. Walaupun gcloud sudah tersedia namun tidak dapat digunakan.
 ```
 $ gcloud.components.update
 ERROR: (gcloud.components.update) 
