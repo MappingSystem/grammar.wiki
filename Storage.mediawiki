@@ -16,7 +16,7 @@ FUSE Penyimpanan Cloud diatur semata-mata oleh Lisensi Apache dan bukan oleh sya
 apa pun. Dukungan melalui komunitas dan tersedia di Server Fault dengan google-cloud-platform dan tag gcsfuse. Periksa pertanyaan dan jawaban sebelumnya untuk melihat apakah masalah Anda sudah dijawab.
 
 ===Instal===
-
+* Ubuntu and Debian ([[latest releases|https://github.com/GoogleCloudPlatform/gcsfuse/blob/master/docs/installing.md#ubuntu-and-debian-latest-releases]])
 ```
 export GCSFUSE_REPO=gcsfuse-`lsb_release -c -s`
 echo "deb http://packages.cloud.google.com/apt $GCSFUSE_REPO main" | sudo tee /etc/apt/sources.list.d/gcsfuse.list
