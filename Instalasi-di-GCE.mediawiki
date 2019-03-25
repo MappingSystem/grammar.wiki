@@ -161,8 +161,9 @@ level=info msg="Docker daemon" commit=774a1f4 graphdriver(s)=overlay2 version=18
 level=info msg="Daemon has completed initialization"
 Started Docker Application Container Engine.
 level=info msg="API listen on /var/run/docker.sock"
-Ctrl+C
-
+```
+Tekan keyboard Ctrl+C dan test docker sbb:
+```
 $ sudo docker run hello-world
 Unable to find image 'hello-world:latest' locally
 latest: Pulling from library/hello-world
@@ -238,19 +239,29 @@ Synchronizing state of docker.service with SysV service script with /lib/systemd
 Executing: /lib/systemd/systemd-sysv-install enable docker
 $ systemctl list-unit-files
 docker.service enabled
+```
+Edit docker.service
+```
 $ sudo systemctl edit docker.service
+```
+Isikan data berikut ini
+```
 [Service]
 ExecStart=
 ExecStart=/usr/bin/dockerd -H fd:// -H tcp://127.0.0.1:2375
+```
+Tekan keyboard Ctrl +X dan pilih Yes kemudian <Enter>
+```
 $ sudo systemctl daemon-reload
 $ sudo systemctl restart docker.service
 $ sudo systemctl is-active docker
 active
 $ sudo netstat -lntp | grep dockerd
 tcp        0      0 127.0.0.1:2375          0.0.0.0:*               LISTEN      2929/dockerd
-
-#logout dan login lagi..
-
+$ logout 
+```
+Login lagi dan cek grup docker sudah masuk di groups..
+```
 $ groups
 chetabahana adm dialout cdrom floppy audio dip video plugdev lxd netdev docker ubuntu google-sudoers
 $ id
@@ -258,6 +269,7 @@ uid=1001(chetabahana) gid=1002(chetabahana) groups=1002(chetabahana),4(adm),20(d
 
 $ sudo netstat -lntp | grep dockerd
 tcp        0      0 127.0.0.1:2375          0.0.0.0:*               LISTEN      997/dockerd
+
 $ sudo service docker status
 ● docker.service - Docker Application Container Engine
    Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
@@ -269,13 +281,17 @@ $ sudo service docker status
     Tasks: 10
    CGroup: /system.slice/docker.service
            └─997 /usr/bin/dockerd -H fd:// -H tcp://127.0.0.1:2375
-
-
+```
+Tes jalankan docker tanpa <code>sudo</code>
+```
 $ docker run hello-world
 Hello from Docker!
 This message shows that your installation appears to be working correctly.
+```
 
-$ sudo usermod -g docker ${USER
+Ambil docker sebagai grup default
+```
+$ sudo usermod -g docker ${USER}
 #logout dan login lagi..
 
 $ id
