@@ -42,7 +42,7 @@ Dengan menyetel variable lingkungan di file ''[[app.yaml|https://cloud.google.co
 
 
 ==Internal==
-==Gcloud==
+===Gcloud===
 Walaupun gcloud sudah tersedia namun untuk GCE/GKE tidak dapat digunakan.
 ```
 $ gcloud.components.update
