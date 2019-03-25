@@ -223,8 +223,10 @@ unix:///var/run/docker.sock: Get http://%2Fvar%2Frun%2Fdocker.sock/v1.39/version
 dial unix /var/run/docker.sock: connect: permission denied
 
 $ id
-uid=1001(chetabahana) gid=1002(chetabahana) groups=1002(chetabahana),4(adm),20(dialout),24(cdrom),25(floppy),29(audio),30(dip),
-44(video),46(plugdev),108(lxd),114(netdev),1000(ubuntu),1001(google-sudoers)
+uid=1001(chetabahana) gid=1002(chetabahana) groups=1002(chetabahana),4(adm),
+20(dialout),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev),
+108(lxd),114(netdev),1000(ubuntu),1001(google-sudoers)
+
 $ groups
 chetabahana adm dialout cdrom floppy audio dip video plugdev lxd netdev ubuntu 
 google-sudoers
@@ -269,9 +271,9 @@ $ groups
 chetabahana adm dialout cdrom floppy audio dip video plugdev lxd netdev docker 
 ubuntu google-sudoers
 $ id
-uid=1001(chetabahana) gid=1002(chetabahana) groups=1002(chetabahana),4(adm),20(dialout),24(cdrom),25(floppy),29(audio),30(dip),
-44(video),46(plugdev),108(lxd),114(netdev),999(docker),1000(ubuntu),
-1001(google-sudoers)
+uid=1001(chetabahana) gid=1002(chetabahana) groups=1002(chetabahana),4(adm),
+20(dialout),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev),
+108(lxd),114(netdev),999(docker),1000(ubuntu),1001(google-sudoers)
 
 $ sudo netstat -lntp | grep dockerd
 tcp     0      0 127.0.0.1:2375   0.0.0.0:*  LISTEN      997/dockerd
