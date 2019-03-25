@@ -629,7 +629,7 @@ $ docker-compose --version
 docker-compose version 1.23.2, build 1110ad01
 
 ```
-====Pasang Volumes==== 
+====Cara/Jenis Volumes==== 
 * Cara pasang [[volumes|https://docs.docker.com/compose/compose-file/#volumes]]
 * Special volume: [[external|https://docs.docker.com/compose/compose-file/#external]], [[driver|https://docs.docker.com/compose/compose-file/#driver]], 
 ```
