@@ -98,7 +98,8 @@ $ gcloud compute --project=chetabahana instances create backend \
 --image=ubuntu-1804-bionic-v20190307 --image-project=ubuntu-os-cloud \
 --tags=http-server,postgres-server,mysql-server,redis-server \
 --boot-disk-device-name=backend --no-boot-disk-auto-delete \
---boot-disk-type=pd-standard --boot-disk-size=30GB
+--boot-disk-type=pd-standard --boot-disk-size=30GB \
+--metadata enable-oslogin=false
 
 WARNING: You have selected a disk size of under [200GB]. This may result in poor I/O 
 For more information, see: https://developers.google.com/compute/docs/disks#performance.
