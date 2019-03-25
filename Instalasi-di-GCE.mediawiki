@@ -126,7 +126,9 @@ apt-cache madison docker-ce
 https.. = https://download.docker.com/linux/ubuntu bionic/stable amd64 Packages
 
 $ VERSION_STRING="5:18.09.3~3-0~ubuntu-bionic"
-$ sudo apt-get install docker-ce=$VERSION_STRING docker-ce-cli=$VERSION_STRING containerd.io
+$ sudo apt-get install docker-ce=$VERSION_STRING \
+docker-ce-cli=$VERSION_STRING containerd.io
+
 Building dependency tree       
 Reading state information... Done
 containerd.io is already the newest version (1.2.4-1).
@@ -140,13 +142,15 @@ Use 'sudo apt autoremove' to remove it.
 $ sudo apt autoremove
 $ sudo systemctl status docker
 ● docker.service - Docker Application Container Engine
-   Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
+   Loaded: loaded (/lib/systemd/system/docker.service; enabled; 
+           vendor preset: enabled)
    Active: active (running) since Wed 2019-03-20 01:54:50 UTC; 30min ago
      Docs: https://docs.docker.com
  Main PID: 18325 (dockerd)
     Tasks: 10
    CGroup: /system.slice/docker.service
-           └─18325 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+           └─18325 /usr/bin/dockerd -H fd:// 
+           --containerd=/run/containerd/containerd.sock
 
 level=warning msg="Your kernel does not support cgroup rt period"
 level=warning msg="Your kernel does not support cgroup rt runtime"
