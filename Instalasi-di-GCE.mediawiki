@@ -769,7 +769,7 @@ tcp6       0      0 :::8000                 :::*                    LISTEN
 ~/.docker$ docker-compose down --volumes
 ```
 
-==Setel Aplikasi==
+===Setel Aplikasi===
 [[Penyetelan Aplikasi]]
 ==''Referensi''==
 * [[Using Firewall Rules|https://cloud.google.com/vpc/docs/using-firewalls]]
