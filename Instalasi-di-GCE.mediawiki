@@ -6,7 +6,7 @@ __TOC__
 * Metode [[Authentication|https://cloud.google.com/container-registry/docs/advanced-authentication]], Urutan [[gcr-credentials|https://github.com/GoogleCloudPlatform/docker-credential-gcr#gcr-credentials]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
 * Docker Dokumentasi: [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
 
-===Update===
+===Separasi===
 *  [[Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
 
 ```bash
