@@ -30,7 +30,7 @@ exit
 ```
 Login dan Cek grup
 
-===Jalankan==
+===Jalankan===
 ```
 gcsfuse --help
 NAME:
@@ -63,4 +63,6 @@ GLOBAL OPTIONS:
    --debug_invariants           Panic when internal invariants are violated.
    --help, -h                   show help
    --version, -v                print the version
+
+$ gcsfuse example-bucket /path/to/mount
 ```
