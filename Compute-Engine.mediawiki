@@ -304,11 +304,18 @@ Lihat [[Creating persistent disk snapshots|https://cloud.google.com/compute/docs
 $ gcloud compute snapshots list
 $ gcloud beta compute disks snapshot backend --project=chetabahana \
 --snapshot-names=snapshot --zone=us-east1-b --storage-location=us
+
+$ gcloud beta compute resource-policies list
 $ gcloud beta compute resource-policies create-snapshot-schedule snapshot-schedule \
 --project=chetabahana --region=us-east1 --max-retention-days=7 \
 --on-source-disk-delete=apply-retention-policy \
 --daily-schedule --start-time=00:00 \
 --guest-flush
+
+$ gcloud beta compute disks add-resource-policies backend \
+    --resource-policies snapshot-schedule \
+    --zone us-east1-b
+
 ```
 [[<img src=https://cloud.google.com/compute/images/creating-snapshot.png>|https://cloud.google.com/compute/docs/disks/create-snapshots?hl=in]]
 ===Cek Disk===
