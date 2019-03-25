@@ -43,7 +43,7 @@ Dengan menyetel variable lingkungan di file ''[[app.yaml|https://cloud.google.co
 
 ==Internal==
 ===Gcloud===
-Gcloud dapat digunakan untuk shell ssh, namun untuk gcloud dalam script nya kita harus pakai yang ada dalam instance. Walaupun gcloud sudah tersedia namun tidak dapat digunakan.
+Gcloud dapat digunakan untuk ''[[shell ssh|https://cloud.google.com/compute/docs/instances/connecting-to-instance]]'', namun untuk gcloud dalam script nya kita harus pakai yang ada dalam instance. Walaupun gcloud sudah tersedia namun tidak dapat digunakan.
 ```
 $ gcloud.components.update
 ERROR: (gcloud.components.update) 
@@ -92,7 +92,8 @@ cloudbuild.yaml
 ```
 steps:
 - name: "gcr.io/cloud-builders/gcloud"
-  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", "--command", "cd ${_DOCKER_DIRECTORY} && ./git.sh"]
+  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", \
+"--command", "cd ${_DOCKER_DIRECTORY} && ./git.sh"]
 
 substitutions:
   _ZONE: us-east1-b
