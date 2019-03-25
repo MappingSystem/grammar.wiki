@@ -301,7 +301,7 @@ $ sudo usermod -g docker ${USER}
 $ logout
 ```
 Login lagi dan cek grup docker sudah menjadi grup default
-``
+```
 $ id
 uid=1001(chetabahana) gid=999(docker) groups=999(docker),...
 $ ls -alR
