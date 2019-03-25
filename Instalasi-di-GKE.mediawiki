@@ -208,6 +208,9 @@ gke-cluster-zone-b-default-pool-c91eed2b-lj4v  asia-southeast1-b  n1-standard-1 
 gke-cluster-zone-c-default-pool-76541e4a-bs06  asia-southeast1-c  n1-standard-1  true         10.148.0.9   35.247.189.230  RUNNING
 gke-cluster-zone-c-default-pool-76541e4a-dgv2  asia-southeast1-c  n1-standard-1  true         10.148.0.10  35.198.221.75   RUNNING
 ```
+===Setel Aplikasi===
+[[Penyetelan Aplikasi]]
+
 ==Referensi==
 * [[Quickstart for Container Registry|https://cloud.google.com/container-registry/docs/quickstart]]''
 * https://github.com/mirumee/saleor/issues/3613
