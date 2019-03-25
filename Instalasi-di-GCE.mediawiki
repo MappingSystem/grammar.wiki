@@ -250,7 +250,7 @@ Isikan data berikut ini
 ExecStart=
 ExecStart=/usr/bin/dockerd -H fd:// -H tcp://127.0.0.1:2375
 ```
-Tekan keyboard Ctrl +X dan pilih Yes kemudian <Enter>
+Tekan keyboard <code>Ctrl +X</code> dan pilih Yes kemudian tekan <code><Enter></code>
 ```
 $ sudo systemctl daemon-reload
 $ sudo systemctl restart docker.service
