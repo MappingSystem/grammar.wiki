@@ -446,9 +446,6 @@ $ cat /home/chetabahana_gmail_com/.docker/config.json
 Lihat
 * Connect Localhost from [[inside docker|https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach?rq=1]]
 
-===Postgres===
-Secara komponen, instal database Postgres untuk Aplikasi Saleor pada sesi GCE ini dapat dilakukan sama seperti yang sudah dibahas di sesi GAE. Lihat [[Instalasi-di-GAE#Database|cara install database untuk opsi GAE]].
-
 ===Setel Lingkungan===
 
 * [[Configuration|https://docs.getsaleor.com/en/latest/gettingstarted/configuration.html]]
@@ -467,6 +464,9 @@ EOF
 ===Kontainer Tunggal===
 * Deploy a [[registry server|https://docs.docker.com/registry/deploying/]]
 * Memilih [[Restart policy|https://stackoverflow.com/a/55137036/4058484]] dan otomatis [[start on boot using upstart|https://stackoverflow.com/a/49802878/4058484]]
+
+====Postgres====
+Secara komponen, instal database Postgres untuk Aplikasi Saleor pada Kontainer Tunggal dapat dilakukan sama seperti yang sudah dibahas di sesi GAE. Lihat [[Instalasi-di-GAE#Database|cara install database untuk opsi GAE]].
 
 ====Jalankan Image====
 ```
