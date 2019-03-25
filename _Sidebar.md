@@ -41,6 +41,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Setel Penerusan]]
    * [[Setel Konfigurasi]]
         * [[Redis]]
+        * [[Volume]]
         * [[Storage]]
    * [[Setel Tema Halaman]]
    * [[Setel Cara Pembayaran]]
