@@ -303,7 +303,7 @@ Lihat [[Creating persistent disk snapshots|https://cloud.google.com/compute/docs
 ```
 $ gcloud compute disks snapshot compute
 ```
-
+[[<img src=https://cloud.google.com/compute/images/creating-snapshot.png>|https://cloud.google.com/compute/docs/disks/create-snapshots?hl=in]]
 ===Cek Disk===
 Pastikan Anda sudah bisa ''[[Google-Compute-Engine#Login_Ssh|koneksi ssh]]'' ke instance jika Anda ingin merubah ''[[disk|https://console.cloud.google.com/compute/disks]]'' Anda. 
 Lihat partisi sbb:
