@@ -2,9 +2,6 @@ Instalasi Saleor di sesi GCE ini bisa dilakukan per komponen atau sekaligus dala
 
 __TOC__
 
-==Postgres==
-Secara komponen, instal database Postgres untuk Aplikasi Saleor pada sesi GCE ini dapat dilakukan sama seperti yang sudah dibahas di sesi GAE. Lihat [[Instalasi-di-GAE#Database|cara install database untuk opsi GAE]].
-
 ==Gcloud==
 * Metode [[Authentication|https://cloud.google.com/container-registry/docs/advanced-authentication]], Urutan [[gcr-credentials|https://github.com/GoogleCloudPlatform/docker-credential-gcr#gcr-credentials]] dan [[solusi path|https://stackoverflow.com/a/49958213/4058484]]
 * Docker Dokumentasi: [[Docker --driver Google Compute Engine|https://docs.docker.com/machine/drivers/gce/]]
@@ -448,6 +445,9 @@ $ cat /home/chetabahana_gmail_com/.docker/config.json
 
 Lihat
 * Connect Localhost from [[inside docker|https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach?rq=1]]
+
+==Postgres==
+Secara komponen, instal database Postgres untuk Aplikasi Saleor pada sesi GCE ini dapat dilakukan sama seperti yang sudah dibahas di sesi GAE. Lihat [[Instalasi-di-GAE#Database|cara install database untuk opsi GAE]].
 
 ===Setel Lingkungan===
 
