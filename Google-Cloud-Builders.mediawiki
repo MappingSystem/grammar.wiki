@@ -25,7 +25,7 @@ Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi ''[[non build|https://mediu
 
 ===Pre Shell Script===
 * Opsi ini kita ambil untuk ''[[Aplikasi Mobile|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Mobile]]'' via npm. ''[[Build di shell|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' sebelum deploy.
-* Walaupun gcloud sudah tersedia namun untuk GCE/GKE 
+* Walaupun gcloud sudah tersedia namun untuk GCE/GKE tidak dapat digunakan.
 ```
 $ gcloud.components.update
 ERROR: (gcloud.components.update) 
