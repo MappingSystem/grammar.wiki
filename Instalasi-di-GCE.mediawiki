@@ -630,7 +630,8 @@ docker-compose version 1.23.2, build 1110ad01
 
 ```
 ====Volumes==== 
-* Cara pasang [[Volumes|https://docs.docker.com/compose/compose-file/#volumes]]
+* Cara pasang [[volumes|https://docs.docker.com/compose/compose-file/#volumes]]
+* Special volume: [[external|https://docs.docker.com/compose/compose-file/#external]], [[driver|https://docs.docker.com/compose/compose-file/#driver]], 
 ```
 volumes:
   # Just specify a path and let the Engine create a volume
