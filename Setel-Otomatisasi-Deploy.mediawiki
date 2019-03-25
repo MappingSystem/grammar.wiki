@@ -110,7 +110,7 @@ substitutions:
 timeout: "1600s"  
 ```
 
-===Boot Disk===
+===Setup Boot Disk===
 ```
 docker-compose down --volumes
 sudo umount /dev/disk/by-id/google-backend
