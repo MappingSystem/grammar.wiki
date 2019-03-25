@@ -631,7 +631,7 @@ docker-compose version 1.23.2, build 1110ad01
 ```
 ====Cara/Jenis Volumes==== 
 * Cara pasang [[volumes|https://docs.docker.com/compose/compose-file/#volumes]]
-* Special volume: [[external|https://docs.docker.com/compose/compose-file/#external]], [[driver|https://docs.docker.com/compose/compose-file/#driver]], 
+* Special volume: [[external|https://docs.docker.com/compose/compose-file/#external]], [[driver|https://docs.docker.com/compose/compose-file/#driver]], [[shared z: / Z:|https://stackoverflow.com/a/35222815/4058484]]
 ```
 volumes:
   # Just specify a path and let the Engine create a volume
