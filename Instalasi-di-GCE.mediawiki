@@ -223,9 +223,11 @@ unix:///var/run/docker.sock: Get http://%2Fvar%2Frun%2Fdocker.sock/v1.39/version
 dial unix /var/run/docker.sock: connect: permission denied
 
 $ id
-uid=1001(chetabahana) gid=1002(chetabahana) groups=1002(chetabahana),4(adm),20(dialout),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev),108(lxd),114(netdev),1000(ubuntu),1001(google-sudoers)
+uid=1001(chetabahana) gid=1002(chetabahana) groups=1002(chetabahana),4(adm),20(dialout),24(cdrom),25(floppy),29(audio),30(dip),
+44(video),46(plugdev),108(lxd),114(netdev),1000(ubuntu),1001(google-sudoers)
 $ groups
-chetabahana adm dialout cdrom floppy audio dip video plugdev lxd netdev ubuntu google-sudoers
+chetabahana adm dialout cdrom floppy audio dip video plugdev lxd netdev ubuntu 
+google-sudoers
 
 $ echo ${USER}
 chetabahana
@@ -235,7 +237,8 @@ $ sudo usermod -aG docker ${USER}
 Adding user chetabahana to group docker
 
 $ sudo systemctl enable docker
-Synchronizing state of docker.service with SysV service script with /lib/systemd/systemd-sysv-install.
+Synchronizing state of docker.service with SysV service script with 
+/lib/systemd/systemd-sysv-install.
 Executing: /lib/systemd/systemd-sysv-install enable docker
 $ systemctl list-unit-files
 docker.service enabled
@@ -257,18 +260,21 @@ $ sudo systemctl restart docker.service
 $ sudo systemctl is-active docker
 active
 $ sudo netstat -lntp | grep dockerd
-tcp        0      0 127.0.0.1:2375          0.0.0.0:*               LISTEN      2929/dockerd
+tcp   0      0 127.0.0.1:2375   0.0.0.0:*   LISTEN      2929/dockerd
 $ logout 
 ```
-Login lagi dan cek grup docker sudah masuk di groups..
+Login lagi dan cek grup docker sudah masuk di daftar groups..
 ```
 $ groups
-chetabahana adm dialout cdrom floppy audio dip video plugdev lxd netdev docker ubuntu google-sudoers
+chetabahana adm dialout cdrom floppy audio dip video plugdev lxd netdev docker 
+ubuntu google-sudoers
 $ id
-uid=1001(chetabahana) gid=1002(chetabahana) groups=1002(chetabahana),4(adm),20(dialout),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev),108(lxd),114(netdev),999(docker),1000(ubuntu),1001(google-sudoers)
+uid=1001(chetabahana) gid=1002(chetabahana) groups=1002(chetabahana),4(adm),20(dialout),24(cdrom),25(floppy),29(audio),30(dip),
+44(video),46(plugdev),108(lxd),114(netdev),999(docker),1000(ubuntu),
+1001(google-sudoers)
 
 $ sudo netstat -lntp | grep dockerd
-tcp        0      0 127.0.0.1:2375          0.0.0.0:*               LISTEN      997/dockerd
+tcp     0      0 127.0.0.1:2375   0.0.0.0:*  LISTEN      997/dockerd
 
 $ sudo service docker status
 ● docker.service - Docker Application Container Engine
@@ -292,8 +298,10 @@ This message shows that your installation appears to be working correctly.
 Ambil docker sebagai grup default
 ```
 $ sudo usermod -g docker ${USER}
-#logout dan login lagi..
-
+$ logout
+```
+Login lagi dan cek grup docker sudah menjadi grup default
+``
 $ id
 uid=1001(chetabahana) gid=999(docker) groups=999(docker),...
 $ ls -alR
