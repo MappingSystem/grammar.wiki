@@ -24,25 +24,7 @@ Lihat ''[[konfigurasi build|https://cloud.google.com/cloud-build/docs/configurin
 Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi ''[[non build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''.
 
 ===Pre Shell Script===
-* Opsi ini kita ambil untuk ''[[Aplikasi Mobile|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Mobile]]'' via npm. ''[[Build di shell|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' sebelum deploy.
-* Walaupun gcloud sudah tersedia namun untuk GCE/GKE tidak dapat digunakan.
-```
-$ gcloud.components.update
-ERROR: (gcloud.components.update) 
-You cannot perform this action because the Cloud SDK component manager 
-is disabled for this installation. You can run the following command 
-to achieve the same result for this installation: 
-
-$ sudo apt-get update && sudo apt-get --only-upgrade install \
-kubectl google-cloud-sdk google-cloud-sdk-app-engine-grpc \
-google-cloud-sdk-pubsub-emulator google-cloud-sdk-app-engine-go \
-google-cloud-sdk-cloud-build-local google-cloud-sdk-datastore-emulator \
-google-cloud-sdk-app-engine-python google-cloud-sdk-cbt \
-google-cloud-sdk-bigtable-emulator google-cloud-sdk-app-engine-python-extras \
-google-cloud-sdk-datalab google-cloud-sdk-app-engine-java
-```
-
-Karena itu kita harus melakukan instalasi terpisah  agar dapat dijalankan oleh Cloud Builder. Lihat caranya di ''[[Instalasi-di-GCE#Separasi|Separasi]]''
+Opsi ini kita ambil untuk ''[[Aplikasi Mobile|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Mobile]]'' via npm. ''[[Build di shell|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' sebelum deploy.
 
 ```bash
 steps:
