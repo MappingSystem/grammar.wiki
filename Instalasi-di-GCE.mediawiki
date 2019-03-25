@@ -82,8 +82,8 @@ If you need to use ADC, see: gcloud auth application-default --help
 * [[Containers on Compute Engine|https://cloud.google.com/compute/docs/containers/]]
 * Running  [[Containers on Instances|https://cloud.google.com/container-optimized-os/docs/how-to/run-container-instance]]
 
-===Akun Docker===
-* Buat akun di ''[[Docker Hub|https://cloud.docker.com/login]]'' dan [[Codefresh|https://g.codefresh.io/user/settings]]
+===Akun Registry===
+* Buat akun di ''[[Docker Hub|https://cloud.docker.com/login]]'' dan hubungkan di [[Codefresh|https://g.codefresh.io/user/settings]]
 * [[docker login|https://docs.docker.com/engine/reference/commandline/login/]] dan [[pull image from-codefresh|https://codefresh.io/docs/docs/docker-registries/codefresh-registry/#pull-image-from-codefresh-registry]] 
 Jika sudah terkoneksi maka kita Instal Docker Engine 
 
