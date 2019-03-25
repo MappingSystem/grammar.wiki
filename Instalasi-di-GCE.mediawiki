@@ -12,7 +12,7 @@ __TOC__
 ```bash
 
 $ gcloud --version
-Google Cloud SDK 212.0.0 \ alpha/beta/core 2018.08.13 \ bq 2.0.34 \ gsutil 4.33
+Google Cloud SDK 237.0.0 \ alpha/beta/core 2019.03.01 \ bq 2.0.42 \ gsutil 4.37
 
 $ gcloud components update
 ERROR: (gcloud.components.update) You cannot perform this action because this 
@@ -136,6 +136,7 @@ The following package was automatically installed and is no longer required:
 Use 'sudo apt autoremove' to remove it.
 0 upgraded, 0 newly installed, 0 to remove and 23 not upgraded.
 
+$ sudo apt autoremove
 $ sudo systemctl status docker
 ● docker.service - Docker Application Container Engine
    Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
@@ -146,17 +147,16 @@ $ sudo systemctl status docker
    CGroup: /system.slice/docker.service
            └─18325 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
 
-Mar 20 01:54:49 backend dockerd[18325]: time="2019-03-20T01:54:49.614089530Z" level=warning msg="Your kernel does not support cgroup rt period"
-Mar 20 01:54:49 backend dockerd[18325]: time="2019-03-20T01:54:49.614220150Z" level=warning msg="Your kernel does not support cgroup rt runtime"
-Mar 20 01:54:49 backend dockerd[18325]: time="2019-03-20T01:54:49.617422121Z" level=info msg="Loading containers: start."
-Mar 20 01:54:49 backend dockerd[18325]: time="2019-03-20T01:54:49.884034372Z" level=info msg="Default bridge (docker0) is assigned with an IP address 172.17.0.0/16. Daemo
-Mar 20 01:54:49 backend dockerd[18325]: time="2019-03-20T01:54:49.968757602Z" level=info msg="Loading containers: done."
-Mar 20 01:54:50 backend dockerd[18325]: time="2019-03-20T01:54:50.662925224Z" level=info msg="Docker daemon" commit=774a1f4 graphdriver(s)=overlay2 version=18.09.3
-Mar 20 01:54:50 backend dockerd[18325]: time="2019-03-20T01:54:50.663937811Z" level=info msg="Daemon has completed initialization"
-Mar 20 01:54:50 backend systemd[1]: Started Docker Application Container Engine.
-Mar 20 01:54:50 backend dockerd[18325]: time="2019-03-20T01:54:50.700503144Z" level=info msg="API listen on /var/run/docker.sock"
-Mar 20 02:03:50 backend dockerd[18325]: time="2019-03-20T02:03:50.240822803Z" level=info msg="ignoring event" module=libcontainerd namespace=moby topic=/tasks/delete type
-lines 6-19/19 (END)
+level=warning msg="Your kernel does not support cgroup rt period"
+level=warning msg="Your kernel does not support cgroup rt runtime"
+level=info msg="Loading containers: start."
+level=info msg="Default bridge (docker0) is assigned with an IP address 172.17.0.0/16.
+level=info msg="Loading containers: done."
+level=info msg="Docker daemon" commit=774a1f4 graphdriver(s)=overlay2 version=18.09.3
+level=info msg="Daemon has completed initialization"
+Started Docker Application Container Engine.
+level=info msg="API listen on /var/run/docker.sock"
+Ctrl+C
 
 $ sudo docker run hello-world
 Unable to find image 'hello-world:latest' locally
