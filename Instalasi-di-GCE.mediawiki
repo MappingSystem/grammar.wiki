@@ -650,7 +650,7 @@ volumes:
   - datavolume:/var/lib/mysql
 ```
 
-====Compose yaml====
+====Compose / Override====
 Buat file di <code>~/.docker/docker-compose.yml</code> isi sbb:
 * Docker: [[version 3|https://docs.docker.com/compose/compose-file/]]
 * Saleor: [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]m dan [[docker-compose.override.yml|https://github.com/mirumee/saleor/blob/master/docker-compose.override.yml]]
