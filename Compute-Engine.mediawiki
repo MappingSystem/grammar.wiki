@@ -107,7 +107,7 @@ Resize root repartition manually if the operating system not support automatic r
 See https://cloud.google.com/compute/docs/disks/persistent-disks#repartitionrootpd
 
 NAME     ZONE        MACHINE_TYPE  PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP   STATUS
-backend  us-east1-b  f1-micro                   10.142.0.3   34.73.69.232  RUNNING
+backend  us-east1-b  f1-micro                   10.142.0.11  34.73.69.232  RUNNING
 ```
 
 Bisa [[lepas dan pasang disk|https://cloud.google.com/compute/docs/disks/detach-reattach-boot-disk]] sbb:
