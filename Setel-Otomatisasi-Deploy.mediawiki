@@ -41,6 +41,8 @@ docker-compose up -d
 ===Step-6===
 Dengan menyetel variable lingkungan di file ''[[app.yaml|https://cloud.google.com/appengine/docs/standard/python3/config/appref]]'' maka file yang ditampung dapat di ''[[Instalasi-di-GAE#via-build-image|deploy di App Engine]]''. Oleh karena itu repository ini sebaiknya ''[[dibuat private|https://github.blog/2019-01-07-new-year-new-github/]]'' sehingga dapat menyimpan file atau kunci rahasia seperti [[SECRET_KEY|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]] untuk jalankan ''[[Apa-Itu-Saleor#Django|Django]]'' dalam aplikasi ''Saleor''.
 
+===Step-7===
+Setelah semua perangkat yang diperlukan tersedia didalam sistem maka CloudBuilder dapat ditrigger untuk melakukan proses update secara internal.
 
 ==Internal==
 [[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg]]
