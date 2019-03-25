@@ -2,3 +2,15 @@ __TOC__
 
 [[<img src=https://docs.docker.com/storage/images/volumes-shared-storage.svg>|https://docs.docker.com/storage/volumes/#share-data-among-machines]]
 
+==Cloud Storage FUSE==
+Cloud Storage FUSE adalah adaptor FUSE open source yang memungkinkan Anda untuk memasang bucket Cloud Storage sebagai sistem file di Linux atau sistem macOS. 
+
+Ini juga menyediakan cara bagi aplikasi untuk mengunggah dan mengunduh objek Penyimpanan Cloud menggunakan semantik sistem file standar. 
+
+Cloud Storage FUSE dapat dijalankan di mana saja dengan konektivitas ke Cloud Storage, termasuk Google Compute Engine VMs atau sistem lokal1.
+
+Cloud Storage FUSE adalah alat sumber terbuka yang dikembangkan Google dan didukung komunitas, ditulis dalam Go dan di-host di GitHub. 
+
+FUSE Penyimpanan Cloud diatur semata-mata oleh Lisensi Apache dan bukan oleh syarat atau ketentuan lainnya. Ini didistribusikan apa adanya, tanpa jaminan 
+
+apa pun. Dukungan melalui komunitas dan tersedia di Server Fault dengan google-cloud-platform dan tag gcsfuse. Periksa pertanyaan dan jawaban sebelumnya untuk melihat apakah masalah Anda sudah dijawab.
