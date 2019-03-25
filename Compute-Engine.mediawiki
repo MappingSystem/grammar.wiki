@@ -301,7 +301,14 @@ Jika Anda pakai jenis f1-micro dengan US region maka Anda bisa manfaatkan fasili
 ===Snapshot===
 Lihat [[Creating persistent disk snapshots|https://cloud.google.com/compute/docs/disks/create-snapshots?hl=in]]
 ```
-$ gcloud compute disks snapshot compute
+$ gcloud compute snapshots list
+$ gcloud beta compute disks snapshot backend --project=chetabahana \
+--snapshot-names=snapshot --zone=us-east1-b --storage-location=us
+$ gcloud beta compute resource-policies create-snapshot-schedule snapshot-schedule \
+--project=chetabahana --region=us-east1 --max-retention-days=7 \
+--on-source-disk-delete=apply-retention-policy \
+--daily-schedule --start-time=00:00 \
+--guest-flush
 ```
 [[<img src=https://cloud.google.com/compute/images/creating-snapshot.png>|https://cloud.google.com/compute/docs/disks/create-snapshots?hl=in]]
 ===Cek Disk===
