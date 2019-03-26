@@ -149,7 +149,10 @@ Per objek	—	–	-
 
 ===Via Subdomain===
 * [[working with a bucket configured as a website|https://cloud.google.com/storage/docs/static-website#tip-subdomain]]
-
+===Via Image Data===
+```
+apidata.googleusercontent.com/download/storage/v1/b
+```
 ===Via Constructors===
 * [[Image constructors|https://docs.microsoft.com/en-us/windows/desktop/gdiplus/-gdiplus-class-image-constructors]]
 ```
