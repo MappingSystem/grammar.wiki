@@ -231,9 +231,11 @@ img = images.Image(filename='/gs/bucket/object')
 ==Setelan Aplikasi==
 * GCE: [[Storage#GcsFuse|via GcsFuse]]
 * GAE: [[Storage#Via_Handler|via Handler]]
-==Runtime==
-* [[python37]]
+
+===Runtime===
+* [[python37 Second generation|https://cloud.google.com/appengine/docs/standard/runtimes]]
 * [[Runtimes|https://cloud.google.com/appengine/docs/standard/runtimes]]
+
 ===Rute /tmp===
 * [[Filesystem|https://cloud.google.com/appengine/docs/standard/python3/runtime#Filesystem]]
 * [[Location|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Location]]
