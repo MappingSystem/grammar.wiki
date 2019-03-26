@@ -408,13 +408,13 @@ Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar 
 *** mongo-express
 *** mongo
 *** mono
-*** mysql
+*** [[mysql|https://docs.docker.com/samples/library/mysql/]]
 *** nats-streaming
 *** nats
 *** neo4j
 *** neurodebian
 *** nextcloud
-*** nginx
+*** [[nginx|https://docs.docker.com/samples/library/nginx/]]
 *** node
 *** notary
 *** nuxeo
@@ -438,7 +438,7 @@ Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar 
 *** rabbitmq
 *** rakudo-star
 *** rapidoid
-*** redis
+*** [[redis|https://docs.docker.com/samples/library/redis/]]
 *** redmine
 *** registry
 *** rethinkdb
