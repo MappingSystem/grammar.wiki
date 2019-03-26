@@ -76,7 +76,12 @@ Opening GCS connection...
 Opening bucket...
 Mounting file system...
 File system has been successfully mounted.
-
-
-
+```
+===Gcsfuse+Docker===
+```
+services:
+  web:
+    ports:
+      - 8000:8000
+    privileged: true
 ```
