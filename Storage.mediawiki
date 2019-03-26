@@ -148,6 +148,26 @@ Per objek	—	–	-
 * [[Images Python API Overview|https://cloud.google.com/appengine/docs/standard/python/images/]]
 * [[Python get_serving_url() Examples|https://www.programcreek.com/python/example/100886/google.appengine.api.images.get_serving_url]]
 
+===Via Handler===
+* [[Handlers element|https://cloud.google.com/appengine/docs/standard/go/config/appref#handlers_element]]
+```
+handlers:
+- url: /images
+  static_dir: static/images
+  http_headers:
+    Access-Control-Allow-Origin: http://mygame.appspot.com
+  # ...
+```
+Dukungan CORS
+
+Salah satu penggunaan penting dari fitur ini adalah untuk mendukung <code>cross-origin resource sharing (CORS)</code>, seperti mengakses file yang di-host oleh aplikasi App Engine lainnya.
+
+Misalnya, Anda dapat memiliki aplikasi game <code>mygame.appspot.com</code> yang mengakses aset yang dihosting oleh <code>myassets.appspot.com</code>. 
+
+Namun, jika <code>mygame</code> mencoba membuat JavaScript <code>XMLHttpRequest</code> ke <code>myassets</code>, itu tidak akan berhasil kecuali <code>handler</code> untuk <code>myassets</code> mengembalikan <code>Access-Control-Allow-Origi</code>n: header respons yang berisi nilai <code>http://mygame.appspot.com</code>.
+
+Ini adalah bagaimana Anda akan membuat file handler statis Anda mengembalikan nilai header respons yang diperlukan:
+
 ===Via Aplikasi===
 * [[Using Storage|https://cloud.google.com/appengine/docs/standard/go111/using-cloud-storage]]
 
