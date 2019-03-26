@@ -120,3 +120,16 @@ DONE
 
 Creating backend_web_1 ... done
 ```
+
+===Output Storage===
+```
+Detail bucket
+  __sized__/	—	Folder	—	—	
+Per objek	—	–	-	
+  category-backgrounds/	—	Folder	—	—	
+Per objek	—	–	-	
+  collection-backgrounds/	—	Folder	—	—	
+Per objek	—	–	-	
+  products/	—	Folder	—	—	
+Per objek	—	–	-	
+```
