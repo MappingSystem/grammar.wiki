@@ -725,7 +725,7 @@ services:
     ports:
       - 6379:6379
 
-``
+```
 ====Jalankan Compose====
 * Docker: [[Get started|https://docs.docker.com/compose/gettingstarted/]]
 * Saleor: [[Docker-compose|https://docs.getsaleor.com/en/latest/customization/docker.html]] 
