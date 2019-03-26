@@ -229,8 +229,8 @@ img = images.Image(filename='/gs/bucket/object')
 * [[XMLHttpRequest|https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest]]
 
 ==Setelan Aplikasi==
-* GCE: via [[Storage#Output_Storage]]
-* GAE: via [[Storage#Handlers]]
+* GCE: via [[Storage#Output_Storage|via Handler]]
+* GAE: [[Storage#Via_Handler|via Handler]]
 
 ===Rute /tmp===
 * [[Location|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Location]]
