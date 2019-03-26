@@ -66,8 +66,11 @@ GLOBAL OPTIONS:
 
 $ id
 uid=1001(chetabahana) gid=999(docker) groups=999(docker)
-
-$ gcsfuse --uid 1001 --gid 999 chetabahana.appspot.com ~/.docker/media
+```
+Aktifkan 'user_allow_other' di /etc/fuse.conf
+```
+$ sudo sed 's/#user_allow_other/user_allow_other/' /etc/fuse.conf
+$ gcsfuse --foreground -o allow_other --uid 1001 --gid 999 chetabahana.appspot.com ~/.docker/media
 Using mount point: /home/chetabahana/.docker/media
 Opening GCS connection...
 Opening bucket...
