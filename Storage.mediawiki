@@ -149,7 +149,7 @@ Per objek	—	–	-
 * [[Python get_serving_url() Examples|https://www.programcreek.com/python/example/100886/google.appengine.api.images.get_serving_url]]
 
 ===Via Handler===
-* [[Handlers element|https://cloud.google.com/appengine/docs/standard/go/config/appref#handlers_element]]
+* app.yaml Reference: [[Handlers element|https://cloud.google.com/appengine/docs/standard/go/config/appref#handlers_element]]
 ```
 handlers:
 - url: /images
