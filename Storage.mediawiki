@@ -209,6 +209,11 @@ https://storage.googleapis.com/<your-bucket-name>/static/...
 NAME    TYPE     DATA
 test    CNAME    c.storage.googleapis.com.
 ```
+Setel
+```
+gsutil web set [-m main_page_suffix] [-e error_page] bucket_url...
+gsutil web get bucket_url
+```
 
 ===Via Image Data===
 ```
