@@ -138,3 +138,7 @@ Per objek	—	–	-
 * [[Using Storage|https://cloud.google.com/appengine/docs/standard/go111/using-cloud-storage]]
 
 [[<img src=https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/images/sample.png>|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/app-engine-cloud-storage-sample]]
+
+===Static Files===
+* [[Serving Static Files|https://cloud.google.com/appengine/docs/standard/go111/serving-static-files]]
+===Munculkan Gambar==
