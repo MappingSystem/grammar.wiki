@@ -77,11 +77,10 @@ Opening bucket...
 Mounting file system...
 File system has been successfully mounted.
 ```
-===Gcsfuse+Docker===
+===Privileged===
+Agar dapat di koneksi dengn Docker maka kontainer harus disetel dengan privileged
 ```
 services:
   web:
-    ports:
-      - 8000:8000
     privileged: true
 ```
