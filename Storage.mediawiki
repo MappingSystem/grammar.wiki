@@ -133,8 +133,8 @@ Per objek	—	–	-
   products/	—	Folder	—	—	
 Per objek	—	–	-	
 ```
-===Terbitkan Gambar===
 
+==Terbitkan Gambar==
 [[<img src=https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/images/sample.png>|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/app-engine-cloud-storage-sample]]
 
 ====Via API====
