@@ -179,6 +179,11 @@ https://storage.googleapis.com/<your-bucket-name>/static/...
 
 ===Via Subdomain===
 * [[working with a bucket configured as a website|https://cloud.google.com/storage/docs/static-website#tip-subdomain]]
+```
+NAME    TYPE     DATA
+test    CNAME    c.storage.googleapis.com.
+```
+
 ===Via Image Data===
 ```
 apidata.googleusercontent.com/download/storage/v1/b
