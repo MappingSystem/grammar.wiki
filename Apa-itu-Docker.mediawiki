@@ -331,158 +331,158 @@ Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar 
 ===Samples===
 * Tutorial labs
 ** Library references
-***adminer
-***aerospike
-***alpine
-***alt
-***amazoncorretto
-***amazonlinux
-***arangodb
-***backdrop
-***bash
-***bonita
-***buildpack-deps
-***busybox
-***cassandra
-***centos
-***chronograf
-***cirros
-***clearlinux
-***clefos
-***clojure
-***composer
-***consul
-***convertigo
-***couchbase
-***couchdb
-***crate
-***crux
-***debian
-***docker
-***drupal
-***eclipse-mosquitto
-***eggdrop
-***elasticsearch
-***elixir
-***erlang
-***euleros
-***express-gateway
-***fedora
-***flink
-***fsharp
-***gazebo
-***gcc
-***geonetwork
-***ghost
-***golang
-***gradle
-***groovy
-***haproxy
-***haskell
-***haxe
-***hello-seattle
-***hello-world
-***hola-mundo
-***httpd
-***hylang
-***ibmjava
-***influxdb
-***irssi
-***jetty
-***joomla
-***jruby
-***julia
-***kaazing-gateway
-***kapacitor
-***kibana
-***known
-***kong
-***lightstreamer
-***logstash
-***mageia
-***mariadb
-***matomo
-***maven
-***mediawiki
-***memcached
-***mongo-express
-***mongo
-***mono
-***mysql
-***nats-streaming
-***nats
-***neo4j
-***neurodebian
-***nextcloud
-***nginx
-***node
-***notary
-***nuxeo
-***odoo
-***open-liberty
-***openjdk
-***opensuse
-***oraclelinux
-***orientdb
-***percona
-***perl
-***photon
-***php-zendserver
-***php
-***plone
-***postfixadmin
-***postgres
-***pypy
-***python
-***r-base
-***rabbitmq
-***rakudo-star
-***rapidoid
-***redis
-***redmine
-***registry
-***rethinkdb
-***rocket.chat
-***ros
-***ruby
-***rust
-***scratch
-***sentry
-***silverpeas
-***sl
-***solr
-***sonarqube
-***sourcemage
-***spiped
-***storm
-***swarm
-***swift
-***swipl
-***teamspeak
-***telegraf
-***thrift
-***tomcat
-***tomee
-***traefik
-***ubuntu
-***vault
-***websphere-liberty
-***wordpress
-***xwiki
-***yourls
-***znc
-***zookeeper
+*** adminer
+*** aerospike
+*** alpine
+*** alt
+*** amazoncorretto
+*** amazonlinux
+*** arangodb
+*** backdrop
+*** bash
+*** bonita
+*** buildpack-deps
+*** busybox
+*** cassandra
+*** centos
+*** chronograf
+*** cirros
+*** clearlinux
+*** clefos
+*** clojure
+*** composer
+*** consul
+*** convertigo
+*** couchbase
+*** couchdb
+*** crate
+*** crux
+*** debian
+*** docker
+*** drupal
+*** eclipse-mosquitto
+*** eggdrop
+*** elasticsearch
+*** elixir
+*** erlang
+*** euleros
+*** express-gateway
+*** fedora
+*** flink
+*** fsharp
+*** gazebo
+*** gcc
+*** geonetwork
+*** ghost
+*** golang
+*** gradle
+*** groovy
+*** haproxy
+*** haskell
+*** haxe
+*** hello-seattle
+*** hello-world
+*** hola-mundo
+*** httpd
+*** hylang
+*** ibmjava
+*** influxdb
+*** irssi
+*** jetty
+*** joomla
+*** jruby
+*** julia
+*** kaazing-gateway
+*** kapacitor
+*** kibana
+*** known
+*** kong
+*** lightstreamer
+*** logstash
+*** mageia
+*** mariadb
+*** matomo
+*** maven
+*** mediawiki
+*** memcached
+*** mongo-express
+*** mongo
+*** mono
+*** mysql
+*** nats-streaming
+*** nats
+*** neo4j
+*** neurodebian
+*** nextcloud
+*** nginx
+*** node
+*** notary
+*** nuxeo
+*** odoo
+*** open-liberty
+*** openjdk
+*** opensuse
+*** oraclelinux
+*** orientdb
+*** percona
+*** perl
+*** photon
+*** php-zendserver
+*** php
+*** plone
+*** postfixadmin
+*** [[postgres|https://docs.docker.com/samples/library/postgres/]]
+*** pypy
+*** python
+*** r-base
+*** rabbitmq
+*** rakudo-star
+*** rapidoid
+*** redis
+*** redmine
+*** registry
+*** rethinkdb
+*** rocket.chat
+*** ros
+*** ruby
+*** rust
+*** scratch
+*** sentry
+*** silverpeas
+*** sl
+*** solr
+*** sonarqube
+*** sourcemage
+*** spiped
+*** storm
+*** swarm
+*** swift
+*** swipl
+*** teamspeak
+*** telegraf
+*** thrift
+*** tomcat
+*** tomee
+*** traefik
+*** ubuntu
+*** vault
+*** websphere-liberty
+*** wordpress
+*** xwiki
+*** yourls
+*** znc
+*** zookeeper
 ** Sample applications
-***Samples home
-***apt-cacher-ng
-***.NET Core application
-***ASP.NET Core + SQL Server on Linux
-***CouchDB
-***Django and PostgreSQL
-***PostgreSQL
-***Rails and PostgreSQL
-***Riak
-***SSHd
+*** Samples home
+*** apt-cacher-ng
+*** .NET Core application
+*** ASP.NET Core + SQL Server on Linux
+*** CouchDB
+*** Django and PostgreSQL
+*** PostgreSQL
+*** Rails and PostgreSQL
+*** Riak
+*** SSHd
 
 ==Menjalankan==
 ```
