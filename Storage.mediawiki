@@ -97,7 +97,7 @@ docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py populated
 docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py create_thumbnails
 CURRENT_UID=$(id -u):$(id -g) docker-compose up -d
 ```
-===Report===
+===Output Compose===
 ```
 (97%)
 [#################################################-] 293/300 (98%)
