@@ -142,9 +142,10 @@ Per objek	—	–	-
 * [[Serving Static Files|https://cloud.google.com/appengine/docs/standard/go111/serving-static-files]]
 
 ===Terbitkan Gambar===
+====Via API====
+====Via Domain====
 ====Via Aplikasi====
 * [[Using Storage|https://cloud.google.com/appengine/docs/standard/go111/using-cloud-storage]]
 ====Via Domain====
-====Via API====
 ===Backup Cloud CDN===
 [[Cloud CDN and HTTP(S) load balancing|https://cloud.google.com/cdn/docs/overview]]
