@@ -146,3 +146,5 @@ Per objek	—	–	-
 
 ==Backup Cloud CDN==
 [[Cloud CDN and HTTP(S) load balancing|https://cloud.google.com/cdn/docs/overview]]
+
+[[<img src=https://cloud.google.com/cdn/images/cdn-response-flow.png>|https://cloud.google.com/cdn/docs/caching]]
