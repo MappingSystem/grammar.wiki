@@ -78,7 +78,7 @@ Mounting file system...
 File system has been successfully mounted.
 ```
 ===Privileged===
-Agar dapat di koneksi dengn Docker maka kontainer harus disetel dengan privileged
+Agar dapat di koneksi dengn Docker maka kontainer harus disetel dengan ''[[privileged|https://hub.docker.com/r/levkuznetsov/gcsfuse-docker/]]''
 ```
 services:
   web:
