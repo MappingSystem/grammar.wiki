@@ -173,6 +173,9 @@ Ini adalah bagaimana Anda akan membuat file handler statis Anda mengembalikan ni
 
 ===Via Static Files===
 * [[Serving Static Files|https://cloud.google.com/appengine/docs/standard/go111/serving-static-files]]
+```
+https://storage.googleapis.com/<your-bucket-name>/static/...
+```
 
 ===Via Subdomain===
 * [[working with a bucket configured as a website|https://cloud.google.com/storage/docs/static-website#tip-subdomain]]
