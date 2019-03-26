@@ -654,27 +654,27 @@ volumes:
 Buat file di <code>~/.docker/docker-compose.yml</code> isi sbb:
 * Docker: [[version 3|https://docs.docker.com/compose/compose-file/]]
 * Saleor: [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] and [[compose.yaml|https://github.com/mirumee/saleor/blob/master/docker-compose.yml]]m dan [[docker-compose.override.yml|https://github.com/mirumee/saleor/blob/master/docker-compose.override.yml]]
+
+docker-compose.yml
 ```
-version: '2'
+version: "3.2"
 
 services:
-  product:
-    image: gcr.io/chetabahana/saleor
+  web:
+    image: 'gcr.io/chetabahana/saleor'
     env_file: common.env
-    restart: unless-stopped
+    restart: no
     networks:
-      - backend-tier
-    ports:
-      - 80:8000
+      - network-tier
     depends_on:
       - db
       - redis
 
   db:
     image: library/postgres:11.1-alpine
-    restart: unless-stopped
+    restart: always
     networks:
-      - backend-tier
+      - network-tier
     volumes:
       - saleor-db:/var/lib/postgresql
     environment:
@@ -683,9 +683,10 @@ services:
 
   redis:
     image: library/redis:5.0-alpine
+    user: redis:redis
     restart: unless-stopped
     networks:
-      - backend-tier
+      - network-tier
     volumes:
       - saleor-redis:/data
 
@@ -696,11 +697,35 @@ volumes:
     driver: local
 
 networks:
-  backend-tier:
+  network-tier:
     driver: bridge
 
 ```
+docker-compose.override.yml
+```
+version: "3.2"
 
+services:
+  web:
+    ports:
+      - 8000:8000
+    privileged: true
+    user: saleor:saleor
+    volumes:
+      - type: bind
+        #Using gcsfuse, see https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Storage
+        source: /home/chetabahana/.docker/media
+        target: /app/media
+
+  db:
+    ports:
+      - 5432:5432
+
+  redis:
+    ports:
+      - 6379:6379
+
+``
 ====Jalankan Compose====
 * Docker: [[Get started|https://docs.docker.com/compose/gettingstarted/]]
 * Saleor: [[Docker-compose|https://docs.getsaleor.com/en/latest/customization/docker.html]] 
