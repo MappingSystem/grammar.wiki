@@ -233,6 +233,7 @@ img = images.Image(filename='/gs/bucket/object')
 * GAE: [[Storage#Via_Handler|via Handler]]
 
 ===Rute /tmp===
+* [[Filesystem|https://cloud.google.com/appengine/docs/standard/python3/runtime#Filesystem]]
 * [[Location|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Location]]
 ```
 handlers:
