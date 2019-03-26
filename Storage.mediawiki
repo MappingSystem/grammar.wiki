@@ -169,7 +169,9 @@ Namun, jika <code>mygame</code> mencoba membuat JavaScript <code>XMLHttpRequest<
 Ini adalah bagaimana Anda akan membuat file handler statis Anda mengembalikan nilai header respons yang diperlukan:
 
 ===Via Aplikasi===
+* [[Google Cloud Storage API client library|httpd://pypi.org/project/google-cloud-storage/]]
 * [[Using Storage|https://cloud.google.com/appengine/docs/standard/go111/using-cloud-storage]]
+
 ```
 pip install virtualenv
 virtualenv <your-env>
