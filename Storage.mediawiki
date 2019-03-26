@@ -138,6 +138,10 @@ Per objek	—	–	-
 [[<img src=https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/images/sample.png>|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/app-engine-cloud-storage-sample]]
 
 ===Via API===
+* [[Image constructors|https://docs.microsoft.com/en-us/windows/desktop/gdiplus/-gdiplus-class-image-constructors]]
+```
+img = images.Image(filename='/gs/bucket/object')
+```
 ===Via Domain===
 ===Via Aplikasi===
 * [[Using Storage|https://cloud.google.com/appengine/docs/standard/go111/using-cloud-storage]]
