@@ -225,4 +225,16 @@ apidata.googleusercontent.com/download/storage/v1/b
 img = images.Image(filename='/gs/bucket/object')
 ```
 
+===Via XMLHttpRequest===
+* [[XMLHttpRequest|https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest]]
+
 ==Setelan Aplikasi==
+===Handlers/tmp===
+* [[Location|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Location]]
+handlers:
+- url: /media
+  static_dir: /tmp/media
+  http_headers:
+    Location: https://storage.googleapis.com/<your-bucket-name>/static/...
+  # ...
+```
