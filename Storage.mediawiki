@@ -236,8 +236,11 @@ img = images.Image(filename='/gs/bucket/object')
 * [[python37 Second generation|https://cloud.google.com/appengine/docs/the-appengine-environments#comparing_high-level_features]]
 * [[Runtimes|https://cloud.google.com/appengine/docs/standard/runtimes]]
 ```
-Writing to local disk	
-Java 8, Node.js, Python 3.7, PHP 7.2, Go 1.11, and Go 1.12 (beta) have read and write access to the /tmp directory.
+Writing to local disk
+
+Standard environment	
+Java 8, Node.js, Python 3.7, PHP 7.2, Go 1.11, and Go 1.12 (beta) have read and 
+write access to the /tmp directory.
 Python 2.7, Go 1.9, and PHP 5.5 don't have write access to the disk.
 ```
 ===Rute /tmp===
