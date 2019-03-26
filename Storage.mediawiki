@@ -143,11 +143,11 @@ Per objek	—	–	-
 ===Via Aplikasi===
 * [[Using Storage|https://cloud.google.com/appengine/docs/standard/go111/using-cloud-storage]]
 
-===Via Subdomain===
-* [[working with a bucket configured as a website|https://cloud.google.com/storage/docs/static-website#tip-subdomain]]
-
 ===Via Static Files===
 * [[Serving Static Files|https://cloud.google.com/appengine/docs/standard/go111/serving-static-files]]
+
+===Via Subdomain===
+* [[working with a bucket configured as a website|https://cloud.google.com/storage/docs/static-website#tip-subdomain]]
 
 ===Via Constructors===
 * [[Image constructors|https://docs.microsoft.com/en-us/windows/desktop/gdiplus/-gdiplus-class-image-constructors]]
