@@ -165,3 +165,5 @@ apidata.googleusercontent.com/download/storage/v1/b
 ```
 img = images.Image(filename='/gs/bucket/object')
 ```
+
+==Setelan Aplikasi==
