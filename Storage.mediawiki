@@ -77,10 +77,46 @@ Opening bucket...
 Mounting file system...
 File system has been successfully mounted.
 ```
+
+==Kontainer==
+
 ===Privileged===
 Agar dapat di koneksi dengn Docker maka kontainer harus disetel dengan ''[[privileged|https://hub.docker.com/r/levkuznetsov/gcsfuse-docker/]]''
 ```
 services:
   web:
     privileged: true
+```
+
+===User/Group Id===
+*[[Running a Docker container as a non-root user|https://medium.com/redbubble/running-a-docker-container-as-a-non-root-user-7d2e00f8ee15]]
+```
+docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py migrate
+docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py collectstatic --noinput
+docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py populatedb --createsuperuser
+docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py create_thumbnails
+CURRENT_UID=$(id -u):$(id -g) docker-compose up -d
+```
+===Report===
+```
+(97%)
+[#################################################-] 293/300 (98%)
+[#################################################-] 294/300 (98%)
+[#################################################-] 295/300 (98%)
+[#################################################-] 296/300 (99%)
+[##################################################] 297/300 (99%)
+[##################################################] 298/300 (99%)
+[##################################################] 299/300 (100%)
+[##################################################] 300/300 (100%)
+
+Starting backend_redis_1 ... done
+
+Starting backend_db_1 ... done
+backend_db_1 is up-to-date
+backend_redis_1 is up-to-date
+Creating backend_web_1 ... 
+PUSH
+DONE
+
+Creating backend_web_1 ... done
 ```
