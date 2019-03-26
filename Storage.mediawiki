@@ -229,8 +229,9 @@ img = images.Image(filename='/gs/bucket/object')
 * [[XMLHttpRequest|https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest]]
 
 ==Setelan Aplikasi==
-===Handlers/tmp===
+===Rute /tmp===
 * [[Location|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Location]]
+```
 handlers:
 - url: /media
   static_dir: /tmp/media
