@@ -133,6 +133,13 @@ Per objek	—	–	-
   products/	—	Folder	—	—	
 Per objek	—	–	-	
 ```
+==Backup Delivery==
+[[<img src=https://cloud.google.com/cdn/images/cdn-response-flow.png>|https://cloud.google.com/cdn/docs/caching]]
+
+===Via Caching===
+[[Cloud CDN and HTTP(S) load balancing|https://cloud.google.com/cdn/docs/overview]]
+
+===Via Balancing===
 
 ==Terbitkan Gambar==
 [[<img src=https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/images/sample.png>|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/app-engine-cloud-storage-sample]]
@@ -158,10 +165,3 @@ apidata.googleusercontent.com/download/storage/v1/b
 ```
 img = images.Image(filename='/gs/bucket/object')
 ```
-==Backup Delivery==
-[[<img src=https://cloud.google.com/cdn/images/cdn-response-flow.png>|https://cloud.google.com/cdn/docs/caching]]
-
-===Via Caching===
-[[Cloud CDN and HTTP(S) load balancing|https://cloud.google.com/cdn/docs/overview]]
-
-===Via Balancing===
