@@ -144,7 +144,11 @@ Per objek	—	–	-
 ===Via Static Files===
 * [[Serving Static Files|https://cloud.google.com/appengine/docs/standard/go111/serving-static-files]]
 
-==Backup Cloud CDN==
+==Backup Delivery==
+
+===Via Caching===
 [[Cloud CDN and HTTP(S) load balancing|https://cloud.google.com/cdn/docs/overview]]
 
 [[<img src=https://cloud.google.com/cdn/images/cdn-response-flow.png>|https://cloud.google.com/cdn/docs/caching]]
+
+===Via Balancing===
