@@ -814,6 +814,8 @@ tcp6       0      0 :::8000                 :::*                    LISTEN
 ```
 
 ==''Referensi''==
+* [[Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
 * [[Using Firewall Rules|https://cloud.google.com/vpc/docs/using-firewalls]]
-* [[Quickstart for Debian and Ubuntu|https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu]]
+* [[Don't just "docker-compose up"|https://kostasbariotis.com/dont-just-docker-compose-up/]]
+* [[Terminate docker compose when test container finishes|https://stackoverflow.com/a/55373401/4058484]]
 * [[Docker tutorial — getting started with Python, Redis, and NGINX|https://medium.freecodecamp.org/docker-tutorial-getting-started-with-python-redis-and-nginx-73ec94ca2f1]]
