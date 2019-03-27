@@ -80,6 +80,15 @@ File system has been successfully mounted.
 
 ==Kontainer==
 
+===User===
+*[[Running a Docker container as a non-root user|https://medium.com/redbubble/running-a-docker-container-as-a-non-root-user-7d2e00f8ee15]]
+```
+docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py migrate
+docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py collectstatic --noinput
+docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py populatedb --createsuperuser
+docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py create_thumbnails
+CURRENT_UID=$(id -u):$(id -g) docker-compose up -d
+```
 ===Privileged===
 Agar dapat di koneksi dengn Docker maka kontainer harus disetel dengan ''[[privileged|https://hub.docker.com/r/levkuznetsov/gcsfuse-docker/]]''
 ```
@@ -88,7 +97,7 @@ services:
     privileged: true
 ```
 
-===Bind Propagation===
+===Propagation===
 * [[Configure bind propagation|https://docs.docker.com/v17.09/engine/admin/volumes/bind-mounts/#configure-bind-propagation]]
 Bind propagation secara Default disetel dengan <code>rprivate</code> Default yang berarti bahwa tidak ada titik pemasangan di mana pun di dalam titik pemasangan asli atau replika yang merambat di kedua arah. Setel dengan <code>shared</code> supaya perubahan dapat diexpose dalam dua arah (vise versa).
 ```
@@ -98,15 +107,6 @@ Bind propagation secara Default disetel dengan <code>rprivate</code> Default yan
         source: /home/chetabahana/.docker/media
         bind-propagation: shared
 
-```
-===User/Group Id===
-*[[Running a Docker container as a non-root user|https://medium.com/redbubble/running-a-docker-container-as-a-non-root-user-7d2e00f8ee15]]
-```
-docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py migrate
-docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py collectstatic --noinput
-docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py populatedb --createsuperuser
-docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py create_thumbnails
-CURRENT_UID=$(id -u):$(id -g) docker-compose up -d
 ```
 ===Output Compose===
 ```
