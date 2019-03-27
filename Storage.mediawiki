@@ -240,6 +240,7 @@ blob2.upload_from_filename(filename='/local/path.txt')
 * [[Serving Static Files|https://cloud.google.com/appengine/docs/standard/go111/serving-static-files]]
 ```
 https://storage.googleapis.com/<your-bucket-name>/static/...
+https://storage.cloud.google.com/<your-bucket-name>/file
 ```
 
 ===Via Subdomain===
