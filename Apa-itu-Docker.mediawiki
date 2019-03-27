@@ -685,3 +685,4 @@ Options:
 * https://chocolatey.org/install
 * https://github.com/chocolatey/choco/issues/991
 * https://github.com/docker/toolbox/issues/453
+* https://kostasbariotis.com/dont-just-docker-compose-up/
