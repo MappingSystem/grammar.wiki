@@ -87,6 +87,13 @@ Mounting file system...
 File system has been successfully mounted.
 ```
 
+===Startup Script===
+* [[|Running Startup Scripts|https://cloud.google.com/compute/docs/startupscript]]
+```
+$ gcloud compute instances create backend --metadata startup-script='#! /bin/bash
+gcsfuse -o allow_other --uid 1001 --gid 999 chetabahana.appspot.com /home/chetabahana/.docker/media
+EOF'
+```
 ==Kontainer==
 
 ===User===
