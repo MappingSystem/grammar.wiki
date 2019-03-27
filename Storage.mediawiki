@@ -99,14 +99,32 @@ services:
 
 ===Propagation===
 * [[Configure bind propagation|https://docs.docker.com/v17.09/engine/admin/volumes/bind-mounts/#configure-bind-propagation]]
-Bind propagation secara Default disetel dengan <code>rprivate</code> Default yang berarti bahwa tidak ada titik pemasangan di mana pun di dalam titik pemasangan asli atau replika yang merambat di kedua arah. Setel dengan <code>shared</code> supaya perubahan dapat diexpose dalam dua arah (vise versa).
+Bind propagation secara Default disetel dengan <code>rprivate</code> Default yang berarti bahwa tidak ada titik pemasangan di mana pun di dalam titik pemasangan asli atau replika yang merambat di kedua arah. 
+```
+$ docker inspect backend_saleor_1
+...
+...
+       "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/home/chetabahana/.docker/media",
+                "Destination": "/app/media",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+...
+...
+```
+
+Setel dengan <code>shared</code> supaya perubahan dapat diexpose dalam dua arah (vise versa).
 ```
     volumes:
       - type: bind
         target: /app/media
         source: /home/chetabahana/.docker/media
         bind-propagation: shared
-
 ```
 ===Output Compose===
 ```
