@@ -125,7 +125,7 @@ Setel dengan <code>shared</code> supaya perubahan dapat diexpose dalam dua arah 
         target: /app/media
         source: /home/chetabahana/.docker/media
         bind:
-          - propagation: shared
+          propagation: shared
 ```
 ===Output Compose===
 ```
