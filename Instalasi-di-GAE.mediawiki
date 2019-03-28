@@ -18,7 +18,10 @@ docker stop $CONTAINER_ID
 cd app
 rm -rf Pipfile
 rm -rf Pipfile.lock
-
+cat 'gunicorn==19.7.1' > requirements.txt
+```
+app.yaml
+```
 env: standard
 service: product
 runtime: python37
