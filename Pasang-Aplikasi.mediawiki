@@ -39,7 +39,9 @@ Cek bila ada seminar² yang berhubungan dengan pengetahuan yang Anda perlukan un
 Berikut kita akan bahas tentang [[cara pemasangan|https://cloud.google.com/docs/tutorials]] di Google Cloud Platform (GCP).
 
 ===Jenis Layanan===
-Semua layanan GCP tersedia via [[Console|https://https://console.cloud.google.com]] dan [[Cloud SDK|https://cloud.google.com/sdk/]] dengan perintah ''[[gcloud|https://cloud.google.com/sdk/gcloud/reference/]]''. 
+Semua layanan GCP bisa diakses via 
+* Google Cloud [[Console|https://https://console.cloud.google.com]] dan 
+* Google Cloud [[Software Development Kit (SDK)|https://cloud.google.com/sdk/]] dengan perintah ''[[gcloud|https://cloud.google.com/sdk/gcloud/reference/]]''. 
 
 ```txt
 $
