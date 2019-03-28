@@ -38,6 +38,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Non Saleor]]
    * [[Setel Domain]]
    * [[Setel Database]]
+   * [[Setel Lingkungan]]
    * [[Setel Penerusan]]
    * [[Setel Konfigurasi]]
         * [[Redis]]
