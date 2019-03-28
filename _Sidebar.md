@@ -53,6 +53,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Update Master]]
         * [[Custom Design]]
         * [[Trigger Cabang]]
+        * [[Push Upstream]]
 * [[Menyiapkan Frontend]]
    * [[Google MyBusines]]
    * [[Google MyWebSite]]
