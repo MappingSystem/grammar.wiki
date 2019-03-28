@@ -219,7 +219,8 @@ Namun, jika <code>mygame</code> mencoba membuat JavaScript <code>XMLHttpRequest<
 Ini adalah bagaimana Anda akan membuat file handler statis Anda mengembalikan nilai header respons yang diperlukan:
 
 ===Via Aplikasi===
-* Puthon37 - [[Using Storage|https://cloud.google.com/appengine/docs/standard/go111/using-cloud-storage]] via [[Google * * * Django - Google Cloud Storage [[Official|https://django-storages.readthedocs.io/en/latest/index.html]], [[GCS JSON API|https://pypi.org/project/django-gapc-storage/]], [[File backend |https://pypi.org/project/django-google-cloud-storage//]]
+* Puthon37 - [[Using Storage|https://cloud.google.com/appengine/docs/standard/python3/using-cloud-storage]] via [[Client Library|https://pypi.org/project/google-cloud-storage/]]
+* [[GoogleDjango - Google Cloud Storage [[Official|https://django-storages.readthedocs.io/en/latest/index.html]], [[GCS JSON API|https://pypi.org/project/django-gapc-storage/]], [[File backend |https://pypi.org/project/django-google-cloud-storage//]]
 
 https://cloud.google.com/appengine/docs/standard/python3/using-cloud-storage
 ```
