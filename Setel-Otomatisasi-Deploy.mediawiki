@@ -32,7 +32,7 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
     <tr><td>HELM Chart</td><td>-</td><td>-</td><td>-</td><td>Yes</td><td>-</td><td>-</td></tr>
     <tr><td>Repository</td><td>Yes</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
     <tr><td>Biaya</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[$121/bln|https://console.cloud.google.com/marketplace/details/click-to-deploy-images/spinnaker?q=spinnaker]]</td><td>-</td></tr>
-    <tr><td>Free Tier</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Free Tier</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>-</td><td>-</td></tr>
   </tbody>
 </table>
 
