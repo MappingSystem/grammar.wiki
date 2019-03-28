@@ -259,7 +259,7 @@ COMMANDS
         Print version information for Cloud SDK components.
 ```
 
-===Opsi Layanan==
+===Opsi Dari Layanan===
 Untuk melihat opsi dar layanan lakukan dengan tanda <code>--help</code>. Misal Anda ingin lihat opsi apa saja di perintah <code>gcloud app</code> lakukan sama halnya seperti ketika hanya melihat <code>gcloud --help</code>. Begitupun seterusnya ke anal cabang sari <code>gcloud app</code> tsb.
 ```
 C:\Users\Chetabahana\Project\Google\GAE>gcloud app --help
