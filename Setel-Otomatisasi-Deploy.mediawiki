@@ -17,12 +17,13 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 <table>
   <thead><tr><th>Fitur</th><th>Google</th><th>Docker</th><th>CircleCI</th><th>Codefresh</th><th>Spinnaker</th><th>Jenkins</th></tr></thead>
   <tbody>  
-    <tr><td>Build</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Build Image</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
     <tr><td>Compose</td><td>--</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Deploy</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
     <tr><td>Logs</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
     <tr><td>Registry</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
-    <tr><td>Pull</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
-    <tr><td>Push</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Pull Image</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Push Image</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
     <tr><td>Notify</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
     <tr><td>Trigger</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
     <tr><td>Webhooks</td><td>v</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
