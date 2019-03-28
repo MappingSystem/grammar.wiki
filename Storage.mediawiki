@@ -220,9 +220,9 @@ Ini adalah bagaimana Anda akan membuat file handler statis Anda mengembalikan ni
 
 ===Via Aplikasi===
 * Python37 - [[Using Storage|https://cloud.google.com/appengine/docs/standard/python3/using-cloud-storage]] via [[Client Library|https://pypi.org/project/google-cloud-storage/]]
-* Django - [[GCS Official|https://django-storages.readthedocs.io/en/latest/index.html]]. Via [[GCS JSON API|https://pypi.org/project/django-gapc-storage/]], atau [[File backend |https://pypi.org/project/django-google-cloud-storage//]]
+* Django Storage - [[Official|https://django-storages.readthedocs.io/en/latest/index.html]]. Via [[GCS JSON API|https://pypi.org/project/django-gapc-storage/]], atau [[File backend |https://pypi.org/project/django-google-cloud-storage//]]
 
-Sesuai file [[requirements.txt|https://github.com/mirumee/saleor/blob/master/requirements.txt]] Aplikasi Saleor menggunakan [[Official|https://django-storages.readthedocs.io/en/latest/index.html]] Release [[versi 1.7.1|https://github.com/jschneier/django-storages/releases/tag/1.7.1]] 
+Sesuai file [[requirements.txt|https://github.com/mirumee/saleor/blob/master/requirements.txt]] Aplikasi Saleor menggunakan versi [[Official|https://django-storages.readthedocs.io/en/latest/index.html]]: Release [[1.7.1|https://github.com/jschneier/django-storages/releases/tag/1.7.1]] disetel ke [[AWS Storage|https://aws.amazon.com/id/s3/]]
 ```
 pip install virtualenv
 virtualenv <your-env>
