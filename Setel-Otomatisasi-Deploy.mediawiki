@@ -49,7 +49,7 @@ Proses internal dilakukan bedasarkan konsep ''[[continuous delivery|https://clou
 [[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg]]
 
 ===Gcloud===
-Gcloud dapat digunakan untuk ''[[shell ssh|https://cloud.google.com/compute/docs/instances/connecting-to-instance]]'', namun untuk gcloud dalam script nya kita harus pakai yang ada dalam instance. Walaupun gcloud sudah tersedia namun tidak dapat digunakan.
+Gcloud dapat digunakan untuk koneksi via ''[[SSH Key]]'', namun untuk gcloud dalam script nya kita harus pakai yang ada dalam instance. Walaupun gcloud sudah tersedia namun tidak dapat digunakan.
 ```
 $ gcloud.components.update
 ERROR: (gcloud.components.update) 
