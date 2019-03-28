@@ -8,6 +8,7 @@ Setelah kita mendapatkan gambaran tentang aplikasi yang akan kita pasang maka ta
 Pada sesi sebelumnya kita sudah mempertimbangkan untuk pasang aplikasi eCommerce di ''[[Google Cloud Platform (GCP)|https://id.wikipedia.org/wiki/Google_Cloud_Platform]]''.
 
 Lalu bagaimana tentang masalah pembiayaan? Untuk itu kita perlu ketahui terlebih dahulu penawaran ''[[GCP Free Tier|https://cloud.google.com/free/]]'' tentang ''Always Free'' (fitur gratis selamanya) dan ''Free Extended Trial'' (fitur berbayar, ''12-month $300 free trial''). 
+
 ===Analisa Pasang===
 Dari kebutuhan minimum Aplikasi kita bisa analisa apalah kita bisa pasang dengan fitur gratis. Setelah dianalisa dari ''[[limit fitur gratis|https://cloud.google.com/free/docs/gcp-free-tier#always-free-usage-limits]]'' hanya satu fitur yang tidak gratis yaitu ''[[Cloud SQL|https://cloud.google.com/sql/]]''.
 
@@ -38,7 +39,7 @@ Cek bila ada seminar² yang berhubungan dengan pengetahuan yang Anda perlukan un
 Berikut kita akan bahas tentang [[cara pemasangan|https://cloud.google.com/docs/tutorials]] di Google Cloud Platform (GCP).
 
 ===Jenis Layanan===
-Semua layanan GCP tersedia via [[Cloud SDK|https://cloud.google.com/sdk/]] dengan perintah ''[[gcloud|https://cloud.google.com/sdk/gcloud/reference/]]''. 
+Semua layanan GCP tersedia via [[Console|https://https://console.cloud.google.com]] dan [[Cloud SDK|https://cloud.google.com/sdk/]] dengan perintah ''[[gcloud|https://cloud.google.com/sdk/gcloud/reference/]]''. 
 
 ```txt
 $
