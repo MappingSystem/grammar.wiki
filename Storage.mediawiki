@@ -229,6 +229,13 @@ virtualenv <your-env>
 source <your-env>/bin/activate
 <your-env>/bin/pip install django-storages
 ```
+
+Setelan settings.py:
+```
+DEFAULT_FILE_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
+STATICFILES_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
+```
+
 Jika Anda hanya hanya akan gunakan [[Google Storage|https://django-storages.readthedocs.io/en/latest/backends/gcloud.html]] maka instal
 ```
 pip install virtualenv
@@ -237,7 +244,7 @@ source <your-env>/bin/activate
 <your-env>/bin/pip install django-storages[google]
 ```
 
-settings.py:
+Ubah settings.py ke:
 ```
 DEFAULT_FILE_STORAGE = 'storages.backends.gcloud.GoogleCloudStorage'
 GS_BUCKET_NAME = 'YOUR_BUCKET_NAME_GOES_HERE'
