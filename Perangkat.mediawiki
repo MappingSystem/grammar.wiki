@@ -22,7 +22,7 @@ Semua layanan GCP bisa diakses via
 * Google Cloud [[Console|https://https://console.cloud.google.com]] dan [[Cloud Shell|https://cloud.google.com/shell/]]
 * Google Cloud [[Software Development Kit (SDK)|https://cloud.google.com/sdk/]] 
 
-Perintahnya dengan ''[[gcloud|https://cloud.google.com/sdk/gcloud/reference/]]''. 
+Jika Anda akses via [[Shell|https://en.wikipedia.org/wiki/Shell_script]] maka perintahnya dimulai dengan ''[[gcloud|https://cloud.google.com/sdk/gcloud/reference/]]''. 
 
 ```txt
 $
