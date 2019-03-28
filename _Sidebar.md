@@ -53,7 +53,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Akun Layanan]]
         * [[Update Master]]
         * [[Custom Design]]
-        * [[Tes Integrasi]]
+        * [[Backend Test]]
         * [[Perangkat Tampilan]]
         * [[Antarmuka Jaringan]]
 * [[Menyiapkan Frontend]]
