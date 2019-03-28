@@ -45,6 +45,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Volumes]]
    * [[Setel Lingkungan]]
    * [[Setel Tema Halaman]]
+   * [[Setel Jenis Taxonomy]]
    * [[Setel Cara Pembayaran]]
    * [[Setel Otomatisasi Deploy]]
         * [[SSH Key]]
