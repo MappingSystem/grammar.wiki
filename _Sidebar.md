@@ -52,7 +52,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Booting Disk]]
         * [[Akun Layanan]]
         * [[Update Master]]
-        * [[Custom Branching]]
+        * [[Custom Branchs]]
         * [[Upstream Integrity]]
         * [[Chart Backend Test]]
         * [[Webhooks/Triggers]]
