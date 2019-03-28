@@ -250,8 +250,8 @@ DEFAULT_FILE_STORAGE = 'storages.backends.gcloud.GoogleCloudStorage'
 GS_BUCKET_NAME = 'YOUR_BUCKET_NAME_GOES_HERE'
 ```
 Catatan:
-* Sejauh ini support untuk Google Storage belum dilakukan secara official oleh pengembang Saleor
-* Salah satu yang bisa dijadikan acuan adalah [[PR #2626|https://github.com/mirumee/saleor/pull/2626/files]] namun belum sepenuhnya berhasil 
+* Sejauh ini support untuk Google Storage belum dilakukan oleh pengembang Saleor
+* Yang bisa dijadikan acuan adalah [[PR #2626|https://github.com/mirumee/saleor/pull/2626/files]] namun belum sepenuhnya berhasil 
 
 ===Via Static Files===
 * [[Serving Static Files|https://cloud.google.com/appengine/docs/standard/go111/serving-static-files]]
