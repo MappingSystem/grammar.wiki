@@ -17,15 +17,15 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 <table>
   <thead><tr><th>Fitur</th><th>Google</th><th>Docker</th><th>CircleCI</th><th>Codefresh</th><th>Spinnaker</th><th>Jenkins</th></tr></thead>
   <tbody>  
-    <tr><td>Image</td><td>-</td><td>-</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>Registry</td><td>Disqus</td><td>-</td><td>javascript</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>Webhooks</td><td>JChat</td><td>-</td><td>java</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>Trigger</td><td>JChat</td><td>-</td><td>java</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>## [[Syarat dan Ketentuan|https://www.chetabahana.com/panduan/terms]]</td><td>-</td><td>-</td><td>go</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td># [[Konsep|https://www.chetabahana.com/konsep]]</td><td>Jekyll</td><td>GraphSQL</td><td>ruby</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>## [[Portfolio|https://www.chetabahana.com/konsep/portfolio/index.html]]</td><td>Spynx</td><td>CloudFire</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>## [[Jaringan kami|https://www.chetabahana.com/konsep/jaringan]]</td><td>[[Drupal|https://github.com/drupal-composer/drupal-project]]</td><td>MySQL</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
-    <tr><td>## [[Sosial Media|https://www.chetabahana.com/konsep/sosmed]]</td><td>[[Joomla|https://github.com/joomla/joomla-cms]]</td><td>MySQL</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
+    <tr><td>Build</td><td>-</td><td>-</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>Compose</td><td>Disqus</td><td>-</td><td>javascript</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>Logs</td><td>JChat</td><td>-</td><td>java</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>Pull</td><td>JChat</td><td>-</td><td>java</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>Push</td><td>-</td><td>-</td><td>go</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>Notify</td><td>Jekyll</td><td>GraphSQL</td><td>ruby</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>Trigger</td><td>Spynx</td><td>CloudFire</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>Webhooks</td><td>[[Drupal|https://github.com/drupal-composer/drupal-project]]</td><td>MySQL</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
+    <tr><td>HELM Chart</td><td>[[Joomla|https://github.com/joomla/joomla-cms]]</td><td>MySQL</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
     <tr><td>Biaya</td><td>Saleor</td><td>Postgres</td><td>python</td><td>GAE(F)</td><td>GKE</td><td>-</td></tr>
     <tr><td>Free Tier</td><td>Wordpress</td><td>MySQL</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
   </tbody>
