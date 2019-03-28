@@ -229,7 +229,7 @@ virtualenv <your-env>
 source <your-env>/bin/activate
 <your-env>/bin/pip install django-storages
 ```
-Jika hanya gunakan [[Google Storage|https://django-storages.readthedocs.io/en/latest/backends/gcloud.html]]
+Jika Anda hanya hanya akan gunakan [[Google Storage|https://django-storages.readthedocs.io/en/latest/backends/gcloud.html]] maka instal
 ```
 pip install virtualenv
 virtualenv <your-env>
