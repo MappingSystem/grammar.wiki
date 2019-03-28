@@ -14,6 +14,9 @@ Hal ini penting dilakukan karena Google akan memilih untuk menampilkan salah sat
 
 Setelah Anda login dengan akun yang Anda pilih maka Anda bisa masuk kembali ke akun Anda lainnya di Google.
 
+==Akses Layanan==
+Dengan mendaptar akun Ana bisa akses layanan di Google Cloud Platform (GCP).
+
 ===Jenis Layanan===
 Semua layanan GCP bisa diakses via 
 * Google Cloud [[Console|https://https://console.cloud.google.com]] dan [[Cloud Shell|https://cloud.google.com/shell/]]
