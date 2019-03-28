@@ -73,7 +73,6 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Google Cloud Functions]]
    * [[Google Compute Engine]]
 * [[Menjalankan Backend API]]
-   * [[Google Product Category]]
    * [[Google Merchant Center]]
    * [[Google AdWords API]]
    * [[Google Content API]]
