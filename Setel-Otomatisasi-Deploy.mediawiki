@@ -17,19 +17,19 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 <table>
   <thead><tr><th>Fitur</th><th>Google</th><th>Docker</th><th>CircleCI</th><th>Codefresh</th><th>Spinnaker</th><th>Jenkins</th></tr></thead>
   <tbody>  
-    <tr><td>Build</td><td>-</td><td>-</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>Compose</td><td>Disqus</td><td>-</td><td>javascript</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>Logs</td><td>JChat</td><td>-</td><td>java</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>Registry</td><td>JChat</td><td>-</td><td>java</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>Pull</td><td>JChat</td><td>-</td><td>java</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>Push</td><td>-</td><td>-</td><td>go</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>Notify</td><td>Jekyll</td><td>GraphSQL</td><td>ruby</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>Trigger</td><td>Spynx</td><td>CloudFire</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>Webhooks</td><td>[[Drupal|https://github.com/drupal-composer/drupal-project]]</td><td>MySQL</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
-    <tr><td>HELM Chart</td><td>[[Joomla|https://github.com/joomla/joomla-cms]]</td><td>MySQL</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
-    <tr><td>Repository</td><td>[[Joomla|https://github.com/joomla/joomla-cms]]</td><td>MySQL</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
-    <tr><td>Biaya</td><td>Saleor</td><td>Postgres</td><td>python</td><td>GAE(F)</td><td>[[$121/bln|https://console.cloud.google.com/marketplace/details/click-to-deploy-images/spinnaker?q=spinnaker]]</td><td>-</td></tr>
-    <tr><td>Free Tier</td><td>Wordpress</td><td>MySQL</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
+    <tr><td>Build</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Compose</td><td>--</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Logs</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Registry</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Pull</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Push</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Notify</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Trigger</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Webhooks</td><td>v</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>HELM Chart</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Repository</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>Biaya</td><td>-</td><td>-/td><td>-</td><td>-(F)</td><td>[[$121/bln|https://console.cloud.google.com/marketplace/details/click-to-deploy-images/spinnaker?q=spinnaker]]</td><td>-</td></tr>
+    <tr><td>Free Tier</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
   </tbody>
 </table>
 
