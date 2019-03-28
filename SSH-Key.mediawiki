@@ -2,3 +2,5 @@ https://console.cloud.google.com/compute/metadata/sshKeys
 
 https://cloud.google.com/compute/docs/instances/connecting-to-instance
 
+https://cloud.google.com/compute/docs/instances/adding-removing-ssh-keys
+
