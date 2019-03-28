@@ -15,7 +15,7 @@ Hal ini penting dilakukan karena Google akan memilih untuk menampilkan salah sat
 Setelah Anda login dengan akun yang Anda pilih maka Anda bisa masuk kembali ke akun Anda lainnya di Google.
 
 ==Akses Layanan==
-Dengan [[Perangkat#Mendaftar_Akun|mendaptar akun]] Anda bisa akses layanan di Google Cloud Platform (GCP).
+Dengan [[Perangkat#Mendaftar_Akun|mendaptar akun]] Anda bisa akses layanan di [[Google Cloud Platform (GCP)|https://cloud.google.com/]].
 
 ===Jenis Layanan===
 Semua layanan GCP bisa diakses via 
