@@ -4,4 +4,4 @@ __TOC__
 
 ==''Referensi''==
 * Continuous Deployment from GitHub to Kubernetes with [[CircleCI|https://medium.com/@dmaas/continuous-deployment-from-github-to-kubernetes-with-circleci-84c2bfdd38f6#becf]]
-* [[Continuous Delivery with Containers on GCP|https://www.spinnaker.io/guides/tutorials/codelabs/gcp-kubernetes-source-to-prod/]]
+* Continuous Delivery with Containers on GCP with [[Spinnaker|https://www.spinnaker.io/guides/tutorials/codelabs/gcp-kubernetes-source-to-prod/]]
