@@ -20,6 +20,7 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
     <tr><td>Build Image</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
     <tr><td>Compose</td><td>--</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
     <tr><td>Deploy</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    <tr><td>CI/CD</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
     <tr><td>Logs</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
     <tr><td>Registry</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
     <tr><td>Pull Image</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
