@@ -41,7 +41,9 @@ Berikut kita akan bahas tentang [[cara pemasangan|https://cloud.google.com/docs/
 ===Jenis Layanan===
 Semua layanan GCP bisa diakses via 
 * Google Cloud [[Console|https://https://console.cloud.google.com]] dan [[Cloud Shell|https://cloud.google.com/shell/]]
-* Google Cloud [[Software Development Kit (SDK)|https://cloud.google.com/sdk/]] dengan perintah ''[[gcloud|https://cloud.google.com/sdk/gcloud/reference/]]''. 
+* Google Cloud [[Software Development Kit (SDK)|https://cloud.google.com/sdk/]] 
+
+Perintahnya dengan ''[[gcloud|https://cloud.google.com/sdk/gcloud/reference/]]''. 
 
 ```txt
 $
