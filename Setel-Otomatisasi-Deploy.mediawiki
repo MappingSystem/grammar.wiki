@@ -15,7 +15,7 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 
 ===Step-4===
 <table>
-  <thead><tr><th>Fitur</th><th>Docker</th><th>CircleCI</th><th>Codefresh</th><th>Jenkins</th><th>Spinnaker</th><th>GCB</th></tr></thead>
+  <thead><tr><th>Fitur</th><th>Google</th><th>Docker</th><th>CircleCI</th><th>Codefresh</th><th>Spinnaker</th><th>Jenkins</th></tr></thead>
   <tbody>  
     <tr><td># [[Beranda|https://www.chetabahana.com/beranda]]</td><td>-</td><td>-</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
     <tr><td># [[Panduan|https://www.chetabahana.com/panduan]]</td><td>Disqus</td><td>-</td><td>javascript</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
