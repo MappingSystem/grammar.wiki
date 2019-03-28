@@ -229,7 +229,7 @@ virtualenv <your-env>
 source <your-env>/bin/activate
 <your-env>/bin/pip install django-storages
 ```
-Jika hanya gunakan Google Storage
+Jika hanya gunakan [[Google Storage|https://django-storages.readthedocs.io/en/latest/backends/gcloud.html]]
 ```
 pip install virtualenv
 virtualenv <your-env>
@@ -237,7 +237,7 @@ source <your-env>/bin/activate
 <your-env>/bin/pip install django-storages[google]
 ```
 
-Contoh
+settings.py:
 ```
 DEFAULT_FILE_STORAGE = 'storages.backends.gcloud.GoogleCloudStorage'
 GS_BUCKET_NAME = 'YOUR_BUCKET_NAME_GOES_HERE'
