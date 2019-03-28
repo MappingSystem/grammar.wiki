@@ -19,7 +19,6 @@ cd app
 rm -rf Pipfile
 rm -rf Pipfile.lock
 
-
 env: standard
 service: product
 runtime: python37
@@ -55,6 +54,18 @@ Setelan <code>app.yaml</code> lihat:
 * ''[[Resources - f1-micro Bursting|https://cloud.google.com/compute/docs/machine-types#sharedcore]]''
 * ''[[Env Variables - Django’s Secret key setting|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]]''
 * ''[[Env Variables - PostgreSQL Users|https://cloud.google.com/sql/docs/mysql/create-manage-users]]'': ubah default <code>saleor</code>: ''[[user/password|https://console.cloud.google.com/sql/instances/instance-postgres/users]]'', dan ''[[database|https://console.cloud.google.com/sql/instances/instance-postgres/databases]]''
+```
+docker run gcr.io/chetabahana/saleor
+docker cp CONTAINER_ID:/app .
+cd app
+mv ~/*.yaml .
+rm -rf Pipfile
+rm -rf Pipfile.lock
+mv ~/build.log.html .
+gcloud app deploy --version=v-..
+```
+
+app.yaml
 ```bash
 env: flex
 runtime: custom
