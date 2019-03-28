@@ -50,6 +50,8 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Metadata]]
         * [[Shell Script]]
         * [[Booting Disk]]
+        * [[Update Master]]
+        * [[Custom Design]]
 * [[Menyiapkan Frontend]]
    * [[Google MyBusines]]
    * [[Google MyWebSite]]
