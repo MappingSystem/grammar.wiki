@@ -48,6 +48,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Setel Otomatisasi Deploy]]
         * [[SSH Key]]
         * [[Metadata]]
+        * [[Metadata]]
 * [[Menyiapkan Frontend]]
    * [[Google MyBusines]]
    * [[Google MyWebSite]]
