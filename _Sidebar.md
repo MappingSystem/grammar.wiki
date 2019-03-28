@@ -60,7 +60,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Continuous Delivery]]
 * [[Menyiapkan Frontend]]
    * [[Google Account]]
-   * [[Google Analytic]]
+   * [[Google Analytics]]
    * [[Google MyBusines]]
    * [[Google MyWebSite]]
    * [[Google App Engine]]
