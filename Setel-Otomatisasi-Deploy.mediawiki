@@ -45,7 +45,7 @@ Dengan menyetel variable lingkungan di file ''[[app.yaml|https://cloud.google.co
 Setelah semua perangkat yang diperlukan tersedia didalam sistem maka CloudBuilder dapat ditrigger untuk melakukan proses update secara internal.
 
 ==Internal==
-Proses internal dilakukan bedasarkan konsep ''[[continuous delivery|https://cloud.google.com/kubernetes-engine/docs/tutorials/gitops-cloud-build]]''
+Proses internal dilakukan bedasarkan konsep ''[[Continuous Delivery]]''
 [[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg]]
 
 ===Gcloud===
