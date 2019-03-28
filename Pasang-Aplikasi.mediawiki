@@ -33,11 +33,12 @@ Saat berjalannya bisnis maka Anda perlu juga mempersiapkan tim Anda.
 Tahap awal sebaiknya belajar atau kerjasama dengan yang sudah berpengalaman. 
 
 Cek bila ada seminar² yang berhubungan dengan pengetahuan yang Anda perlukan untuk jalankan bisnis. Diaitu Anda bisa mendapat kolega yang sejalan dan cocok untuk bekerjasama.
+
 ==Langkah Pasang==
-Berikut kita akan bahas tentang cara pemasangan instalasi di Google Cloud.
+Berikut kita akan bahas tentang [[cara pemasangan|https://cloud.google.com/docs/tutorials]] di Google Cloud Platform (GCP).
 
 ===Jenis Layanan===
-Ada sekian banyak solusi yang ditawarkan oleh ''[[Google Cloud|https://cloud.google.com/docs/tutorials]]''. 
+Semua perintah di layanan GCP dengan ''[[gcloud|https://cloud.google.com/sdk/gcloud/reference/]]''. 
 
 ```txt
 $
