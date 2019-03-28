@@ -227,8 +227,16 @@ Sesuai file [[requirements.txt|https://github.com/mirumee/saleor/blob/master/req
 pip install virtualenv
 virtualenv <your-env>
 source <your-env>/bin/activate
-<your-env>/bin/pip install google-cloud-storage
+<your-env>/bin/pip install django-storages
 ```
+Jika hanya gunakan Google Storage
+```
+pip install virtualenv
+virtualenv <your-env>
+source <your-env>/bin/activate
+<your-env>/bin/pip install django-storages[google]
+```
+
 Contoh
 ```
 from google.cloud import storage
