@@ -46,6 +46,8 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Setel Tema Halaman]]
    * [[Setel Cara Pembayaran]]
    * [[Setel Otomatisasi Deploy]]
+        * [[SSH Key]]
+        * [[Metadata]]
 * [[Menyiapkan Frontend]]
    * [[Google MyBusines]]
    * [[Google MyWebSite]]
