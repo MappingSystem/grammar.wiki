@@ -19,7 +19,7 @@ hasil
 ```
 http://server/django/sample/django/sample/admin
 ```
-solusi etel nginx sbb:
+solusi setel nginx.conf sbb:
 ```
 location /django/sample {
     fastcgi_split_path_info ^(/django/sample)(.*)$;
