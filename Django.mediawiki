@@ -11,6 +11,8 @@ settings.py
 ```
 FORCE_SCRIPT_NAME = "/django/sample/"
 ```
+
+===Case===
 test
 ```
 http://server/django/sample/admin
@@ -19,7 +21,9 @@ hasil
 ```
 http://server/django/sample/django/sample/admin
 ```
-solusi setel nginx.conf sbb:
+
+===Solusi===
+setelan untuk [[nginx.conf|https://codeday.me/bug/20190107/490403.html]] sbb:
 ```
 location /django/sample {
     fastcgi_split_path_info ^(/django/sample)(.*)$;
@@ -27,6 +31,8 @@ location /django/sample {
     fastcgi_pass 127.0.0.1:8025;
 }
 ```
+setelan untuk [[apache.conf|https://opensourcemissions.wordpress.com/2010/03/12/finally-a-working-django-non-root-url-with-mod_wsgi/]] sbb:
+
 
 * Article: [[mod_python|https://masci.wordpress.com/2012/02/14/deploy-django-on-a-subdirectory-or-a-subpath-with-mod_python/]], mounting [[on sub-path|https://docs.webfaction.com/software/django/config.html]], code examples [[django.conf.settings|https://www.programcreek.com/python/example/100191/django.conf.settings.FORCE_SCRIPT_NAME]]
 * Stackoverflow: Case-1: [[appended-twice|https://stackoverflow.com/questions/25289880/django-admin-force-script-name-is-appended-twice-to-url-when-posting]], Case-2: [[Login redirects incorrectly|https://stackoverflow.com/questions/19103470/django-admin-force-script-name-login-redirects-incorrectly]], Case [[lainnya|https://stackoverflow.com/search?q=FORCE_SCRIPT_NAME]]
