@@ -13,6 +13,10 @@ File konfigurasi ini mengontrol fitur opsional yang berlaku untuk semua layanan 
 * cron.yaml
 * dos.yaml
 
+Deploy 
+```
+gcloud app deploy [CONFIG_FILE]
+```
 ===Internal IP===
 [[<img src=https://cloud.google.com/dns/images/dns-forwarding-1.svg>|https://cloud.google.com/dns/images/dns-forwarding-1.svg]]
 
