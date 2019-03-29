@@ -3,6 +3,14 @@ __TOC__
 ===External IP===
 [[<img src=https://cloud.google.com/appengine/docs/images/services_yaml_files2.svg>|https://cloud.google.com/appengine/docs/standard/go/configuration-files]]
 
+File konfigurasi ini mengontrol fitur opsional yang berlaku untuk semua layanan dalam aplikasi:
+
+* dispatch.yaml
+* queue.yaml
+* index.yaml
+* cron.yaml
+* dos.yaml
+
 ===Internal IP===
 [[<img src=https://cloud.google.com/dns/images/dns-forwarding-1.svg>|https://cloud.google.com/dns/images/dns-forwarding-1.svg]]
 
