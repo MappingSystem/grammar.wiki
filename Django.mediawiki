@@ -126,7 +126,8 @@ urlpatterns = patterns('',
     # Uncomment the next line to enable the admin:
     (r'^admin/', include(admin.site.urls)),
 
-    # Enable language switching.  This way, you can write a template that POSTs to {% url set_language %}.
+    # Enable language switching.  This way, you can write a template that POSTs 
+    # to {% url set_language %}.
     url(r'^i18n/setlang/$', 'django.views.i18n.set_language',
         name="set_language"),
     (r'^i18n/setlang/$', include('django.conf.urls.i18n')),
@@ -143,7 +144,7 @@ urlpatterns = patterns('',
     url(r'site_media/$', no_view, name='static_root'),
    # This next one lets me use {% url help_root %} in templates.
     # Practically, I'm using flatpages to handle any help documents.
-    # This means I'll have to update each flatpage's URL if I move the SUB_SITE around.
+    # This means I'll have to update each flatpage's URL if I move the SUB_SITE.
     # Not too bad, esp. if I use Django's ORM to update them.
     url(r'help/$', no_view, name='help_root'),
 )
