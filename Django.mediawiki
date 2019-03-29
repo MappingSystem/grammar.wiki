@@ -1,4 +1,4 @@
-==Non Root===
+==Non Root==
 Fungsi: FORCE_SCRIPT_NAME==
 Default: [[Tidak Ada (None)|https://docs.djangoproject.com/en/2.1/ref/settings/]]
 
