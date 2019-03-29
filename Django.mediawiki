@@ -1,4 +1,5 @@
-==FORCE_SCRIPT_NAME==
+==Non Root===
+Fungsi: FORCE_SCRIPT_NAME==
 Default: [[Tidak Ada (None)|https://docs.djangoproject.com/en/2.1/ref/settings/]]
 
 Jika tidak ada (None), ini akan digunakan sebagai nilai variabel lingkungan <code>SCRIPT_NAME</code> dalam permintaan HTTP apa pun. 
@@ -31,8 +32,128 @@ location /django/sample {
     fastcgi_pass 127.0.0.1:8025;
 }
 ```
+
+===Apache===
 setelan untuk [[apache.conf|https://opensourcemissions.wordpress.com/2010/03/12/finally-a-working-django-non-root-url-with-mod_wsgi/]] sbb:
 
+settings.py:
+```
+SUB_SITE = "/donut/"
+```
+
+wsgi.py
+```
+import os, sys
+sys.path.append('/path/to') #parent directory of project
+sys.path.append('/path/to/donut_code')
+#You might not need this next line. But if you do, this directory needs to be world-writable.
+os.environ['PYTHON_EGG_CACHE'] = '/path/to/.python-eggs'
+os.environ['DJANGO_SETTINGS_MODULE'] = 'donut_code.settings'
+
+import django.core.handlers.wsgi
+
+_application = django.core.handlers.wsgi.WSGIHandler()
+def application(environ, start_response):
+    environ['PATH_INFO'] = environ['SCRIPT_NAME'] + environ['PATH_INFO']
+    environ['SCRIPT_NAME'] = '' # my little addition to make it work
+    return _application(environ, start_response)
+```
+
+urls.py
+```
+from django.conf.urls.defaults import *
+import settings
+
+urlpatterns = patterns('',
+    (r'^%s/' % settings.SUB_SITE, include('urls_subsite')),
+)
+```
+
+settings.py:
+```
+from django.conf.urls.defaults import *
+import settings
+
+# NOTE: I don't really like defining this here, but the only other place it
+# should logically go is in an overall site-level app.  Seems like too much
+# overhead.
+from django.shortcuts import Http404
+def no_view(request):
+    """
+    We don't really want anyone going to the static_root.
+    However, since we're raising a 404, this allows flatpages middleware to
+    step in and serve a page, if there is one defined for the URL.
+    """
+    raise Http404
+
+urlpatterns = patterns('',
+    #Normal includes for app URLs:
+    (r'^accounts/', include('accounts.urls')),
+
+    # Special URL defined here, so that we have DRY in templates, without RequestContext.
+    url(r'site_media/$', no_view, name='static_root'),
+)
+```
+urls_subsite.py:
+```
+from django.conf.urls.defaults import *
+import settings
+
+# Enable the Django admin:
+from django.contrib import admin
+admin.autodiscover()
+
+# NOTE: I don't really like defining this here, but the only other place it
+# should logically go is in an overall site-level app.  Seems like too much
+# overhead for this two little, very simple views.
+from django.shortcuts import render_to_response, Http404
+from django.contrib.auth.decorators import login_required
+from django.template import RequestContext
+@login_required
+def welcome_view(request):
+    return render_to_response('welcome.html',
+                              context_instance=RequestContext(request))
+
+def no_view(request):
+    """
+    We don't really want anyone going to the static_root.
+    However, since we're raising a 404, this allows flatpages middleware to
+    step in and serve a page, if there is one defined for the URL.
+    """
+    raise Http404
+
+urlpatterns = patterns('',
+    # Uncomment the next line to enable the admin:
+    (r'^admin/', include(admin.site.urls)),
+
+    # Enable language switching.  This way, you can write a template that POSTs to {% url set_language %}.
+    url(r'^i18n/setlang/$', 'django.views.i18n.set_language',
+        name="set_language"),
+    (r'^i18n/setlang/$', include('django.conf.urls.i18n')),
+
+    # Other app views
+    (r'^accounts/', include('accounts.urls')),
+    (r'^holes/', include('holes.urls')),
+    (r'^fillings/', include('fillings.urls')),
+
+    # A welcome page at the SUB_SITE root.
+    url(r'^$', welcome_view, name='welcome'),
+
+    # URLs defined here, so that we have DRY in templates, without RequestContext.
+    url(r'site_media/$', no_view, name='static_root'),
+   # This next one lets me use {% url help_root %} in templates.
+    # Practically, I'm using flatpages to handle any help documents.
+    # This means I'll have to update each flatpage's URL if I move the SUB_SITE around.
+    # Not too bad, esp. if I use Django's ORM to update them.
+    url(r'help/$', no_view, name='help_root'),
+)
+
+if settings.DEBUG:
+    urlpatterns += patterns('',
+        # Uncomment on non-production servers, if you want to debug with "runserver":
+        # For static files during DEBUG mode:
+        (r'^site_media/(?P.*)$', 'django.views.static.serve',
+            {'document_root': '/path/to/donut/static/' }),```
 
 * Article: [[mod_python|https://masci.wordpress.com/2012/02/14/deploy-django-on-a-subdirectory-or-a-subpath-with-mod_python/]], mounting [[on sub-path|https://docs.webfaction.com/software/django/config.html]], code examples [[django.conf.settings|https://www.programcreek.com/python/example/100191/django.conf.settings.FORCE_SCRIPT_NAME]]
 * Stackoverflow: Case-1: [[appended-twice|https://stackoverflow.com/questions/25289880/django-admin-force-script-name-is-appended-twice-to-url-when-posting]], Case-2: [[Login redirects incorrectly|https://stackoverflow.com/questions/19103470/django-admin-force-script-name-login-redirects-incorrectly]], Case [[lainnya|https://stackoverflow.com/search?q=FORCE_SCRIPT_NAME]]
