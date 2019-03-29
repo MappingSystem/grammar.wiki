@@ -46,7 +46,8 @@ wsgi.py
 import os, sys
 sys.path.append('/path/to') #parent directory of project
 sys.path.append('/path/to/donut_code')
-#You might not need this next line. But if you do, this directory needs to be world-writable.
+#You might not need this next line. 
+# But if you do, this directory needs to be world-writable.
 os.environ['PYTHON_EGG_CACHE'] = '/path/to/.python-eggs'
 os.environ['DJANGO_SETTINGS_MODULE'] = 'donut_code.settings'
 
