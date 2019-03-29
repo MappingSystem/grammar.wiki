@@ -94,6 +94,7 @@ urlpatterns = patterns('',
     url(r'site_media/$', no_view, name='static_root'),
 )
 ```
+
 urls_subsite.py:
 ```
 from django.conf.urls.defaults import *
@@ -154,7 +155,8 @@ if settings.DEBUG:
         # Uncomment on non-production servers, if you want to debug with "runserver":
         # For static files during DEBUG mode:
         (r'^site_media/(?P.*)$', 'django.views.static.serve',
-            {'document_root': '/path/to/donut/static/' }),```
+            {'document_root': '/path/to/donut/static/' }),
+```
 
 * Article: [[mod_python|https://masci.wordpress.com/2012/02/14/deploy-django-on-a-subdirectory-or-a-subpath-with-mod_python/]], mounting [[on sub-path|https://docs.webfaction.com/software/django/config.html]], code examples [[django.conf.settings|https://www.programcreek.com/python/example/100191/django.conf.settings.FORCE_SCRIPT_NAME]]
 * Stackoverflow: Case-1: [[appended-twice|https://stackoverflow.com/questions/25289880/django-admin-force-script-name-is-appended-twice-to-url-when-posting]], Case-2: [[Login redirects incorrectly|https://stackoverflow.com/questions/19103470/django-admin-force-script-name-login-redirects-incorrectly]], Case [[lainnya|https://stackoverflow.com/search?q=FORCE_SCRIPT_NAME]]
