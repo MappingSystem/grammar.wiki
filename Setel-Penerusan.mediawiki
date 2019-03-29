@@ -1,6 +1,8 @@
 __TOC__
 ==Penerusan==
 ===External IP===
+Contoh di bawah ini menunjukkan tiga layanan. Di <code>service1</code> dan <code>service2</code>, file sumber berada pada level yang sama dengan file YAML. Di <code>service3</code>, ada file YAML untuk dua versi.
+
 [[<img src=https://cloud.google.com/appengine/docs/images/services_yaml_files2.svg>|https://cloud.google.com/appengine/docs/standard/go/configuration-files]]
 
 File konfigurasi ini mengontrol fitur opsional yang berlaku untuk semua layanan dalam aplikasi:
