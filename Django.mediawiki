@@ -23,7 +23,7 @@ hasil
 http://server/django/sample/django/sample/admin
 ```
 
-===Solusi===
+===Nginx===
 setelan untuk [[nginx.conf|https://codeday.me/bug/20190107/490403.html]] sbb:
 ```
 location /django/sample {
