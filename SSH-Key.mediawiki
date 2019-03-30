@@ -2,7 +2,7 @@
 ===Cek SSH===
 Lihat [[daftar key di GitHub|https://github.com/settings/keys]]
 ```
-
+ls -al ~/.ssh
 ```
 
 ===Cek SSH===
