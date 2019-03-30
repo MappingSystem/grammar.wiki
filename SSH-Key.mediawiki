@@ -5,15 +5,17 @@ Lihat [[daftar key di GitHub|https://github.com/settings/keys]]
 ===Cek Local===
 Lihat [[daftar key di local PC|https://help.github.com/en/articles/checking-for-existing-ssh-keys]]
 ```
-ls -al ~/.ssh
+$ ls -al ~/.ssh
 ```
 default adalah
 * id_dsa.pub
 * id_ecdsa.pub
 * id_ed25519.pub
 * id_rsa.pub
-
-
+Jika tidak ditemukan coba cek dengan
+```
+$ ssh -vT git@github.com
+```
 ===Buat Baru===
 ```
 $ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
@@ -43,9 +45,15 @@ drwxr-xr-x 8 chetabahana docker  4096 Mar 30 05:37 ..
 
 $ clip < ~/.ssh/id_rsa.pub
 ```
-Copy dan [[masukkan ke GitHub|https://github.com/settings/ssh/new]]
+
+Jika ingin ubah passphrase
+```
+ ssh-keygen -p
+```
 
 ===Tes SSH===
+Copy dan [[masukkan id_rsa.pub ke GitHub|https://github.com/settings/ssh/new]] lalu tes sbb
+
 ```
 $ ssh -T git@github.com
 Enter passphrase for key '/home/chetabahana/.ssh/id_rsa': xxxxxxxxx
