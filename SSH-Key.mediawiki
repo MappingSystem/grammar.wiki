@@ -52,6 +52,17 @@ Enter passphrase for key '/home/chetabahana/.ssh/id_rsa': xxxxxxxxx
 Hi chetabahana! You've successfully authenticated, ......
 ```
 
+===Issue===
+Jika masih belum bisa koneksi coba langkah berikut
+
+* Buka Control Panel dari menu Start
+* Pilih Akun Pengguna
+* Pilih "Kelola kredensial Anda" di menu sebelah kiri
+* Hapus kredensial yang terkait dengan Git atau GitHub
+* Kemudian ulangi dari awal lagi..
+
+
+
 ==Referensi==
 * https://console.cloud.google.com/compute/metadata/sshKeys
 * https://cloud.google.com/compute/docs/instances/connecting-to-instance
