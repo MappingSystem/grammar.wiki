@@ -9,6 +9,7 @@ __TOC__
 * Cara buat repository baru: [[GitHub|https://help.github.com/en/articles/creating-a-new-repository]] dan [[Google|https://cloud.google.com/source-repositories/docs/creating-an-empty-repository]]
 
 ===GitHub===
+* Setel [[Private atau Public|https://help.github.com/en/articles/setting-repository-visibility]]
 ===Google===
 ```
 gcloud init
