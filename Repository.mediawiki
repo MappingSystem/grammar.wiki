@@ -25,10 +25,15 @@ Repo ''[[dibuat baru di Google dan dikoneksi|https://source.cloud.google.com/rep
 
 [[<img src=https://chetabahana.github.io/images/google/google-repo.png>|https://chetabahana.github.io/images/google/google-repo.png]]
 
-Repo untuk Aplikasi Saleor dibuat ''[[Instalasi-di-GAE#via-build-image|via-build-image]]''. Nama repo: <code>market</code>.
+Kirim konten yang dibuat ''[[Instalasi-di-GAE#via-build-image|via-build-image]]'' dari [[Apa Itu Coderesh|Coderesh]]. 
+
 ```
-gcloud source repos create market
+$ cd app
+$ gcloud init && git config credential.helper gcloud.sh
+$ git remote add google https://source.developers.google.com/p/chetabahana/r/market
+$ git push --all google
 ```
+
 ==Build==
 ===GitHub===
 ===Google===
