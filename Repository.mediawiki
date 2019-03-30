@@ -15,7 +15,6 @@ gcloud source repos create REPO_NAME
 ```
 Untuk Aplikasi Saleor dibuat dengan nama <code>market</code> seperti berikut
 ```
-gcloud init
 gcloud source repos create market
 ```
 ==Build==
