@@ -25,7 +25,7 @@ Repo ''[[dibuat baru di Google dan dikoneksi|https://source.cloud.google.com/rep
 
 [[<img src=https://chetabahana.github.io/images/google/google-repo.png>|https://chetabahana.github.io/images/google/google-repo.png]]
 
-Kirim konten yang dibuat ''[[Instalasi-di-GAE#via-build-image|via-build-image]]'' dari [[Apa-Itu-Codefresh|Coderesh]]. 
+Kirim konten ([[push|https://cloud.google.com/source-repositories/docs/pushing-code-from-a-repository]]) yang dibuat ''[[Instalasi-di-GAE#via-build-image|via-build-image]]'' dari [[Apa-Itu-Codefresh|Coderesh]]. 
 
 ```
 $ docker run -d r.cfcr.io/chetabahana/saleor
