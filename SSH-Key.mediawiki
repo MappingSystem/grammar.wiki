@@ -52,6 +52,16 @@ Jika ingin ubah passphrase
  ssh-keygen -p
 ```
 
+===SSH Agent===
+```
+$ eval $(ssh-agent -s)
+Agent pid 5054
+
+$ ssh-add ~/.ssh/id_rsa
+Enter passphrase for /home/chetabahana/.ssh/id_rsa: xxxxxxxxx
+Identity added: /home/chetabahana/.ssh/id_rsa (/home/chetabahana/.ssh/id_rsa)
+```
+
 ===Tes SSH===
 Copy dan [[masukkan id_rsa.pub ke GitHub|https://github.com/settings/ssh/new]] lalu tes sbb
 
