@@ -59,6 +59,9 @@ Copy dan [[masukkan id_rsa.pub ke GitHub|https://github.com/settings/ssh/new]] l
 $ ssh -T git@github.com
 Enter passphrase for key '/home/chetabahana/.ssh/id_rsa': xxxxxxxxx
 Hi chetabahana! You've successfully authenticated, ......
+
+$ ssh -T git@github.com
+Hi chetabahana! You've successfully authenticated,
 ```
 
 ===Agent===
