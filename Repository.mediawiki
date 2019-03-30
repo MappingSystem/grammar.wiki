@@ -15,6 +15,7 @@ Untuk Aplikasi Saleor ''[[dibuat Repo baru di GitHub|https://github.com/new]]'' 
 [[<img src=https://chetabahana.github.io/images/github/github-repo.png>|https://chetabahana.github.io/images/github/github-repo.png]]
 
 ===Google===
+Repo di Google ''[[dibuat baru dan dikoneksi|https://source.cloud.google.com/repo/connect]]'' ke GitHub
 ```
 gcloud init
 gcloud source repos create REPO_NAME
