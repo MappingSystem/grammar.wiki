@@ -28,6 +28,10 @@ Repo ''[[dibuat baru di Google dan dikoneksi|https://source.cloud.google.com/rep
 Kirim konten yang dibuat ''[[Instalasi-di-GAE#via-build-image|via-build-image]]'' dari [[Apa-Itu-Codefresh|Coderesh]]. 
 
 ```
+$ docker run -d r.cfcr.io/chetabahana/saleor
+$ CONTAINER_ID=$(docker ps -alq)
+$ docker cp $CONTAINER_ID:/app .
+$ docker stop $CONTAINER_ID
 $ cd app
 $ gcloud init && git config credential.helper gcloud.sh
 $ git remote add google https://source.developers.google.com/p/chetabahana/r/market
