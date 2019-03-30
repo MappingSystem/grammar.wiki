@@ -12,7 +12,7 @@ __TOC__
 * Setel [[Private atau Public|https://help.github.com/en/articles/setting-repository-visibility]]
 Repo baru untuk Aplikasi Saleor '''''[[dibuat di GitHub|https://github.com/new]]''''' secara kosongan dan disetel private.
 
-<img src=https://chetabahana.github.io/images/github/github-repo.png>|https://chetabahana.github.io/images/github/github-repo.png]]
+[[<img src=https://chetabahana.github.io/images/github/github-repo.png>|https://chetabahana.github.io/images/github/github-repo.png]]
 
 ===Google===
 ```
