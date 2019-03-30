@@ -66,7 +66,7 @@ Hi chetabahana! You've successfully authenticated, ......
 Anda dapat mengamankan kunci SSH dan mengkonfigurasi SSH Agent otentikasi sehingga Anda tidak perlu memasukkan kembali passphrase Anda setiap kali menggunakan kunci SSH.
 
 * Jika Anda pakai [[GitHub Desktop|https://desktop.github.com/]] tidak perlu langkah ini, agent akan start otomatis.
-* Jika pakai terminal lain ikuti cara [[Auto-launching ssh-agent|https://help.github.com/en/articles/working-with-ssh-key-passphrases#auto-launching-ssh-agent-on-git-for-windows]].
+* Jika pakai terminal lain ikuti cara [[Auto-launching ssh-agent|https://help.github.com/en/articles/working-with-ssh-key-passphrases#auto-launching-ssh-agent-on-git-for-windows]] atau [[ssh-add automatically|https://unix.stackexchange.com/questions/90853/how-can-i-run-ssh-add-automatically-without-a-password-prompt]].
 ```
 $ eval $(ssh-agent -s)
 Agent pid 5054
