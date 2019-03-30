@@ -56,7 +56,7 @@ $ git clone https://github.com/chetabahana/market.git
 $ cd market
 ~/market$ cp -rf ../app/* ../*.yaml ../ . #juga file-file lain yang ingin diubah/ditambah
 ~/market$ git add .
-~/market$ git commit -m "initial commit"
+~/market$ git commit -m "update commit"
 ~/market$ git push -u origin master
 ```
 
