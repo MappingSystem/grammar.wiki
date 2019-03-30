@@ -52,7 +52,7 @@ Repo ''[[dibuat baru di Google dan dikoneksi|https://source.cloud.google.com/rep
 
 [[<img src=https://chetabahana.github.io/images/google/google-repo.png>|https://chetabahana.github.io/images/google/google-repo.png]]
 
-Buat [[pemicu di Google|https://console.cloud.google.com/cloud-build/triggers/add]] disetel dengan <code>cloudebild.yml</code>
+Buat [[pemicu di Google|https://console.cloud.google.com/cloud-build/triggers/add]] disetel dengan <code>cloudbuild.yaml</code>
 
 ```
 steps:
