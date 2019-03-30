@@ -2,6 +2,9 @@
 
 Saleor sekarang memiliki API yang mendukung dashboard baru. 
 
-API itu juga akan menjadi titik integrasi yang mumpuni (bahkan jika saat ini kehilangan beberapa mutasi yang berguna) untuk layanan pihak ketiga seperti manajemen stok eksternal atau sinkronisasi harga. 
+API itu juga akan menjadi titik integrasi yang mumpuni (bahkan jika saat ini kehilangan beberapa mutasi yang berguna) untuk layanan pihak ketiga seperti 
+
+* manajemen stok eksternal atau 
+* sinkronisasi harga. 
 
 Namun masih perlu metode yang kuat untuk menjalankan API tersebut dalam konfigurasi S2S.
