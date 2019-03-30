@@ -10,7 +10,7 @@ __TOC__
 
 ===GitHub===
 * Setel [[Private atau Public|https://help.github.com/en/articles/setting-repository-visibility]]
-Repo baru untuk Aplikasi Saleor ''[[dibuat di GitHub|https://github.com/new]] secara kosongan dan disetel private.
+Repo baru untuk Aplikasi Saleor '''[[dibuat di GitHub|https://github.com/new]]''' secara kosongan dan disetel private.
 ===Google===
 ```
 gcloud init
