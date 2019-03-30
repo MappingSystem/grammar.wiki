@@ -53,6 +53,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Setel Cara Pembayaran]]
    * [[Setel Otomatisasi Deploy]]
         * [[SSH Key]]
+        * [[Build Log]]
         * [[Metadata]]
         * [[Shell Script]]
         * [[Booting Disk]]
