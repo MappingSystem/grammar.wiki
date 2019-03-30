@@ -17,6 +17,7 @@ Jika tidak ditemukan coba cek dengan
 $ ssh -vT git@github.com
 ```
 ===Buat Baru===
+Jika tidak dutemukan maka [[buat baru|https://help.github.com/en/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent]]
 ```
 $ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 ```
