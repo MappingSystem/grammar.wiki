@@ -11,3 +11,6 @@ __TOC__
 ==Update==
 ===GitHub===
 ===Google===
+==Automate==
+===GitHub===
+===Google===
