@@ -18,8 +18,8 @@ Untuk Aplikasi Saleor ''[[dibuat Repo baru di GitHub|https://github.com/new]]'' 
 
 [[<img src=https://chetabahana.github.io/images/github/github-repo.png>|https://chetabahana.github.io/images/github/github-repo.png]]
 
-
-Kirim konten ([[push|https://gist.github.com/ucheng/5501366]]) yang dibuat ''[[Instalasi-di-GAE#via-build-image|via-build-image]]'' dari [[Apa-Itu-Codefresh|Coderesh]]. 
+====Push====
+Login ssh ke instance dan Kirim konten ([[push|https://gist.github.com/ucheng/5501366]]) yang dibuat ''[[Instalasi-di-GAE#via-build-image|via-build-image]]'' dari [[Apa-Itu-Codefresh|Coderesh]]. 
 
 ```
 $ docker run -d r.cfcr.io/chetabahana/saleor
@@ -44,6 +44,12 @@ remote: Resolving deltas: 100% (745/745), done.
 To https://github.com/chetabahana/market.git
    de02deb..f5af36b  master -> master
 Branch 'master' set up to track remote branch 'master' from 'origin'.
+```
+====Clone====
+Clone repo ke local PC
+```
+$ cd ~
+$ git clone https://github.com/chetabahana/market.git
 ```
 ===Google===
 * [[Pushing code from an existing repository|https://cloud.google.com/source-repositories/docs/pushing-code-from-a-repository]]
