@@ -5,7 +5,7 @@ Saleor memiliki [[API yang mendukung dashboard|https://github.com/mirumee/saleor
 * manajemen stok eksternal atau 
 * sinkronisasi harga. 
 
-===Kapasitas===
+===Kapasitas Akun===
 * Izin baru akan memungkinkan admin untuk membuat, mengedit, dan menghapus (menonaktifkan?) Akun layanan.
 * Akun layanan akan menggunakan izin dengan cara yang sama seperti akun biasa.
 * Akun layanan tidak akan diizinkan menggunakan kata sandi untuk mengautentikasi.
