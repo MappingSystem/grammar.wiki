@@ -12,6 +12,33 @@ __TOC__
 ==Repo==
 * Cara buat repository baru: [[GitHub|https://help.github.com/en/articles/creating-a-new-repository]] dan [[Google|https://cloud.google.com/source-repositories/docs/creating-an-empty-repository]]
 
+Kirim konten ([[push|https://cloud.google.com/source-repositories/docs/pushing-code-from-a-repository]]) yang dibuat ''[[Instalasi-di-GAE#via-build-image|via-build-image]]'' dari [[Apa-Itu-Codefresh|Coderesh]]. 
+
+```
+$ docker run -d r.cfcr.io/chetabahana/saleor
+$ CONTAINER_ID=$(docker ps -alq)
+$ docker cp $CONTAINER_ID:/app .
+$ docker stop $CONTAINER_ID
+$ cd app
+$ git config --global user.name "chetabahana"
+$ git config --global user.email "chetabahana@gmail.com"
+$ git init
+$ git add .
+$ git commit -m "initial commit"
+git remote add origin https://github.com/chetabahana/market.git
+$ git remote add origin
+$ git push -u origin master
+Username for 'https://github.com': chetabahana
+Password for 'https://chetabahana@github.com': *****
+Counting objects: 3711, done.
+Compressing objects: 100% (3584/3584), done.
+Writing objects: 100% (3711/3711), 22.19 MiB | 9.94 MiB/s, done.
+Total 3711 (delta 745), reused 0 (delta 0)
+remote: Resolving deltas: 100% (745/745), done.
+To https://github.com/chetabahana/market.git
+   de02deb..f5af36b  master -> master
+Branch 'master' set up to track remote branch 'master' from 'origin'.
+```
 ===GitHub===
 * Setel [[Private atau Public|https://help.github.com/en/articles/setting-repository-visibility]]
 Untuk Aplikasi Saleor ''[[dibuat Repo baru di GitHub|https://github.com/new]]'' secara kosongan dan disetel private.
@@ -25,18 +52,7 @@ Repo ''[[dibuat baru di Google dan dikoneksi|https://source.cloud.google.com/rep
 
 [[<img src=https://chetabahana.github.io/images/google/google-repo.png>|https://chetabahana.github.io/images/google/google-repo.png]]
 
-Kirim konten ([[push|https://cloud.google.com/source-repositories/docs/pushing-code-from-a-repository]]) yang dibuat ''[[Instalasi-di-GAE#via-build-image|via-build-image]]'' dari [[Apa-Itu-Codefresh|Coderesh]]. 
 
-```
-$ docker run -d r.cfcr.io/chetabahana/saleor
-$ CONTAINER_ID=$(docker ps -alq)
-$ docker cp $CONTAINER_ID:/app .
-$ docker stop $CONTAINER_ID
-$ cd app
-$ gcloud init && git config credential.helper gcloud.sh
-$ git remote add google https://source.developers.google.com/p/chetabahana/r/github_chetabahana_market
-$ git push --all google
-```
 
 ==Build==
 ===GitHub===
