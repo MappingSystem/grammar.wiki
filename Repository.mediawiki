@@ -69,9 +69,8 @@ steps:
 timeout: "1600s"
 ```
 
-==Update==
-===GitHub===
-===Google===
+====Update====
+
 ==Automate==
 * [[Automatic serverless deployments|https://cloud.google.com/blog/products/gcp/automatic-serverless-deployments-with-cloud-source-repositories-and-container-builder]]
 
