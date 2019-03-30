@@ -48,10 +48,12 @@ Branch 'master' set up to track remote branch 'master' from 'origin'.
 ===Google===
 * [[Pushing code from an existing repository|https://cloud.google.com/source-repositories/docs/pushing-code-from-a-repository]]
 
+====Koneksi====
 Repo ''[[dibuat baru di Google dan dikoneksi|https://source.cloud.google.com/repo/connect]]'' ke GitHub
 
 [[<img src=https://chetabahana.github.io/images/google/google-repo.png>|https://chetabahana.github.io/images/google/google-repo.png]]
 
+====Pemicu====
 Buat [[pemicu di Google|https://console.cloud.google.com/cloud-build/triggers/add]] disetel dengan <code>cloudbuild.yaml</code>
 
 ```
