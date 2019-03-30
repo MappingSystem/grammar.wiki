@@ -52,7 +52,7 @@ Copy dan [[masukkan ke GitHub|https://github.com/settings/ssh/new]]
 ```
 $ ssh -T git@github.com
 Enter passphrase for key '/home/chetabahana/.ssh/id_rsa': xxxxxxxxx
-Hi chetabahana! You've successfully authenticated, but GitHub does not provide shell access.
+Hi chetabahana! You've successfully authenticated, ......
 ```
 
 ==Referensi==
