@@ -6,9 +6,10 @@ __TOC__
 ===GitHub===
 ===Google===
 ==Repo==
+* Cara buat repository baru: [[GitHub|https://help.github.com/en/articles/creating-a-new-repository]] dan [[Google|https://cloud.google.com/source-repositories/docs/creating-an-empty-repository]]
+
 ===GitHub===
 ===Google===
-* Creating an [[empty repository|https://cloud.google.com/source-repositories/docs/creating-an-empty-repository]]
 ```
 gcloud init
 gcloud source repos create REPO_NAME
