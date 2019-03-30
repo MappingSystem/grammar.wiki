@@ -70,6 +70,48 @@ timeout: "1600s"
 ```
 
 ====Update====
+Dengan configurasi diatas maka semua repo dimanapun perubahan code dilakukan akan sinkron satu sama lain demikian juga aplikasi yang di deploy via trigger <code>cloudbuild.yaml</code>.
+```
+starting build "c450d07e-e5d6-4e46-bef4-2b2fa1519b8e"
+
+FETCHSOURCE
+Initialized empty Git repository in /workspace/.git/
+From https://source.developers.google.com/p/chetabahana/r/github_chetabahana_market
+ * branch            057b04509c941ce92ceeff5e1d6b5211a32943ca -> FETCH_HEAD
+HEAD is now at 057b045 /market/static
+BUILD
+Already have image (with digest): gcr.io/cloud-builders/gcloud
+Services to deploy:
+
+descriptor:      [/workspace/app.yaml]
+source:          [/workspace]
+target project:  [chetabahana]
+target service:  [market]
+target version:  [v1-1]
+target url:      [https://market-dot-chetabahana.appspot.com]
+
+
+Do you want to continue (Y/n)?  
+Beginning deployment of service [market]...
+Created .gcloudignore file. See `gcloud topic gcloudignore` for details.
+#============================================================#
+#= Uploading 4 files to Google Cloud Storage                =#
+#============================================================#
+File upload done.
+Updating service [market]...
+..............................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................done.
+Setting traffic split for service [market]...
+..........................................................................................................................done.
+Deployed service [market] to [https://market-dot-chetabahana.appspot.com]
+
+You can stream logs from the command line by running:
+  $ gcloud app logs tail -s market
+
+To view your application in the web browser run:
+  $ gcloud app browse -s market --project=chetabahana
+PUSH
+DONE
+```
 
 ==Automate==
 * [[Automatic serverless deployments|https://cloud.google.com/blog/products/gcp/automatic-serverless-deployments-with-cloud-source-repositories-and-container-builder]]
