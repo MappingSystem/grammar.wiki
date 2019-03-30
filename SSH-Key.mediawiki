@@ -1,3 +1,34 @@
+==GitHub==
+===Cek SSH===
+Lihat [[daftar key di GitHub|https://github.com/settings/keys]]
+```
+
+```
+
+===Cek SSH===
+Lihat [[daftar key di local PC|https://help.github.com/en/articles/checking-for-existing-ssh-keys]]
+'''
+ls -al ~/.ssh
+```
+default adalah
+* id_dsa.pub
+* id_ecdsa.pub
+* id_ed25519.pub
+* id_rsa.pub
+
+
+===Cek SSH===
+```
+
+```
+
+
+
+
+
+
+
+
 https://console.cloud.google.com/compute/metadata/sshKeys
 
 https://cloud.google.com/compute/docs/instances/connecting-to-instance
