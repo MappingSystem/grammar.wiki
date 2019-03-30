@@ -52,7 +52,16 @@ Jika ingin ubah passphrase
  ssh-keygen -p
 ```
 
-===SSH Agent===
+===Tes SSH===
+Copy dan [[masukkan id_rsa.pub ke GitHub|https://github.com/settings/ssh/new]] lalu tes sbb
+
+```
+$ ssh -T git@github.com
+Enter passphrase for key '/home/chetabahana/.ssh/id_rsa': xxxxxxxxx
+Hi chetabahana! You've successfully authenticated, ......
+```
+
+===Agent===
 Anda dapat mengamankan kunci SSH dan mengkonfigurasi SSH Agent otentikasi sehingga Anda tidak perlu memasukkan kembali kata sandi Anda setiap kali menggunakan kunci SSH.
 
 * Jika Anda pakai [[GitHub Desktop|https://desktop.github.com/]] tidak perlu langkah ini, agent akan start otomatis.
@@ -64,15 +73,6 @@ Agent pid 5054
 $ ssh-add ~/.ssh/id_rsa
 Enter passphrase for /home/chetabahana/.ssh/id_rsa: xxxxxxxxx
 Identity added: /home/chetabahana/.ssh/id_rsa (/home/chetabahana/.ssh/id_rsa)
-```
-
-===Tes SSH===
-Copy dan [[masukkan id_rsa.pub ke GitHub|https://github.com/settings/ssh/new]] lalu tes sbb
-
-```
-$ ssh -T git@github.com
-Enter passphrase for key '/home/chetabahana/.ssh/id_rsa': xxxxxxxxx
-Hi chetabahana! You've successfully authenticated, ......
 ```
 
 ===Issue===
