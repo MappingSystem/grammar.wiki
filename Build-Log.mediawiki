@@ -1,3 +1,4 @@
+__TOC__
 ===BuildingDockerImage===
 ```
 Fetching required images: codefresh/cf-docker-builder:v14 
@@ -786,7 +787,9 @@ Layer 'f1e324b9134c' successfully pushed
 Layer '5dacd731af1b' successfully pushed 
 Layer '2066d60190c4' successfully pushed 
 fc9279bf74c93a861c51c653e0c02c4a8e6c227c: digest: sha256:016406a5b34ff1460cfc7fcc717e3e1d60ab296daf121d70c4542e8f7ee4eb31 size: 3477 
-Initializing Process
+```
+===Initializing Process===
+```
 Validating connection to Docker daemon... 
 Connection to Docker daemon validated 
 Creating logging service... 
@@ -804,7 +807,9 @@ Provisioning volume: pipeline_5c4d76c8d290da08a3f40e24
 Successfully provisioned volume: pipeline_5c4d76c8d290da08a3f40e24 
 Creating environment variable exporting file: /codefresh/volume/env_vars_to_export 
 Creating export environment variable script file: /codefresh/volume/cf_export 
-main_clone
+```
+===main_clone===
+```
 Evaluating execution condition skip ( '${{CF_SKIP_MAIN_CLONE}}' != 'true' ): it evaluates to true 
 Continuing execution. 
 Fetching required images: codefresh/cf-git-cloner:v7 
