@@ -12,7 +12,14 @@ __TOC__
 ==Repo==
 * Cara buat repository baru: [[GitHub|https://help.github.com/en/articles/creating-a-new-repository]] dan [[Google|https://cloud.google.com/source-repositories/docs/creating-an-empty-repository]]
 
-Kirim konten ([[push|https://cloud.google.com/source-repositories/docs/pushing-code-from-a-repository]]) yang dibuat ''[[Instalasi-di-GAE#via-build-image|via-build-image]]'' dari [[Apa-Itu-Codefresh|Coderesh]]. 
+===GitHub===
+* Setel [[Private atau Public|https://help.github.com/en/articles/setting-repository-visibility]]
+Untuk Aplikasi Saleor ''[[dibuat Repo baru di GitHub|https://github.com/new]]'' secara kosongan dan disetel private.
+
+[[<img src=https://chetabahana.github.io/images/github/github-repo.png>|https://chetabahana.github.io/images/github/github-repo.png]]
+
+
+Kirim konten ([[push|https://gist.github.com/ucheng/5501366]]) yang dibuat ''[[Instalasi-di-GAE#via-build-image|via-build-image]]'' dari [[Apa-Itu-Codefresh|Coderesh]]. 
 
 ```
 $ docker run -d r.cfcr.io/chetabahana/saleor
@@ -39,12 +46,6 @@ To https://github.com/chetabahana/market.git
    de02deb..f5af36b  master -> master
 Branch 'master' set up to track remote branch 'master' from 'origin'.
 ```
-===GitHub===
-* Setel [[Private atau Public|https://help.github.com/en/articles/setting-repository-visibility]]
-Untuk Aplikasi Saleor ''[[dibuat Repo baru di GitHub|https://github.com/new]]'' secara kosongan dan disetel private.
-
-[[<img src=https://chetabahana.github.io/images/github/github-repo.png>|https://chetabahana.github.io/images/github/github-repo.png]]
-
 ===Google===
 * [[Pushing code from an existing repository|https://cloud.google.com/source-repositories/docs/pushing-code-from-a-repository]]
 
