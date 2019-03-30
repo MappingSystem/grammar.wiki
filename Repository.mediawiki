@@ -19,6 +19,8 @@ Untuk Aplikasi Saleor ''[[dibuat Repo baru di GitHub|https://github.com/new]]'' 
 [[<img src=https://chetabahana.github.io/images/github/github-repo.png>|https://chetabahana.github.io/images/github/github-repo.png]]
 
 ===Google===
+* [[Pushing code from an existing repository|https://cloud.google.com/source-repositories/docs/pushing-code-from-a-repository]]
+
 Repo ''[[dibuat baru di Google dan dikoneksi|https://source.cloud.google.com/repo/connect]]'' ke GitHub
 
 [[<img src=https://chetabahana.github.io/images/google/google-repo.png>|https://chetabahana.github.io/images/google/google-repo.png]]
