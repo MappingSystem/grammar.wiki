@@ -34,7 +34,7 @@ $ docker cp $CONTAINER_ID:/app .
 $ docker stop $CONTAINER_ID
 $ cd app
 $ gcloud init && git config credential.helper gcloud.sh
-$ git remote add google https://source.developers.google.com/p/chetabahana/r/market
+$ git remote add google https://source.developers.google.com/p/chetabahana/r/github_chetabahana_market
 $ git push --all google
 ```
 
