@@ -7,7 +7,7 @@ ls -al ~/.ssh
 
 ===Cek Local===
 Lihat [[daftar key di local PC|https://help.github.com/en/articles/checking-for-existing-ssh-keys]]
-'''
+```
 ls -al ~/.ssh
 ```
 default adalah
