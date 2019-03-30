@@ -52,10 +52,15 @@ Repo ''[[dibuat baru di Google dan dikoneksi|https://source.cloud.google.com/rep
 
 [[<img src=https://chetabahana.github.io/images/google/google-repo.png>|https://chetabahana.github.io/images/google/google-repo.png]]
 
-==Build==
+Buat [[pemicu di Google|https://console.cloud.google.com/cloud-build/triggers/add]] disetel dengan <code>cloudebild.yml</code>
 
-===GitHub===
-===Google===
+```
+steps:
+- name: "gcr.io/cloud-builders/gcloud"
+  args: ["app", "deploy", '--version=v1-1']
+timeout: "1600s"
+```
+
 ==Update==
 ===GitHub===
 ===Google===
