@@ -53,6 +53,8 @@ Jika ingin ubah passphrase
 ```
 
 ===SSH Agent===
+* Jika Anda pakai [[GitHub Desktop|https://desktop.github.com/]] tidak perlu langkah ini
+* Jika pakai terminal lain ikuti cara [[Auto-launching ssh-agent|https://help.github.com/en/articles/working-with-ssh-key-passphrases#auto-launching-ssh-agent-on-git-for-windows]]
 ```
 $ eval $(ssh-agent -s)
 Agent pid 5054
