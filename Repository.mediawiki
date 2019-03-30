@@ -25,7 +25,7 @@ Repo ''[[dibuat baru di Google dan dikoneksi|https://source.cloud.google.com/rep
 
 [[<img src=https://chetabahana.github.io/images/google/google-repo.png>|https://chetabahana.github.io/images/google/google-repo.png]]
 
-Kirim konten yang dibuat ''[[Instalasi-di-GAE#via-build-image|via-build-image]]'' dari [[Apa Itu Coderesh|Coderesh]]. 
+Kirim konten yang dibuat ''[[Instalasi-di-GAE#via-build-image|via-build-image]]'' dari [[Apa-Itu-Codefresh|Coderesh]]. 
 
 ```
 $ cd app
