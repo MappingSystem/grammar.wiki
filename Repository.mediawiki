@@ -47,12 +47,19 @@ To https://github.com/chetabahana/market.git
    de02deb..f5af36b  master -> master
 Branch 'master' set up to track remote branch 'master' from 'origin'.
 ```
-====Clone====
-Clone repo ke local PC
+====Update====
+* [[Pushing to a remote|https://help.github.com/en/articles/pushing-to-a-remote]]
+Update repo va local PC atau via instance
 ```
 $ cd ~
 $ git clone https://github.com/chetabahana/market.git
+$ cd market
+~/market$ cp -rf ../app/* ../*.yaml ../ . #juga file-file lain yang ingin diubah/ditambah
+~/market$ git add .
+~/market$ git commit -m "initial commit"
+~/market$ git push -u origin master
 ```
+
 ===Google===
 * [[Pushing code from an existing repository|https://cloud.google.com/source-repositories/docs/pushing-code-from-a-repository]]
 
