@@ -17,13 +17,36 @@ default adalah
 * id_rsa.pub
 
 
-===Cek SSH===
+===Buat Baru===
 ```
-
+$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 ```
+contoh
+```
+$ ssh-keygen -t rsa -b 4096 -C "chetabahana@gmail.com"
+Generating public/private rsa key pair.
+Enter file in which to save the key (/home/chetabahana/.ssh/id_rsa):
+Enter passphrase (empty for no passphrase):
+Enter same passphrase again:
+Your identification has been saved in /home/chetabahana/.ssh/id_rsa.
+Your public key has been saved in /home/chetabahana/.ssh/id_rsa.pub.
+The key fingerprint is:
+SHA256:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx chetabahana@gmail.com
+The key's randomart image is:
++---[RSA 4096]----+
+| ..=o.o ..o      |
+'''
 
+$ ls -al ~/.ssh
+total 104
+drwx------ 2 chetabahana docker  4096 Mar 30 15:04 .
+drwxr-xr-x 8 chetabahana docker  4096 Mar 30 05:37 ..
+-rw------- 1 chetabahana docker  3326 Mar 30 15:04 id_rsa
+-rw-r--r-- 1 chetabahana docker   747 Mar 30 15:04 id_rsa.pub
 
-
+$ clip < ~/.ssh/id_rsa.pub
+```
+Copy dan [[masukkan ke GitHub|https://github.com/settings/ssh/new]]
 
 
 
