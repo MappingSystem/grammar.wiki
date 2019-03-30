@@ -46,6 +46,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Setel Konfigurasi]]
         * [[Code]]
         * [[Redis]]
+        * [[Postgres]]
         * [[Storage]]
         * [[Volumes]]
         * [[Repository]]
