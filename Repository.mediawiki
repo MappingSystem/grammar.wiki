@@ -52,14 +52,16 @@ Repo ''[[dibuat baru di Google dan dikoneksi|https://source.cloud.google.com/rep
 
 [[<img src=https://chetabahana.github.io/images/google/google-repo.png>|https://chetabahana.github.io/images/google/google-repo.png]]
 
-
-
 ==Build==
+
 ===GitHub===
 ===Google===
 ==Update==
 ===GitHub===
 ===Google===
 ==Automate==
+* ((Automatic serverless deployments|https://cloud.google.com/blog/products/gcp/automatic-serverless-deployments-with-cloud-source-repositories-and-container-builder]]
+
+
 ===GitHub===
 ===Google===
