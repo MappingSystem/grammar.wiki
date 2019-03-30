@@ -1,6 +1,6 @@
-* [[Service (bot) accounts|https://github.com/mirumee/saleor/issues/3343]]
+===Service (bot) accounts===
 
-Saleor sekarang memiliki API yang mendukung dashboard baru. API juga akan menjadi integrasi (bahkan jika saat ini kehilangan beberapa mutasi yang berguna) untuk layanan pihak ketiga seperti 
+Saleor memiliki API yang mendukung dashboard|https://github.com/mirumee/saleor/issues/3343]]. API juga akan menjadi integrasi (bahkan jika saat ini kehilangan beberapa mutasi yang berguna) untuk layanan pihak ketiga seperti 
 
 * manajemen stok eksternal atau 
 * sinkronisasi harga. 
