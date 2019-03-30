@@ -60,8 +60,6 @@ $ ssh -T git@github.com
 Enter passphrase for key '/home/chetabahana/.ssh/id_rsa': xxxxxxxxx
 Hi chetabahana! You've successfully authenticated, ......
 
-$ ssh -T git@github.com
-Hi chetabahana! You've successfully authenticated,
 ```
 
 ===Agent===
@@ -76,6 +74,10 @@ Agent pid 5054
 $ ssh-add ~/.ssh/id_rsa
 Enter passphrase for /home/chetabahana/.ssh/id_rsa: xxxxxxxxx
 Identity added: /home/chetabahana/.ssh/id_rsa (/home/chetabahana/.ssh/id_rsa)
+
+$ ssh -T git@github.com
+Hi chetabahana! You've successfully authenticated,
+
 ```
 
 ===Issue===
