@@ -13,7 +13,7 @@ __TOC__
 gcloud init
 gcloud source repos create REPO_NAME
 ```
-Untuk Aplikasi Saleor dibuat [[Instalasi-di-GAE#via-build-image|via-build-image]] dengan nama <code>market</code> seperti berikut
+Untuk Aplikasi Saleor dibuat [[Instalasi-di-GAE#via-build-image|via-build-image]]. Nama repo: <code>market</code> seperti berikut
 ```
 gcloud source repos create market
 ```
