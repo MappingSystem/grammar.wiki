@@ -48,13 +48,15 @@ $ clip < ~/.ssh/id_rsa.pub
 ```
 Copy dan [[masukkan ke GitHub|https://github.com/settings/ssh/new]]
 
+===Tes SSH===
+```
+$ ssh -T git@github.com
+Enter passphrase for key '/home/chetabahana/.ssh/id_rsa': xxxxxxxxx
+Hi chetabahana! You've successfully authenticated, but GitHub does not provide shell access.
+```
 
-
-
-
-https://console.cloud.google.com/compute/metadata/sshKeys
-
-https://cloud.google.com/compute/docs/instances/connecting-to-instance
-
-https://cloud.google.com/compute/docs/instances/adding-removing-ssh-keys
+==Referensi==
+* https://console.cloud.google.com/compute/metadata/sshKeys
+* https://cloud.google.com/compute/docs/instances/connecting-to-instance
+* https://cloud.google.com/compute/docs/instances/adding-removing-ssh-keys
 
