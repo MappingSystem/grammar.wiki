@@ -47,6 +47,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Redis]]
         * [[Storage]]
         * [[Volumes]]
+        * [[Repository]]
    * [[Setel Lingkungan]]
    * [[Setel Tema Halaman]]
    * [[Setel Menu Taxonomy]]
