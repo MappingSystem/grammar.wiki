@@ -73,12 +73,23 @@ Anda akan mudah update master Anda ke upstream ataupun buat cabang lain lagi tan
 
 Untuk lebih jelasnya silahkan simak ''[[artikel ini|https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html]]''.
 
+===Normal Update Master===
+Jika Anda ingin update fork dengan upstream ikuti contoh ''[[Keeping a fork up to date|https://gist.github.com/CristinaSolana/1885435]]
+
+```bash
+Chetabahana@Desktop MINGW32 /d/GitHub/MarketLeader
+git clone git@github.com:MarketLeader/Tutorial-Buka-Toko.git && cd Tutorial-Buka-Toko
+git remote add upstream git://github.com/mirumee/saleor.git
+git fetch upstream
+git checkout master
+```
+
 ===Force Update Master===
 Jika Anda mengalami konflik git dengan master dari sumbernya maka Anda dapat reset sbb:
 ```bash
 Chetabahana@Desktop MINGW32 /d/GitHub/MarketLeader
-$ git remote add upstream https://github.com/mirumee/saleor
-$ git fetch upstream
+$ git clone git@github.com:MarketLeader/Tutorial-Buka-Toko.git && cd Tutorial-Buka-Toko
+$ git remote add upstream git://github.com/mirumee/saleor.git
 $ git checkout master
 $ git reset --hard upstream/master  
 $ git push origin master --force 
