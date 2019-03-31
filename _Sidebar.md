@@ -32,6 +32,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
     * [[Instalasi di GCE]]
     * [[Instalasi di GKE]]
 * [[Penyetelan Aplikasi]]
+   * [[Setel Site]]
    * [[Setel Charts]]
    * [[Setel Mobile]]
         * [[Saleor]]
