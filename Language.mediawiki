@@ -1,3 +1,7 @@
+__TOC__
+==Translasi==
+* [[translation|https://docs.getsaleor.com/en/latest/customization/i18n.html]]
+* [[initial|https://docs.transifex.com/client/init]]
 ===Config===
 File setup terletak di [[.tx/Config|https://github.com/mirumee/saleor/tree/master/.tx]]
 ```
@@ -58,10 +62,9 @@ tx INFO: Skipping 'th' translation (file: locale/th/LC_MESSAGES/django.po).
 tx INFO: Done.
 ```
 
+===Ajukan===
+[[dalam 3 bagian|https://www.transifex.com/mirumee/saleor-1/translate/#id]]
+* [[etalase|https://www.transifex.com/mirumee/saleor-1/translate/#id/storefrontpo]]
+* [[dasbor|https://www.transifex.com/mirumee/saleor-1/translate/#id/dashboardpo]]
+* [[javascript.po|https://www.transifex.com/mirumee/saleor-1/translate/#id/javascriptpo]]
 
-
-https://www.transifex.com/user/settings/api/
-
-https://docs.getsaleor.com/en/latest/customization/i18n.html
-
-https://docs.transifex.com/client/init
