@@ -51,6 +51,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Storage]]
         * [[Postgres]]
         * [[Volumes]]
+        * [[Language]]
         * [[Repository]]
    * [[Setel Lingkungan]]
    * [[Setel Tema Halaman]]
