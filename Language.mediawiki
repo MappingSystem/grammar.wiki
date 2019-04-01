@@ -63,7 +63,7 @@ tx INFO: Done.
 ```
 
 ===Ajukan===
-[[dalam 3 bagian|https://www.transifex.com/mirumee/saleor-1/translate/#id]]
+Jika Anda ingin ajukan terjemaha bisa dilakukan [[dalam 3 bagian|https://www.transifex.com/mirumee/saleor-1/translate/#id]]
 * [[etalase|https://www.transifex.com/mirumee/saleor-1/translate/#id/storefrontpo]]
 * [[dasbor|https://www.transifex.com/mirumee/saleor-1/translate/#id/dashboardpo]]
 * [[javascript.po|https://www.transifex.com/mirumee/saleor-1/translate/#id/javascriptpo]]
