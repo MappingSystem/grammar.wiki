@@ -1,5 +1,5 @@
 ===Config===
-File setup terletak di [[.tx/Config|]]
+File setup terletak di [[.tx/Config|https://github.com/mirumee/saleor/tree/master/.tx]]
 ```
 [main]
 host = https://www.transifex.com
