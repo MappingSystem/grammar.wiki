@@ -29,8 +29,38 @@ trans.zh-Hans = locale/zh_Hans/LC_MESSAGES/django.po
 trans.zh-Hant = locale/zh_Hant/LC_MESSAGES/django.po
 
 ```
+===Token===
+Ambil token di [[User Settings|https://www.transifex.com/user/settings/api/]]
+
+```
+$ cd /path/ke/saleor
+$ tx init --token=<token> --skipsetup --no-interactive
+```
+Token akan otomatis masuk ke <code>~/.transifexrc</code>
+```
+$ cat ~/.transifexrc
+[https://www.transifex.com]
+api_hostname = https://api.transifex.com
+hostname = https://www.transifex.com
+password = <token>
+username = api
+
+```
+Selanjutnya jalankan untuk update [[translasi id|https://github.com/mirumee/saleor/tree/master/locale/id/LC_MESSAGES/django.po]]
+```
+$ tx pull --all
+tx INFO: Skipping 'tr' translation (file: locale/id/LC_MESSAGES/django.po).
+..
+..
+tx INFO: Skipping 'sr' translation (file: locale/sr/LC_MESSAGES/django.po).
+tx INFO: Skipping 'tr' translation (file: locale/tr/LC_MESSAGES/django.po).
+tx INFO: Skipping 'th' translation (file: locale/th/LC_MESSAGES/django.po).
+tx INFO: Done.
+```
 
 
+
+https://www.transifex.com/user/settings/api/
 
 https://docs.getsaleor.com/en/latest/customization/i18n.html
 
