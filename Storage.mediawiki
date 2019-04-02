@@ -198,6 +198,27 @@ def get_image(name, size=None, crop=False, secure_url=None):
         img = images.get_serving_url(key, size, crop, secure_url)
         return img 
 ```
+===Via gsutil===
+* [[Install gsutil|https://cloud.google.com/storage/docs/gsutil_install]]
+* [[Using the gsutil Tool|https://cloud.google.com/storage/docs/quickstart-gsutil]]
+
+Dengan gsutil memungkinkan Anda mengakses Cloud Storage dari baris perintah.
+
+```
+$ gsutil mb -l us-east1 gs://my-awesome-bucket/
+Creating gs://my-awesome-bucket/...
+
+$ gsutil cp Desktop/kitten.png gs://my-awesome-bucket
+Copying file://Desktop/kitten.png [Content-Type=image/png]...
+Uploading   gs://my-awesome-bucket/kitten.png:       0 B/164.3 KiB
+Uploading   gs://my-awesome-bucket/kitten.png:       164.3 KiB/164.3 KiB
+
+$ gsutil cp gs://my-awesome-bucket/kitten.png Desktop/kitten2.png
+Copying gs://my-awesome-bucket/kitten.png...
+Downloading file://Desktop/kitten2.png:               0 B/164.3 KiB
+Downloading file://Desktop/kitten2.png:               164.3 KiB/164.3 KiB
+```
+
 ===Via Handler===
 * app.yaml Reference: [[Handlers element|https://cloud.google.com/appengine/docs/standard/go/config/appref#handlers_element]]
 ```
