@@ -1,4 +1,7 @@
 ==Non Root==
+* Article: Deploy Django on a [[subdirectory|https://masci.wordpress.com/2012/02/14/deploy-django-on-a-subdirectory-or-a-subpath-with-mod_python/]], or [[sub-path|https://docs.webfaction.com/software/django/config.html#mounting-a-django-application-on-a-subpath]]
+* Stackoverflow: Case-1: [[appended-twice|https://stackoverflow.com/questions/25289880/django-admin-force-script-name-is-appended-twice-to-url-when-posting]], Case-2: [[Login redirects incorrectly|https://stackoverflow.com/questions/19103470/django-admin-force-script-name-login-redirects-incorrectly]], Case [[lainnya|https://stackoverflow.com/search?q=FORCE_SCRIPT_NAME]]
+
 Setel: [[FORCE_SCRIPT_NAME|https://docs.djangoproject.com/en/2.1/ref/settings/#std:setting-FORCE_SCRIPT_NAME]]<br>  
 Default: Tidak Ada (None)
 
@@ -6,7 +9,7 @@ Jika tidak ada (None), maka akan digunakan sebagai nilai variabel lingkungan <co
 
 Pengaturan ini dapat digunakan untuk mengganti nilai <code>SCRIPT_NAME</code> yang disediakan server, yang mungkin merupakan versi yang ditulis ulang dari nilai yang disukai atau tidak disediakan sama sekali. 
 
-Ini juga digunakan oleh <code>django.setup ()</code> untuk menetapkan awalan skrip penyelesai URL di luar siklus permintaan <code>/</code> respons (mis. Dalam perintah manajemen dan skrip mandiri) untuk menghasilkan URL yang benar ketika <code>SCRIPT_NAME</code> tidak /</code>.
+Ini juga digunakan oleh <code>django.setup ()</code> untuk menetapkan awalan skrip penyelesai URL di luar siklus permintaan <code>/</code> respons (mis. Dalam perintah manajemen dan skrip mandiri) untuk menghasilkan URL yang benar ketika <code>SCRIPT_NAME</code> tidak /</code>. Lihat sample: ''[[django.conf.settings.FORCE_SCRIPT_NAME()|https://www.programcreek.com/python/example/100191/django.conf.settings.FORCE_SCRIPT_NAME]].
 
 settings.py
 ```
@@ -159,5 +162,3 @@ if settings.DEBUG:
             {'document_root': '/path/to/donut/static/' }),
 ```
 ==Referensi==
-* Article: Deploy Django on a [[subdirectory|https://masci.wordpress.com/2012/02/14/deploy-django-on-a-subdirectory-or-a-subpath-with-mod_python/]], or [[sub-path|https://docs.webfaction.com/software/django/config.html]], code examples [[django.conf.settings|https://www.programcreek.com/python/example/100191/django.conf.settings.FORCE_SCRIPT_NAME]]
-* Stackoverflow: Case-1: [[appended-twice|https://stackoverflow.com/questions/25289880/django-admin-force-script-name-is-appended-twice-to-url-when-posting]], Case-2: [[Login redirects incorrectly|https://stackoverflow.com/questions/19103470/django-admin-force-script-name-login-redirects-incorrectly]], Case [[lainnya|https://stackoverflow.com/search?q=FORCE_SCRIPT_NAME]]
