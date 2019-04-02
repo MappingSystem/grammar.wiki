@@ -1,5 +1,7 @@
 https://gunicorn.org/
 
+https://pypi.org/project/gunicorn/
+
 https://github.com/benoitc/gunicorn
 
 http://docs.gunicorn.org/en/latest/index.html
