@@ -81,6 +81,7 @@ Untuk koneksi
 * Setel ''[[Cakupan|https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#changeserviceaccountandscopes]]'' Akun Layanan ke Izinkan akses penuh ke semua API Cloud
 
 ```txt
+$ gcloud init
 $ gcloud iam service-accounts create project-owner --display-name "project-owner"
 $ gcloud projects add-iam-policy-binding chetabahana --role roles/project.owner \
 --member serviceAccount:project-owner@chetabahana.iam.gserviceaccount.com
@@ -91,15 +92,14 @@ $ gcloud compute disks list
 $ gcloud compute disks delete backend
 $ gcloud compute instances delete compute backend
 $ gcloud compute --project=chetabahana instances create backend \
---zone=us-east1-b --subnet=default --network-tier=PREMIUM \
---machine-type=f1-micro --maintenance-policy=MIGRATE \
+--subnet=default --network-tier=PREMIUM --machine-type=f1-micro \
+--maintenance-policy=MIGRATE --metadata enable-oslogin=false \
 --service-account=project-owner@chetabahana.iam.gserviceaccount.com \
 --scopes=https://www.googleapis.com/auth/cloud-platform \
 --image=ubuntu-1804-bionic-v20190307 --image-project=ubuntu-os-cloud \
 --tags=http-server,postgres-server,mysql-server,redis-server \
 --boot-disk-device-name=backend --no-boot-disk-auto-delete \
---boot-disk-type=pd-standard --boot-disk-size=30GB \
---metadata enable-oslogin=false
+--boot-disk-type=pd-standard --boot-disk-size=30GB
 
 WARNING: You have selected a disk size of under [200GB]. This may result in poor I/O 
 For more information, see: https://developers.google.com/compute/docs/disks#performance.
