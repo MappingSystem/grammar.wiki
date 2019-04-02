@@ -4,7 +4,7 @@
 
 Setel: [[FORCE_SCRIPT_NAME|https://docs.djangoproject.com/en/2.1/ref/settings/#std:setting-FORCE_SCRIPT_NAME]]<br>  
 Default: Tidak Ada (None)
-
+<br>
 Jika tidak ada (None), maka akan digunakan sebagai nilai variabel lingkungan <code>SCRIPT_NAME</code> dalam permintaan HTTP apa pun. 
 
 Pengaturan ini ''[[dapat digunakan untuk mengganti nilai <code>SCRIPT_NAME</code> yang disediakan server|https://www.programcreek.com/python/example/100191/django.conf.settings.FORCE_SCRIPT_NAME]]'', yang mungkin merupakan versi yang ditulis ulang dari nilai default atau tidak disediakan sama sekali. 
