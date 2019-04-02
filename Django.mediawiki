@@ -1,5 +1,5 @@
 ==Non Root==
-Fungsi: FORCE_SCRIPT_NAME  
+Fungsi: FORCE_SCRIPT_NAME<br>  
 Default: [[Tidak Ada (None)|https://docs.djangoproject.com/en/2.1/ref/settings/]]
 
 Jika tidak ada (None), ini akan digunakan sebagai nilai variabel lingkungan <code>SCRIPT_NAME</code> dalam permintaan HTTP apa pun. 
