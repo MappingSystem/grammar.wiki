@@ -524,11 +524,11 @@ curl -fsSL "${URL}${VERSION}/docker-credential-gcr_${OS}_${ARCH}-${VERSION}.tar.
 sudo mv docker-credential-gcr /usr/bin/
 docker-credential-gcr version
 docker-credential-gcr configure-docker
-docker login --username=chetabahana --password=DavSHxmRUJbzc5S
-docker login r.cfcr.io -u Chetabahana -p 8773b320f9aecc567499cf119bd82766
+docker login --username=chetabahana --password=<PASSWORD>
+docker login r.cfcr.io -u Chetabahana -p <TOKEN>
 cat /home/chetabahana_gmail_com/.docker/config.json
-
 ```
+
 ==Saleor==
 
 Lihat
