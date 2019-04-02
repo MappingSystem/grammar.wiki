@@ -449,7 +449,7 @@ Configure a credential helper to remove this warning. See
 https://docs.docker.com/engine/reference/commandline/login/#credentials-store
 Login Succeeded
 
-$ cat /home/chetabahana_gmail_com/.docker/config.json
+$ cat /home/chetabahana/.docker/config.json
 {
         "auths": {
                 "https://index.docker.io/v1/": {
