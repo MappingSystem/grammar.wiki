@@ -10,7 +10,7 @@ Jika tidak ada (None), maka akan digunakan sebagai nilai variabel lingkungan <co
 Pengaturan ini ''[[dapat digunakan untuk mengganti nilai <code>SCRIPT_NAME</code> yang disediakan server|https://www.programcreek.com/python/example/100191/django.conf.settings.FORCE_SCRIPT_NAME]]'', yang mungkin merupakan versi yang ditulis ulang dari nilai default atau tidak disediakan sama sekali. 
 <br><br>
 Ini juga digunakan oleh <code>django.setup ()</code> untuk menetapkan awalan skrip penyelesai URL di luar siklus permintaan <code>/</code> respons (mis. Dalam perintah manajemen dan skrip mandiri) untuk menghasilkan URL yang benar ketika <code>SCRIPT_NAME</code> tidak /</code>.
-
+<br><br>
 settings.py
 ```
 FORCE_SCRIPT_NAME = "/django/sample/"
