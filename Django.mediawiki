@@ -168,6 +168,9 @@ if settings.DEBUG:
 Static_URL disetel via [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] yang diatur berdasarkan [[nilai lingkungan|https://github.com/mirumee/saleor/pull/2693/files]]
 
 ```
+### Build static assets
+FROM node:10 as build-nodejs
+
 ARG STATIC_URL
 ENV STATIC_URL ${STATIC_URL:-/static/}
 ```
@@ -182,7 +185,11 @@ RUN STATIC_URL=${STATIC_URL} npm run build-assets --production \
 ```
 Yang kemudian dikoleksi sbb:
 ```
+### Final image
+FROM python:3.6-slim
 
+ARG STATIC_URL
+ENV STATIC_URL ${STATIC_URL:-/static/}
 RUN SECRET_KEY=dummy STATIC_URL=${STATIC_URL} python3 manage.py collectstatic --no-input
 ```
 
