@@ -174,6 +174,7 @@ FROM node:10 as build-nodejs
 ARG STATIC_URL
 ENV STATIC_URL ${STATIC_URL:-/static/}
 ```
+
 Nilai ini akan berlaku bagi template:
 ```
 # Build static
@@ -183,13 +184,11 @@ RUN STATIC_URL=${STATIC_URL} npm run build-assets --production \
   && npm run build-emails --production
 
 ```
-Yang kemudian dikoleksi sbb:
+Yang kemudian image dikoleksi sbb:
 ```
 ### Final image
 FROM python:3.6-slim
 
-ARG STATIC_URL
-ENV STATIC_URL ${STATIC_URL:-/static/}
 RUN SECRET_KEY=dummy STATIC_URL=${STATIC_URL} python3 manage.py collectstatic --no-input
 ```
 
