@@ -18,7 +18,7 @@ Pada step ini kita setel Codefresh untuk mulai alur ''[[pipeline|https://codefre
 
 [[Webhooks|https://en.wikipedia.org/wiki/Webhook]] adalah permintaan POST yang dikirim ke URL yang Anda tentukan. Anda dapat gunakan webhooks untuk mentrigger tindakan di layanan lain sebagai respons terhadap suatu peristiwa. 
 
-[[Docker Hub|https://docs.docker.com/docker-hub/webhooks/]] memberikan fasilitas [[Webhooks|https://cloud.docker.com/repository/docker/chetabahana/saleor/webhooks]] ketika sebuah gambar didorong ke repo, Anda dapat selanjutnya mengirimnya untuk alur kerja Anda pada layanan lain spt Codefresh berdasarkan webhook tersebut. Alur ini dipilih berdasarkan pertimbangan sesuai tabel berikut.
+[[Docker Hub|https://docs.docker.com/docker-hub/webhooks/]] memberikan fasilitas [[Webhooks|https://cloud.docker.com/repository/docker/chetabahana/saleor/webhooks]] ketika sebuah gambar didorong ke repo, Anda dapat mengirim secara otomatis ke alur kerja Anda pada layanan lain spt Codefresh berdasarkan webhook tersebut. Pada projeck ini alur Webhooks dipilih berdasarkan pertimbangan sesuai tabel berikut.
 
 
 <table>
