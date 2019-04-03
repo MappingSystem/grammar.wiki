@@ -161,4 +161,29 @@ if settings.DEBUG:
         (r'^site_media/(?P.*)$', 'django.views.static.serve',
             {'document_root': '/path/to/donut/static/' }),
 ```
+
+==Static URL==
+
+===Building===
+Static_URL disetel via [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] yang diatur berdasarkan [[nilai lingkungan|https://github.com/mirumee/saleor/pull/2693/files]]
+
+```
+ARG STATIC_URL
+ENV STATIC_URL ${STATIC_URL:-/static/}
+```
+Nilai ini akan berlaku bagi template:
+```
+# Build static
+COPY ./saleor/static /app/saleor/static/
+COPY ./templates /app/templates/
+RUN STATIC_URL=${STATIC_URL} npm run build-assets --production \
+  && npm run build-emails --production
+
+```
+Yang kemudian dikoleksi sbb:
+```
+
+RUN SECRET_KEY=dummy STATIC_URL=${STATIC_URL} python3 manage.py collectstatic --no-input
+```
+
 ==Referensi==
