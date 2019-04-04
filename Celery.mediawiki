@@ -1,4 +1,4 @@
-
+__TOC__
 
 * Histori: [[usulan|https://github.com/mirumee/saleor/issues/1153]] dan [[konfirmasi|https://github.com/mirumee/saleor/pull/1157]]
 
