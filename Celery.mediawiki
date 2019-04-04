@@ -14,7 +14,7 @@ Hal-hal yang dijalankan dalam antrian secara default meliputi:
 * menghasilkan file umpan (umpan Google Merchant)
 
 ===Setelan===
-
+[[Update history|https://github.com/mirumee/saleor/pull/1157/files/f15e8f99f6f0d9c9ec84129be521bd209f005a3e]] meliputi file berikut
 * saleor/settings.py
 * saleor/celeryconf.py
 * saleor/userprofile/management/commands/__init__.py
