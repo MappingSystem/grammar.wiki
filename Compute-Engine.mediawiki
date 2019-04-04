@@ -77,7 +77,7 @@ Rating tertinggi adalah ''[[Ubuntu 14.04|http://releases.ubuntu.com/14.04/]]''. 
 # Di bagian Firewall, pilih Izinkan lalu lintas HTTP dan Izinkan lalu lintas HTTPS.
 # Klik tombol Buat untuk membuat instance.
 
-===Pasang===
+=== Via Gcloud===
 * Buat ''[[Akun Layanan|https://cloud.google.com/compute/docs/access/service-accounts]]'' untuk ''[[Akses GCE|https://cloud.google.com/compute/docs/access/granting-access-to-resources]]''. Roles: [[project-owner|https://console.cloud.google.com/iam-admin/iam]]
 * Setel ''[[Cakupan|https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#changeserviceaccountandscopes]]'' Akun Layanan ke Izinkan akses penuh ke semua API Cloud
 
