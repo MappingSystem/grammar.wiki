@@ -23,10 +23,9 @@ Tugas dapat dieksekusi sbb
 * secara sinkron (tunggu sampai siap).
 
 ===Pialang pesan===
-Da lam melakukan tugasnya, celery bekerja via [[pialang pesan|https://en.wikipedia.org/wiki/Message_broker]].
+Da lam melakukan tugasnya, celery bekerja via [[pialang pesan|https://en.wikipedia.org/wiki/Message_broker]]. Pialang pesan yang disarankan adalah [[RabbitMQ|https://en.wikipedia.org/wiki/RabbitMQ]] atau [[Redis|https://en.wikipedia.org/wiki/RabbitMQ]]. 
 
-Pialang pesan yang disarankan adalah [[RabbitMQ|https://en.wikipedia.org/wiki/RabbitMQ]] atau [[Redis|https://en.wikipedia.org/wiki/RabbitMQ]]. Saleor menggunakan Redis disetel via lingkungan.
-
+Saleor menggunakan Redis disetel via lingkungan:
 
 [[common.env|https://github.com/mirumee/saleor/blob/master/common.env]]
 ```
