@@ -62,7 +62,7 @@ ubuntu-18.04 ×1002
 
 Rating tertinggi adalah ''[[Ubuntu 14.04|http://releases.ubuntu.com/14.04/]]''. Namun menurut [[dokumentasi saleor linux|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#debian-ubuntu]] minimal Ubuntu 16.04. Jadi jenis terbaru yang akan kita pilih.
 
-===Langkah===
+===Console===
 * Reserving a ''[[Static External IP Address|https://cloud.google.com/compute/docs/ip-addresses/reserve-static-external-ip-address]]''
 * ''[[Creating and Configuring|https://cloud.google.com/container-optimized-os/docs/how-to/create-configure-instance#using_cloud-init]]'', cara ''[[Access|https://cloud.google.com/compute/docs/instances/managing-instance-access]]'' dan ''[[General Tips|https://cloud.google.com/compute/docs/troubleshooting/general-tips#ssherrors]]''
 
