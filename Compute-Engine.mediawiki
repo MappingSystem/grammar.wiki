@@ -92,6 +92,7 @@ $ gcloud iam service-accounts keys create key.json \
 $ gcloud compute disks list
 $ gcloud compute disks delete backend
 $ gcloud compute instances delete compute backend
+$ cloud compute addresses create ip4-backend --ip-version=IPV4
 $ gcloud compute --project=chetabahana instances create backend \
 --subnet=default --network-tier=PREMIUM --machine-type=f1-micro \
 --maintenance-policy=MIGRATE --metadata enable-oslogin=false \
