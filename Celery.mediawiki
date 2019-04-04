@@ -65,4 +65,4 @@ VATLAYER_ACCESS_KEY
 * saleor/search/backends/elasticsearch.py
 * saleor/product/models.py
 
-setelan secara lengkap bisa diikuti via [[search repo|https://github.com/mirumee/saleor/search?q=celery&unscoped_q=celery]]
+Setelan secara lengkap bisa diikuti via [[search repo|https://github.com/mirumee/saleor/search?q=celery&unscoped_q=celery]]
