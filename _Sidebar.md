@@ -50,6 +50,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[API]]
         * [[Code]]
         * [[Redis]]
+        * [[Celery]]        
         * [[Storage]]
         * [[Postgres]]
         * [[Volumes]]
