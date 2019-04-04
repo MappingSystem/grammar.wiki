@@ -1,6 +1,8 @@
+
+
 * Histori: [[usulan|https://github.com/mirumee/saleor/issues/1153]] dan [[konfirmasi|https://github.com/mirumee/saleor/pull/1157]]
 
-==Antrian--
+==Antrian==
 Hampir setiap proyek membutuhkan antrian tugas begitu juga Saleor. 
 
 Celery adalah salah satu antrian tugas paling populer untuk Python dan juga mudah untuk diintegrasikan dan digunakan. 
