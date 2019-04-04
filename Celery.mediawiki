@@ -12,3 +12,11 @@ Hal-hal yang dijalankan dalam antrian secara default meliputi:
 * mengirim email
 * membuat gambar thumbnails
 * menghasilkan file umpan (umpan Google Merchant)
+
+===Setelan===
+
+* saleor/settings.py
+* saleor/celeryconf.py
+* saleor/userprofile/management/commands/__init__.py
+* saleor/search/backends/elasticsearch.py
+* saleor/product/models.py
