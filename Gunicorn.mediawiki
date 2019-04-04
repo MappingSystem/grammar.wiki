@@ -4,8 +4,6 @@ https://pypi.org/project/gunicorn/
 
 https://github.com/benoitc/gunicorn
 
-http://docs.gunicorn.org/en/latest/index.html
-
 http://docs.gunicorn.org/en/stable/run.html
 
 http://rahmonov.me/posts/run-a-django-app-with-gunicorn-in-ubuntu-16-04/
