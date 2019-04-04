@@ -25,7 +25,20 @@ Tugas dapat dieksekusi sbb
 ===Pialang pesan===
 Da lam melakukan tugasnya, celery bekerja via [[pialang pesan|https://en.wikipedia.org/wiki/Message_broker]].
 
-Pialang pesan yang disarankan adalah [[RabbitMQ|https://en.wikipedia.org/wiki/RabbitMQ]] atau [[Redis|https://en.wikipedia.org/wiki/RabbitMQ]]. Saleor menggunakan Redis.
+Pialang pesan yang disarankan adalah [[RabbitMQ|https://en.wikipedia.org/wiki/RabbitMQ]] atau [[Redis|https://en.wikipedia.org/wiki/RabbitMQ]]. Saleor menggunakan Redis disetel via lingkungan.
+
+
+[[common.env|https://github.com/mirumee/saleor/blob/master/common.env]]
+```
+DATABASE_URL=postgres://saleor:saleor@db/saleor
+DEFAULT_FROM_EMAIL=noreply@example.com
+OPENEXCHANGERATES_API_KEY
+CACHE_URL=redis://redis:6379/0
+CELERY_BROKER_URL=redis://redis:6379/1
+SECRET_KEY=changeme
+JWT_VERIFY_EXPIRATION=True
+VATLAYER_ACCESS_KEY
+```
 
 ==Setelan==
 [[Update history|https://github.com/mirumee/saleor/pull/1157/files/f15e8f99f6f0d9c9ec84129be521bd209f005a3e]] meliputi file berikut
