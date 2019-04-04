@@ -18,7 +18,9 @@ Celery bekerja berdasarkan sinkronisasi pengiriman pesan yang didistribusikan. I
 
 Unit eksekusi, yang disebut tugas, dieksekusi bersamaan pada satu atau lebih server pekerja menggunakan multiprosesor, Eventlet, atau gevent. 
 
-Tugas dapat dieksekusi secara tidak sinkron (di latar belakang) atau secara sinkron (tunggu sampai siap).
+Tugas dapat dieksekusi sbb
+* secara tidak sinkron (di latar belakang) atau 
+* secara sinkron (tunggu sampai siap).
 
 ==Setelan==
 [[Update history|https://github.com/mirumee/saleor/pull/1157/files/f15e8f99f6f0d9c9ec84129be521bd209f005a3e]] meliputi file berikut
