@@ -5,7 +5,7 @@ __TOC__
 ==Antrian==
 Hampir setiap proyek membutuhkan antrian tugas begitu juga Saleor. 
 
-Celery adalah salah satu antrian tugas paling populer untuk Python dan juga mudah untuk diintegrasikan dan digunakan. 
+[[Celery|http://www.celeryproject.org/]] adalah salah satu antrian tugas paling populer untuk Python dan juga mudah untuk diintegrasikan dan digunakan. 
 
 Hal-hal yang dijalankan dalam antrian secara default meliputi:
 
