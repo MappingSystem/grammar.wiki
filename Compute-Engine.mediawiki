@@ -62,10 +62,11 @@ ubuntu-18.04 ×1002
 
 Rating tertinggi adalah ''[[Ubuntu 14.04|http://releases.ubuntu.com/14.04/]]''. Namun menurut [[dokumentasi saleor linux|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#debian-ubuntu]] minimal Ubuntu 16.04. Jadi jenis terbaru yang akan kita pilih.
 
-===Pasang===
-* ''[[Creating and Configuring Instances|https://cloud.google.com/container-optimized-os/docs/how-to/create-configure-instance#using_cloud-init]]''
-* ''[[Meta Data?|https://cloud.google.com/compute/docs/instances/managing-instance-access]]'' dan ''[[General Tips|https://cloud.google.com/compute/docs/troubleshooting/general-tips#ssherrors]]''
+===langkah===
+* Reserving a ''[[Static External IP Address|https://cloud.google.com/compute/docs/ip-addresses/reserve-static-external-ip-address]]''
+* ''[[Creating and Configuring Instances|https://cloud.google.com/container-optimized-os/docs/how-to/create-configure-instance#using_cloud-init]]'' DAN ''[[Managing Instance Access|https://cloud.google.com/compute/docs/instances/managing-instance-access]]'' dan ''[[General Tips|https://cloud.google.com/compute/docs/troubleshooting/general-tips#ssherrors]]''
 
+# jika belum pesan buat terlebih dahulu [[Alamat IP Eksternal|https://console.cloud.google.com/networking/addresses/list]].
 # Di Cloud Platform Console, buka halaman VM Instances.
 # Klik tombol Buat instance.
 # Beri Nama untuk instance yang sedang dibuat.
@@ -76,7 +77,7 @@ Rating tertinggi adalah ''[[Ubuntu 14.04|http://releases.ubuntu.com/14.04/]]''. 
 # Di bagian Firewall, pilih Izinkan lalu lintas HTTP dan Izinkan lalu lintas HTTPS.
 # Klik tombol Buat untuk membuat instance.
 
-Untuk koneksi 
+===Pasang===
 * Buat ''[[Akun Layanan|https://cloud.google.com/compute/docs/access/service-accounts]]'' untuk ''[[Akses GCE|https://cloud.google.com/compute/docs/access/granting-access-to-resources]]''. Roles: [[project-owner|https://console.cloud.google.com/iam-admin/iam]]
 * Setel ''[[Cakupan|https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#changeserviceaccountandscopes]]'' Akun Layanan ke Izinkan akses penuh ke semua API Cloud
 
