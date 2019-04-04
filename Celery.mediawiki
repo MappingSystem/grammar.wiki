@@ -13,7 +13,14 @@ Hal-hal yang dijalankan Celery dalam antrian secara default meliputi:
 * membuat gambar thumbnails
 * menghasilkan file umpan (umpan Google Merchant)
 
-===Setelan===
+===Cara Kerja===
+Celery bekerja berdasarkan sinkronisasi pengiriman pesan yang didistribusikan. Ini difokuskan pada operasi real-time, tetapi mendukung penjadwalan juga.
+
+Unit eksekusi, yang disebut tugas, dieksekusi bersamaan pada satu atau lebih server pekerja menggunakan multiprosesor, Eventlet, atau gevent. 
+
+Tugas dapat dieksekusi secara tidak sinkron (di latar belakang) atau secara sinkron (tunggu sampai siap).
+
+==Setelan==
 [[Update history|https://github.com/mirumee/saleor/pull/1157/files/f15e8f99f6f0d9c9ec84129be521bd209f005a3e]] meliputi file berikut
 * saleor/settings.py
 * saleor/celeryconf.py
