@@ -90,7 +90,7 @@ Jika masih belum bisa koneksi coba langkah berikut
 * Kemudian ulangi dari awal lagi..
 
 ==Builder==
-* Jika Anda pakai [[Build configuration overviewh|ttps://cloud.google.com/cloud-build/docs/build-config]].
+* Jika Anda pakai [[Build configuration overview|https://cloud.google.com/cloud-build/docs/build-config]].
 ===SSH Remote===
 
 cloudbuild.yaml
