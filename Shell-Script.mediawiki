@@ -32,7 +32,8 @@ $ echo 'href="{{ grandchild.url }}"' | \
   sed 's|href="{{ grandchild.url }}"|href="/market{{ grandchild.url }}"|g'
 href="/market{{ grandchild.url }}"
 
-echo 'href="{{ grandchild.url }}"' | \
+$ echo 'href="{{ grandchild.url }}"' | \
   sed 's|href="{{ \([a-zA-Z0-9_]*\).url|href="/market{{ \1.url|g'
 href="/market{{ grandchild.url }}"
+
 ```
