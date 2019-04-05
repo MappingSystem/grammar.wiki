@@ -169,7 +169,7 @@ Step #1: Warning: Permanently added 'compute.XXXX' (ECDSA) to the list of known 
  }
 ```
 
-===Script===
+===Scripts===
 
 ```
 ~$ cat .docker/init.sh
