@@ -1,1 +1,27 @@
 * How to [[escape a double quote inside double quotes|https://stackoverflow.com/questions/3834839/how-to-escape-a-double-quote-inside-double-quotes]]?
+===Pattern===
+https://unix.stackexchange.com/a/37369/158462
+```
+sed 's/ [ ]* / /g'
+\_/  | \____/ | |
+ |   |    |   | \- g=globally (not just one occurence)
+ |   |    |   |
+ |   |    |   \- to
+ |   |    |
+ |   |    \- from
+ |   |
+ |   \- s=substitute
+ |
+ \- program sed
+
+
+The from part:
+/ [ ]* /
+| \_/| 
+|  | \- repeated 0-infinite times
+|  |
+|   \- group of characters
+|
+\- boundary
+
+```
