@@ -90,13 +90,14 @@ Jika masih belum bisa koneksi coba langkah berikut
 * Kemudian ulangi dari awal lagi..
 
 ==Builder==
-
+* Jika Anda pakai [[Build configuration overviewh|ttps://cloud.google.com/cloud-build/docs/build-config]].
 ===SSH Remote===
 
 cloudbuild.yaml
 ```
-- name: "gcr.io/cloud-builders/gcloud" #ref: https://cloud.google.com/cloud-build/docs/build-config
-  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", "--command", "cd ${_DOCKER_DIRECTORY} && echo '
+- name: "gcr.io/cloud-builders/gcloud
+  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", 
+  "--command", "cd ${_DOCKER_DIRECTORY} && echo '
 #!/bin/sh\n
 if [ -d /home/chetabahana/.docker/backend ]; then\n
 \tcd /home/chetabahana/.docker/backend && docker-compose down --volumes\n
@@ -113,7 +114,7 @@ substitutions:
   _INSTANCE_NAME: backend # default value 
   _DOCKER_DIRECTORY: /home/chetabahana/.docker # default value
 
-timeout: "1800s"  
+timeout: "1600s"  
 ```
 
 ===Response===
