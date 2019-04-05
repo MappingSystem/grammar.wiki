@@ -121,10 +121,10 @@ Step #1: |     X B         |
 Step #1: |   .x B .        |
 Step #1: +----[SHA256]-----+
 Step #1: Updating project ssh metadata...
-Step #1: ..............................................................................................................Updated [https://www.googleapis.com/compute/v1/projects/chetabahana].
+Step #1: ...............................................................Updated [https://www.googleapis.com/compute/v1/projects/chetabahana].
 Step #1: .done.
 Step #1: Waiting for SSH key to propagate.
-Step #1: Warning: Permanently added 'compute.XXXXXXXXXXXX' (ECDSA) to the list of known hosts.
+Step #1: Warning: Permanently added 'compute.XXXX' (ECDSA) to the list of known hosts.
 ```
 ==Referensi==
 * https://console.cloud.google.com/compute/metadata/sshKeys
