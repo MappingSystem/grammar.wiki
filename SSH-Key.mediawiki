@@ -89,7 +89,7 @@ Jika masih belum bisa koneksi coba langkah berikut
 * Hapus kredensial yang terkait dengan Git atau GitHub
 * Kemudian ulangi dari awal lagi..
 
-==Builder==
+==Cloud Builder==
 * Jika Anda pakai [[Build configuration overview|https://cloud.google.com/cloud-build/docs/build-config]].
 ===SSH Remote===
 
