@@ -1,6 +1,7 @@
 * How to [[escape a double quote inside double quotes|https://stackoverflow.com/questions/3834839/how-to-escape-a-double-quote-inside-double-quotes]]?
 ===Pattern===
-https://unix.stackexchange.com/a/37369/158462
+* https://unix.stackexchange.com/a/37369/158462
+* http://gilmation.com/articles/regexp-keeping-parts-of-a-pattern-in-sed/
 ```
 sed 's/ [ ]* / /g'
 \_/  | \____/ | |
@@ -25,3 +26,12 @@ The from part:
 \- boundary
 
 ```
+contoh
+```
+$ echo 'href="{{ grandchild.url }}"' | \
+  sed 's|href="{{ grandchild.url }}"|href="/market{{ grandchild.url }}"|g'
+href="/market{{ grandchild.url }}"
+
+echo 'href="{{ grandchild.url }}"' | \
+  sed 's|href="{{ \([a-zA-Z0-9_]*\).url|href="/market{{ \1.url|g'
+href="/market{{ grandchild.url }}"```
