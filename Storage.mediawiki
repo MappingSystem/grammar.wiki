@@ -333,3 +333,41 @@ handlers:
     Location: https://storage.googleapis.com/<your-bucket-name>/static/...
   # ...
 ```
+
+===Delivery===
+Di AWS Storage bisa dilakukan [[deploy|https://github.com/mirumee/saleor/blob/master/scripts/deploy_master.sh]] dan [[push|https://github.com/mirumee/saleor/blob/master/scripts/push_static.sh]] seperti ini
+
+```
+#!/bin/bash
+
+# Push static to AWS S3
+
+docker run --rm \
+    -e SECRET_KEY=dummy \
+    -e AWS_ACCESS_KEY_ID=${AWS_ACCESS_KEY_ID} \
+    -e AWS_LOCATION=${AWS_LOCATION} \
+    -e AWS_MEDIA_BUCKET_NAME=${AWS_MEDIA_BUCKET_NAME} \
+    -e AWS_SECRET_ACCESS_KEY=${AWS_SECRET_ACCESS_KEY} \
+    -e AWS_STORAGE_BUCKET_NAME=${AWS_STORAGE_BUCKET_NAME} \
+    -e STATIC_URL=${STATIC_URL} \
+    ${IMAGE_NAME} \
+    python3 manage.py collectstatic --no-input
+
+# Deploy master to AWS S3
+
+VERSION=$CIRCLE_SHA1
+ZIP=$VERSION.zip
+
+cd deployment/elasticbeanstalk
+zip -r /tmp/$ZIP .
+
+aws s3 cp /tmp/$ZIP s3://$VERSIONS_BUCKET/$ZIP
+
+aws elasticbeanstalk create-application-version --application-name saleor-demo \
+   --version-label $VERSION --source-bundle S3Bucket=$VERSIONS_BUCKET,S3Key=$ZIP
+
+# Update the environment to use the new application version
+aws elasticbeanstalk update-environment --environment-name $MASTER_ENV_NAME \
+     --version-label $VERSION
+
+```
