@@ -89,8 +89,43 @@ Jika masih belum bisa koneksi coba langkah berikut
 * Hapus kredensial yang terkait dengan Git atau GitHub
 * Kemudian ulangi dari awal lagi..
 
+==Builder==
+===Cek Remote===
 
-
+```
+Starting Step #1
+Step #1: Already have image (with digest): gcr.io/cloud-builders/gcloud
+Step #1: WARNING: The public SSH key file for gcloud does not exist.
+Step #1: WARNING: The private SSH key file for gcloud does not exist.
+Step #1: WARNING: You do not have an SSH key for gcloud.
+Step #1: WARNING: SSH keygen will be executed to generate a key.
+Step #1: This tool needs to create the directory [/builder/home/.ssh] before 
+Step #1: being able to generate SSH keys.
+Step #1: 
+Step #1: Do you want to continue (Y/n)?  
+Step #1: Generating public/private rsa key pair.
+Step #1: Your identification has been saved in /builder/home/.ssh/google_compute_engine.
+Step #1: Your public key has been saved in /builder/home/.ssh/google_compute_engine.pub.
+Step #1: The key fingerprint is:
+Step #1: SHA256:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX root@XXXXXXXXXX
+Step #1: The key's randomart image is:
+Step #1: +---[RSA 2048]----+
+Step #1: |          .+X .++|
+Step #1: |          .o.oo=+|
+Step #1: |          o o .=E|
+Step #1: |       . . =  +.+|
+Step #1: |      x S + .o =.|
+Step #1: |     * + . .. + =|
+Step #1: |    o O =    . o.|
+Step #1: |     X B         |
+Step #1: |   .x B .        |
+Step #1: +----[SHA256]-----+
+Step #1: Updating project ssh metadata...
+Step #1: ..............................................................................................................Updated [https://www.googleapis.com/compute/v1/projects/chetabahana].
+Step #1: .done.
+Step #1: Waiting for SSH key to propagate.
+Step #1: Warning: Permanently added 'compute.XXXXXXXXXXXX' (ECDSA) to the list of known hosts.
+```
 ==Referensi==
 * https://console.cloud.google.com/compute/metadata/sshKeys
 * https://cloud.google.com/compute/docs/instances/connecting-to-instance
