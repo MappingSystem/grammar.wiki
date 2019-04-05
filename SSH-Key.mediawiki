@@ -154,6 +154,20 @@ Step #1: .done.
 Step #1: Waiting for SSH key to propagate.
 Step #1: Warning: Permanently added 'compute.XXXX' (ECDSA) to the list of known hosts.
 ```
+
+===Solusi===
+* [[Consider exposing credentials via an environment variable that isn't $HOME|https://github.com/knative/build/issues/117#issuecomment-423998482]]
+
+```
+ // Git seems to ignore $HOME/.ssh and look in /root/.ssh for unknown reasons. 
+ // As a workaround, symlink /root/.ssh to where we expect the $HOME to land. 
+ // This means SSH auth only works for our built-in git support, and not 
+ // custom steps. 
+ err := os.Symlink("/builder/home/.ssh", "/root/.ssh") 
+ if err != nil { 
+ 	logger.Fatalf("Unexpected error creating symlink: %v", err) 
+ }
+```
 ==Referensi==
 * https://console.cloud.google.com/compute/metadata/sshKeys
 * https://cloud.google.com/compute/docs/instances/connecting-to-instance
