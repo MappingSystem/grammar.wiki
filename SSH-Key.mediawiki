@@ -168,6 +168,21 @@ Step #1: Warning: Permanently added 'compute.XXXX' (ECDSA) to the list of known 
  	logger.Fatalf("Unexpected error creating symlink: %v", err) 
  }
 ```
+
+===Script===
+
+```
+~$ cat .docker/init.sh
+ #!/bin/sh
+ if [ -d /home/chetabahana/.docker/backend ]; then
+        cd /home/chetabahana/.docker/backend && docker-compose down --volumes
+        cd .. && sudo rm -rf /home/chetabahana/.docker/backend
+ fi
+ gcloud source repos clone github_chetabahana_backend backend
+ cd /home/chetabahana/.docker/backend/scripts && chmod +x main.sh && ./main.sh
+ #EOF
+```
+
 ==Referensi==
 * https://console.cloud.google.com/compute/metadata/sshKeys
 * https://cloud.google.com/compute/docs/instances/connecting-to-instance
