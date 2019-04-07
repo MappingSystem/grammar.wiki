@@ -71,7 +71,7 @@ timeout: "1600s"
 ```
 
 
-====Via Gcloud Builder====
+====Via Gcloud Build====
 
 ```
 steps:
