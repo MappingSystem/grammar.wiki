@@ -55,8 +55,9 @@ $ gcloud builds submit --config cloudbuild.yaml .
 
 ```
 steps:
-- name: "gcr.io/cloud-builders/gcloud" #ref: https://cloud.google.com/cloud-build/docs/build-config
-  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", "--command", "cd ${_DOCKER_DIRECTORY} && echo '
+- name: "gcr.io/cloud-builders/gcloud"
+  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", 
+  "--command", "cd ${_DOCKER_DIRECTORY} && echo '
 #!/bin/sh\n
 if [ -d /home/chetabahana/.docker/backend ]; then\n
 \tcd /home/chetabahana/.docker/backend && docker-compose down --volumes\n
