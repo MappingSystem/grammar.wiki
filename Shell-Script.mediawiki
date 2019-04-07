@@ -30,7 +30,8 @@ CMD ["/init.sh"]
 ' > Dockerfile
 
 $ gcloud builds submit --tag gcr.io/[PROJECT_ID]/init .
-$ docker run gcr.io/[PROJECT_ID]/init
+$ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "backend"
+chetabahana@backend:~$ docker run gcr.io/[PROJECT_ID]/init
 
 ```
 
@@ -48,6 +49,8 @@ images:
 ' > cloudbuild.yaml
 
 $ gcloud builds submit --config cloudbuild.yaml .
+$ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "backend"
+chetabahana@backend:~$ docker run gcr.io/[PROJECT_ID]/init
 
 ```
 
