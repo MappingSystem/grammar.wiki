@@ -4,6 +4,13 @@ __TOC__
 
 
 ==Shell Script==
+
+===Cloud Build===
+* [[Biaya Cloud Build|https://cloud.google.com/cloud-build/pricing]]
+Biaya Cloud Build untuk build-menit yang dikonsumsi di atas ambang batas tertentu.
+
+
+
 ====Script====
 
 ```
@@ -16,10 +23,6 @@ __TOC__
  cd /home/chetabahana/.docker/backend/scripts && chmod +x main.sh && ./main.sh
 
 ```
-===Cloud Build===
-* [[Biaya Cloud Build|https://cloud.google.com/cloud-build/pricing]]
-Biaya Cloud Build untuk build-menit yang dikonsumsi di atas ambang batas tertentu.
-
 ====Dockerfile====
 * [[Quickstart for Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]
 ```
@@ -29,7 +32,7 @@ COPY init.sh /
 CMD ["/init.sh"]
 ```
 
-====Cloud Build====
+====cloudbuild.yaml====
 
 ````
 #gcloud builds submit --config cloudbuild.yaml .
