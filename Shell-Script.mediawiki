@@ -4,8 +4,19 @@ __TOC__
 
 ==Docker==
 * [[Quickstart for Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]
-===Pattern===
+===Script===
+```
+#!/bin/sh
+ if [ -d /home/chetabahana/.docker/backend ]; then
+ 	cd /home/chetabahana/.docker/backend && docker-compose down --volumes
+ 	cd .. && sudo rm -rf /home/chetabahana/.docker/backend
+ fi
+ gcloud source repos clone github_chetabahana_backend backend
+ cd /home/chetabahana/.docker/backend/scripts && chmod +x main.sh && ./main.sh
+ #EOF
+```
 
+===Pattern===
 ====Sed====
 * [[GNU sed|http://www.gnu.org/software/sed/]]
 * [[Sed pattern matching|https://unix.stackexchange.com/a/37369/158462]]
