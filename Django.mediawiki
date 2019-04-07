@@ -9,6 +9,8 @@ saleor/
         settings.py
         urls.py
         wsgi.py
+    static/
+    templates/
 ```
 ===Aplikasi===
 ```
@@ -28,6 +30,8 @@ saleor/
         settings.py
         urls.py
         wsgi.py
+    static/
+    templates/
 ```
 ===Handling===
 
