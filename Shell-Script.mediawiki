@@ -74,7 +74,7 @@ substitutions:
   _INSTANCE_NAME: backend # default value 
   _DOCKER_DIRECTORY: /home/chetabahana/.docker # default value
 
-timeout: "1800s"  
+timeout: "1600s"  
 
 ```
 
