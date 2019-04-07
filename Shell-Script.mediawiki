@@ -1,4 +1,4 @@
-Berikut ini kita akan ulas tentang Shell Script dan ''[[Regular expression|https://en.wikipedia.org/wiki/Regular_expression]]''
+Berikut ini kita akan ulas tentang otomatisasi Shell Script dengan ''[[Regular expression|https://en.wikipedia.org/wiki/Regular_expression]]''
 
 __TOC__
 
