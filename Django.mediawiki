@@ -1,4 +1,5 @@
 ==Arsitektur==
+https://docs.djangoproject.com/en/2.2/intro/tutorial01/
 ===Project===
 ```
 $ django-admin startproject saleor
