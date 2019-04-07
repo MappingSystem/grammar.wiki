@@ -32,6 +32,7 @@ saleor/
         wsgi.py
     static/
     templates/
+        products/
 ```
 ===Handling===
 
