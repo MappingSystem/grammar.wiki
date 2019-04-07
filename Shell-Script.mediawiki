@@ -14,6 +14,7 @@ Biaya Cloud Build untuk build-menit yang dikonsumsi di atas ambang batas tertent
 ====Script====
 
 ```
+$ echo `
 #!/bin/sh
  if [ -d /home/chetabahana/.docker/backend ]; then
  	cd /home/chetabahana/.docker/backend && docker-compose down --volumes
@@ -21,7 +22,9 @@ Biaya Cloud Build untuk build-menit yang dikonsumsi di atas ambang batas tertent
  fi
  gcloud source repos clone github_chetabahana_backend backend
  cd /home/chetabahana/.docker/backend/scripts && chmod +x main.sh && ./main.sh
+' > init.sh
 
+$ chmod +x init.sh
 ```
 ====Dockerfile====
 * [[Quickstart for Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]
