@@ -1,5 +1,9 @@
+Berikut ini kita akan ulas tentang shell script dan ''[[Regular expression|https://en.wikipedia.org/wiki/Regular_expression]]
+
+__TOC__
+
+
 ===Pattern===
-* ''[[Regular_expression|https://en.wikipedia.org/wiki/Regular_expression]]''
 * http://gilmation.com/articles/regexp-keeping-parts-of-a-pattern-in-sed/
 
 ====Sed====
