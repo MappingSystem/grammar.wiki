@@ -1,3 +1,7 @@
+==Handling==
+
+[[<img src=http://res.cloudinary.com/dyd911kmh/image/upload/f_auto,q_auto:best/v1536268058/basic-django_vgrgc9.png>|https://www.datacamp.com/community/tutorials/web-development-django]]
+
 ==Setelan==
 
 ===Lingkungan===
@@ -6,6 +10,8 @@ SCRIPT_NAME=/market
 MEDIA_URL=/market/media/
 STATIC_URL=/market/static/
 ```
+
+
 
 ==Non Root==
 * Article: Deploy Django on a [[subdirectory|https://masci.wordpress.com/2012/02/14/deploy-django-on-a-subdirectory-or-a-subpath-with-mod_python/]], or [[sub-path|https://docs.webfaction.com/software/django/config.html#mounting-a-django-application-on-a-subpath]]
