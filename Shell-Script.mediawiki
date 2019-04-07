@@ -1,7 +1,10 @@
-* How to [[escape a double quote inside double quotes|https://stackoverflow.com/questions/3834839/how-to-escape-a-double-quote-inside-double-quotes]]?
 ===Pattern===
-* https://unix.stackexchange.com/a/37369/158462
+* ''[[Regular_expression|https://en.wikipedia.org/wiki/Regular_expression]]''
 * http://gilmation.com/articles/regexp-keeping-parts-of-a-pattern-in-sed/
+
+====Sed====
+* [[GNU sed|http://www.gnu.org/software/sed/]]
+* [[Sed pattern matching|https://unix.stackexchange.com/a/37369/158462]]
 ```
 sed 's/ [ ]* / /g'
 \_/  | \____/ | |
@@ -26,7 +29,7 @@ The from part:
 \- boundary
 
 ```
-contoh
+Contoh 
 ```
 $ echo 'href="{{ grandchild.url }}"' | \
   sed 's|href="{{ grandchild.url }}"|href="/market{{ grandchild.url }}"|g'
@@ -37,3 +40,5 @@ $ echo 'href="{{ grandchild.url }}"' | \
 href="/market{{ grandchild.url }}"
 
 ```
+====Quote====
+* How to [[escape a double quote inside double quotes|https://stackoverflow.com/questions/3834839/how-to-escape-a-double-quote-inside-double-quotes]]?
