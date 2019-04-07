@@ -39,7 +39,7 @@ Cek bila ada seminar² yang berhubungan dengan pengetahuan yang Anda perlukan un
 Berikut kita akan bahas tentang [[cara pemasangan|https://cloud.google.com/docs/tutorials]] di Google Cloud Platform (GCP).
 
 ===Pemasangan Web===
-Untuk pemasangan Web baik halaman statis maupun dinamis bisa disimak di jenis ''[[Compute|https://cloud.google.com/products/compute/]]''. 
+Untuk [[pemasangan Web|https://cloud.google.com/solutions/web-serving-overview]] baik halaman statis maupun dinamis bisa disimak di jenis ''[[Compute|https://cloud.google.com/products/compute/]]''. 
 
 [[<img src=https://cloud.google.com/images/05_ContentMgmt_ArchDiagram.png>|https://cloud.google.com/solutions/web-serving-overview#building_content_management_systems]]
 Ada 3 jenis produk utama yaitu ''[[Google Application Engine (GAE)|https://cloud.google.com/appengine/]]'', kemudian ''[[Google Compute Engine (GCE)|https://cloud.google.com/compute/]]'', dan terakhir ''[[Google Kubernetes Engine (GKE)|https://cloud.google.com/kubernetes-engine/]]''.
