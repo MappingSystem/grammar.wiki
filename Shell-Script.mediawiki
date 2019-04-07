@@ -35,7 +35,7 @@ COPY init.sh /
 CMD ["/init.sh"]
 ```
 
-====Via cloudbuild.yaml====
+====Via Yaml File====
 
 ````
 #gcloud builds submit --config cloudbuild.yaml .
