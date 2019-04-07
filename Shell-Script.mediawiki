@@ -2,7 +2,8 @@ Berikut ini kita akan ulas tentang otomatisasi dalam [[Shell Script|https://en.w
 
 __TOC__
 
-
+==Docker==
+* [[Quickstart for Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]
 ===Pattern===
 
 ====Sed====
