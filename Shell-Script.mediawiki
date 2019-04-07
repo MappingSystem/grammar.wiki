@@ -2,9 +2,18 @@ Berikut ini kita akan ulas tentang otomatisasi dalam [[Shell Script|https://en.w
 
 __TOC__
 
-==Docker==
+
 * [[Quickstart for Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]
+==Shell Script==
+
+===Docker===
+```
+FROM alpine
+COPY init.sh /
+CMD ["/init.sh"]
+```
 ===Script===
+
 ```
 #!/bin/sh
  if [ -d /home/chetabahana/.docker/backend ]; then
@@ -16,6 +25,7 @@ __TOC__
  #EOF
 ```
 
+==Regular expression==
 ===Pattern===
 ====Sed====
 * [[GNU sed|http://www.gnu.org/software/sed/]]
