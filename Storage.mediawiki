@@ -201,12 +201,16 @@ def get_image(name, size=None, crop=False, secure_url=None):
         return img 
 ```
 ====JSON API====
+* [[Cloud Storage JSON API Overview|https://cloud.google.com/storage/docs/json_api/]]
+* [[Request Methods for the XML API|https://cloud.google.com/storage/docs/xml-api/reference-methods]] dan [[HTTP Headers |https://cloud.google.com/storage/docs/xml-api/reference-headers]
 ```
 curl -X GET \
     -H "Authorization: Bearer [OAUTH2_TOKEN]" \
     "https://www.googleapis.com/storage/v1/b/[BUCKET_NAME]/o/[OBJECT_NAME]"
 ```
 ====XML API====
+* [[XML API Overview|https://cloud.google.com/storage/docs/xml-api/overview]]
+* [[APIs Explorer|https://developers.google.com/apis-explorer/?hl=in#p/storage/v1/]] dan [[Console|https://console.cloud.google.com/apis/api/storage-api.googleapis.com/overview]
 ```
 curl -I HEAD \
     -H "Authorization: Bearer [OAUTH2_TOKEN]" \
