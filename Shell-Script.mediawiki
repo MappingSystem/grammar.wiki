@@ -4,15 +4,18 @@ __TOC__
 
 
 ==Shell Script==
+===Cloud Build===
+* [[Biaya Cloud Build|https://cloud.google.com/cloud-build/pricing]]
+Biaya Cloud Build untuk build-menit yang dikonsumsi di atas ambang batas tertentu.
 
-===Docker===
+====Docker====
 * [[Quickstart for Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]
 ```
 FROM alpine
 COPY init.sh /
 CMD ["/init.sh"]
 ```
-===Script===
+===\Script===\
 
 ```
 #!/bin/sh
