@@ -190,6 +190,8 @@ Per objek	—	–	-
 [[<img src=https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/images/sample.png>|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/app-engine-cloud-storage-sample]]
 
 ===Via API===
+* [[Viewing and Editing Object Metadata|https://cloud.google.com/storage/docs/viewing-editing-metadata#set-object-metadata-json]]
+====Python API====
 * [[Images Python API Overview|https://cloud.google.com/appengine/docs/standard/python/images/]]
 * [[Python get_serving_url() Examples|https://www.programcreek.com/python/example/100886/google.appengine.api.images.get_serving_url]]
 ```
@@ -197,6 +199,26 @@ def get_image(name, size=None, crop=False, secure_url=None):
         key = blobstore.create_gs_key("your GS dir/"+name)
         img = images.get_serving_url(key, size, crop, secure_url)
         return img 
+```
+====JSON API====
+```
+curl -X GET \
+    -H "Authorization: Bearer [OAUTH2_TOKEN]" \
+    "https://www.googleapis.com/storage/v1/b/[BUCKET_NAME]/o/[OBJECT_NAME]"
+```
+====XML API====
+```
+curl -I HEAD \
+    -H "Authorization: Bearer [OAUTH2_TOKEN]" \
+    "https://storage.googleapis.com/[BUCKET_NAME]/[OBJECT_NAME]"
+```
+
+===Via curl===
+
+```
+curl -X GET \
+    -H "Authorization: Bearer [OAUTH2_TOKEN]" \
+    "https://www.googleapis.com/storage/v1/b/[BUCKET_NAME]/o/[OBJECT_NAME]"
 ```
 ===Via gsutil===
 * [[Install gsutil|https://cloud.google.com/storage/docs/gsutil_install]]
