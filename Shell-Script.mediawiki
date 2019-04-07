@@ -3,9 +3,9 @@ Berikut ini kita akan ulas tentang otomatisasi dalam [[Shell Script|https://en.w
 __TOC__
 
 
-==Shell Script==
+==Otomatisasi==
 
-====Script====
+====Shell Script====
 
 ```
 $ echo `
