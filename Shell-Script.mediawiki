@@ -3,10 +3,10 @@ Berikut ini kita akan ulas tentang otomatisasi dalam [[Shell Script|https://en.w
 __TOC__
 
 
-* [[Quickstart for Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]
 ==Shell Script==
 
 ===Docker===
+* [[Quickstart for Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]
 ```
 FROM alpine
 COPY init.sh /
