@@ -61,7 +61,7 @@ gcloud app deploy --version=v1-4
 ==Database==
 
 ===Cloud SQL===
-
+* [[Cloud Deployment Options|https://github.com/mirumee/saleor/issues/2533#issuecomment-480592821]]
 Untuk jalankan Cloud SQL perlu Aktifkan ''[[Billing|https://console.cloud.google.com/project/_/settings]]'' dan ''[[SQL Admin API|https://console.cloud.google.com/flows/enableapi]]''
 
 ```bash
