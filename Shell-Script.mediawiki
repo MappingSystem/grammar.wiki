@@ -43,13 +43,10 @@ images:
 
 ```
 
-====Via Gcloud builder====
+====Via Gcloud Builder====
 
 ```
 steps:
-- name: "gcr.io/cloud-builders/gcloud" #ref: https://cloud.google.com/sdk/gcloud/reference/compute/instances/describe
-  args: ["compute", "instances", "describe", "backend", "--zone", "${_ZONE}"]
-
 - name: "gcr.io/cloud-builders/gcloud" #ref: https://cloud.google.com/cloud-build/docs/build-config
   args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", "--command", "cd ${_DOCKER_DIRECTORY} && echo '
 #!/bin/sh\n
@@ -71,7 +68,6 @@ substitutions:
 timeout: "1800s"  
 
 ```
-
 
 ==Regular expression==
 ===Pattern===
