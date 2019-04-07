@@ -1,4 +1,4 @@
-Berikut ini kita akan ulas tentang otomatisasi dalam ''[[Shell Script|https://en.wikipedia.org/wiki/Shell_script]] dengan ''[[Regular expression|https://en.wikipedia.org/wiki/Regular_expression]]''
+Berikut ini kita akan ulas tentang otomatisasi dalam [[Shell Script|https://en.wikipedia.org/wiki/Shell_script]] dengan ''[[Regular expression|https://en.wikipedia.org/wiki/Regular_expression]]''
 
 __TOC__
 
