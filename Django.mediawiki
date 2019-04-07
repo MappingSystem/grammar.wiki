@@ -1,5 +1,5 @@
 ==Request==
-===Aplikasi===
+===Project===
 ```
 $ django-admin startproject saleor
 saleor/
@@ -10,7 +10,7 @@ saleor/
         urls.py
         wsgi.py
 ```
-===Server===
+===Aplikasi===
 ```
 $ cd saleor 
 $ python manage.py runserver
