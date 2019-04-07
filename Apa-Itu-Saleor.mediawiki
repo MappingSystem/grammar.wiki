@@ -171,6 +171,8 @@ Contents:
 
 
 ==Pengembangan==
+** [[Releae Announcement|https://medium.com/saleor]]
+
 ===Etalase===
 Etalase PWA (Aplikasi Web Progresif) memungkinkan pengguna untuk menelusuri dan membeli produk di seluruh perangkat dan platform, memberikan pengalaman berbelanja yang menarik
 
