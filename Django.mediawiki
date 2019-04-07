@@ -38,7 +38,7 @@ saleor/
 
 [[<img src=http://res.cloudinary.com/dyd911kmh/image/upload/f_auto,q_auto:best/v1536268058/basic-django_vgrgc9.png>|https://www.datacamp.com/community/tutorials/web-development-django]]
 
-==Setelan==
+==Konfigurasi==
 
 ===Lingkungan===
 ```
