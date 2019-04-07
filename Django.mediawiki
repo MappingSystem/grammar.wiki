@@ -1,4 +1,34 @@
 ==Request==
+===Aplikasi===
+```
+$ django-admin startproject saleor
+saleor/
+    manage.py
+    saleor/
+        __init__.py
+        settings.py
+        urls.py
+        wsgi.py
+```
+===Server===
+```
+$ cd saleor 
+$ python manage.py runserver
+$ python manage.py startapp products
+saleor/
+    manage.py
+    saleor/
+        products/
+            migrations/
+                __init__.py
+            models.py
+            tests.py
+            views.py        
+        __init__.py
+        settings.py
+        urls.py
+        wsgi.py
+```
 ===Handling===
 
 [[<img src=http://res.cloudinary.com/dyd911kmh/image/upload/f_auto,q_auto:best/v1536268058/basic-django_vgrgc9.png>|https://www.datacamp.com/community/tutorials/web-development-django]]
