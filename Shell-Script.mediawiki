@@ -4,7 +4,6 @@ __TOC__
 
 
 ===Pattern===
-* http://gilmation.com/articles/regexp-keeping-parts-of-a-pattern-in-sed/
 
 ====Sed====
 * [[GNU sed|http://www.gnu.org/software/sed/]]
@@ -34,6 +33,8 @@ The from part:
 
 ```
 Contoh 
+* [[Simpel Tutorial|http://gilmation.com/articles/regexp-keeping-parts-of-a-pattern-in-sed/]]
+
 ```
 $ echo 'href="{{ grandchild.url }}"' | \
   sed 's|href="{{ grandchild.url }}"|href="/market{{ grandchild.url }}"|g'
