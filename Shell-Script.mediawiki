@@ -38,8 +38,8 @@ $ docker run gcr.io/[PROJECT_ID]/init
 * [[Biaya Cloud Build|https://cloud.google.com/cloud-build/pricing]]
 Biaya Cloud Build untuk build-menit yang dikonsumsi di atas ambang batas tertentu.
 
-````
-$ echo `
+```
+$ echo '
 steps:
 - name: 'gcr.io/cloud-builders/docker'
   args: [ 'build', '-t', 'gcr.io/$PROJECT_ID/init', '.' ]
@@ -48,7 +48,6 @@ images:
 ' > cloudbuild.yaml
 
 $ gcloud builds submit --config cloudbuild.yaml .
-
 
 ```
 
