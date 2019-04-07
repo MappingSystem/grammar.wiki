@@ -31,8 +31,7 @@ CMD ["/init.sh"]
 
 $ gcloud builds submit --tag gcr.io/[PROJECT_ID]/init .
 $ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "backend"
-chetabahana@backend:~$ docker run gcr.io/[PROJECT_ID]/init
-
+chetabahana@backend:~$ /home/chetabahana/.docker && docker run gcr.io/[PROJECT_ID]/init
 ```
 
 ====Via Cloud Build====
@@ -50,9 +49,27 @@ images:
 
 $ gcloud builds submit --config cloudbuild.yaml .
 $ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "backend"
-chetabahana@backend:~$ docker run gcr.io/[PROJECT_ID]/init
+chetabahana@backend:~$ /home/chetabahana/.docker && docker run gcr.io/[PROJECT_ID]/init
+```
+
+====Via Gcloud SSH====
 
 ```
+steps:
+- name: "gcr.io/cloud-builders/gcloud"
+  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", 
+  "--command", "cd ${_DOCKER_DIRECTORY} && docker run gcr.io/[PROJECT_ID]/init"]
+
+substitutions:
+  _ZONE: us-central1-c
+  _USER_NAME: chetabahana # default value
+  _INSTANCE_NAME: backend # default value 
+  _DOCKER_DIRECTORY: /home/chetabahana/.docker # default value
+
+timeout: "1600s"  
+
+```
+
 
 ====Via Gcloud Builder====
 
