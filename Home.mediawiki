@@ -27,6 +27,8 @@ Dengan teknologi ini maka kita dapat mengelola dan membagi suatu aplikasi di ber
 
 Sebenarnya teknologi ini sudah lama ada, namun baru menjadi hype ketika ''[[Apa Itu Docker|Docker]]'' memperkenalkan produk mereka kepada dunia.
 
+[[Apa Itu Docker|<img src=https://cdn-images-1.medium.com/max/1000/1*K_QSn5hR6vdyxaLJH_Wqgg.png>]]
+
 ===Kenapa Kubernetes===
 Dari semua [[jenis server|https://en.wikipedia.org/wiki/Server_(computing)]] yang disewakan ke publik maka jenis yang bisa kita tempatkan aplikasi yang sudah dikonfigurasi dalam kontainer adalah ''Cloud Computing''. Istilah populernya ''[[CLOUD|https://en.wikipedia.org/wiki/Cloud_computing]]''.
 
