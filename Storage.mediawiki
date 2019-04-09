@@ -9,7 +9,7 @@ Ini juga menyediakan cara bagi aplikasi untuk mengunggah dan mengunduh objek Pen
 
 Cloud Storage FUSE dapat dijalankan di mana saja dengan konektivitas ke Cloud Storage, termasuk Google Compute Engine VMs atau sistem lokal.
 
-Cloud Storage FUSE adalah alat sumber terbuka yang ditulis dalam Go dan di-host di GitHub dengan komunitas dan [[berbagai pengembang|https://github.com/search?q=gcsfuse]]. 
+Cloud Storage FUSE adalah alat sumber terbuka yang ditulis dalam Go di GitHub dengan komunitas dan [[berbagai pengembang|https://github.com/search?q=gcsfuse]]. 
 
 ===Instal===
 * Ubuntu and Debian ([[latest releases|https://github.com/GoogleCloudPlatform/gcsfuse/blob/master/docs/installing.md#ubuntu-and-debian-latest-releases]])
