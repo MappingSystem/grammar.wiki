@@ -249,8 +249,9 @@ handlers:
     Access-Control-Allow-Origin: http://mygame.appspot.com
   # ...
 ```
-Dukungan CORS
-
+====Dukungan CORS====
+* [[Cross Origin Resource Sharing|https://www.w3.org/TR/cors/]]
+* [[Panduan|https://cloud.google.com/storage/docs/cross-origin]], cara [[konfigurasi|https://cloud.google.com/storage/docs/configuring-cors]] dan setel [[bucket|https://cloud.google.com/storage/docs/xml-api/put-bucket-cors]]
 Salah satu penggunaan penting dari fitur ini adalah untuk mendukung <code>cross-origin resource sharing (CORS)</code>, seperti mengakses file yang di-host oleh aplikasi App Engine lainnya.
 
 Misalnya, Anda dapat memiliki aplikasi game <code>mygame.appspot.com</code> yang mengakses aset yang dihosting oleh <code>myassets.appspot.com</code>. 
