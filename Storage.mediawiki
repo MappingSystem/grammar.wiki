@@ -261,11 +261,11 @@ Namun, jika <code>mygame</code> mencoba membuat JavaScript <code>XMLHttpRequest<
 
 Ini adalah bagaimana Anda akan membuat file handler statis Anda mengembalikan nilai header respons yang diperlukan:
 
+[[<img src=https://cloud.google.com/storage/images/cors_config.png>|https://cloud.google.com/storage/docs/xml-api/put-bucket-cors]]
+
 ====Setel Bucket====
 * [[Panduan Request Methods|https://cloud.google.com/storage/docs/xml-api/reference-methods]]
 * [[HTTP Headers and Query String for cors|https://cloud.google.com/storage/docs/xml-api/reference-headers#cors]]
-
-[[<img src=https://cloud.google.com/storage/images/cors_config.png>|https://cloud.google.com/storage/docs/xml-api/put-bucket-cors]]
 
 Sample setelan untuk [[HTTP Method|https://cloud.google.com/storage/docs/xml-api/put-bucket#request-headers]]
 ```
