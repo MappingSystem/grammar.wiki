@@ -1,5 +1,14 @@
 [[<img src=https://cdn-images-1.medium.com/max/800/1*39XEUZgpoUUzahu7giTlAw.png>|https://medium.com/building-the-system/gunicorn-3-means-of-concurrency-efbb547674b7]]
 
+```
+instance_class: F2
+entrypoint: gunicorn -b :$PORT saleor.wsgi --timeout 120
+
+automatic_scaling:
+  max_instances: 1
+```
+
+
 https://gunicorn.org/
 
 https://pypi.org/project/gunicorn/
