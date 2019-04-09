@@ -11,7 +11,7 @@ automatic_scaling:
 ```
 
 ====Kasus====
-* [[Instance classes|https://cloud.google.com/appengine/docs/standard/#instance_classes]]
+* [[App Engine Standard - Instance classes|https://cloud.google.com/appengine/docs/standard/#instance_classes]]
 * [[App Engine Pricing - Standard environment instances|https://cloud.google.com/appengine/pricing#standard_instance_pricing]]
 ```
 2019-04-10 05:14:39.799 ICT
