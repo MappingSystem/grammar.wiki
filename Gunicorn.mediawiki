@@ -24,13 +24,11 @@ entrypoint: gunicorn -b :$PORT saleor.wsgi --timeout 120 --threads 2 --log-level
 
 [[<img src=https://chetabahana.github.io/images/google/jenis-skala-instance.png>|https://cloud.google.com/appengine/docs/standard/python3/how-instances-are-managed]]
 
-https://gunicorn.org/
+==''Referensi''==
 
-https://pypi.org/project/gunicorn/
-
-https://github.com/benoitc/gunicorn
-
-http://docs.gunicorn.org/en/stable/run.html
-
-http://rahmonov.me/posts/run-a-django-app-with-gunicorn-in-ubuntu-16-04/
+* https://gunicorn.org/
+* https://pypi.org/project/gunicorn/
+* https://github.com/benoitc/gunicorn
+* http://docs.gunicorn.org/en/stable/run.html
+* http://rahmonov.me/posts/run-a-django-app-with-gunicorn-in-ubuntu-16-04/
 
