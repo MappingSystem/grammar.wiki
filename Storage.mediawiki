@@ -5,7 +5,7 @@ __TOC__
 
 GcsFuse atau [[Cloud Storage FUSE|https://cloud.google.com/storage/docs/gcs-fuse]] adalah adaptor FUSE open source yang memungkinkan Anda untuk memasang bucket Cloud Storage sebagai sistem file di Linux atau sistem macOS. 
 
-Ini juga menyediakan cara bagi aplikasi untuk mengunggah dan mengunduh objek Penyimpanan Cloud menggunakan semantik sistem file standar atau via [[modul|https://pypi.org/project/fusepy/]] dan dapat dijalankan di mana saja baik dengan konektivitas ke Cloud Storage maupun via [[plug-in|https://github.com/lorenzleutgeb/docker-volume-gcs]].
+Sistem ini juga menyediakan cara bagi aplikasi untuk mengunggah dan mengunduh objek Penyimpanan Cloud menggunakan semantik sistem file standar atau via [[modul|https://pypi.org/project/fusepy/]] dan dapat dijalankan di mana saja baik dengan konektivitas ke Cloud Storage maupun via [[plug-in|https://github.com/lorenzleutgeb/docker-volume-gcs]].
 
 Cloud Storage FUSE adalah alat sumber terbuka di GitHub yang ditulis dalam Go oleh komunitas dan [[berbagai pengembang|https://github.com/search?q=gcsfuse]]. 
 
