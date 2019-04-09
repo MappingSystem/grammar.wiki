@@ -18,6 +18,10 @@ too much memory and was terminated. This is likely to cause a new process to be 
 the next request to your application. If you see this message frequently, you may have a 
 memory leak in your application or may be using an instance with insufficient memory. 
 Consider setting a larger instance class in app.yaml.
+
+2019-04-10 05:14:39.798 ICT
+Exceeded soft memory limit of 256 MB with 312 MB after servicing 88 requests total. 
+Consider setting a larger instance class in app.yaml.
 ```
 
 opsi
