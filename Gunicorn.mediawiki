@@ -10,6 +10,16 @@ automatic_scaling:
   max_instances: 1
 ```
 
+====Kasus====
+```
+2019-04-10 05:14:39.799 ICT
+While handling this request, the process that handled this request was found to be using 
+too much memory and was terminated. This is likely to cause a new process to be used for 
+the next request to your application. If you see this message frequently, you may have a 
+memory leak in your application or may be using an instance with insufficient memory. 
+Consider setting a larger instance class in app.yaml.
+```
+
 opsi
 ```
 entrypoint: gunicorn -b :$PORT saleor.wsgi --timeout 120 --threads 2 --log-level debug 
