@@ -56,9 +56,7 @@ images:
 artifacts: object (Artifacts)
 ```
 ===Official builders===
-* [[Official builders|https://github.com/GoogleCloudPlatform/cloud-builders]]
-
-Gambar tersedia di [[gcr.io/cloud-builders/|https://console.cloud.google.com/gcr/images/cloud-builders/GLOBAL]]:
+[[Official builders|https://github.com/GoogleCloudPlatform/cloud-builders]] tersedia di [[gcr.io/cloud-builders/|https://console.cloud.google.com/gcr/images/cloud-builders/GLOBAL]] meliputi:
 
 * bazel: https://bazel.io/
 * curl: https://curl.haxx.se/
@@ -69,13 +67,18 @@ Gambar tersedia di [[gcr.io/cloud-builders/|https://console.cloud.google.com/gcr
 * go: https://golang.org/cmd/go
 * gradle: https://gradle.org/
 * gsutil: https://cloud.google.com/storage/docs/gsutil
+* java: https://www.oracle.com/java/
+* javac: https://docs.oracle.com/javase/
 * kubectl: https://kubernetes.io/docs/user-guide/kubectl-overview/
 * metadata: 
 * mvn: https://maven.apache.org/
 * npm: https://docs.npmjs.com/
+* nodejs: https://nodejs.org/en/
 * wget: https://www.gnu.org/software/wget/
 * yarn: https://yarnpkg.com/
 
+===Community builders===
+Builders yang dikontribusikan oleh publik tersedia di [[Cloud Community repo|https://github.com/GoogleCloudPlatform/cloud-builders-community]] antara lain:
 ==Implementasi==
 
 ===Non Kontainer===
