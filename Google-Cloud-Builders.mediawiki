@@ -19,6 +19,14 @@ Google Cloud Build memungkinkan Anda membuat bangunan cepat, konsisten, dan anda
 
 ==Builders==
 * [[Building, testing, and deploying|https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts]]
+Berikan izin ke akun layanan Cloud Build Anda:
+```
+gcloud services enable compute.googleapis.com
+export PROJECT=$(gcloud info --format='value(config.project)')
+export MEMBER=$(gcloud projects describe $PROJECT --format 'value(projectNumber)')@cloudbuild.gserviceaccount.com
+gcloud projects add-iam-policy-binding $PROJECT --member=serviceAccount:$MEMBER --role='roles/compute.admin'
+gcloud projects add-iam-policy-binding $PROJECT --member=serviceAccount:$MEMBER --role='roles/iam.serviceAccountUser'
+```
 
 ===Konfigurasi===
 * ''[[Konfigurasi build|https://cloud.google.com/cloud-build/docs/build-config]]'' yg dapat ditrigger via ''[[manual|https://cloud.google.com/cloud-build/docs/running-builds/start-build-manually]]'' dan ''[[otomatis|https://cloud.google.com/cloud-build/docs/running-builds/automate-builds]]''.
@@ -79,6 +87,25 @@ artifacts: object (Artifacts)
 
 ===Community builders===
 Builders yang dikontribusikan oleh publik tersedia di [[Cloud Community repo|https://github.com/GoogleCloudPlatform/cloud-builders-community]] antara lain:
+
+* android: https://developer.android.com/studio/
+* ansible: https://docs.ansible.com/
+* composer: https://getcomposer.org/
+* docker-compose: https://docs.docker.com/compose/
+* firebase: https://firebase.google.com/docs/cli/
+* glide: https://glide.sh/
+* helm: https://helm.sh/docs/
+* hub: https://hub.github.com/
+* kaniko: https://github.com/GoogleContainerTools/kaniko
+* remote-builder: 
+[[<img src=https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/docs/arch.png|https://github.com/GoogleCloudPlatform/cloud-builders-community/tree/master/remote-builder]]
+* tar: https://linux.die.net/man/1/tar
+* pylint: https://www.pylint.org/
+* pylint: https://www.pylint.org/
+
+
+
+
 ==Implementasi==
 
 ===Non Kontainer===
