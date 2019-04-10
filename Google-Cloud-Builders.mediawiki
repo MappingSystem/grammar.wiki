@@ -18,7 +18,41 @@ Google Cloud Build memungkinkan Anda membuat bangunan cepat, konsisten, dan anda
 * Hak cipta dari create, view, source code diamankan oleh ''Google Cloud security''
 
 ==Implementasi==
-Lihat ''[[konfigurasi build|https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts]]'' yg dapat ditrigger via ''[[manual|https://cloud.google.com/cloud-build/docs/running-builds/start-build-manually]]'' dan ''[[otomatis|https://cloud.google.com/cloud-build/docs/running-builds/automate-builds]]''.
+* ''[[Konfigurasi build|https://cloud.google.com/cloud-build/docs/build-config]]'' yg dapat ditrigger via ''[[manual|https://cloud.google.com/cloud-build/docs/running-builds/start-build-manually]]'' dan ''[[otomatis|https://cloud.google.com/cloud-build/docs/running-builds/automate-builds]]''.
+* [[Building, testing, and deploying|https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts]]
+
+```
+steps:
+- name: string
+  args: [string, string, ...]
+  env: [string, string, ...]
+  dir: string
+  id: string
+  waitFor: string
+  entrypoint: string
+  secretEnv: string
+  volumes: object(Volume)
+  timeout: string (Duration format)
+- name: string
+  ...
+- name: string
+  ...
+timeout: string (Duration format)
+logsBucket: string
+options:
+ sourceProvenanceHash: enum(HashType)
+ machineType: enum(MachineType)
+ diskSizeGb: string (int64 format)
+ substitutionOption: enum(SubstitutionOption)
+ logStreamingOption: enum(LogStreamingOption)
+ logging: enum(LoggingMode)
+substitutions: map (key: string, value: string)
+tags: [string, string, ...]
+secrets: object(Secret)
+images:
+- [string, string, ...]
+artifacts: object (Artifacts)
+```
 
 ===Non Kontainer===
 Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi ''[[non build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''.
