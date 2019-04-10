@@ -63,7 +63,7 @@ images:
 - [string, string, ...]
 artifacts: object (Artifacts)
 ```
-===Official builders===
+===Official Builders===
 [[Official builders|https://github.com/GoogleCloudPlatform/cloud-builders]] tersedia di [[gcr.io/cloud-builders/|https://console.cloud.google.com/gcr/images/cloud-builders/GLOBAL]] meliputi:
 
 * bazel: https://bazel.io/
@@ -85,7 +85,7 @@ artifacts: object (Artifacts)
 * wget: https://www.gnu.org/software/wget/
 * yarn: https://yarnpkg.com/
 
-===Community builders===
+===Community Builders===
 Builders yang dikontribusikan oleh publik tersedia di [[Cloud Community repo|https://github.com/GoogleCloudPlatform/cloud-builders-community]] antara lain:
 
 * android: https://developer.android.com/studio/
@@ -101,7 +101,7 @@ Builders yang dikontribusikan oleh publik tersedia di [[Cloud Community repo|htt
 * tar: https://linux.die.net/man/1/tar
 * traceroute: https://packages.debian.org/jessie/traceroute
 
-===SSH Remote-builder===
+===SSH Remote-Builder===
 Beberapa beban kerja integrasi berkelanjutan membutuhkan jenis pembangun khusus. Anda mungkin memerlukan hal-hal seperti:
 
 * Mesin CPU / Memori tinggi
