@@ -17,7 +17,7 @@ Google Cloud Build memungkinkan Anda membuat bangunan cepat, konsisten, dan anda
 * ''[[Kontrol via API|https://cloud.google.com/cloud-build/docs/api/reference/rest/]]'' atas langkah-langkah kustom membangun, menguji, dan menggunakan. 
 * Hak cipta dari create, view, source code diamankan oleh ''Google Cloud security''
 
-==Aplikasi==
+==Builders==
 * [[Building, testing, and deploying|https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts]]
 
 ===Konfigurasi===
