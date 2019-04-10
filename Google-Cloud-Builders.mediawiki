@@ -98,7 +98,7 @@ Builders yang dikontribusikan oleh publik tersedia di [[Cloud Community repo|htt
 * hub: https://hub.github.com/
 * kaniko: https://github.com/GoogleContainerTools/kaniko
 * remote-builder: 
-[[<img src=https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/docs/arch.png|https://github.com/GoogleCloudPlatform/cloud-builders-community/tree/master/remote-builder]]
+[[<img src=https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/docs/arch.png>|https://github.com/GoogleCloudPlatform/cloud-builders-community/tree/master/remote-builder]]
 * tar: https://linux.die.net/man/1/tar
 * pylint: https://www.pylint.org/
 * pylint: https://www.pylint.org/
@@ -141,7 +141,7 @@ Secara umum GitHub tidak sediakan fasilitas untuk update otomatis ke upstream. K
 
 Sejauh ini cara yang paling mungkin sesuai diskusi di ''[[stackoverflow|https://stackoverflow.com/a/38802129/4058484]]'' adalah via ''[[backstroke|https://github.com/1egoman/backstroke]]'' di input sebagai url payload untuk Webhook.
 
-[[<img src=https://i.stack.imgur.com/gKtEX.png|https://stackoverflow.com/a/38171158/4058484]]
+[[<img src=https://i.stack.imgur.com/gKtEX.png>|https://stackoverflow.com/a/38171158/4058484]]
 
 ===Subscribe===
 Subscibe dengan GMail. 
