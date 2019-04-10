@@ -112,7 +112,7 @@ Beberapa beban kerja integrasi berkelanjutan membutuhkan jenis pembangun khusus.
 * Pre-emptibility
 
 Dalam kasus ini, Anda dapat memanfaatkan Pembuat Kontainer untuk memicu bangunan Anda dan mengelola alur kerjanya tetapi menjalankan langkah-langkah pembangunan yang sebenarnya pada sebuah instance dengan konfigurasi persis yang Anda butuhkan.
-<br><br>
+[[<img src=https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/docs/arch.png>|https://github.com/GoogleCloudPlatform/cloud-builders-community/tree/master/remote-builder]]
 Bagaimana?<br>
 Saat menggunakan gambar pembuat jarak jauh, hal berikut akan terjadi:<br>
 <br>
@@ -122,7 +122,6 @@ Saat menggunakan gambar pembuat jarak jauh, hal berikut akan terjadi:<br>
 * Perintah Anda akan dijalankan di dalam Workspace instance itu
 * Workspace akan disalin kembali ke ruang kerja Container Builder Anda
 
-[[<img src=https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/docs/arch.png>|https://github.com/GoogleCloudPlatform/cloud-builders-community/tree/master/remote-builder]]
 
 ==Implementasi==
 
