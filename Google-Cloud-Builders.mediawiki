@@ -97,14 +97,11 @@ Builders yang dikontribusikan oleh publik tersedia di [[Cloud Community repo|htt
 * helm: https://helm.sh/docs/
 * hub: https://hub.github.com/
 * kaniko: https://github.com/GoogleContainerTools/kaniko
+* pylint: https://www.pylint.org/
 * remote-builder: 
 [[<img src=https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/docs/arch.png>|https://github.com/GoogleCloudPlatform/cloud-builders-community/tree/master/remote-builder]]
 * tar: https://linux.die.net/man/1/tar
-* pylint: https://www.pylint.org/
-* pylint: https://www.pylint.org/
-
-
-
+* traceroute: https://packages.debian.org/jessie/traceroute
 
 ==Implementasi==
 
