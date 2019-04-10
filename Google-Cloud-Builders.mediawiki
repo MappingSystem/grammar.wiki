@@ -114,7 +114,7 @@ Beberapa beban kerja integrasi berkelanjutan membutuhkan jenis pembangun khusus.
 Dalam kasus ini, Anda dapat memanfaatkan Pembuat Kontainer untuk memicu bangunan Anda dan mengelola alur kerjanya tetapi menjalankan langkah-langkah pembangunan yang sebenarnya pada sebuah instance dengan konfigurasi persis yang Anda butuhkan.
 [[<img src=https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/docs/arch.png>|https://github.com/GoogleCloudPlatform/cloud-builders-community/tree/master/remote-builder]]<br>
 Bagaimana caranya?<br>
-Saat menggunakan builder, [[Kunci SSH sementara|https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/run-builder.sh]] akan dibuat di Workspace Builder Anda:
+Saat menggunakan builder, [[Kunci SSH sementara|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/SSH-Key#buat-baru]] akan [[dibuat di Workspace|https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/run-builder.sh]] Builder Anda:
 ```
 KEYNAME=builder-key
 # TODO Need to be able to detect whether a ssh key was already created
