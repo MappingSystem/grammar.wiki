@@ -101,7 +101,7 @@ Builders yang dikontribusikan oleh publik tersedia di [[Cloud Community repo|htt
 * tar: https://linux.die.net/man/1/tar
 * traceroute: https://packages.debian.org/jessie/traceroute
 
-==Remote-builder==
+===Remote-builder===
 [[<img src=https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/docs/arch.png>|https://github.com/GoogleCloudPlatform/cloud-builders-community/tree/master/remote-builder]]
 
 ==Implementasi==
