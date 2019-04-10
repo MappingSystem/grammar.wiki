@@ -58,7 +58,27 @@ artifacts: object (Artifacts)
 Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi ''[[non build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''.
 
 ===Pre Shell Script===
+* [[Official builders|https://github.com/GoogleCloudPlatform/cloud-builders]]
+
 Opsi ini kita ambil untuk ''[[Aplikasi Mobile|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Mobile]]'' via npm. ''[[Build di shell|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' sebelum deploy.
+
+
+* bazel: runs the bazel tool
+* curl: runs the curl tool
+* docker: runs the docker tool
+* dotnet: run the dotnet tool
+* gcloud: runs the gcloud tool
+* git: runs the git tool
+* go: runs the go tool
+* gradle: runs the gradle tool
+* gsutil: runs the gsutil tool
+* kubectl: runs the kubectl tool
+* mvn: runs the maven tool
+* npm: runs the npm tool
+* wget: runs the wget tool
+* yarn: runs the yarn tool
+
+
 
 ```bash
 steps:
