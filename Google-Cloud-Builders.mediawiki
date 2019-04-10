@@ -20,7 +20,7 @@ Google Cloud Build memungkinkan Anda membuat bangunan cepat, konsisten, dan anda
 ==Implementasi==
 * ''[[Konfigurasi build|https://cloud.google.com/cloud-build/docs/build-config]]'' yg dapat ditrigger via ''[[manual|https://cloud.google.com/cloud-build/docs/running-builds/start-build-manually]]'' dan ''[[otomatis|https://cloud.google.com/cloud-build/docs/running-builds/automate-builds]]''.
 * [[Building, testing, and deploying|https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts]]
-
+===Konfigurasi===
 ```
 steps:
 - name: string
