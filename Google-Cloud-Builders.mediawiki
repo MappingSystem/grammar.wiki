@@ -102,6 +102,26 @@ Builders yang dikontribusikan oleh publik tersedia di [[Cloud Community repo|htt
 * traceroute: https://packages.debian.org/jessie/traceroute
 
 ===Remote-builder===
+Beberapa beban kerja integrasi berkelanjutan membutuhkan jenis pembangun khusus. Anda mungkin memerlukan hal-hal seperti:
+
+* Mesin CPU / Memori tinggi
+* Gambar khusus
+* GPU terpasang
+* Disk cepat atau besar
+* Mesin dalam jaringan tertentu
+* Pre-emptibility
+
+Dalam kasus ini, Anda dapat memanfaatkan Pembuat Kontainer untuk memicu bangunan Anda dan mengelola alur kerjanya tetapi menjalankan langkah-langkah pembangunan yang sebenarnya pada sebuah instance dengan konfigurasi persis yang Anda butuhkan.
+
+Bagaimana?
+Saat menggunakan gambar pembuat jarak jauh, hal berikut akan terjadi:
+
+* Kunci SSH sementara akan dibuat di ruang kerja Container Builder Anda
+* Sebuah instance akan diluncurkan dengan flag yang Anda konfigurasikan
+* Workspace akan disalin ke instance jarak jauh
+* Perintah Anda akan dijalankan di dalam Workspace instance itu
+* Workspace akan disalin kembali ke ruang kerja Container Builder Anda
+
 [[<img src=https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/docs/arch.png>|https://github.com/GoogleCloudPlatform/cloud-builders-community/tree/master/remote-builder]]
 
 ==Implementasi==
