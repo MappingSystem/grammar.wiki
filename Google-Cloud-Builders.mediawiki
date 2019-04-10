@@ -1,6 +1,6 @@
 __TOC__
 
-==Fiture Builder==
+==Fiture==
 Google Cloud Build memungkinkan Anda membuat bangunan cepat, konsisten, dan andal di semua bahasa pemrograman secara otomatis dalam membuat kontainer atau artefak non-kontainer. 
 
 ===Keistimewaan===
@@ -17,7 +17,9 @@ Google Cloud Build memungkinkan Anda membuat bangunan cepat, konsisten, dan anda
 * ''[[Kontrol via API|https://cloud.google.com/cloud-build/docs/api/reference/rest/]]'' atas langkah-langkah kustom membangun, menguji, dan menggunakan. 
 * Hak cipta dari create, view, source code diamankan oleh ''Google Cloud security''
 
-==Implementasi==
+==Aplikasi==
+
+
 * ''[[Konfigurasi build|https://cloud.google.com/cloud-build/docs/build-config]]'' yg dapat ditrigger via ''[[manual|https://cloud.google.com/cloud-build/docs/running-builds/start-build-manually]]'' dan ''[[otomatis|https://cloud.google.com/cloud-build/docs/running-builds/automate-builds]]''.
 * [[Building, testing, and deploying|https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts]]
 ===Konfigurasi===
@@ -53,11 +55,7 @@ images:
 - [string, string, ...]
 artifacts: object (Artifacts)
 ```
-
-===Non Kontainer===
-Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi ''[[non build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''.
-
-===Pre Shell Script===
+===Official builders===
 * [[Official builders|https://github.com/GoogleCloudPlatform/cloud-builders]]
 
 Opsi ini kita ambil untuk ''[[Aplikasi Mobile|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Mobile]]'' via npm. ''[[Build di shell|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' sebelum deploy.
@@ -78,7 +76,12 @@ Opsi ini kita ambil untuk ''[[Aplikasi Mobile|https://github.com/MarketLeader/Tu
 * wget: runs the wget tool
 * yarn: runs the yarn tool
 
+==Implementasi==
 
+===Non Kontainer===
+Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi ''[[non build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''.
+
+===Pre Shell Script===
 
 ```bash
 steps:
