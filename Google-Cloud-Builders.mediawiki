@@ -58,23 +58,23 @@ artifacts: object (Artifacts)
 ===Official builders===
 * [[Official builders|https://github.com/GoogleCloudPlatform/cloud-builders]]
 
-Opsi ini kita ambil untuk ''[[Aplikasi Mobile|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Mobile]]'' via npm. ''[[Build di shell|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' sebelum deploy.
+Gambar tersedia di [[gcr.io/cloud-builders|/https://console.cloud.google.com/gcr/images/cloud-builders/GLOBAL]] ... dan termasuk:
 
-
-* bazel: runs the bazel tool
-* curl: runs the curl tool
-* docker: runs the docker tool
-* dotnet: run the dotnet tool
-* gcloud: runs the gcloud tool
-* git: runs the git tool
-* go: runs the go tool
-* gradle: runs the gradle tool
-* gsutil: runs the gsutil tool
-* kubectl: runs the kubectl tool
-* mvn: runs the maven tool
-* npm: runs the npm tool
-* wget: runs the wget tool
-* yarn: runs the yarn tool
+* bazel: https://bazel.io/
+* curl: https://curl.haxx.se/
+* docker: https://docker.com/
+* dotnet: https://docs.microsoft.com/dotnet/core/tools/
+* gcloud: https://cloud.google.com/sdk/gcloud/
+* git: https://git-scm.com/
+* go: https://golang.org/cmd/go
+* gradle: https://gradle.org/
+* gsutil: https://cloud.google.com/storage/docs/gsutil
+* kubectl: https://kubernetes.io/docs/user-guide/kubectl-overview/
+* metadata: 
+* mvn: https://maven.apache.org/
+* npm: https://docs.npmjs.com/
+* wget: https://www.gnu.org/software/wget/
+* yarn: https://yarnpkg.com/
 
 ==Implementasi==
 
@@ -82,6 +82,8 @@ Opsi ini kita ambil untuk ''[[Aplikasi Mobile|https://github.com/MarketLeader/Tu
 Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi ''[[non build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''.
 
 ===Pre Shell Script===
+Opsi ini kita ambil untuk ''[[Aplikasi Mobile|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Mobile]]'' via npm. ''[[Build di shell|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' sebelum deploy.
+
 
 ```bash
 steps:
