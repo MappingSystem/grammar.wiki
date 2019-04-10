@@ -102,7 +102,7 @@ Builders yang dikontribusikan oleh publik tersedia di [[Cloud Community repo|htt
 * traceroute: https://packages.debian.org/jessie/traceroute
 
 ===SSH Remote-Builder===
-Beberapa beban kerja integrasi berkelanjutan membutuhkan jenis pembangun khusus. Anda mungkin memerlukan hal-hal seperti:
+[[Remote-Builder|https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder]] ini adalah salah satu kontribusi ke [[Google-Cloud-Builders#Community-Builders|Community Builders]] sebagai alternatif solusi menangani beberapa beban kerja integrasi berkelanjutan yang membutuhkan jenis pembangun khusus bagi Anda yang mungkin memerlukan hal-hal seperti:
 
 * Mesin CPU / Memori tinggi
 * Gambar khusus
