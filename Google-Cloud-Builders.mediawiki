@@ -58,7 +58,7 @@ artifacts: object (Artifacts)
 ===Official builders===
 * [[Official builders|https://github.com/GoogleCloudPlatform/cloud-builders]]
 
-Gambar tersedia di [[gcr.io/cloud-builders|/https://console.cloud.google.com/gcr/images/cloud-builders/GLOBAL]] ... dan termasuk:
+Gambar tersedia di [[gcr.io/cloud-builders/|https://console.cloud.google.com/gcr/images/cloud-builders/GLOBAL]]:
 
 * bazel: https://bazel.io/
 * curl: https://curl.haxx.se/
