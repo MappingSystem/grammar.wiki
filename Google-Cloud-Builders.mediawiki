@@ -101,7 +101,7 @@ Builders yang dikontribusikan oleh publik tersedia di [[Cloud Community repo|htt
 * tar: https://linux.die.net/man/1/tar
 * traceroute: https://packages.debian.org/jessie/traceroute
 
-===Remote-builder===
+===SSH Remote-builder===
 Beberapa beban kerja integrasi berkelanjutan membutuhkan jenis pembangun khusus. Anda mungkin memerlukan hal-hal seperti:
 
 * Mesin CPU / Memori tinggi
