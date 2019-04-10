@@ -116,7 +116,7 @@ Dalam kasus ini, Anda dapat memanfaatkan Pembuat Kontainer untuk memicu bangunan
 Bagaimana caranya?<br>
 Saat menggunakan gambar pembuat jarak jauh, hal berikut akan terjadi:<br>
 <br>
-* Kunci SSH sementara akan dibuat di ruang kerja Container Builder Anda
+* [[Kunci SSH sementara|https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/run-builder.sh]] akan dibuat di ruang kerja Container Builder Anda
 * Sebuah instance akan diluncurkan dengan flag yang Anda konfigurasikan
 * Workspace akan disalin ke instance jarak jauh
 * Perintah Anda akan dijalankan di dalam Workspace instance itu
