@@ -110,7 +110,7 @@ Beberapa beban kerja integrasi berkelanjutan membutuhkan jenis pembangun khusus.
 * Disk cepat atau besar
 * Mesin dalam jaringan tertentu
 * Pre-emptibility
-<br>
+
 Dalam kasus ini, Anda dapat memanfaatkan Pembuat Kontainer untuk memicu bangunan Anda dan mengelola alur kerjanya tetapi menjalankan langkah-langkah pembangunan yang sebenarnya pada sebuah instance dengan konfigurasi persis yang Anda butuhkan.
 <br><br>
 Bagaimana?<br>
