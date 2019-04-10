@@ -112,8 +112,8 @@ Beberapa beban kerja integrasi berkelanjutan membutuhkan jenis pembangun khusus.
 * Pre-emptibility
 
 Dalam kasus ini, Anda dapat memanfaatkan Pembuat Kontainer untuk memicu bangunan Anda dan mengelola alur kerjanya tetapi menjalankan langkah-langkah pembangunan yang sebenarnya pada sebuah instance dengan konfigurasi persis yang Anda butuhkan.
-[[<img src=https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/docs/arch.png>|https://github.com/GoogleCloudPlatform/cloud-builders-community/tree/master/remote-builder]]
-Bagaimana?<br>
+[[<img src=https://github.com/GoogleCloudPlatform/cloud-builders-community/blob/master/remote-builder/docs/arch.png>|https://github.com/GoogleCloudPlatform/cloud-builders-community/tree/master/remote-builder]]<br>
+Bagaimana caranya?<br>
 Saat menggunakan gambar pembuat jarak jauh, hal berikut akan terjadi:<br>
 <br>
 * Kunci SSH sementara akan dibuat di ruang kerja Container Builder Anda
