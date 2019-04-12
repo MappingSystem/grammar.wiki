@@ -150,31 +150,28 @@ Step #1: /home/chetabahana
 Finished Step #1
 Starting Step #2
 Step #2: Already have image (with digest): gcr.io/cloud-builders/gsutil
-Step #2: Copying file:///builder/home/.ssh/google_compute_known_hosts 
-[Content-Type=application/octet-stream]...
+Step #2: Copying file:///builder/home/.ssh/google_compute_known_hosts \
+         [Content-Type=application/octet-stream]...
 Step #2: / [0 files][    0.0 B/  222.0 B]                                                
-/ [1 files][  222.0 B/  222.0 B]                                                
-Created: gs://appspot.chetabahana.com/builder/home/google_compute_known_hosts\
-#1555081734527141
+         / [1 files][  222.0 B/  222.0 B]                                                
+         Created: gs://appspot.chetabahana.com/builder/home/.ssh/
+         google_compute_known_hosts#1555082519040128
 Step #2: Copying file:///builder/home/.ssh/google_compute_engine \
-[Content-Type=application/octet-stream]...
+         [Content-Type=application/octet-stream]...
 Step #2: / [1 files][  222.0 B/  1.9 KiB]                                                
-/ [2 files][  1.9 KiB/  1.9 KiB]                                                
-Created: gs://appspot.chetabahana.com/builder/home/google_compute_engine\
-#1555081734738398
-Step #2: Copying file:///builder/home/.ssh/google_compute_engine.pub \
-[Content-Type=application/octet-stream]...
-Step #2: / [2 files][  1.9 KiB/  2.2 KiB]                                                
-/ [3 files][  2.2 KiB/  2.2 KiB]                                                
--
-Created: gs://appspot.chetabahana.com/builder/home/google_compute_engine.pub\
-#1555081734948124
-Step #2: 
+         / [2 files][  1.9 KiB/  1.9 KiB]                                                
+         Created: gs://appspot.chetabahana.com/builder/home/.ssh/
+         google_compute_engine#1555082519405651
+Step #2: Copying file:///builder/home/.ssh/google_compute_engine.pub 
+         [Content-Type=application/octet-stream]...
+Step #2: - [2 files][  1.9 KiB/  2.2 KiB]                                                
+         - [3 files][  2.2 KiB/  2.2 KiB]                                                
+         Created: gs://appspot.chetabahana.com/builder/home/.ssh/
+         google_compute_engine.pub#1555082519727233
 Step #2: Operation completed over 3 objects/2.2 KiB.                                      
 Finished Step #2
 PUSH
-DONE
-```
+DONE```
 
 ===Exposing===
 * [[Consider exposing credentials via an environment variable that isn't $HOME|https://github.com/knative/build/issues/117#issuecomment-423998482]]
