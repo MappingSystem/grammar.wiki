@@ -94,8 +94,15 @@ interact
 
 run expect
 ```
-expect ~/.ssh/agent
-ssh-add -l
+$ expect ~/.ssh/agent
+Agent pid 5516
+spawn ssh-add /home/chetabahana/.ssh/id_rsa
+Step #1: Enter passphrase for /home/chetabahana/.ssh/id_rsa: 
+
+$ ssh-add -l
+Step #1: Identity added: /home/chetabahana/.ssh/id_rsa (/home/chetabahana/.ssh/id_rsa)
+SHA256:xefGz0.../wmtCvyIVLdqNtJOGX..... /home/chetabahana/.ssh/id_rsa (RSA)
+
 ```
 ====Issue====
 Jika masih belum bisa koneksi coba langkah berikut
