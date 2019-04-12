@@ -81,6 +81,22 @@ Hi chetabahana! You've successfully authenticated,
 
 ```
 
+====Expect====
+~/.ssh/agent
+```
+#!/usr/bin/expect -f
+spawn ssh-add /home/chetabahana/.ssh/id_rsa
+expect "Enter passphrase for /home/chetabahana/.ssh/id_rsa:"
+send "[passphrase]\n";
+expect "Identity added: /home/chetabahana/.ssh/id_rsa (/home/chetabahana/.ssh/id_rsa)"
+interact
+```
+
+run expect
+```
+expect ~/.ssh/agent
+ssh-add -l
+```
 ====Issue====
 Jika masih belum bisa koneksi coba langkah berikut
 
