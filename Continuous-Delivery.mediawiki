@@ -25,7 +25,7 @@ DIGEST        TAGS    TIMESTAMP
 7d6ce698cce2  latest  2019-04-12T14:13:16
 ```
 
-Opsi dengan awk and xargs
+Opsi dengan [[awk and xargs|https://stackoverflow.com/a/49409298/4058484]]
 ```
 gcloud container images list-tags gcr.io/${PROJECT_ID/${IMAGE} --filter='-tags:*' --format='get(digest)' --limit=unlimited | awk '{print "gcr.io/${PROJECT_ID}/${IMAGE}@" $1}' | xargs gcloud container images delete --quiet
 ```
