@@ -254,8 +254,8 @@ $ gsutil cp --help
                   atribut hanya akan ditetapkan jika objek sumber diunggah
                   dengan bendera ini diaktifkan.
 
-                  Pada Windows, flag ini hanya akan mengatur dan mengembalikan waktu akses 
-                  dan modifikasi. Ini karena Windows tidak memiliki
+                  Pada Windows, flag ini hanya akan mengatur dan mengembalikan waktu 
+                  akses dan modifikasi. Ini karena Windows tidak memiliki
                   Gagasan POSIX uid / gid / mode.
 
 -R, -r Opsi -R dan -r identik. 
