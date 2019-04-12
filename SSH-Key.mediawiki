@@ -96,14 +96,16 @@ Jika masih belum bisa koneksi coba langkah berikut
 cloudbuild.yaml
 ```
 - name: "gcr.io/cloud-builders/gcloud" #ref: https://cloud.google.com/cloud-build/docs/build-config
-  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", "--command", "df -h"]
+  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", 
+  "--command", "pwd"]
 
 - name: 'gcr.io/cloud-builders/gsutil'
-  args: ['cp', '-r', '/builder/home/.ssh', 'gs://appspot.chetabahana.com/builder/home']
+  args: ['cp', '-rv', '/builder/home/.ssh', 'gs://appspot.chetabahana.com/builder/home']
 
 substitutions:
   _ZONE: us-central1-c
   _USER_NAME: chetabahana # default value
+  _BUCKET_NAME: appspot.chetabahana.com 
   _INSTANCE_NAME: backend # default value 
   _DOCKER_DIRECTORY: /home/chetabahana/.docker # default value
 ```
@@ -144,6 +146,34 @@ Step #1: .......................................................................
 Step #1: .done.
 Step #1: Waiting for SSH key to propagate.
 Step #1: Warning: Permanently added 'compute.XXXX' (ECDSA) to the list of known hosts.
+Step #1: /home/chetabahana
+Finished Step #1
+Starting Step #2
+Step #2: Already have image (with digest): gcr.io/cloud-builders/gsutil
+Step #2: Copying file:///builder/home/.ssh/google_compute_known_hosts 
+[Content-Type=application/octet-stream]...
+Step #2: / [0 files][    0.0 B/  222.0 B]                                                
+/ [1 files][  222.0 B/  222.0 B]                                                
+Created: gs://appspot.chetabahana.com/builder/home/google_compute_known_hosts\
+#1555081734527141
+Step #2: Copying file:///builder/home/.ssh/google_compute_engine \
+[Content-Type=application/octet-stream]...
+Step #2: / [1 files][  222.0 B/  1.9 KiB]                                                
+/ [2 files][  1.9 KiB/  1.9 KiB]                                                
+Created: gs://appspot.chetabahana.com/builder/home/google_compute_engine\
+#1555081734738398
+Step #2: Copying file:///builder/home/.ssh/google_compute_engine.pub \
+[Content-Type=application/octet-stream]...
+Step #2: / [2 files][  1.9 KiB/  2.2 KiB]                                                
+/ [3 files][  2.2 KiB/  2.2 KiB]                                                
+-
+Created: gs://appspot.chetabahana.com/builder/home/google_compute_engine.pub\
+#1555081734948124
+Step #2: 
+Step #2: Operation completed over 3 objects/2.2 KiB.                                      
+Finished Step #2
+PUSH
+DONE
 ```
 
 ===Exposing===
