@@ -1,8 +1,9 @@
 ==GitHub==
-===Cek Remote===
+===SSH Key===
+====Cek Remote====
 Lihat [[daftar key di GitHub|https://github.com/settings/keys]]
 
-===Cek Local===
+====Cek Local====
 Lihat [[daftar key di local PC|https://help.github.com/en/articles/checking-for-existing-ssh-keys]]
 ```
 $ ls -al ~/.ssh
@@ -16,7 +17,7 @@ Jika tidak ditemukan coba cek dengan
 ```
 $ ssh -vT git@github.com
 ```
-===Buat Baru===
+====Buat Baru====
 Jika tidak ditemukan maka [[buat baru|https://help.github.com/en/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent]]
 ```
 $ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
@@ -62,7 +63,7 @@ Hi chetabahana! You've successfully authenticated, ......
 
 ```
 
-===Agent===
+====Agent====
 Anda dapat mengamankan kunci SSH dan mengkonfigurasi SSH Agent otentikasi sehingga Anda tidak perlu memasukkan kembali passphrase Anda setiap kali menggunakan kunci SSH.
 
 * Jika Anda pakai [[GitHub Desktop|https://desktop.github.com/]] tidak perlu langkah ini, agent akan start otomatis.
@@ -80,7 +81,7 @@ Hi chetabahana! You've successfully authenticated,
 
 ```
 
-===Issue===
+====Issue====
 Jika masih belum bisa koneksi coba langkah berikut
 
 * Buka Control Panel dari menu Start
