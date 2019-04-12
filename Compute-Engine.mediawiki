@@ -204,7 +204,7 @@ PORT     STATE  SERVICE
 ===Login Ssh===
 Jika sudah bisa login via ssh, akan tertulis Welcome seperti berikut ini:
 ```bash
-onnected, host fingerprint: ssh-rsa 0 XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX
+Connected, host fingerprint: ssh-rsa 0 XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX
 Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-1028-gcp x86_64)
 
  * Documentation:  https://help.ubuntu.com
@@ -282,6 +282,9 @@ The key's randomart image is:
 |      oB*.oo.    |
 +----[SHA256]-----+
 $ gcloud compute --project "chetabahana" ssh --zone "us-east1-b" "backend"
+Updating project ssh metadata...⠹Updated [https://www.googleapis.com/compute/v1/projects/chetabahana].
+Updating project ssh metadata...done.
+Waiting for SSH key to propagate.
 Enter passphrase for key '/home/chetabahana/.ssh/google_compute_engine':
 Welcome to Ubuntu 18.04.2 LTS (GNU/Linux 4.15.0-1028-gcp x86_64)
 chetabahana@backend:~$ sudo cat /etc/passwd
@@ -291,7 +294,7 @@ root:x:0:0:root:/root:/bin/bash
 ubuntu:x:1000:1000:Ubuntu:/home/ubuntu:/bin/bash
 chetabahana:x:1001:1002::/home/chetabahana:/bin/bash
 ```
-
+Cek di 
 
 
 ===Home===
