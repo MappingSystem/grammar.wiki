@@ -6,6 +6,10 @@ $ gcloud container images list-tags gcr.io/chetabahana/backend
 DIGEST        TAGS    TIMESTAMP
 7c077a9ca45a  latest  2019-04-12T14:00:38
 
+$ gcloud container images delete --quiet gcr.io/chetabahana/backend@DIGEST
+ERROR: (gcloud.container.images.delete) [gcr.io/chetabahana/backend@DIGEST] \
+digest must be of the form "sha256:<digest>
+
 $ gcloud container images list-tags gcr.io/chetabahana/backend --filter='-tags:*'  
   --format='get(digest)'
 sha256:905effcfe27ea5be4c70cf7521a82e3f73ff3288c74c65f48d947b4620340b6f
