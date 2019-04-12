@@ -1,5 +1,7 @@
-===Registry===
+==Registry==
 * [[Container images delete|https://cloud.google.com/sdk/gcloud/reference/container/images/delete]]
+
+===Cleaning===
 ====Cek reguler====
 ```
 $ gcloud container images list-tags gcr.io/chetabahana/backend
