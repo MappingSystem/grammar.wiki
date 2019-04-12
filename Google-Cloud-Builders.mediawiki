@@ -21,11 +21,14 @@ Google Cloud Build memungkinkan Anda membuat bangunan cepat, konsisten, dan anda
 * [[Building, testing, and deploying|https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts]]
 Berikan izin ke akun layanan Cloud Build Anda:
 ```
-gcloud services enable compute.googleapis.com
-export PROJECT=$(gcloud info --format='value(config.project)')
-export MEMBER=$(gcloud projects describe $PROJECT --format 'value(projectNumber)')@cloudbuild.gserviceaccount.com
-gcloud projects add-iam-policy-binding $PROJECT --member=serviceAccount:$MEMBER --role='roles/compute.admin'
-gcloud projects add-iam-policy-binding $PROJECT --member=serviceAccount:$MEMBER --role='roles/iam.serviceAccountUser'
+$ gcloud services enable compute.googleapis.com
+$ export PROJECT=$(gcloud info --format='value(config.project)')
+$ export MEMBER=$(gcloud projects describe $PROJECT --format \
+'value(projectNumber)')@cloudbuild.gserviceaccount.com
+$ gcloud projects add-iam-policy-binding $PROJECT --member=serviceAccount:$MEMBER \
+--role='roles/compute.admin'
+$ gcloud projects add-iam-policy-binding $PROJECT --member=serviceAccount:$MEMBER \
+--role='roles/iam.serviceAccountUser'
 ```
 
 ===Konfigurasi===
