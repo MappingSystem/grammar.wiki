@@ -92,8 +92,10 @@ expect "Identity added: /home/chetabahana/.ssh/id_rsa (/home/chetabahana/.ssh/id
 interact
 ```
 
-run expect
+instal expect
 ```
+$ sudo apt-get --assume-yes install expect
+
 $ expect ~/.ssh/agent
 Agent pid 5516
 spawn ssh-add /home/chetabahana/.ssh/id_rsa
