@@ -63,7 +63,7 @@ Hi chetabahana! You've successfully authenticated, ......
 
 ```
 
-====Agent====
+====SSH Agent====
 Anda dapat mengamankan kunci SSH dan mengkonfigurasi SSH Agent otentikasi sehingga Anda tidak perlu memasukkan kembali passphrase Anda setiap kali menggunakan kunci SSH.
 
 * Jika Anda pakai [[GitHub Desktop|https://desktop.github.com/]] tidak perlu langkah ini, agent akan start otomatis.
