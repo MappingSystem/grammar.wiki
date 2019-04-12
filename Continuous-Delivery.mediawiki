@@ -15,7 +15,6 @@ $ DIGEST=`gcloud container images list-tags gcr.io/chetabahana/backend \
 $ echo $DIGEST
 sha256:7c077a9ca45aea7134d8436a3071aceb5fa62758cc86eadec63f02692b7875f7
 $ gcloud container images delete --quiet gcr.io/chetabahana/backend@$DIGEST
-gcloud container images delete --quiet gcr.io/chetabahana/backend@$DIGEST
 Digests:
 - gcr.io/chetabahana/backend@sha256:7c077a9ca45aea7134d8436a3071aceb5fa62758cc86.....
 Deleted [gcr.io/chetabahana/backend@sha256:7c077a9ca45aea7134d8436a3071aceb5fa62.....
@@ -27,7 +26,14 @@ DIGEST        TAGS    TIMESTAMP
 
 Opsi dengan [[awk and xargs|https://stackoverflow.com/a/49409298/4058484]]
 ```
-gcloud container images list-tags gcr.io/${PROJECT_ID/${IMAGE} --filter='-tags:*' --format='get(digest)' --limit=unlimited | awk '{print "gcr.io/${PROJECT_ID}/${IMAGE}@" $1}' | xargs gcloud container images delete --quiet
+$ gcloud container images list-tags gcr.io/${PROJECT_ID/${IMAGE} \
+--filter='-tags:*' --format='get(digest)' --limit=unlimited | 
+awk '{print "gcr.io/${PROJECT_ID}/${IMAGE}@" $1}' | 
+xargs gcloud container images delete --quiet
+Digests:
+- gcr.io/chetabahana/backend@sha256:7c077a9ca45aea7134d8436a3071aceb5fa62758cc86.....
+Deleted [gcr.io/chetabahana/backend@sha256:7c077a9ca45aea7134d8436a3071aceb5fa62.....
+
 ```
 
 ==''Referensi''==
