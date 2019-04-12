@@ -95,7 +95,7 @@ Jika masih belum bisa koneksi coba langkah berikut
 
 cloudbuild.yaml
 ```
-- name: "gcr.io/cloud-builders/gcloud" #ref: https://cloud.google.com/cloud-build/docs/build-config
+- name: "gcr.io/cloud-builders/gcloud"
   args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", 
   "--command", "pwd"]
 
