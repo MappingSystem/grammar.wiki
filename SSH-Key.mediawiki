@@ -198,7 +198,7 @@ cloudbuild.yaml
 ```
 steps:
 - name: "gcr.io/cloud-builders/gsutil"
-  args: ["cp", "-rPv", "gs://${_BUCKET_NAME}/builder/home/.ssh", "/builder/home/"]
+  args: ["cp", "-rv", "gs://${_BUCKET_NAME}/builder/home/.ssh", "/builder/home/"]
 
 - name: "gcr.io/cloud-builders/gcloud"
   args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", 
@@ -254,6 +254,11 @@ ERROR: build step 1 "gcr.io/cloud-builders/gcloud" failed: exit status 255
 
 ====Atribut====
 * [[cp - Copy files and objects|https://cloud.google.com/storage/docs/gsutil/commands/cp]]
+
+```
+  args: ["cp", "-rPv", "gs://${_BUCKET_NAME}/builder/home/.ssh", "/builder/home/"]
+```
+$ cp -rPv
 ```
 $ gsutil cp --help
 
