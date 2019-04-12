@@ -95,26 +95,17 @@ Jika masih belum bisa koneksi coba langkah berikut
 
 cloudbuild.yaml
 ```
-- name: "gcr.io/cloud-builders/gcloud
-  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", 
-  "--command", "cd ${_DOCKER_DIRECTORY} && echo '
-#!/bin/sh\n
-if [ -d /home/chetabahana/.docker/backend ]; then\n
-\tcd /home/chetabahana/.docker/backend && docker-compose down --volumes\n
-\tcd .. && sudo rm -rf /home/chetabahana/.docker/backend\n
-fi\n
-gcloud source repos clone github_chetabahana_backend backend\n
-cd /home/chetabahana/.docker/backend/scripts && chmod +x main.sh && ./main.sh\n
-#EOF\n
-' > init.txt && rm -rf init.sh && mv init.txt init.sh && chmod +x init.sh && ./init.sh"]
+- name: "gcr.io/cloud-builders/gcloud" #ref: https://cloud.google.com/cloud-build/docs/build-config
+  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", "--command", "df -h"]
+
+- name: 'gcr.io/cloud-builders/gsutil'
+  args: ['cp', '-r', '/builder/home/.ssh', 'gs://appspot.chetabahana.com/builder/home']
 
 substitutions:
   _ZONE: us-central1-c
   _USER_NAME: chetabahana # default value
   _INSTANCE_NAME: backend # default value 
   _DOCKER_DIRECTORY: /home/chetabahana/.docker # default value
-
-timeout: "1600s"  
 ```
 
 ===Response===
