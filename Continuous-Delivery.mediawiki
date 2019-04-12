@@ -23,7 +23,7 @@ $ gcloud container images list-tags gcr.io/chetabahana/backend
 DIGEST        TAGS    TIMESTAMP
 7d6ce698cce2  latest  2019-04-12T14:13:16
 ```
-Cek jika kosong
+====Cek jika kosong====
 * [[determine if a variable is empty|https://www.cyberciti.biz/faq/unix-linux-bash-script-check-if-variable-is-empty/]]
 ```
 $ DIGEST=`gcloud container images list-tags gcr.io/chetabahana/backend \
@@ -34,7 +34,7 @@ $ [ -z "$DIGEST" ] && echo "No digest" || gcloud container images delete \
 No digest
 ```
 
-Opsi jika banyak 
+====Opsi jika banyak====
 * [[awk and xargs|https://stackoverflow.com/a/49409298/4058484]]
 ```
 $ gcloud container images list-tags gcr.io/${PROJECT_ID/${IMAGE} \
