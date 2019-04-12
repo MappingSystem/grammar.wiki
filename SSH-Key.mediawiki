@@ -200,8 +200,9 @@ steps:
 - name: "gcr.io/cloud-builders/gsutil"
   args: ["cp", "-rPv", "gs://${_BUCKET_NAME}/builder/home/.ssh", "/builder/home/"]
 
-- name: "gcr.io/cloud-builders/gcloud" #ref: https://cloud.google.com/cloud-build/docs/build-config
-  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", "--command", "pwd"]
+- name: "gcr.io/cloud-builders/gcloud"
+  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", 
+  "--command", "pwd"]
 
 substitutions:
   _ZONE: us-central1-c
@@ -222,11 +223,11 @@ Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_e
 Step #0: / [0 files][ 0.0 B/ 1.6 KiB] 
          / [1 files][ 1.6 KiB/ 1.6 KiB] 
          Created: file:///builder/home/.ssh/google_compute_engine
-Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine.pub...
+Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine.pub
 Step #0: / [1 files][ 1.6 KiB/ 2.0 KiB] 
          / [2 files][ 2.0 KiB/ 2.0 KiB] 
          Created: file:///builder/home/.ssh/google_compute_engine.pub
-Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_known_hosts...
+Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_known_hosts
 Step #0: / [2 files][ 2.0 KiB/ 2.2 KiB] 
          / [3 files][ 2.2 KiB/ 2.2 KiB] 
          Created: file:///builder/home/.ssh/google_compute_known_hosts
