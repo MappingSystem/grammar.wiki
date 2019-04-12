@@ -242,6 +242,7 @@ DONE
 ```
 
 ====Result====
+* [[cp - Copy files and objects|https://cloud.google.com/storage/docs/gsutil/commands/cp]]
 ```
 $ gsutil cp --help
 
