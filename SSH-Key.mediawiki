@@ -100,7 +100,7 @@ cloudbuild.yaml
   "--command", "pwd"]
 
 - name: 'gcr.io/cloud-builders/gsutil'
-  args: ['cp', '-rv', '/builder/home/.ssh', 'gs://appspot.chetabahana.com/builder/home']
+  args: ["cp", "-rPv", "/builder/home/.ssh", "gs://${_BUCKET_NAME}/builder/home"]
 
 substitutions:
   _ZONE: us-central1-c
