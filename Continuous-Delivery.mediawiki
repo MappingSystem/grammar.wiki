@@ -24,7 +24,7 @@ DIGEST        TAGS    TIMESTAMP
 7d6ce698cce2  latest  2019-04-12T14:13:16
 ```
 Cek jika empty
-* [[determine if a bash variable is empty|https://www.cyberciti.biz/faq/unix-linux-bash-script-check-if-variable-is-empty/]]
+* [[determine if a variable is empty|https://www.cyberciti.biz/faq/unix-linux-bash-script-check-if-variable-is-empty/]]
 ```
 $ DIGEST=`gcloud container images list-tags gcr.io/chetabahana/backend \
 --filter='-tags:*' --format='get(digest)'`
