@@ -110,7 +110,7 @@ substitutions:
   _DOCKER_DIRECTORY: /home/chetabahana/.docker # default value
 ```
 
-===Response===
+====Response====
 
 ```
 Starting Step #1
@@ -174,7 +174,7 @@ PUSH
 DONE
 ```
 
-===Result===
+====Result====
 ```
 $ gsutil ls gs://appspot.chetabahana.com/builder/home/.ssh/
 gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine
