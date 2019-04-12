@@ -192,32 +192,80 @@ google_compute_known_hosts#1555082519040128  metageneration=1
 TOTAL: 3 objects, 2296 bytes (2.24 KiB)
 ```
 
-===Exposing===
-* [[Consider exposing credentials via an environment variable that isn't $HOME|https://github.com/knative/build/issues/117#issuecomment-423998482]]
+===SSH Reverse===
+
+cloudbuild.yaml
+```
+steps:
+- name: "gcr.io/cloud-builders/gsutil"
+  args: ["cp", "-rPv", "gs://${_BUCKET_NAME}/builder/home/.ssh", "/builder/home/"]
+
+- name: "gcr.io/cloud-builders/gcloud" #ref: https://cloud.google.com/cloud-build/docs/build-config
+  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", "--command", "pwd"]
+
+substitutions:
+  _ZONE: us-central1-c
+  _USER_NAME: chetabahana # default value
+  _BUCKET_NAME: appspot.chetabahana.com 
+  _INSTANCE_NAME: backend # default value 
+  _DOCKER_DIRECTORY: /home/chetabahana/.docker # default value
+
+timeout: "1800s"  
+```
+
+====Response====
 
 ```
- // Git seems to ignore $HOME/.ssh and look in /root/.ssh for unknown reasons. 
- // As a workaround, symlink /root/.ssh to where we expect the $HOME to land. 
- // This means SSH auth only works for our built-in git support, and not 
- // custom steps. 
- err := os.Symlink("/builder/home/.ssh", "/root/.ssh") 
- if err != nil { 
- 	logger.Fatalf("Unexpected error creating symlink: %v", err) 
- }
+Starting Step #0
+Step #0: Already have image (with digest): gcr.io/cloud-builders/gsutil
+Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine...
+Step #0: / [0 files][ 0.0 B/ 1.6 KiB] 
+         / [1 files][ 1.6 KiB/ 1.6 KiB] 
+         Created: file:///builder/home/.ssh/google_compute_engine
+Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine.pub...
+Step #0: / [1 files][ 1.6 KiB/ 2.0 KiB] 
+         / [2 files][ 2.0 KiB/ 2.0 KiB] 
+         Created: file:///builder/home/.ssh/google_compute_engine.pub
+Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_known_hosts...
+Step #0: / [2 files][ 2.0 KiB/ 2.2 KiB] 
+         / [3 files][ 2.2 KiB/ 2.2 KiB] 
+         Created: file:///builder/home/.ssh/google_compute_known_hosts
+Step #0: Operation completed over 3 objects/2.2 KiB. 
+Finished Step #0
+Starting Step #1
+Step #1: Already have image (with digest): gcr.io/cloud-builders/gcloud
+Step #1: /home/chetabahana
+Finished Step #1
+PUSH
+DONE
+
 ```
 
-===Scripts===
-
+====Result====
 ```
-~$ cat .docker/init.sh
- #!/bin/sh
- if [ -d /home/chetabahana/.docker/backend ]; then
-        cd /home/chetabahana/.docker/backend && docker-compose down --volumes
-        cd .. && sudo rm -rf /home/chetabahana/.docker/backend
- fi
- gcloud source repos clone github_chetabahana_backend backend
- cd /home/chetabahana/.docker/backend/scripts && chmod +x main.sh && ./main.sh
- #EOF
+$ gsutil cp --help
+
+-P                Menyebabkan atribut POSIX yang akan dipertahankan ketika objek berada
+                  disalin. Dengan fitur ini diaktifkan, gsutil cp akan menyalin bidang
+                  disediakan oleh stat. Ini adalah ID pengguna pemilik, grup
+                  ID grup pemilik, mode (izin) file, dan
+                  waktu akses / modifikasi file. Untuk unduhan, ini
+                  atribut hanya akan ditetapkan jika objek sumber diunggah
+                  dengan bendera ini diaktifkan.
+
+                  Pada Windows, flag ini hanya akan mengatur dan mengembalikan waktu akses 
+                  dan modifikasi. Ini karena Windows tidak memiliki
+                  Gagasan POSIX uid / gid / mode.
+
+-R, -r Opsi -R dan -r identik. 
+                  Penyebab direktori, 
+                  bucket, dan subdirektori bucket untuk disalin secara rekursif.
+                  Jika Anda lalai untuk menggunakan opsi ini untuk mengunggah, gsutil 
+                  akan melakukannya salin semua file yang ditemukannya dan lewati 
+                  direktori mana pun. Demikian pula,
+                  lalai menentukan opsi untuk unduhan akan menyebabkan
+                  gsutil untuk menyalin objek apa pun di direktori bucket saat ini
+                  tingkatkan, dan lewati setiap subdirektori.
 ```
 
 ==Referensi==
