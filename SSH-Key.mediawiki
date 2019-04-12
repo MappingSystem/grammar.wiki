@@ -221,28 +221,38 @@ Starting Step #0
 Step #0: Already have image (with digest): gcr.io/cloud-builders/gsutil
 Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine...
 Step #0: / [0 files][ 0.0 B/ 1.6 KiB] 
-         / [1 files][ 1.6 KiB/ 1.6 KiB] 
-         Created: file:///builder/home/.ssh/google_compute_engine
+/ [1 files][ 1.6 KiB/ 1.6 KiB] 
+Created: file:///builder/home/.ssh/google_compute_engine
 Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine.pub
 Step #0: / [1 files][ 1.6 KiB/ 2.0 KiB] 
-         / [2 files][ 2.0 KiB/ 2.0 KiB] 
-         Created: file:///builder/home/.ssh/google_compute_engine.pub
+/ [2 files][ 2.0 KiB/ 2.0 KiB] 
+Created: file:///builder/home/.ssh/google_compute_engine.pub
 Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_known_hosts
 Step #0: / [2 files][ 2.0 KiB/ 2.2 KiB] 
-         / [3 files][ 2.2 KiB/ 2.2 KiB] 
-         Created: file:///builder/home/.ssh/google_compute_known_hosts
+-
+- [3 files][ 2.2 KiB/ 2.2 KiB] 
+Created: file:///builder/home/.ssh/google_compute_known_hosts
+Step #0: 
 Step #0: Operation completed over 3 objects/2.2 KiB. 
 Finished Step #0
 Starting Step #1
 Step #1: Already have image (with digest): gcr.io/cloud-builders/gcloud
-Step #1: /home/chetabahana
+Step #1: @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+Step #1: @ WARNING: UNPROTECTED PRIVATE KEY FILE! @
+Step #1: @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+Step #1: Permissions 0644 for '/builder/home/.ssh/google_compute_engine' are too open.
+Step #1: It is required that your private key files are NOT accessible by others.
+Step #1: This private key will be ignored.
+Step #1: Load key "/builder/home/.ssh/google_compute_engine": bad permissions
+Step #1: Permission denied (publickey).
+Step #1: ERROR: (gcloud.compute.ssh) [/usr/bin/ssh] exited with return code [255].
 Finished Step #1
-PUSH
-DONE
+ERROR
+ERROR: build step 1 "gcr.io/cloud-builders/gcloud" failed: exit status 255
 
 ```
 
-====Result====
+====Atribut====
 * [[cp - Copy files and objects|https://cloud.google.com/storage/docs/gsutil/commands/cp]]
 ```
 $ gsutil cp --help
@@ -269,6 +279,35 @@ $ gsutil cp --help
                   gsutil untuk menyalin objek apa pun di direktori bucket saat ini
                   tingkatkan, dan lewati setiap subdirektori.
 ```
+
+====Result====
+
+```
+Starting Step #0
+Step #0: Already have image (with digest): gcr.io/cloud-builders/gsutil
+Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine...
+Step #0: / [0 files][ 0.0 B/ 1.6 KiB] 
+         / [1 files][ 1.6 KiB/ 1.6 KiB] 
+         Created: file:///builder/home/.ssh/google_compute_engine
+Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine.pub
+Step #0: / [1 files][ 1.6 KiB/ 2.0 KiB] 
+         / [2 files][ 2.0 KiB/ 2.0 KiB] 
+         Created: file:///builder/home/.ssh/google_compute_engine.pub
+Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_known_hosts
+Step #0: / [2 files][ 2.0 KiB/ 2.2 KiB] 
+         / [3 files][ 2.2 KiB/ 2.2 KiB] 
+         Created: file:///builder/home/.ssh/google_compute_known_hosts
+Step #0: Operation completed over 3 objects/2.2 KiB. 
+Finished Step #0
+Starting Step #1
+Step #1: Already have image (with digest): gcr.io/cloud-builders/gcloud
+Step #1: /home/chetabahana
+Finished Step #1
+PUSH
+DONE
+
+```
+
 
 ==Referensi==
 * https://console.cloud.google.com/compute/metadata/sshKeys
