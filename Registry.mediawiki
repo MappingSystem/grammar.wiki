@@ -2,7 +2,7 @@
 * [[Container images delete|https://cloud.google.com/sdk/gcloud/reference/container/images/delete]]
 
 ===Cleaning===
-====Cek reguler====
+====Reguler====
 ```
 $ gcloud container images list-tags gcr.io/chetabahana/backend
 7d6ce698cce2  latest  2019-04-12T14:13:16
@@ -25,7 +25,7 @@ $ gcloud container images list-tags gcr.io/chetabahana/backend
 DIGEST        TAGS    TIMESTAMP
 7d6ce698cce2  latest  2019-04-12T14:13:16
 ```
-====Jika kosong====
+====Single====
 * [[determine if a variable is empty|https://www.cyberciti.biz/faq/unix-linux-bash-script-check-if-variable-is-empty/]]
 ```
 $ DIGEST=`gcloud container images list-tags gcr.io/chetabahana/backend \
@@ -36,7 +36,7 @@ $ [ -z "$DIGEST" ] && echo "No digest" || gcloud container images delete \
 No digest
 ```
 
-====Jika banyak====
+====Recursive====
 * [[awk and xargs|https://stackoverflow.com/a/49409298/4058484]]
 ```
 $ gcloud container images list-tags gcr.io/${PROJECT_ID/${IMAGE} \
@@ -48,7 +48,7 @@ Digests:
 Deleted [gcr.io/chetabahana/backend@sha256:7c077a9ca45aea7134d8436a3071aceb5fa62.....
 
 ```
-====Via Tanggal====
+====Particular====
 * [[Script to clean up Google Container Registry images pushed before a particular date|https://gist.github.com/ahmetb/7ce6d741bd5baa194a3fac6b1fec8bb7]]
 
 ==''Referensi''==
