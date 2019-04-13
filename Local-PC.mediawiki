@@ -28,7 +28,7 @@ ECHO ON
 ```
 
 ====Unix Standard====
-Karena pada tahap project kita akan bekerja di platform Unix maka ada baiknya kita mulai membiasakan perintah² Unix Standard. 
+Karena pada tahap project kita akan bekerja di platform Unix maka ada baiknya kita mulai membiasakan perintah² Unix Standard spt [[<code>sed</code>|https://stackoverflow.com/a/55664924/4058484]] dll. 
 
 Ada beberapa macam tools yg ditawarkan, Anda bisa pilih [[UnxUtils|http://unxutils.sourceforge.net/]]. 
 
