@@ -48,7 +48,7 @@ Digests:
 Deleted [gcr.io/chetabahana/backend@sha256:7c077a9ca45aea7134d8436a3071aceb5fa62.....
 
 ```
-====Via Tanggal===
+====Via Tanggal====
 * [[Script to clean up Google Container Registry images pushed before a particular date|https://gist.github.com/ahmetb/7ce6d741bd5baa194a3fac6b1fec8bb7]]
 
 ==''Referensi''==
