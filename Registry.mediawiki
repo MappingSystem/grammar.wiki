@@ -53,5 +53,7 @@ Deleted [gcr.io/chetabahana/backend@sha256:7c077a9ca45aea7134d8436a3071aceb5fa62
 ====Particular====
 * [[Script to clean up Google Container Registry images pushed before a particular date|https://gist.github.com/ahmetb/7ce6d741bd5baa194a3fac6b1fec8bb7]]
 
+====Dockertools====
+* [[drmi - a tool for cleaning up Docker images date|https://blog.osninja.io/drmi-image-clean-tool/]]
 ==''Referensi''==
 * [[GCR.io Tips & Tricks|https://ahmet.im/blog/google-container-registry-tips/]]
