@@ -1,4 +1,4 @@
-GsUtil
+Pada sesi ini kita akan bahas tentang setelan untuk Google Storage
 ==GsUtil==
 
 
