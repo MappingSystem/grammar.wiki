@@ -48,3 +48,5 @@ Digests:
 Deleted [gcr.io/chetabahana/backend@sha256:7c077a9ca45aea7134d8436a3071aceb5fa62.....
 
 ```
+==''Referensi''==
+* [[GCR.io Tips & Tricks|https://ahmet.im/blog/google-container-registry-tips/]]
