@@ -104,6 +104,16 @@ File system has been successfully mounted.
 $ gcloud compute instances add-metadata backend --metadata startup-script='#! /bin/bash
 gcsfuse -o allow_other --uid 1001 --gid 999 chetabahana.appspot.com /home/chetabahana/.docker/media'
 ```
+==Delivery==
+[[<img src=https://cloud.google.com/cdn/images/cdn-response-flow.png>|https://cloud.google.com/cdn/docs/caching]]
+
+===Via Caching===
+[[Cloud CDN and HTTP(S) load balancing|https://cloud.google.com/cdn/docs/overview]]
+
+===Via Balancing===
+
+
+
 ==Volume==
 
 ===User===
@@ -189,14 +199,6 @@ Per objek	—	–	-
   products/	—	Folder	—	—	
 Per objek	—	–	-	
 ```
-==Backup Delivery==
-[[<img src=https://cloud.google.com/cdn/images/cdn-response-flow.png>|https://cloud.google.com/cdn/docs/caching]]
-
-===Via Caching===
-[[Cloud CDN and HTTP(S) load balancing|https://cloud.google.com/cdn/docs/overview]]
-
-===Via Balancing===
-
 ==Terbitkan Gambar==
 [[<img src=https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/images/sample.png>|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/app-engine-cloud-storage-sample]]
 
