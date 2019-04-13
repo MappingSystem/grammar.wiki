@@ -386,7 +386,7 @@ img = images.Image(filename='/gs/bucket/object')
 ===Via XMLHttpRequest===
 * [[XMLHttpRequest|https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest]]
 
-==Setelan Aplikasi==
+==Setelan==
 * GCE: [[Storage#GcsFuse|via GcsFuse]]
 * GAE: [[Storage#Via_Handler|via Handler]]
 
