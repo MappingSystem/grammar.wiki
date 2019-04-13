@@ -104,7 +104,7 @@ File system has been successfully mounted.
 $ gcloud compute instances add-metadata backend --metadata startup-script='#! /bin/bash
 gcsfuse -o allow_other --uid 1001 --gid 999 chetabahana.appspot.com /home/chetabahana/.docker/media'
 ```
-==Kontainer==
+==Volume==
 
 ===User===
 *[[Running a Docker container as a non-root user|https://medium.com/redbubble/running-a-docker-container-as-a-non-root-user-7d2e00f8ee15]]
