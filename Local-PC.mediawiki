@@ -30,9 +30,9 @@ SET PROJECT=C:\Users\Chetabahana\Project\Google\GAE\python\market
 ECHO Google Cloud SDK! Run "gcloud -h" to get available commands.
 
 CD %PROJECT%
+pwd
 git fetch origin
 git reset --hard origin/master
-pwd
 
 SET date=%DATE:~0,2%
 SET hour=%TIME:~0,2%
