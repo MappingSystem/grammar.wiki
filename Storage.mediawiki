@@ -6,6 +6,7 @@ Pada sesi ini kita akan bahas tentang setelan untuk Google Storage
 *[[du - Display object size usage|https://cloud.google.com/storage/docs/gsutil/commands/du]]
 *[[How Much Total Space Am I Using?|https://stackoverflow.com/questions/33082788/google-cloud-storage-how-much-total-space-am-i-using]]
 ```
+$ export BOTO_CONFIG=/dev/null
 $ gsutil -o GSUtil:default_project_id=chetabahana du -shc
 24.18 MiB    gs://appspot.chetabahana.com
 687.46 MiB   gs://artifacts.chetabahana.appspot.com
