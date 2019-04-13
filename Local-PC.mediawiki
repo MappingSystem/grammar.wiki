@@ -41,8 +41,9 @@ IF "%date:~0,1%"==" " SET date=0%DATE:~1,1%
 IF "%hour:~0,1%"==" " SET hour=0%TIME:~1,1%
 IF "%minute:~0,1%"==" " SET minute=0%TIME:~1,1%
 SET VERSION=%date%%hour%%minute%
-sed -e "s/-[0-9]\{1,\}-fresh/-%VERSION%-local/g" cloudbuild.yaml > tmp.txt 
+sed -e "s/-[0-9]\{1,\}-\([a-zA-Z0-9_]*\)'/-%VERSION%-local'/g" cloudbuild.yaml > tmp.txt 
 mv -f tmp.txt cloudbuild.yaml
+findstr "\<version.*" cloudbuild.yaml | sed "s/  args: \['app', 'deploy', /SERVING: \[/g"
 
 REM tutorial-env\Scripts\activate.bat
 ECHO ---
