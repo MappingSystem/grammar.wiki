@@ -1,4 +1,4 @@
-==Registry==
+==Digest==
 * [[Container images delete|https://cloud.google.com/sdk/gcloud/reference/container/images/delete]]
 
 ===Cleaning===
