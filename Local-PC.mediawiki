@@ -1,4 +1,4 @@
-==Perangkat Kerja==
+==Perangkat==
 ===Editor===
 Ada begitu banyak perangkat editor yang bisa didapatkan secara online dengan gratis. 
 
@@ -23,3 +23,6 @@ ECHO Google Cloud SDK! Run "gcloud -h" to get available commands.
 ECHO ---
 ECHO ON
 ```
+
+====Unix Standard====
+http://unxutils.sourceforge.net/
