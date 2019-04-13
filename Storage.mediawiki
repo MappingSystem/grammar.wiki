@@ -1,8 +1,19 @@
 Pada sesi ini kita akan bahas tentang setelan untuk Google Storage
 ==GsUtil==
 
+===Size=== 
+*[[du - Display object size usage|https://cloud.google.com/storage/docs/gsutil/commands/du]]
 
-
+```
+$ gsutil -o GSUtil:default_project_id=chetabahana du -shc
+24.18 MiB    gs://appspot.chetabahana.com
+687.46 MiB   gs://artifacts.chetabahana.appspot.com
+947 B        gs://chetabahana_cloudbuild
+252.55 MiB   gs://staging.chetabahana.appspot.com
+9.36 GiB     gs://us.artifacts.chetabahana.appspot.com
+10.3 GiB     total
+```
+===Cleaning===
 
 ==GcsFuse==
 
