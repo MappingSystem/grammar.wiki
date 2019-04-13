@@ -116,9 +116,9 @@ gcsfuse -o allow_other --uid 1001 --gid 999 chetabahana.appspot.com /home/chetab
 ```
 
 
-==Volume==
+===Volume===
 
-===User===
+====User====
 *[[Running a Docker container as a non-root user|https://medium.com/redbubble/running-a-docker-container-as-a-non-root-user-7d2e00f8ee15]]
 ```
 docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py migrate
@@ -127,7 +127,7 @@ docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py populated
 docker-compose run --rm --user $(id -u):$(id -g) web python3 manage.py create_thumbnails
 CURRENT_UID=$(id -u):$(id -g) docker-compose up -d
 ```
-===Privileged===
+====Privileged====
 Agar dapat di koneksi dengn Docker maka kontainer harus disetel dengan ''[[privileged|https://hub.docker.com/r/levkuznetsov/gcsfuse-docker/]]''
 ```
 services:
@@ -135,7 +135,7 @@ services:
     privileged: true
 ```
 
-===Propagation===
+====Propagation====
 * [[Configure bind propagation|https://docs.docker.com/v17.09/engine/admin/volumes/bind-mounts/#configure-bind-propagation]]
 Bind propagation secara Default disetel dengan <code>rprivate</code> Default yang berarti bahwa tidak ada titik pemasangan di mana pun di dalam titik pemasangan asli atau replika yang merambat di kedua arah. 
 ```
@@ -165,7 +165,7 @@ Setel dengan <code>shared</code> supaya perubahan dapat diexpose dalam dua arah 
         bind:
           propagation: shared
 ```
-===Output Compose===
+====Output Compose====
 ```
 (97%)
 [#################################################-] 293/300 (98%)
@@ -189,7 +189,7 @@ DONE
 Creating backend_web_1 ... done
 ```
 
-===Output Storage===
+====Output Storage====
 ```
 Detail bucket
   __sized__/	—	Folder	—	—	
@@ -201,7 +201,7 @@ Per objek	—	–	-
   products/	—	Folder	—	—	
 Per objek	—	–	-	
 ```
-==Terbitkan Gambar==
+==Explore==
 [[<img src=https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/images/sample.png>|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/app-engine-cloud-storage-sample]]
 
 ===Via API===
