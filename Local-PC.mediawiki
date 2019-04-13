@@ -9,11 +9,15 @@ Ada begitu banyak perangkat editor yang bisa didapatkan secara online dengan gra
 
 Ada ada baiknya Anda mencoba Notepad++. Banyak fitur yang dapat membantu kita untuk lebih nyaman bekerja bahkan untuk bisa ''[[update git repository secara mudah|https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/]]''. 
 
+====Unix Standard====
+http://unxutils.sourceforge.net/
+
 ====Ruang Kerja====
 C:\Program Files\Google\Cloud SDK\cloud_env.bat
 ```
 ECHO OFF
 CLS
+SET PATH=C:\Unix;%PATH%;
 SET PATH=C:\Program Files\Google\Cloud SDK\google-cloud-sdk\bin;%PATH%;
 SET PROJECT=C:\Users\Chetabahana\Project\Google\GAE\python\market
 CD %PROJECT%
@@ -24,5 +28,3 @@ ECHO ---
 ECHO ON
 ```
 
-====Unix Standard====
-http://unxutils.sourceforge.net/
