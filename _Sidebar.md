@@ -52,6 +52,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Redis]]
         * [[Celery]]        
         * [[Storage]]
+        * [[Registry]]
         * [[Postgres]]
         * [[Volumes]]
         * [[Language]]
