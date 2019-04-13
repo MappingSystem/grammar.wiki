@@ -1,5 +1,6 @@
 ==Cleaning==
 * [[Container images delete|https://cloud.google.com/sdk/gcloud/reference/container/images/delete]]
+* [[How to remove a pushed image in Google Container Registry|https://stackoverflow.com/questions/31523945/how-to-remove-a-pushed-image-in-google-container-registry]]
 
 ===Command===
 ====Reguler====
