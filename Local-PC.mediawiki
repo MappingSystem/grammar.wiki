@@ -9,6 +9,13 @@ Ada begitu banyak perangkat editor yang bisa didapatkan secara online dengan gra
 
 Ada ada baiknya Anda mencoba Notepad++. Banyak fitur yang dapat membantu kita untuk lebih nyaman bekerja bahkan untuk bisa ''[[update git repository secara mudah|https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/]]''. 
 
+====Unix Utility====
+Karena pada tahap project kita akan bekerja di platform Unix maka ada baiknya kita mulai membiasakan perintah² Unix Standard spt [[<code>sed</code>|https://stackoverflow.com/a/55664924/4058484]] dll. 
+
+Ada beberapa macam tools yg ditawarkan, Anda bisa pilih [[UnxUtils|http://unxutils.sourceforge.net/]]. 
+
+Download dan Unzip dimanapun Anda suka, misal di <code>C:\UnxUtils</code>. Kemudian setel PATH nya di file <code>cloud_env.bat</code> supaya otomatis aktif setiap buka perangkat [[Local-PC#Ruang_Kerja|Gcloud SDK]].
+
 ====Ruang Kerja====
 Pada tahap bekerja di Local PC kita perlu siapkan perangkat utama yaitu [[Perangkat#Jenis_Layanan|Gcloud SDK]], ikuti cara instal dan setel file <code>cloud_env.bat</code> agar otomatis berada di ruang kerja yang kita siapkan.
 
@@ -40,12 +47,5 @@ REM tutorial-env\Scripts\activate.bat
 ECHO ---
 ECHO ON
 ```
-
-====Unix Standard====
-Karena pada tahap project kita akan bekerja di platform Unix maka ada baiknya kita mulai membiasakan perintah² Unix Standard spt [[<code>sed</code>|https://stackoverflow.com/a/55664924/4058484]] dll. 
-
-Ada beberapa macam tools yg ditawarkan, Anda bisa pilih [[UnxUtils|http://unxutils.sourceforge.net/]]. 
-
-Download dan Unzip dimanapun Anda suka, misal di <code>C:\UnxUtils</code>. Kemudian setel PATH nya di file <code>cloud_env.bat</code> supaya otomatis aktif setiap buka perangkat [[Local-PC#Ruang_Kerja|Gcloud SDK]].
 
 
