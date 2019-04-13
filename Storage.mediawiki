@@ -16,6 +16,16 @@ $ gsutil -o GSUtil:default_project_id=chetabahana du -shc
 ```
 ====Cleaning====
 
+===Delivery===
+[[<img src=https://cloud.google.com/cdn/images/cdn-response-flow.png>|https://cloud.google.com/cdn/docs/caching]]
+
+====Caching====
+[[Cloud CDN and HTTP(S) load balancing|https://cloud.google.com/cdn/docs/overview]]
+
+====Balancing====
+
+
+
 ===GcsFuse===
 
 [[<img src=https://docs.docker.com/storage/images/volumes-shared-storage.svg>|https://docs.docker.com/storage/volumes/#share-data-among-machines]]
@@ -104,14 +114,6 @@ File system has been successfully mounted.
 $ gcloud compute instances add-metadata backend --metadata startup-script='#! /bin/bash
 gcsfuse -o allow_other --uid 1001 --gid 999 chetabahana.appspot.com /home/chetabahana/.docker/media'
 ```
-==Delivery==
-[[<img src=https://cloud.google.com/cdn/images/cdn-response-flow.png>|https://cloud.google.com/cdn/docs/caching]]
-
-===Via Caching===
-[[Cloud CDN and HTTP(S) load balancing|https://cloud.google.com/cdn/docs/overview]]
-
-===Via Balancing===
-
 
 
 ==Volume==
