@@ -1,6 +1,6 @@
 ==Cleaning==
 * [[Container images delete|https://cloud.google.com/sdk/gcloud/reference/container/images/delete]]
-* [[How to remove a pushed image in Google Container Registry|https://stackoverflow.com/questions/31523945/how-to-remove-a-pushed-image-in-google-container-registry]]
+* [[How to remove a pushed image|https://stackoverflow.com/questions/31523945/how-to-remove-a-pushed-image-in-google-container-registry]]
 
 ===Command===
 ====Reguler====
@@ -47,7 +47,7 @@ Deleted [gcr.io/chetabahana/backend@sha256:7c077a9ca45aea7134d8436a3071aceb5fa62
 ===Scripts===
 
 ====Particular====
-* [[Script to clean up Google Container Registry images pushed before a particular date|https://gist.github.com/ahmetb/7ce6d741bd5baa194a3fac6b1fec8bb7]]
+* [[Script to clean up before a particular date|https://gist.github.com/ahmetb/7ce6d741bd5baa194a3fac6b1fec8bb7]]
 
 ====Dockertools====
 * [[drmi - a tool for cleaning up Docker images date|https://blog.osninja.io/drmi-image-clean-tool/]]
