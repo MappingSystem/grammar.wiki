@@ -30,6 +30,6 @@ Karena pada tahap project kita akan bekerja di platform Unix maka ada baiknya ki
 
 Ada beberapa macam tools yg ditawarkan, Anda bisa pilih [[UnxUtils|http://unxutils.sourceforge.net/]]. 
 
-Download dan Unzip dimanapun Anda suka,misal di <code>C:\Unix</code>. Kemudian setel PATH nya supaya otomatis bekerja setiap ketika buka perangkat [[Gcloud SDK]].
+Download dan Unzip dimanapun Anda suka,misal di <code>C:\Unix</code>. Kemudian setel PATH nya supaya otomatis bekerja setiap ketika buka perangkat [[Local-PC#Ruang_Kerja|Gcloud SDK]].
 
 
