@@ -16,7 +16,7 @@ $ gsutil -o GSUtil:default_project_id=chetabahana du -shc
 ```
 ====Cleaning====
 
-==GcsFuse==
+===GcsFuse===
 
 [[<img src=https://docs.docker.com/storage/images/volumes-shared-storage.svg>|https://docs.docker.com/storage/volumes/#share-data-among-machines]]
 
@@ -26,7 +26,7 @@ Sistem ini juga menyediakan cara bagi aplikasi untuk mengunggah dan mengunduh ob
 
 Cloud Storage FUSE adalah alat sumber terbuka di GitHub yang ditulis dalam Go oleh komunitas dan [[berbagai pengembang|https://github.com/search?q=gcsfuse]]. 
 
-===Instal===
+====Instal====
 * Ubuntu and Debian ([[latest releases|https://github.com/GoogleCloudPlatform/gcsfuse/blob/master/docs/installing.md#ubuntu-and-debian-latest-releases]])
 ```
 export GCSFUSE_REPO=gcsfuse-`lsb_release -c -s`
@@ -41,7 +41,7 @@ exit
 ```
 Login dan Cek grup
 
-===Jalankan===
+====Jalankan====
 ```
 gcsfuse --help
 NAME:
@@ -98,7 +98,7 @@ Mounting file system...
 File system has been successfully mounted.
 ```
 
-===Startup Script===
+====Startup Script====
 * [[Running Startup Scripts|https://cloud.google.com/compute/docs/startupscript#startupscriptrunninginstances]]
 ```
 $ gcloud compute instances add-metadata backend --metadata startup-script='#! /bin/bash
