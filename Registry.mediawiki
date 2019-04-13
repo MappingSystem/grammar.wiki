@@ -3,6 +3,8 @@
 
 ===Command===
 ====Reguler====
+* [[determine if a variable is empty|https://www.cyberciti.biz/faq/unix-linux-bash-script-check-if-variable-is-empty/]]
+
 ```
 $ gcloud container images list-tags gcr.io/chetabahana/backend
 7d6ce698cce2  latest  2019-04-12T14:13:16
@@ -14,28 +16,21 @@ DIGEST must be of the form "sha256:<digest>
 
 $ DIGEST=`gcloud container images list-tags gcr.io/chetabahana/backend \
 --filter='-tags:*' --format='get(digest)'`
+
 $ echo $DIGEST
 sha256:7c077a9ca45aea7134d8436a3071aceb5fa62758cc86eadec63f02692b7875f7
-$ gcloud container images delete --quiet gcr.io/chetabahana/backend@$DIGEST
+
+$ [ -z "$DIGEST" ] && echo "No digest" || gcloud container images delete \
+--quiet gcr.io/chetabahana/backend@$DIGEST
 Digests:
 - gcr.io/chetabahana/backend@sha256:7c077a9ca45aea7134d8436a3071aceb5fa62758cc86.....
 Deleted [gcr.io/chetabahana/backend@sha256:7c077a9ca45aea7134d8436a3071aceb5fa62.....
+
 
 $ gcloud container images list-tags gcr.io/chetabahana/backend
 DIGEST        TAGS    TIMESTAMP
 7d6ce698cce2  latest  2019-04-12T14:13:16
 ```
-====Single====
-* [[determine if a variable is empty|https://www.cyberciti.biz/faq/unix-linux-bash-script-check-if-variable-is-empty/]]
-```
-$ DIGEST=`gcloud container images list-tags gcr.io/chetabahana/backend \
---filter='-tags:*' --format='get(digest)'`
-
-$ [ -z "$DIGEST" ] && echo "No digest" || gcloud container images delete \
---quiet gcr.io/chetabahana/backend@$DIGEST
-No digest
-```
-
 ====Recursive====
 * [[awk and xargs|https://stackoverflow.com/a/49409298/4058484]]
 ```
