@@ -9,14 +9,6 @@ Ada begitu banyak perangkat editor yang bisa didapatkan secara online dengan gra
 
 Ada ada baiknya Anda mencoba Notepad++. Banyak fitur yang dapat membantu kita untuk lebih nyaman bekerja bahkan untuk bisa ''[[update git repository secara mudah|https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/]]''. 
 
-====Unix Standard====
-Karena pada tahap project kita akan bekerja di platform Unix maka ada baiknya kita mulai membiasakan perintah² Unix Standard. 
-
-Ada beberapa macam tools yg ditawarkan, Anda bisa pilih [[UnxUtils|http://unxutils.sourceforge.net/]]. 
-
-Download dan Unzip dimanapun Anda suka,misal di C:\. Kemudian setel PATH nya supaya otomatis bekerja setiap ketika buka perangkat Gcloud SDK.
-
-
 ====Ruang Kerja====
 C:\Program Files\Google\Cloud SDK\cloud_env.bat
 ```
@@ -32,4 +24,12 @@ ECHO Google Cloud SDK! Run "gcloud -h" to get available commands.
 ECHO ---
 ECHO ON
 ```
+
+====Unix Standard====
+Karena pada tahap project kita akan bekerja di platform Unix maka ada baiknya kita mulai membiasakan perintah² Unix Standard. 
+
+Ada beberapa macam tools yg ditawarkan, Anda bisa pilih [[UnxUtils|http://unxutils.sourceforge.net/]]. 
+
+Download dan Unzip dimanapun Anda suka,misal di <code>C:\Unix</code>. Kemudian setel PATH nya supaya otomatis bekerja setiap ketika buka perangkat [[Gcloud SDK]].
+
 
