@@ -10,7 +10,7 @@ Ada begitu banyak perangkat editor yang bisa didapatkan secara online dengan gra
 Ada ada baiknya Anda mencoba Notepad++. Banyak fitur yang dapat membantu kita untuk lebih nyaman bekerja bahkan untuk bisa ''[[update git repository secara mudah|https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/]]''. 
 
 ====Ruang Kerja====
-Pada tahap bekerja dengan perangkat utama yaitu [[Perangkat#Jenis_Layanan|Gcloud SDK]], ikuti cara instal dan setel file <code>cloud_env.bat</code> agar otomatis berada di ruang kerja yang kita siapkan.
+Pada tahap bekerja di Local PC kita perlu siapkan perangkat utama yaitu [[Perangkat#Jenis_Layanan|Gcloud SDK]], ikuti cara instal dan setel file <code>cloud_env.bat</code> agar otomatis berada di ruang kerja yang kita siapkan.
 
 <code>C:\Program Files\Google\Cloud SDK\cloud_env.bat</code>
 ```
