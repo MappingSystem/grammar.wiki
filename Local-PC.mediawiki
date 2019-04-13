@@ -10,7 +10,7 @@ Ada begitu banyak perangkat editor yang bisa didapatkan secara online dengan gra
 Ada ada baiknya Anda mencoba Notepad++. Banyak fitur yang dapat membantu kita untuk lebih nyaman bekerja bahkan untuk bisa ''[[update git repository secara mudah|https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/]]''. 
 
 ====Ruang Kerja====
-C:\Program Files\Google\Cloud SDK\cloud_env.bat
+<code>C:\Program Files\Google\Cloud SDK\cloud_env.bat</code>
 ```
 ECHO OFF
 CLS
