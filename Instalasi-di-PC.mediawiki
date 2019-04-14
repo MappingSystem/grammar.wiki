@@ -4,7 +4,7 @@ __TOC__
 ===Minimum===
 Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/installation-linux.html#prerequisites]]
 * Python 3.5 or later
-* Version 10 or later
+* Node.js Version 10 or later
 * PostgreSQL version 9.4 or above
 
 ===Setel Python===
