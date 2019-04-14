@@ -51,6 +51,9 @@ ECHO ON
 ```
 
 ===Server===
+https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html
+https://cloud.google.com/appengine/docs/standard/python3/testing-and-deploying-your-app
+https://docs.python.org/3/tutorial/venv.html
 ```
 Your current Cloud SDK version is: 241.0.0
 Installing components from version: 241.0.0
