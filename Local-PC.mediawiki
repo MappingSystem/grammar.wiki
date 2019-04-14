@@ -94,5 +94,7 @@ WARNING:   There are alternate versions of the following Google Cloud Platform t
 Press any key to continue . . .
 ```
 ====Cygwin====
-https://www.cygwin.com/
-https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/
+* [[Cygwin project|https://www.cygwin.com/]]
+* [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
+
+
