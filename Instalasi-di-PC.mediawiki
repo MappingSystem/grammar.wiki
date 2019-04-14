@@ -76,12 +76,9 @@ Jika terdapat error
 'cygcrypto-1.1.dll' (0x830000) is already occupied
 ```
 Maka lakukan rebaseall
-1. mematikan semua proses dan layanan Cygwin
-2. start ash atau dash (jangan gunakan bash atau terminal emulator seperti rxvt
-   atau mintty). Cara termudah untuk melakukan ini adalah menggunakan Windows Explorer
-   dan arahkan ke tingkat atas instalasi cygwin Anda, dan
-   klik dua kali ash.exe atau dash.exe di direktori bin /.
-3. jalankan / bin / rebaseall (di jendela ash / dash)
+# mematikan semua proses dan layanan Cygwin
+# start ash atau dash (jangan gunakan bash atau terminal emulator seperti rxvt atau mintty). Cara termudah untuk melakukan ini adalah menggunakan Windows Explorer dan arahkan ke tingkat atas instalasi cygwin Anda, dan klik dua kali ash.exe atau dash.exe di direktori bin /.
+# jalankan / bin / rebaseall (di jendela ash / dash)
 
 
 ===Database===
