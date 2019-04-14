@@ -50,8 +50,8 @@ ECHO ---
 ECHO ON
 ```
 
-===Sistem===
-====Windows====
+==Sistem==
+===Windows===
 https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html
 https://cloud.google.com/appengine/docs/standard/python3/testing-and-deploying-your-app
 https://docs.python.org/3/tutorial/venv.html
@@ -93,7 +93,7 @@ WARNING:   There are alternate versions of the following Google Cloud Platform t
 
 Press any key to continue . . .
 ```
-====Cygwin====
+===Cygwin===
 * [[Cygwin project|https://www.cygwin.com/]]
 * [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
 
