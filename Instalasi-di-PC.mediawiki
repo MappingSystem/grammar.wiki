@@ -8,6 +8,7 @@ Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/in
 * PostgreSQL version 9.4 or above
 
 ===Setel Perangkat===
+* [[Change the Python3 default version in Ubuntu|https://unix.stackexchange.com/questions/410579/change-the-python3-default-version-in-ubuntu]]
 ```
 $ ls /usr/bin/python*
 
