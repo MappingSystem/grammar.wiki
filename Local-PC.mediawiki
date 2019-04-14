@@ -50,4 +50,42 @@ ECHO ---
 ECHO ON
 ```
 
+===Server===
+```
+Your current Cloud SDK version is: 241.0.0
+Installing components from version: 241.0.0
 
+┌─────────────────────────────────────────────────────────────────────┐
+│                 These components will be installed.                 │
+├────────────────────────────────────────────────┬─────────┬──────────┤
+│                      Name                      │ Version │   Size   │
+├────────────────────────────────────────────────┼─────────┼──────────┤
+│ gcloud app Python Extensions (Extra Libraries) │  1.9.74 │ 28.5 MiB │
+└────────────────────────────────────────────────┴─────────┴──────────┘
+
+For the latest full release notes, please visit:
+  https://cloud.google.com/sdk/release_notes
+
+Do you want to continue (Y/n)?  y
+
+╔════════════════════════════════════════════════════════════╗
+╠═ Creating update staging area                             ═╣
+╠════════════════════════════════════════════════════════════╣
+╠═ Installing: gcloud app Python Extensions (Extra Libra... ═╣
+╠════════════════════════════════════════════════════════════╣
+╠═ Creating backup and activating new installation          ═╣
+╚════════════════════════════════════════════════════════════╝
+
+Performing post processing steps...done.
+
+Update done!
+
+WARNING:   There are alternate versions of the following Google Cloud Platform tools on
+  your system PATH. Please double check your PATH:
+
+  C:\Program Files\Google\Cloud SDK\google-cloud-sdk\platform\google_appengine\endpointscfg.py
+  C:\Program Files\Google\Cloud SDK\google-cloud-sdk\platform\google_appengine\dev_appserver.py
+
+
+Press any key to continue . . .
+```
