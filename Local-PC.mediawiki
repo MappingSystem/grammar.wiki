@@ -1,4 +1,7 @@
 ==Tools==
+===Hardware===
+====Local PC====
+====Koneksi Internet====
 ===Software===
 Dari sekian banyak langkah yang Anda lakukan ada baiknya mencatat apa saja yang sudah dilakukan agar dapat kita lakukan ''[[Penyetelan-Aplikasi#otomatisasi|otomatisasi]]'' maupun kilas balik jika ada masalah dengan pemrograman. 
 
