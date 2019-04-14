@@ -123,7 +123,31 @@ To view your application in the web browser run:
 PUSH
 DONE
 ```
-====Pemicu====
+====Symlinks====
+[[Local-PC#symlinks|Symlinks]]
+[[<https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png>|https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png]]
+```
+STATICFILES_DIRS	
+[('assets', '/srv/saleor/static/assets'),
+ ('favicons', '/srv/saleor/static/favicons'),
+ ('images', '/srv/saleor/static/images'),
+ ('dashboard/images', '/srv/saleor/static/dashboard/images')]
+STATICFILES_FINDERS	
+['django.contrib.staticfiles.finders.FileSystemFinder',
+ 'django.contrib.staticfiles.finders.AppDirectoriesFinder']
+STATICFILES_STORAGE	
+'django.contrib.staticfiles.storage.StaticFilesStorage'
+STATIC_ROOT	
+'/srv/static'
+STATIC_URL	
+'/market/static/'
+STRIPE	
+'stripe'
+TEMPLATES	
+[{'BACKEND': 'django.template.backends.django.DjangoTemplates',
+  'DIRS': ['/srv/templates'],
+```
+
 ==Automate==
 * [[Automatic serverless deployments|https://cloud.google.com/blog/products/gcp/automatic-serverless-deployments-with-cloud-source-repositories-and-container-builder]]
 
