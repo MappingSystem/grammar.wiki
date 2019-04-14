@@ -66,6 +66,8 @@ pip 19.0.3 from /usr/lib/python3.7/site-packages/pip (python 3.7)
 
 $ python -m venv virtual-env
 $ source virtual-env/bin/activate
+(virtual-env)
+
 $ pip install -r requirements.txt
 ```
 
