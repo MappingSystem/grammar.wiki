@@ -12,7 +12,7 @@ Ada ada baiknya Anda mencoba Notepad++. Banyak fitur yang dapat membantu kita un
 ====Unix Utility====
 Karena pada tahap project kita akan bekerja di platform Unix maka ada baiknya kita mulai membiasakan perintah² Unix Standard spt [[<code>sed</code>|https://stackoverflow.com/a/55664924/4058484]], [[<code>grep</code>|http://qpeng.org/computer/grep.htm]] dll. 
 
-Ada beberapa macam tools yg ditawarkan, Anda bisa pilih [[UnxUtils|http://unxutils.sourceforge.net/]]. 
+Ada beberapa macam tools yg ditawarkan, Anda bisa pilih [[UnxUtils|http://unxutils.sourceforge.net/]] atau [[Cygwin]]. 
 
 Download dan Unzip dimanapun Anda suka, misal di <code>C:\UnxUtils</code>. Kemudian setel PATH nya di file batch supaya otomatis aktif setiap buka perangkat [[Local-PC#Ruang_Kerja|Gcloud SDK]].
 
@@ -51,6 +51,7 @@ ECHO ON
 ```
 
 ===Server===
+====Windows====
 https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html
 https://cloud.google.com/appengine/docs/standard/python3/testing-and-deploying-your-app
 https://docs.python.org/3/tutorial/venv.html
@@ -92,3 +93,6 @@ WARNING:   There are alternate versions of the following Google Cloud Platform t
 
 Press any key to continue . . .
 ```
+====Cygwin====
+https://www.cygwin.com/
+https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/
