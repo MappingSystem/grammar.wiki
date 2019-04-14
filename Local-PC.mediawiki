@@ -96,10 +96,10 @@ WARNING:   There are alternate versions of the following Google Cloud Platform t
 
 Press any key to continue . . .
 ```
-===Cygwin===
+==Cygwin==
 * [[Cygwin project|https://www.cygwin.com/]]
 
-===Symlinks===
+===Workspace===
 * [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
 
 ```
@@ -148,7 +148,7 @@ docker-compose.yml           requirements_dev.txt  webpack.config.js
 Dockerfile                   runtime.txt           webpack.d.ts
 docs                         saleor                webpack-bundle.json
 ```
-===Workspace===
+====Symlinks====
 ```
 $ ln -s -v /cygdrive/d/Google/GAE/Python/market /srv
 '/srv' -> '/cygdrive/d/Google/GAE/Python/market'
