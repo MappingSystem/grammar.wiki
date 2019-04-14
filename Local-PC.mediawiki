@@ -98,6 +98,60 @@ Press any key to continue . . .
 ```
 ===Cygwin===
 * [[Cygwin project|https://www.cygwin.com/]]
+
+===Symlinks===
 * [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
 
+```
+$ export CYGWIN="winsymlinks:native"
+$ ln -s -v target mylink
+`mylink' -> `target'
+$ echo content > target
+```
+====Cygdrive====
+```
+$ ls /cygdrive
+c  d
+
+$ ls /cygdrive/d
+'$RECYCLE.BIN'   Cygwin   Docker   GitHub   Google  'System Volume Information'
+
+$ ls /cygdrive/d/GitHub
+Chetabahana  MarketLeader
+
+$ ls /cygdrive/d/GitHub/Chetabahana
+backend  default  drupal  joomla  market  portfolio  wordpress
+
+$ ls /cygdrive/d/Google
+GAE  GCE  GCR  GCS
+
+$ ls /cygdrive/d/Google/GAE
+Java  Node  Php  Python
+
+$ ls /cygdrive/d/Google/GAE/Php
+drupal  joomla  wordpress
+
+$ ls /cygdrive/d/Google/GAE/Python
+default  market  portfolio
+
+$ ls /cygdrive/d/Google/GAE/Python/market
+_common.env                  LICENSE               scripts
+apollo.config.js             locale                setup.cfg
+app.json                     manage.py             static
+app.yaml                     media                 templates
+CHANGELOG.md                 package.json          tests
+cloudbuild.yaml              package-lock.json     tox.ini
+common.env                   Procfile              tsconfig.json
+deployment                   README.md             tslint.json
+docker-compose.override.yml  requirements.txt      tutorial-env
+docker-compose.yml           requirements_dev.txt  webpack.config.js
+Dockerfile                   runtime.txt           webpack.d.ts
+docs                         saleor                webpack-bundle.json
+```
+===Workspace===
+```
+$ ln -s -v /cygdrive/d/Google/GAE/Python/market /srv
+'/srv' -> '/cygdrive/d/Google/GAE/Python/market'
+$ echo content > target
+```
 
