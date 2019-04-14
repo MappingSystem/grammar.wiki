@@ -57,6 +57,13 @@ $ sudo apt-get install gtk2.0
 ====Virtual Env====
 https://docs.python.org/3/tutorial/venv.html
 ```bash
+$ ls /usr/bin/pip*
+/usr/bin/pip3.7
+
+$ ln -s /usr/bin/pip3.7 /usr/bin/pip
+$ pip --version
+pip 19.0.3 from /usr/lib/python3.7/site-packages/pip (python 3.7)
+
 $ python -m venv virtual-env
 $ source virtual-env/bin/activate
 $ pip install -r requirements.txt
