@@ -75,10 +75,10 @@ Jika terdapat error
 2 [main] python3.7m 1771 child_info_fork::abort: address space needed by 
 'cygcrypto-1.1.dll' (0x830000) is already occupied
 ```
-Maka lakukan rebaseall
+Maka lakukan [[rebaseall|https://cygwin.fandom.com/wiki/Rebaseall]]
 # mematikan semua proses dan layanan Cygwin
 # start ash atau dash (jangan gunakan bash atau terminal emulator seperti rxvt atau mintty). Cara termudah untuk melakukan ini adalah menggunakan Windows Explorer dan arahkan ke tingkat atas instalasi cygwin Anda, dan klik dua kali ash.exe atau dash.exe di direktori bin /.
-# jalankan / bin / rebaseall (di jendela ash / dash)
+# jalankan /bin/rebaseall (di jendela ash / dash)
 
 
 ===Database===
