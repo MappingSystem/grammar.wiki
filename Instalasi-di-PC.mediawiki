@@ -65,40 +65,15 @@ DATABASES = {
         conn_max_age=600)}
 ```
 
-
-==Sumber Code==
-
-===Setel Directory===
-File <code>C:\Program Files\Google\Cloud SDK\cloud_env.bat</code>
-```dos
-ECHO OFF
-CLS
-SET PATH=C:\Program Files\Google\Cloud SDK\google-cloud-sdk\bin;%PATH%;
-SET PROJECT=C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko
-CD %PROJECT%
-ECHO Welcome to the Google Cloud SDK! Run "gcloud -h" to get the list of available commands.
-ECHO ---
-ECHO ON
-```
 ===Lingkungan Virtual===
 https://docs.python.org/3/tutorial/venv.html
 ```bash
-C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python --version
-Python 3.7.2
-C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python -m venv tutorial-env
-C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>tutorial-env\Scripts\activate.bat
-(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python -m pip install --upgrade pip
-(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python -m pip install -r requirements.txt
+python -m venv virtual-env
+source virtual-env/bin/activate
 ```
-===Front End===
-```bash
-(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>npm install
-(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>npm audit fix
-(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>npm run build-assets
-(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>npm run build-emails
-(tutorial-env) C:\Users\Chetabahana\Project\Google\GAE\Python\Tutorial-Buka-Toko>python manage.py runserver
-```
-===Issue===
+
+
+===Setel npm===
 * jika [[npm ERR! code ELIFECYCLE|https://stackoverflow.com/questions/42308879/npm-err-code-elifecycle]] delete <code>node_modules</code> dan <code>package-lock.json</code>
 * jika ada ditemukan ''vulnerabilities'' jalankan: <code>npm audit fix</code>
 * jika [[npm istall stack di extract core=js|https://github.com/npm/npm/issues/18448]]
