@@ -50,7 +50,7 @@ ECHO ---
 ECHO ON
 ```
 
-===Server===
+===Sistem===
 ====Windows====
 https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html
 https://cloud.google.com/appengine/docs/standard/python3/testing-and-deploying-your-app
