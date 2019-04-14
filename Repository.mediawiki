@@ -125,7 +125,6 @@ DONE
 ```
 ====Symlinks====
 [[Local-PC#symlinks|Symlinks]]
-[[<https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png>|https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png]]
 ```
 STATICFILES_DIRS	
 [('assets', '/srv/saleor/static/assets'),
@@ -147,6 +146,7 @@ TEMPLATES
 [{'BACKEND': 'django.template.backends.django.DjangoTemplates',
   'DIRS': ['/srv/templates'],
 ```
+[[<img src=https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png>|https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png]]
 
 ==Automate==
 * [[Automatic serverless deployments|https://cloud.google.com/blog/products/gcp/automatic-serverless-deployments-with-cloud-source-repositories-and-container-builder]]
