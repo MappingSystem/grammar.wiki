@@ -10,7 +10,8 @@ Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/in
 ===Setel Python===
 * [[Change the Python3 default version in Ubuntu|https://unix.stackexchange.com/questions/410579/change-the-python3-default-version-in-ubuntu]]
 
-====Via Alias====
+====Default====
+Via Alias
 ```
 $ which python
 which: no python in /usr/local/bin:/usr/bin:/cygdrive/c/Windows/system32:
@@ -29,7 +30,7 @@ Python 3.7.3
 
 ```
 
-====Alternative====
+Via Alternative
 ```
 $ ls /usr/bin/python*
 
@@ -53,6 +54,13 @@ $ sudo npm install -g npm@latest
 $ sudo apt-get update
 $ sudo apt-get install gtk2.0
 ```
+====Lingkungan Virtual====
+https://docs.python.org/3/tutorial/venv.html
+```bash
+python -m venv virtual-env
+source virtual-env/bin/activate
+```
+
 ===Database===
 Create a PostgreSQL user<br>
 Create a PostgreSQL database
@@ -63,13 +71,6 @@ DATABASES = {
     'default': dj_database_url.config(
         default='postgres://USER:PASS@localhost:5432/saleor',
         conn_max_age=600)}
-```
-
-===Lingkungan Virtual===
-https://docs.python.org/3/tutorial/venv.html
-```bash
-python -m venv virtual-env
-source virtual-env/bin/activate
 ```
 
 
