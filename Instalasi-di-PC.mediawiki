@@ -54,7 +54,7 @@ $ sudo npm install -g npm@latest
 $ sudo apt-get update
 $ sudo apt-get install gtk2.0
 ```
-====Lingkungan Virtual====
+====Virtual Env====
 https://docs.python.org/3/tutorial/venv.html
 ```bash
 python -m venv virtual-env
