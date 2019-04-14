@@ -154,6 +154,19 @@ docs                         saleor                webpack-bundle.json
 ```
 $ ln -s -v /cygdrive/d/Google/GAE/Python/market /srv
 '/srv' -> '/cygdrive/d/Google/GAE/Python/market'
-$ echo content > target
+
+$ ls /srv
+_common.env                  LICENSE               scripts
+apollo.config.js             locale                setup.cfg
+app.json                     manage.py             static
+app.yaml                     media                 templates
+CHANGELOG.md                 package.json          tests
+cloudbuild.yaml              package-lock.json     tox.ini
+common.env                   Procfile              tsconfig.json
+deployment                   README.md             tslint.json
+docker-compose.override.yml  requirements.txt      tutorial-env
+docker-compose.yml           requirements_dev.txt  webpack.config.js
+Dockerfile                   runtime.txt           webpack.d.ts
+docs                         saleor                webpack-bundle.json
 ```
 
