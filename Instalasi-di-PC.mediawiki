@@ -9,6 +9,27 @@ Lihat [[Kebutuhan minimum|https://docs.getsaleor.com/en/latest/gettingstarted/in
 
 ===Setel Perangkat===
 * [[Change the Python3 default version in Ubuntu|https://unix.stackexchange.com/questions/410579/change-the-python3-default-version-in-ubuntu]]
+
+====Via Alias====
+```
+$ which python
+which: no python in /usr/local/bin:/usr/bin:/cygdrive/c/Windows/system32:
+
+$ ls /usr/bin/python*
+/usr/bin/python3.7         /usr/bin/python3.7m.exe
+/usr/bin/python3.7-config  /usr/bin/python3.7m-config
+
+$ ln -s /usr/bin/python3.7 /usr/bin/python
+
+$ which python
+/usr/bin/python
+
+$ python --version
+Python 3.7.3
+
+```
+
+====Via Alternative====
 ```
 $ ls /usr/bin/python*
 
