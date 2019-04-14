@@ -55,7 +55,9 @@ $ sudo apt-get update
 $ sudo apt-get install gtk2.0
 ```
 ====Virtual Env====
+* [[Virtual Environments and Packages|https://docs.python.org/3/tutorial/venv.html]]
 https://docs.python.org/3/tutorial/venv.html
+* [[The headers or library files could not be found for jpeg” installing Pillow|https://stackoverflow.com/questions/44043906/the-headers-or-library-files-could-not-be-found-for-jpeg-installing-pillow-on]]
 ```bash
 $ ls /usr/bin/pip*
 /usr/bin/pip3.7
@@ -68,6 +70,8 @@ $ python -m venv virtual-env
 $ source virtual-env/bin/activate
 (virtual-env)
 
+$ sudo apt-get install libjpeg-dev zlib1g-dev
+$ pip install Pillow
 $ pip install -r requirements.txt
 ```
 Jika terdapat error 
