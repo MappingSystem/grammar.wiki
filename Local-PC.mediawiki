@@ -10,7 +10,7 @@ Pencatatan di [[GitHub Wiki|https://help.github.com/en/articles/about-wikis]] se
 ====Editor====
 Ada begitu banyak perangkat editor yang bisa didapatkan secara online dengan gratis. 
 
-Ada ada baiknya Anda mencoba ''[[Notepad++|https://notepad-plus-plus.org//]]''. Banyak ''[[fitur|http://docs.notepad-plus-plus.org/index.php/Category:Keywords]]'' dan ''[[plugin|http://docs.notepad-plus-plus.org/index.php/Plugin_Central]]'' yang dapat membantu kita untuk lebih nyaman bekerja bahkan untuk otomatisasi seperti ''[[update git repository|https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/]]'' secara mudah. 
+Ada ada baiknya Anda mencoba ''[[Notepad++|https://notepad-plus-plus.org//]]''. Banyak ''[[fitur|http://docs.notepad-plus-plus.org/index.php/Category:Keywords]]'' dan ''[[plugin|http://docs.notepad-plus-plus.org/index.php/Plugin_Central]]'' yang dapat membantu kita untuk lebih nyaman bekerja bahkan untuk ''[[otomatisasi|https://archive.codeplex.com/?p=nppscripts]]'' seperti ''[[update git repository|https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/]]'' secara mudah. 
 
 ====Workspace====
 Pada tahap bekerja di Local PC kita perlu siapkan perangkat utama yaitu [[Perangkat#Jenis_Layanan|Gcloud SDK]], ikuti cara instal dan setel file <code>cloud_env.bat</code> agar otomatis berada di ruang kerja yang kita siapkan.
