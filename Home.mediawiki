@@ -83,5 +83,5 @@ Berikutnya kita akan ulas tentang bagaimana mengoptimalkan database, penampilan 
 
 Philosophy dari projek akan mengutamakan halaman statis. Halaman dinamis akan di clone menjadi halaman statis di belakang layar dengan ''[[Cloud Scheduler|https://cloud.google.com/scheduler/docs/quickstart?hl=in]]'' dan ''[[Cloud Functions|https://cloud.google.com/functions/]]'' sedemikian rupa dengan tujuan untuk mendapatkan kinerja tinggi sekaligus mengoptimalkan ''[[biaya tagihan|https://cloud.google.com/pricing/]]''.
 
-Metoda Backend adalah tahap terakhir dari cara Instalasi. Detilnya akan meliputi cara yang ditempuh untuk menjalankan jalannya aplikasi sesuai ''[[bagan rencana|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]] secara otomatis dan terkendali.
+Metoda Backend adalah tahap terakhir dari cara Instalasi. Detilnya akan meliputi cara yang ditempuh untuk menjalankan jalannya aplikasi sesuai ''[[bagan rencana|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]]'' secara otomatis dan terkendali.
 
