@@ -115,17 +115,21 @@ $ echo content > target
 ```
 
 ===Struktur===
+====System====
 ```
 $ ls /
 bin  dev  home  sbin  tmp  var  etc  lib  usr
 ```
-===Cygdrive===
+====Cygdrive====
 ```
 $ ls /cygdrive
 c  d
 
 $ ls /cygdrive/d
 '$RECYCLE.BIN'   Cygwin   Docker   GitHub   Google  'System Volume Information'
+
+$ ls /cygdrive/d/Cygwin
+bin  dev  home  sbin  tmp  var  etc  lib  usr
 
 $ ls /cygdrive/d/GitHub
 Chetabahana  MarketLeader
