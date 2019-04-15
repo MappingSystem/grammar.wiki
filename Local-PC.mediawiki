@@ -184,6 +184,10 @@ docker-compose.yml           requirements_dev.txt  webpack.config.js
 Dockerfile                   runtime.txt           webpack.d.ts
 docs                         saleor                webpack-bundle.json
 
+$ cd /cygdrive/d/Google/GAE/Python/market/virtual-env/include
+$ ln -s -v /cygdrive/d/Google/GAE/Python/market/requirements.txt requirements.txt
+'requirements.txt' -> '/cygdrive/d/Google/GAE/Python/market/requirements.txt'
+
 $ cd /cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana
 $ ln -s -v /cygdrive/d/Google/GAE/Python/market/virtual-env virtual-env
 'virtual-env' -> '/cygdrive/d/Google/GAE/Python/market/virtual-env'
@@ -206,6 +210,9 @@ chardetect       markdown_py       rst2html.py   rstpep2html.py
 django-admin     pip               rst2html4.py  sqlformat
 django-admin.py  pip3              rst2html5.py  uwsgi.exe
 easy_install     pip3.7            rst2latex.py  weasyprint
+
+$ ls /cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana/virtual-env/include
+get-pip.py  requirements.txt
 ```
 ====Private====
 ```
