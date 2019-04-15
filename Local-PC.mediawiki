@@ -237,4 +237,8 @@ docker-compose.override.yml  requirements.txt      virtual-env
 docker-compose.yml           requirements_dev.txt  webpack.config.js
 Dockerfile                   runtime.txt           webpack.d.ts
 docs                         saleor                webpack-bundle.json
+
+$ ls -l /srv/virtual-env/bin/python*
+lrwxrwxrwx 1  /srv/virtual-env/bin/python -> /usr/bin/python
+lrwxrwxrwx 1  /srv/virtual-env/bin/python3 -> python
 ```
