@@ -178,6 +178,9 @@ docker-compose.override.yml  requirements.txt      virtual-env
 docker-compose.yml           requirements_dev.txt  webpack.config.js
 Dockerfile                   runtime.txt           webpack.d.ts
 docs                         saleor                webpack-bundle.json
+
+$ ls /
+bin  dev  home  sbin  tmp  var  etc  lib  srv  usr
 ```
 
 ====MarketLeader====
