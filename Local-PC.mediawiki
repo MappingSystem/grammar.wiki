@@ -132,6 +132,8 @@ $ ls /cygdrive/d/Cygwin
 bin  dev  home  sbin  tmp  var  etc  lib  usr
 ```
 ===Arsitektur===
+* [[Windows - mklink|https://en.wikipedia.org/wiki/NTFS_symbolic_link]] vs [[Unix - ln|https://en.wikipedia.org/wiki/Ln_(Unix)]]
+* [[“directory junction” vs “directory symbolic link”?|https://superuser.com/questions/343074/directory-junction-vs-directory-symbolic-link]]
 ====Project====
 ```
 $ ls /cygdrive/d/GitHub
