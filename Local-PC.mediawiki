@@ -154,7 +154,8 @@ Toko-Chetabahana    Tutorial-Buka-Toko
 ```
 
 ====Resource====
-
+* [[Google Cloud Platform - Products|https://cloud.google.com/products/]]
+* [[Google Cloud Platform - Documentation|https://cloud.google.com/docs/]]
 ```
 $ ls /cygdrive/d/Google
 GAE  GCE  GCR  GCS
