@@ -1,4 +1,4 @@
 ==GCP Build History==
-
+https://console.cloud.google.com/cloud-build/builds
 ==''Referensi''==
 [[continuous delivery|https://cloud.google.com/kubernetes-engine/docs/tutorials/gitops-cloud-build]]
