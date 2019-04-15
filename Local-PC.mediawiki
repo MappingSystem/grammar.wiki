@@ -101,10 +101,13 @@ ECHO ---
 ECHO ON
 ```
 
-
 ==Cygwin==
 * [[Cygwin project|https://www.cygwin.com/]]
 * [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
+
+Pada dasarnya ada perbedaan yang signifikan antara sistem operasi dari pengguna internet dan penyedia internet. Sebagian besar pengguna internet atau client memggunakan dengan sistem Windows sedangkan sisi server bekerja dengan sistem Unix.
+
+Untuk mengatasi hal ini maka kita perlu sistem dengan pola Unix yang bekerja dengan Sistem Windows. Salah satu projek yang dikenal adalah Cygwin.
 
 Symlinks
 ```
