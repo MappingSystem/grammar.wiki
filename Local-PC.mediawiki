@@ -130,16 +130,15 @@ $ ls /cygdrive/d
 
 $ ls /cygdrive/d/Cygwin
 bin  dev  home  sbin  tmp  var  etc  lib  usr
-
+```
+===Arsitektur===
+====GitHub====
+```
 $ ls /cygdrive/d/GitHub
 Chetabahana  MarketLeader
 ```
-
-====Chetabahana====
+====Google====
 ```
-$ ls /cygdrive/d/GitHub/Chetabahana
-backend  default  drupal  joomla  market  portfolio  wordpress
-
 $ ls /cygdrive/d/Google
 GAE  GCE  GCR  GCS
 
@@ -151,6 +150,13 @@ drupal  joomla  wordpress
 
 $ ls /cygdrive/d/Google/GAE/Python
 default  market  portfolio
+
+```
+===Konfigurasi===
+====Chetabahana====
+```
+$ ls /cygdrive/d/GitHub/Chetabahana
+backend  default  drupal  joomla  market  portfolio  wordpress
 
 $ ls /cygdrive/d/Google/GAE/Python/market
 _common.env                  LICENSE               scripts
