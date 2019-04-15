@@ -2,6 +2,10 @@
 ===Hardware===
 ====Local PC====
 ====Koneksi Internet====
+Selain komputer maka hal yang utama adalah koneksi internet. Anda akan dibawa untuk mengenal banyak situs yang menawarkan opsi untuk membantu kita membangun projek. 
+
+Hal yang penting dilakukan adalah cara aman untuk simpan password untuk akses ke banyak situs. ''[[Lasspass|https://www.lastpass.com/]]'' adalah salah satu yang terbaik untuk bisa Anda pakai.
+
 ===Software===
 Dari sekian banyak langkah yang Anda lakukan ada baiknya mencatat apa saja yang sudah dilakukan agar dapat kita lakukan ''[[Penyetelan-Aplikasi#otomatisasi|otomatisasi]]'' maupun kilas balik jika ada masalah dengan pemrograman. 
 
