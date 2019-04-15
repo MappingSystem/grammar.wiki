@@ -115,6 +115,8 @@ $ echo content > target
 ```
 
 ===Struktur===
+* [[Python 'Virtual-Env' works to run Saleor on Cygwin|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
+
 ====System====
 ```
 $ ls /
@@ -131,9 +133,10 @@ $ ls /cygdrive/d
 $ ls /cygdrive/d/Cygwin
 bin  dev  home  sbin  tmp  var  etc  lib  usr
 ```
+
 ===Arsitektur===
-* [[Windows - mklink|https://en.wikipedia.org/wiki/NTFS_symbolic_link]] vs [[Unix - ln|https://en.wikipedia.org/wiki/Ln_(Unix)]]
-* [[“directory junction” vs “directory symbolic link”?|https://superuser.com/questions/343074/directory-junction-vs-directory-symbolic-link]]
+* [[About your profile|https://help.github.com/en/articles/about-your-profile]]
+* [[About your organization's profile|https://help.github.com/en/articles/about-your-organizations-profile]]
 
 ====Profile====
 * [[Chetabahana - User profile|https://github.com/chetabahana]]
@@ -150,7 +153,6 @@ $ ls /cygdrive/d/GitHub/MarketLeader
 Google-AdWords-API  Google-Sites-API    Google-Trends-API  Google-Content-API
 Toko-Chetabahana    Tutorial-Buka-Toko
 ```
-
 
 ====Resource====
 
@@ -176,7 +178,8 @@ backend
 ```
 
 ===Konfigurasi===
-* [[Python 'Virtual-Env' works to run Saleor on Cygwin|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
+* [[Windows - mklink|https://en.wikipedia.org/wiki/NTFS_symbolic_link]] vs [[Unix - ln|https://en.wikipedia.org/wiki/Ln_(Unix)]]
+* [[“directory junction” vs “directory symbolic link”?|https://superuser.com/questions/343074/directory-junction-vs-directory-symbolic-link]]
 
 ====Public====
 
