@@ -153,7 +153,7 @@ Google-AdWords-API  Google-Sites-API    Google-Trends-API  Google-Content-API
 Toko-Chetabahana    Tutorial-Buka-Toko
 ```
 
-====Resource====
+====Platform====
 * [[Google Cloud Platform - Products|https://cloud.google.com/products/]]
 * [[Google Cloud Platform - Documentation|https://cloud.google.com/docs/]]
 ```
