@@ -2,7 +2,7 @@
 ===Hardware===
 ====Local PC====
 ====Koneksi Internet====
-Selain komputer maka hal yang utama adalah koneksi internet. Anda akan dibawa untuk mengenal banyak situs yang menawarkan opsi untuk membantu kita membangun projek. 
+Selain komputer maka hal yang utama adalah koneksi internet. Anda akan dibawa untuk mengenal banyak situs di [[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet]] yang menawarkan opsi untuk membantu kita membangun projek. 
 
 Hal yang penting dilakukan adalah cara aman untuk simpan password untuk akses ke banyak situs. ''[[Lasspass|https://en.wikipedia.org/wiki/LastPass]]'' adalah salah satu yang terbaik untuk bisa Anda pakai.
 
