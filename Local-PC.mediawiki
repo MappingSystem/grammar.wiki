@@ -170,6 +170,33 @@ backend
 ====Public====
 
 ```
+$ ls /cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana
+_config.yml  docs  LICENSE  README.md virtual-env
+
+$ cd /cygdrive/d/Google/GAE/Python/market
+$ ln -s -v /cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana/virtual-env virtual-env
+'virtual-env' -> '/cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana/virtual-env'
+
+$ ls /cygdrive/d/Google/GAE/Python/market/virtual-env
+bin   get-pip.py  include  lib  pyvenv.cfg  requirements.txt  share
+
+$ ls /cygdrive/d/Google/GAE/Python/market/virtual-env/bin
+__pycache__      easy_install-3.7  pybabel       rst2man.py
+activate         faker             pycodestyle   rst2odt.py
+activate.csh     gprof2dot         pygmentize    rst2odt_prepstyles.py
+activate.fish    gunicorn          pyjwt         rst2pseudoxml.py
+autopep8         gunicorn_paster   python        rst2s5.py
+cairosvg         isympy            python3       rst2xetex.py
+celery           jp.py             raven         rst2xml.py
+chardetect       markdown_py       rst2html.py   rstpep2html.py
+django-admin     pip               rst2html4.py  sqlformat
+django-admin.py  pip3              rst2html5.py  uwsgi.exe
+easy_install     pip3.7            rst2latex.py  weasyprint
+
+```
+
+====Private====
+```
 $ ls /cygdrive/d/Google/GAE/Python/market
 _common.env                  LICENSE               scripts
 apollo.config.js             locale                setup.cfg
@@ -183,41 +210,6 @@ docker-compose.override.yml  requirements.txt      virtual-env
 docker-compose.yml           requirements_dev.txt  webpack.config.js
 Dockerfile                   runtime.txt           webpack.d.ts
 docs                         saleor                webpack-bundle.json
-
-$ cd /cygdrive/d/Google/GAE/Python/market/virtual-env/include
-$ ln -s -v /cygdrive/d/Google/GAE/Python/market/requirements.txt requirements.txt
-'requirements.txt' -> '/cygdrive/d/Google/GAE/Python/market/requirements.txt'
-
-$ cd /cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana
-$ ln -s -v /cygdrive/d/Google/GAE/Python/market/virtual-env virtual-env
-'virtual-env' -> '/cygdrive/d/Google/GAE/Python/market/virtual-env'
-
-$ ls /cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana
-_config.yml  docs  LICENSE  README.md virtual-env
-
-$ ls /cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana/virtual-env
-bin  include  lib  pyvenv.cfg  share
-
-$ ls /cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana/virtual-env/bin
-__pycache__      easy_install-3.7  pybabel       rst2man.py
-activate         faker             pycodestyle   rst2odt.py
-activate.csh     gprof2dot         pygmentize    rst2odt_prepstyles.py
-activate.fish    gunicorn          pyjwt         rst2pseudoxml.py
-autopep8         gunicorn_paster   python        rst2s5.py
-cairosvg         isympy            python3       rst2xetex.py
-celery           jp.py             raven         rst2xml.py
-chardetect       markdown_py       rst2html.py   rstpep2html.py
-django-admin     pip               rst2html4.py  sqlformat
-django-admin.py  pip3              rst2html5.py  uwsgi.exe
-easy_install     pip3.7            rst2latex.py  weasyprint
-
-$ ls /cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana/virtual-env/include
-get-pip.py  requirements.txt
-```
-====Private====
-```
-$ ls /cygdrive/d/GitHub/Chetabahana
-backend  default  drupal  joomla  market  portfolio  wordpress
 
 $ ln -s -v /cygdrive/d/Google/GAE/Python/market /srv
 '/srv' -> '/cygdrive/d/Google/GAE/Python/market'
