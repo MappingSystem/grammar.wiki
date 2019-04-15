@@ -115,7 +115,6 @@ $ echo content > target
 ```
 
 ===Struktur===
-* [[Python 'Virtual-Env' works to run Saleor on Cygwin|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
 
 ====System====
 ```
@@ -210,6 +209,8 @@ easy_install     pip3.7            rst2latex.py  weasyprint
 ```
 
 ====Private====
+* [[Python 'Virtual-Env' works to run Saleor on Cygwin|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
+
 ```
 $ ls /cygdrive/d/Google/GAE/Python/market
 _common.env                  LICENSE               scripts
