@@ -166,6 +166,7 @@ backend
 ```
 
 ===Konfigurasi===
+* [[Python 'Virtual-Env' works to run Saleor on Cygwin|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
 
 ====Public====
 
