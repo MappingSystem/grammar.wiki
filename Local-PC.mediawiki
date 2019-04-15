@@ -107,7 +107,7 @@ ECHO ON
 
 Pada dasarnya ada perbedaan yang signifikan antara sistem operasi dari pengguna internet dan penyedia internet. Sebagian besar pengguna internet atau client menggunakan dengan sistem Windows sedangkan sisi server bekerja dengan sistem Unix.
 <br><br>
-Untuk mengatasi hal ini maka kita perlu sistem dengan pola Unix yang bekerja dengan Sistem Windows. Salah satu projek yang dikenal adalah Cygwin.
+Jika Anda mengembangkan projek dengan pola Windows maka Anda akan banyak menemukan konflik konfigurasi. Untuk mengatasi hal ini maka kita perlu sistem dengan pola Unix yang bekerja dengan Sistem Windows. Salah satu projek yang dikenal adalah [[Cygwin project|https://www.cygwin.com/]].
 
 
 ===Struktur===
