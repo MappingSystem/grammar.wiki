@@ -1,7 +1,6 @@
 Sesi ini kita akan kupas tentang cara mempersiapkan [[Apa itu Saleor|Aplikasi Saleor]] di PC.
 __TOC__
 ==Kebutuhan==
-https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html
 
 ===Minimum===
 
@@ -178,13 +177,15 @@ docker push gcr.io/${PROJECT_ID}/tutorial-app:v1
 ```
 
 ===Local PC===
-Install di Windows32
+* [[Installation for Windows|https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html]]
+
+====Windows32====
 * Windows 10 Universal C Runtime > [[WindowsUCRT|https://www.microsoft.com/en-us/download/confirmation.aspx?id=50410]]
 * VirtualBox (Old Builds): VirtualBox > [[VirtualBox-5.2.4-119785-Win.exe|https://download.virtualbox.org/virtualbox/5.2.4/VirtualBox-5.2.4-119785-Win.exe]] 
 * Windows Management Framework 4.0 > [[Windows6.1-KB2819745-x86-MultiPkg|https://www.microsoft.com/en-us/download/details.aspx?id=40855]]
 * Installing PowerShell Core on Windows > [[PowerShell-6.1.2-win-x86|https://docs.microsoft.com/en-us/powershell/scripting/install/installing-windows-powershell?view=powershell-6]]
 
-Run on Powershell 'As Administrator'
+====Powershell====
 * iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))
 * choco install docker-machine -y
 * docker-machine rm default
