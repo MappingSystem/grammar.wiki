@@ -104,8 +104,9 @@ ECHO ON
 
 ==Cygwin==
 * [[Cygwin project|https://www.cygwin.com/]]
-
 * [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
+
+Symlinks
 ```
 $ export CYGWIN="winsymlinks:native"
 $ ln -s -v target mylink
@@ -172,7 +173,6 @@ backend  default  drupal  joomla  market  portfolio  wordpress
 
 
 ```
-====Symlinks====
 market
 ```
 $ ln -s -v /cygdrive/d/Google/GAE/Python/market /srv
