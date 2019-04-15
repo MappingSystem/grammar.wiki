@@ -105,16 +105,20 @@ ECHO ON
 ==Cygwin==
 * [[Cygwin project|https://www.cygwin.com/]]
 
-===Cygdrive===
 * [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
-
 ```
 $ export CYGWIN="winsymlinks:native"
 $ ln -s -v target mylink
 `mylink' -> `target'
 $ echo content > target
 ```
+
 ===Struktur===
+```
+$ ls /
+bin  dev  home  sbin  tmp  var   etc  lib   srv   usr
+```
+===Cygdrive===
 ```
 $ ls /cygdrive
 c  d
