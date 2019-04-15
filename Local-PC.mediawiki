@@ -205,6 +205,6 @@ $ ls /cygdrive/d/GitHub/Chetabahana
 backend  default  drupal  joomla  market  portfolio  wordpress
 
 $ ls /cygdrive/d/GitHub/MarketLeader
-Google-AdWords-API  Google-Sites-API    Google-Trends-API   Google-Content-API
+Google-AdWords-API  Google-Sites-API    Google-Trends-API  Google-Content-API
 Toko-Chetabahana    Tutorial-Buka-Toko
 ```
