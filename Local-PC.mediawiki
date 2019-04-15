@@ -159,7 +159,15 @@ default  market  portfolio
 
 ```
 ===Konfigurasi===
-====Chetabahana====
+====Public====
+
+```
+$ ls /cygdrive/d/GitHub/Chetabahana
+backend  default  drupal  joomla  market  portfolio  wordpress
+
+
+```
+====Private====
 ```
 $ ls /cygdrive/d/Google/GAE/Python/market
 _common.env                  LICENSE               scripts
@@ -196,12 +204,4 @@ $ ls /
 bin  dev  home  sbin  tmp  var  etc  lib  srv  usr
 ```
 
-====MarketLeader====
-
-```
-$ ls /cygdrive/d/GitHub/Chetabahana
-backend  default  drupal  joomla  market  portfolio  wordpress
-
-
-```
 
