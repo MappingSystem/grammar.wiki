@@ -162,7 +162,11 @@ $ ls /cygdrive/d/Google/GAE/Python
 default  market  portfolio
 
 $ ls /cygdrive/d/Google/GCE
+Shell
+
+$ ls /cygdrive/d/Google/GCE/Shell
 backend
+
 ```
 
 ===Konfigurasi===
