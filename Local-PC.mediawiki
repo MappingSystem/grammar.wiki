@@ -19,7 +19,7 @@ Dari sekian banyak langkah yang Anda lakukan ada baiknya mencatat apa saja yang 
 Pencatatan di [[GitHub Wiki|https://help.github.com/en/articles/about-wikis]] seperti yang anda baca ini adalah cara yang memungkinkan Anda agar tidak kehilangan jejak apa saja yang sudah diterapkan. Kita akan bahas sampai [[Continuous-Delivery#gcp-build-history|GCP Build History]].
 
 ====Workspace====
-Pada tahap bekerja di Local PC kita perlu siapkan perangkat utama yaitu [[Perangkat#Jenis_Layanan|Gcloud SDK]], ikuti cara instal dan setel file batch agar otomatis berada di ruang kerja yang kita siapkan.
+Pada tahap bekerja di Local PC kita perlu siapkan perangkat utama yaitu [[Perangkat#Jenis_Layanan|Gcloud SDK]], ikuti [[cara instal|Local-PC#Windows]] dan [[setel file|Local-PC#unix-utility]] batch agar otomatis berada di ruang kerja yang kita siapkan.
 
 
 ===Sistem===
