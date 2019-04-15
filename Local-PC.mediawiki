@@ -24,7 +24,6 @@ Pada tahap bekerja di Local PC kita perlu siapkan perangkat utama yaitu [[Perang
 
 ===Sistem===
 ====Windows====
-https://docs.getsaleor.com/en/latest/gettingstarted/installation-windows.html
 ```
 Your current Cloud SDK version is: 241.0.0
 Installing components from version: 241.0.0
