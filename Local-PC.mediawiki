@@ -125,6 +125,9 @@ $ ls /cygdrive/d
 $ ls /cygdrive/d/GitHub
 Chetabahana  MarketLeader
 
+$ ls /cygdrive/d/GitHub/MarketLeader
+Toko-Chetabahana  Tutorial-Buka-Toko
+
 $ ls /cygdrive/d/GitHub/Chetabahana
 backend  default  drupal  joomla  market  portfolio  wordpress
 
@@ -149,12 +152,13 @@ CHANGELOG.md                 package.json          tests
 cloudbuild.yaml              package-lock.json     tox.ini
 common.env                   Procfile              tsconfig.json
 deployment                   README.md             tslint.json
-docker-compose.override.yml  requirements.txt      tutorial-env
+docker-compose.override.yml  requirements.txt      virtual-env
 docker-compose.yml           requirements_dev.txt  webpack.config.js
 Dockerfile                   runtime.txt           webpack.d.ts
 docs                         saleor                webpack-bundle.json
 ```
 ====Symlinks====
+market
 ```
 $ ln -s -v /cygdrive/d/Google/GAE/Python/market /srv
 '/srv' -> '/cygdrive/d/Google/GAE/Python/market'
@@ -168,7 +172,7 @@ CHANGELOG.md                 package.json          tests
 cloudbuild.yaml              package-lock.json     tox.ini
 common.env                   Procfile              tsconfig.json
 deployment                   README.md             tslint.json
-docker-compose.override.yml  requirements.txt      tutorial-env
+docker-compose.override.yml  requirements.txt      virtual-env
 docker-compose.yml           requirements_dev.txt  webpack.config.js
 Dockerfile                   runtime.txt           webpack.d.ts
 docs                         saleor                webpack-bundle.json
