@@ -178,19 +178,7 @@ $ ls /
 bin  dev  home  sbin  tmp  var  etc  lib  srv  usr
 ```
 ===Konfigurasi===
-
-====GitHub====
-```
-$ ls /cygdrive/d/GitHub
-Chetabahana  MarketLeader
-
-$ ls /cygdrive/d/GitHub/Chetabahana
-backend  default  drupal  joomla  market  portfolio  wordpress
-
-$ ls /cygdrive/d/GitHub/MarketLeader
-Toko-Chetabahana  Tutorial-Buka-Toko
-```
-====Google====
+====Project====
 ```
 $ ls /cygdrive/d/Google
 GAE  GCE  GCR  GCS
@@ -206,4 +194,16 @@ default  market  portfolio
 
 $ ls /cygdrive/d/Google/GCE
 backend
+```
+
+====Repository====
+```
+$ ls /cygdrive/d/GitHub
+Chetabahana  MarketLeader
+
+$ ls /cygdrive/d/GitHub/Chetabahana
+backend  default  drupal  joomla  market  portfolio  wordpress
+
+$ ls /cygdrive/d/GitHub/MarketLeader
+Toko-Chetabahana  Tutorial-Buka-Toko
 ```
