@@ -178,7 +178,7 @@ $ ls /
 bin  dev  home  sbin  tmp  var  etc  lib  srv  usr
 ```
 ===Konfigurasi===
-====Project====
+====Resource====
 ```
 $ ls /cygdrive/d/Google
 GAE  GCE  GCR  GCS
