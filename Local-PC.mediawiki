@@ -136,6 +136,12 @@ bin  dev  home  sbin  tmp  var  etc  lib  usr
 ```
 $ ls /cygdrive/d/GitHub
 Chetabahana  MarketLeader
+
+$ ls /cygdrive/d/GitHub/Chetabahana
+backend  default  drupal  joomla  market  portfolio  wordpress
+
+$ ls /cygdrive/d/GitHub/MarketLeader
+Toko-Chetabahana  Tutorial-Buka-Toko
 ```
 ====Google====
 ```
@@ -155,9 +161,6 @@ default  market  portfolio
 ===Konfigurasi===
 ====Chetabahana====
 ```
-$ ls /cygdrive/d/GitHub/Chetabahana
-backend  default  drupal  joomla  market  portfolio  wordpress
-
 $ ls /cygdrive/d/Google/GAE/Python/market
 _common.env                  LICENSE               scripts
 apollo.config.js             locale                setup.cfg
@@ -196,9 +199,6 @@ bin  dev  home  sbin  tmp  var  etc  lib  srv  usr
 ====MarketLeader====
 
 ```
-$ ls /cygdrive/d/GitHub/MarketLeader
-Toko-Chetabahana  Tutorial-Buka-Toko
-
 $ ls /cygdrive/d/GitHub/Chetabahana
 backend  default  drupal  joomla  market  portfolio  wordpress
 
