@@ -136,6 +136,25 @@ bootmgr         Users                        BOOTSECT.BAK     pagefile.sys
 Windows         config.sys                   'Program Files'  winx.ld
 cygwin          ProgramData
 
+$ ls -la /cygdrive/c | grep "\->"
+lrwxrwxrwx  1 Chetabahana None    cygwin -> /cygdrive/d/Cygwin
+lrwxrwxrwx  1 SYSTEM      SYSTEM  Documents and Settings -> /cygdrive/c/Users
+
+$ ls -la /cygdrive/c/Users
+drwxr-xr-x+ 1 Administrators              .
+d---r-x---+ 1 NT SERVICE+TrustedInstaller ..
+lrwxrwxrwx  1 SYSTEM                      'All Users' -> /cygdrive/c/ProgramData
+drwxrwx---+ 1 Chetabahana                 Chetabahana
+drwxr-xr-x+ 1 Administrators              Default
+lrwxrwxrwx  1 SYSTEM                      'Default User' -> /cygdrive/c/Users/Default
+-rwxr-xr-x+ 1 SYSTEM                      desktop.ini
+drwxrwxrwx+ 1 Administrators              Public
+drwxrwx---+ 1 SYSTEM                      temp
+drwxrwx---+ 1 SYSTEM                      UpdatusUser
+
+$ ls -la /cygdrive/c/Users/Chetabahana | grep "\->"
+lrwxrwxrwx  1 Chetabahana    None  .docker -> /cygdrive/d/Docker
+
 $ ls /cygdrive/d
 '$RECYCLE.BIN'   Cygwin   Docker   GitHub   Google  'System Volume Information'
 
