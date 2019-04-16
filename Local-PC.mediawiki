@@ -131,7 +131,7 @@ MKLINK [[/D] | [/H] | [/J]] Link Target
 
 C:\Users\Chetabahana>CD C:\
 C:\> MKDIR D:\Cygwin
-C:\> MKLINK /J cwgwin D:\Cygwin
+C:\> MKLINK /J cygwin D:\Cygwin
 Junction created for cwgwin <<===>> D:\Cygwin
 ```
 
