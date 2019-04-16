@@ -217,7 +217,10 @@ Chetabahana  MarketLeader
 $ ls /cygdrive/d/GitHub/Chetabahana
 backend  default  drupal  joomla  market  portfolio  wordpress
 
-$ ls /cygdrive/d/GitHub/MarketLeader
+$ ls /cygdrive/c/Users/Chetabahana/Project/GitHub/Chetabahana
+backend  default  drupal  joomla  market  portfolio  wordpress
+
+$ ls /cygdrive/c/Users/Chetabahana/Project/GitHub/MarketLeader
 Google-AdWords-API  Google-Sites-API    Google-Trends-API  Google-Content-API
 Toko-Chetabahana    Tutorial-Buka-Toko
 ```
