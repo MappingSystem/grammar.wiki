@@ -123,6 +123,10 @@ $ echo content > target
 ```
 $ ls /
 bin  dev  home  sbin  tmp  var  etc  lib  usr
+
+$ ls -la /
+lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:41 / -> /cygdrive/d/Cygwin
+
 ```
 ====Cygdrive====
 ```
@@ -269,6 +273,9 @@ $ ln -s -v /cygdrive/d/Google/GAE/Python/market /srv
 
 $ ls /
 bin  dev  home  sbin  tmp  var  etc  lib  srv  usr
+
+$ ls -la / | grep "\->"
+lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:41 / -> /cygdrive/d/Cygwin
 
 $ ls /srv
 _common.env                  LICENSE               scripts
