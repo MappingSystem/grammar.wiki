@@ -1,11 +1,102 @@
 __TOC__
 ==Git==
-[[<img src=https://storage.googleapis.com/gweb-cloudblog-publish/images/serverless-deployments-3dnr8.max-700x700.PNG>|https://storage.googleapis.com/gweb-cloudblog-publish/images/serverless-deployments-3dnr8.max-700x700.PNG]]
+* [[gitignore|https://git-scm.com/docs/gitignore]]
 
+[[<img src=https://storage.googleapis.com/gweb-cloudblog-publish/images/serverless-deployments-3dnr8.max-700x700.PNG>|https://storage.googleapis.com/gweb-cloudblog-publish/images/serverless-deployments-3dnr8.max-700x700.PNG]]
+```
+    $ git status
+    [...]
+    # Untracked files:
+    [...]
+    #       Documentation/foo.html
+    #       Documentation/gitignore.html
+    #       file.o
+    #       lib.a
+    #       src/internal.o
+    [...]
+    $ cat .git/info/exclude
+    # ignore objects and archives, anywhere in the tree.
+    *.[oa]
+    $ cat Documentation/.gitignore
+    # ignore generated html files,
+    *.html
+    # except foo.html which is maintained by hand
+    !foo.html
+    $ git status
+    [...]
+    # Untracked files:
+    [...]
+    #       Documentation/foo.html
+    [...]
+```
 ===GitHub===
 * [[gitignore - sample|https://github.com/github/gitignore/blob/master/Python.gitignore]]
 * [[gitignore - review|https://realpython.com/python-git-github-intro]]
+```
+$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
 
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+        modified:   cloudbuild.yaml
+        deleted:    get-pip.py
+        modified:   saleor/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/__pycache__/celeryconf.cpython-37.pyc
+        modified:   saleor/__pycache__/settings.cpython-37.pyc
+        modified:   saleor/account/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/account/__pycache__/models.cpython-37.pyc
+        modified:   saleor/account/__pycache__/utils.cpython-37.pyc
+        modified:   saleor/account/__pycache__/validators.cpython-37.pyc
+        modified:   saleor/checkout/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/checkout/__pycache__/models.cpython-37.pyc
+        modified:   saleor/core/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/core/__pycache__/exceptions.cpython-37.pyc
+        modified:   saleor/core/__pycache__/i18n.cpython-37.pyc
+        modified:   saleor/core/__pycache__/models.cpython-37.pyc
+        modified:   saleor/core/__pycache__/weight.cpython-37.pyc
+        modified:   saleor/core/utils/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/core/utils/__pycache__/json_serializer.cpython-37.pyc
+        modified:   saleor/core/utils/__pycache__/taxes.cpython-37.pyc
+        modified:   saleor/core/utils/__pycache__/translations.cpython-37.pyc
+        modified:   saleor/dashboard/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/data_feeds/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/discount/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/discount/__pycache__/models.cpython-37.pyc
+        modified:   saleor/discount/__pycache__/utils.cpython-37.pyc
+        modified:   saleor/graphql/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/menu/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/menu/__pycache__/models.cpython-37.pyc
+        modified:   saleor/order/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/order/__pycache__/models.cpython-37.pyc
+        modified:   saleor/page/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/page/__pycache__/models.cpython-37.pyc
+        modified:   saleor/payment/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/payment/__pycache__/models.cpython-37.pyc
+        modified:   saleor/product/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/product/__pycache__/models.cpython-37.pyc
+        modified:   saleor/search/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/seo/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/seo/__pycache__/models.cpython-37.pyc
+        modified:   saleor/shipping/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/shipping/__pycache__/models.cpython-37.pyc
+        modified:   saleor/shipping/__pycache__/utils.cpython-37.pyc
+        modified:   saleor/site/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/site/__pycache__/models.cpython-37.pyc
+        modified:   saleor/site/__pycache__/patch_sites.cpython-37.pyc
+        modified:   saleor/wsgi/__pycache__/__init__.cpython-37.pyc
+        modified:   saleor/wsgi/__pycache__/health_check.cpython-37.pyc
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+        virtual-env
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+```
 ===Google===
 * [[skip_files - sample|https://cloud.google.com/appengine/docs/standard/python/config/appref#skip_files]]
 * [[gcloudignore - sample|https://cloud.google.com/sdk/gcloud/reference/topic/gcloudignore]]
