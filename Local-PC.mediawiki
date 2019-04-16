@@ -107,7 +107,7 @@ ECHO ON
 Pada dasarnya ada perbedaan signifikan antara sistem operasi dari pengguna internet dan penyedia internet. Sebagian besar client menggunakan [[Windows|https://id.wikipedia.org/wiki/Microsoft_Windows]] yang berawal mula dari sistem operasi [[DOS|https://id.wikipedia.org/wiki/MS-DOS]] sedangkan sisi server menggunakan [[Linux|https://id.wikipedia.org/wiki/Linux]] yang bekerja dengan sistem operasi [[Unix|https://id.wikipedia.org/wiki/Unix]].
 <br><br>
 Jika Anda mengembangkan projek dengan sistem Windows maka Anda akan banyak menemukan konflik konfigurasi dengan Linux. Untuk mengatasi hal ini maka kita perlu sistem dengan pola Unix yang bekerja dengan Sistem Windows. Salah satu projek yang dikenal adalah [[Cygwin|https://www.cygwin.com/]].
-
+<br><br>
 [[<img src=https://user-images.githubusercontent.com/36441664/56179202-08dde500-602f-11e9-9e99-6ada35ae31f1.png>|https://user-images.githubusercontent.com/36441664/56179202-08dde500-602f-11e9-9e99-6ada35ae31f1.png]]
 
 ===Struktur===
