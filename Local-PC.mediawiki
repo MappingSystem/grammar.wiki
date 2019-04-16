@@ -129,6 +129,13 @@ bin  dev  home  sbin  tmp  var  etc  lib  usr
 $ ls /cygdrive
 c  d
 
+$ ls /cygdrive/c
+'$Recycle.Bin'  'Documents and Settings'     Recovery  autoexec.bat    
+grldr           'System Volume Information'  Boot      hiberfil.sys
+UnxUtils         bootmgr                     msys32    Users
+BOOTSECT.BAK     pagefile.sys                Windows   config.sys     
+'Program Files'  winx.ld                     cygwin    ProgramData
+
 $ ls /cygdrive/d
 '$RECYCLE.BIN'   Cygwin   Docker   GitHub   Google  'System Volume Information'
 
