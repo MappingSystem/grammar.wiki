@@ -3,6 +3,10 @@ __TOC__
 [[<img src=https://storage.googleapis.com/gweb-cloudblog-publish/images/serverless-deployments-3dnr8.max-700x700.PNG>|https://storage.googleapis.com/gweb-cloudblog-publish/images/serverless-deployments-3dnr8.max-700x700.PNG]]
 
 ===GitHub===
+* [[gitignore - sample|https://github.com/github/gitignore/blob/master/Python.gitignore]]
+* [[gitignore - review|https://realpython.com/python-git-github-intro]]
+
+/
 ===Google===
 ==Auth==
 ===GitHub===
