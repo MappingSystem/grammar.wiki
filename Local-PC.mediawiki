@@ -362,6 +362,8 @@ lrwxrwxrwx 1 /usr/bin/python3.7-config -> python3.7m-config
 -rwxr-xr-x 1 /usr/bin/python3.7m-config
 ```
 ===Pengembangan===
+* [[Bagan Project|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]]
+
 ====Skema Kerja====
 [[<img src=https://chetabahana.files.wordpress.com/2018/05/diagram.png>|https://marketleader.github.io/#bagan-projek]]
 
