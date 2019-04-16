@@ -363,7 +363,7 @@ lrwxrwxrwx 1 /usr/bin/python3.7-config -> python3.7m-config
 ```
 ===Pengembangan===
 ====Skema Kerja====
-[[<img src=https://chetabahana.files.wordpress.com/2018/05/diagram.pngg>|https://marketleader.github.io/#bagan-projek]]
+[[<img src=https://chetabahana.files.wordpress.com/2018/05/diagram.png>|https://marketleader.github.io/#bagan-projek]]
 
 
 ====Bagan Proses====
