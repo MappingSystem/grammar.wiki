@@ -160,6 +160,14 @@ $ ls /cygdrive/d
 
 $ ls /cygdrive/d/Cygwin
 bin  dev  home  sbin  tmp  var  etc  lib  usr
+
+$ mkdir /cygdrive/c/Users/Chetabahana/Project
+$ ln -s -v /cygdrive/d/GitHub /cygdrive/c/Users/Chetabahana/Project/GitHub
+$ ln -s -v /cygdrive/d/Google /cygdrive/c/Users/Chetabahana/Project/Google
+
+$ ls -l /cygdrive/c/Users/Chetabahana/Project
+lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:23 GitHub -> /cygdrive/d/GitHub
+lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:23 Google -> /cygdrive/d/Google
 ```
 
 ===Arsitektur===
