@@ -134,6 +134,8 @@ C:\> MKDIR D:\Cygwin
 C:\> MKLINK /J cwgwin D:\Cygwin
 Junction created for cwgwin <<===>> D:\Cygwin
 ```
+
+[[<img src=https://chetabahana.files.wordpress.com/2019/04/cygwin-setup.png>|https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/mklink]]
 ====System====
 * [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
 
