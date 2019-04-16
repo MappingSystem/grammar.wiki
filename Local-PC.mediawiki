@@ -172,10 +172,10 @@ drwxr-xr-x+ 1 Chetabahana None                0 Apr 14 21:30 usr
 drwxrwx---+ 1 Chetabahana None                0 Apr 14 14:48 var
 
 ```
-Perhatikan bahwa drive di Cygwin diperlakukan sebagai direktori, dan penggunaan garis miring di tempat backslash DOS (<code>d:/Cygwin</code> bukannya <code>d:\Cygwin</code>).
 
 [[<img src=https://chetabahana.github.io/images/cygwin/Cygwin-Setup.png>|https://cygwin.com/cygwin-ug-net/cygwin-ug-net.html]]
 
+Perhatikan bahwa drive di Cygwin diperlakukan sebagai direktori, dan penggunaan garis miring di tempat backslash DOS (<code>d:/Cygwin</code> bukannya <code>d:\Cygwin</code>).
 ====Cygdrive====
 Anda dapat menggunakan spesifikasi direktori canonic Cygwin, yang memetakan semua drive ke subdirektori di direktori <code>/cygdrive/</code>. Contoh: <code>DOS C:</code> dapat diakses di Cygwin dengan <code>/cygdrive/c</code>, atau D: <code>/cygdrive/d</code>, dll.
 
