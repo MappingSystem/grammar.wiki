@@ -103,6 +103,7 @@ ECHO ON
 
 ==Cygwin==
 * [[Cygwin Installation|https://cygwin.com/install.html]]
+* [[Cygwin Repositori Summary|https://cygwin.com/git/gitweb.cgi?p=newlib-cygwin.git;a=summary]]
 
 Pada dasarnya ada perbedaan signifikan antara sistem operasi dari pengguna internet dan penyedia internet. Sebagian besar client menggunakan [[Windows|https://id.wikipedia.org/wiki/Microsoft_Windows]] yang berawal mula dari sistem operasi [[DOS|https://id.wikipedia.org/wiki/MS-DOS]] sedangkan sisi server menggunakan [[Linux|https://id.wikipedia.org/wiki/Linux]] yang bekerja dengan sistem operasi [[Unix|https://id.wikipedia.org/wiki/Unix]].
 <br><br>
