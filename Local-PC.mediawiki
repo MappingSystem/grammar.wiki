@@ -136,23 +136,45 @@ Junction created for cwgwin <<===>> D:\Cygwin
 ```
 
 [[<img src=https://chetabahana.files.wordpress.com/2019/04/cygwin-setup.png>|https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/mklink]]
+
 ====System====
 * [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
 
 Untuk menampilkan isi direktori, Anda dapat menggunakan perintah <code>ls</code> atau <code>dir</code>. <code>ls -la</code> akan memberikan rincian lebih lanjut, termasuk izin akses file, ukuran dan tanggal modifikasi.
 
 ```
+$ pwd
+/home/Chetabahana
 
 $ ls /
-bin  dev  home  sbin  tmp  var  etc  lib  usr
+bin  Cygwin.bat  Cygwin.ico  Cygwin-Terminal.ico  dev  etc  home  lib  sbin  tmp  usr  var
 
 $ export CYGWIN="winsymlinks:native"
 
 $ ls -la /
 lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:41 / -> /cygdrive/d/Cygwin
 
+$ ls -la /cygdrive/d/Cygwin
+total 421
+drwxrwx---+ 1 Chetabahana None                0 Apr 16 11:55 .
+drwxrwx---+ 1 SYSTEM      SYSTEM              0 Apr 16 10:43 ..
+drwxr-xr-x+ 1 Chetabahana None                0 Apr 14 23:48 bin
+-rwxr-xr-x  1 Chetabahana Administrators     57 Apr 14 14:54 Cygwin.bat
+-rw-r--r--  1 Chetabahana Administrators 157097 Apr 14 14:54 Cygwin.ico
+-rw-r--r--  1 Chetabahana Administrators  53342 Apr 14 14:54 Cygwin-Terminal.ico
+drwxr-xr-x+ 1 Chetabahana None                0 Apr 14 14:49 dev
+drwxrwx---+ 1 Chetabahana None                0 Apr 14 23:49 etc
+drwxrwxrwt+ 1 Chetabahana None                0 Apr 14 14:57 home
+drwxr-xr-x+ 1 Chetabahana None                0 Apr 14 23:48 lib
+drwxr-xr-x+ 1 Chetabahana None                0 Apr 14 14:48 sbin
+drwxrwxrwt+ 1 Chetabahana None                0 Apr 16 10:36 tmp
+drwxr-xr-x+ 1 Chetabahana None                0 Apr 14 21:30 usr
+drwxrwx---+ 1 Chetabahana None                0 Apr 14 14:48 var
+
 ```
 Perhatikan bahwa drive di Cygwin diperlakukan sebagai direktori, dan penggunaan garis miring di tempat backslash DOS (<code>d:/Cygwin</code> bukannya <code>d:\Cygwin</code>).
+
+[[<img src=https://chetabahana.github.io/images/cygwin/Cygwin-Setup.png>|https://cygwin.com/cygwin-ug-net/cygwin-ug-net.html]]
 
 ====Cygdrive====
 Anda dapat menggunakan spesifikasi direktori canonic Cygwin, yang memetakan semua drive ke subdirektori di direktori <code>/cygdrive/</code>. Contoh: <code>DOS C:</code> dapat diakses di Cygwin dengan <code>/cygdrive/c</code>, atau D: <code>/cygdrive/d</code>, dll.
