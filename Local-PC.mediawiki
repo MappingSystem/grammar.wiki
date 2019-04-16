@@ -212,9 +212,6 @@ lrwxrwxrwx  1 Chetabahana    None  .docker -> /cygdrive/d/Docker
 $ ls /cygdrive/d
 '$RECYCLE.BIN'   Cygwin   Docker   GitHub   Google  'System Volume Information'
 
-$ ls /cygdrive/d/Cygwin
-bin  dev  home  sbin  tmp  var  etc  lib  usr
-
 $ mkdir /cygdrive/c/Users/Chetabahana/Project
 $ ln -s -v /cygdrive/d/GitHub /cygdrive/c/Users/Chetabahana/Project/GitHub
 $ ln -s -v /cygdrive/d/Google /cygdrive/c/Users/Chetabahana/Project/Google
