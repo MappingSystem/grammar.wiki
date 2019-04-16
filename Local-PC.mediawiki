@@ -114,7 +114,7 @@ Jika Anda mengembangkan projek dengan sistem Windows maka Anda akan banyak menem
 * [[“directory junction” vs “directory symbolic link”?|https://superuser.com/questions/343074/directory-junction-vs-directory-symbolic-link]]
 
 ```
-C:\> MKLINK
+C:\Users\Chetabahana> MKLINK
 Creates a symbolic link.
 
 MKLINK [[/D] | [/H] | [/J]] Link Target
@@ -127,7 +127,10 @@ MKLINK [[/D] | [/H] | [/J]] Link Target
         Target  specifies the path (relative or absolute) that the new link
                 refers to.
 
-C:\> mklink /j cwgwin D:\Cygwin
+C:\Users\Chetabahana>CD C:\
+C:\> MKDIR D:\Cygwin
+C:\> MKLINK /J cwgwin D:\Cygwin
+Junction created for cwgwin <<===>> D:\Cygwin
 ```
 ====System====
 * [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
