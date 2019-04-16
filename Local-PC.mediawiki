@@ -176,6 +176,7 @@ drwxrwx---+ 1 Chetabahana None                0 Apr 14 14:48 var
 [[<img src=https://chetabahana.github.io/images/cygwin/Cygwin-Setup.png>|https://cygwin.com/cygwin-ug-net/cygwin-ug-net.html]]
 
 Perhatikan bahwa drive di Cygwin diperlakukan sebagai direktori, dan penggunaan garis miring di tempat backslash DOS (<code>d:/Cygwin</code> bukannya <code>d:\Cygwin</code>).
+
 ====Cygdrive====
 Anda dapat menggunakan spesifikasi direktori canonic Cygwin, yang memetakan semua drive ke subdirektori di direktori <code>/cygdrive/</code>. Contoh: <code>DOS C:</code> dapat diakses di Cygwin dengan <code>/cygdrive/c</code>, atau D: <code>/cygdrive/d</code>, dll.
 
@@ -206,11 +207,11 @@ drwxrwxrwx+ 1 Administrators              Public
 drwxrwx---+ 1 SYSTEM                      temp
 drwxrwx---+ 1 SYSTEM                      UpdatusUser
 
-$ ls -la /cygdrive/c/Users/Chetabahana | grep "\->"
-lrwxrwxrwx  1 Chetabahana    None  .docker -> /cygdrive/d/Docker
-
 $ ls /cygdrive/d
 '$RECYCLE.BIN'   Cygwin   Docker   GitHub   Google  'System Volume Information'
+
+$ ls -la /cygdrive/c/Users/Chetabahana | grep "\->"
+lrwxrwxrwx  1 Chetabahana    None  .docker -> /cygdrive/d/Docker
 
 $ mkdir /cygdrive/c/Users/Chetabahana/Project
 $ ln -s -v /cygdrive/d/GitHub /cygdrive/c/Users/Chetabahana/Project/GitHub
@@ -239,6 +240,10 @@ backend  default  drupal  joomla  market  portfolio  wordpress
 $ ls /cygdrive/c/Users/Chetabahana/Project/GitHub/Chetabahana
 backend  default  drupal  joomla  market  portfolio  wordpress
 
+$ ls /cygdrive/d/GitHub/MarketLeader
+Google-AdWords-API  Google-Sites-API    Google-Trends-API  Google-Content-API
+Toko-Chetabahana    Tutorial-Buka-Toko
+
 $ ls /cygdrive/c/Users/Chetabahana/Project/GitHub/MarketLeader
 Google-AdWords-API  Google-Sites-API    Google-Trends-API  Google-Content-API
 Toko-Chetabahana    Tutorial-Buka-Toko
@@ -251,19 +256,22 @@ Toko-Chetabahana    Tutorial-Buka-Toko
 $ ls /cygdrive/d/Google
 GAE  GCE  GCR  GCS
 
-$ ls /cygdrive/d/Google/GAE
+$ ls /cygdrive/c/Users/Chetabahana/Project/Google
+GAE  GCE  GCR  GCS
+
+$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GAE
 Java  Node  Php  Python
 
-$ ls /cygdrive/d/Google/GAE/Php
+$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Php
 drupal  joomla  wordpress
 
-$ ls /cygdrive/d/Google/GAE/Python
+$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python
 default  market  portfolio
 
-$ ls /cygdrive/d/Google/GCE
+$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GCE
 Shell
 
-$ ls /cygdrive/d/Google/GCE/Shell
+$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GCE/Shell
 backend
 
 ```
@@ -272,17 +280,17 @@ backend
 ====Public====
 
 ```
-$ ls /cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana
+$ ls /cygdrive/c/Users/Chetabahana/Project/GitHub/MarketLeader/Toko-Chetabahana
 _config.yml  docs  LICENSE  README.md virtual-env
 
-$ cd /cygdrive/d/Google/GAE/Python/market
+$ cd /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python/market
 $ ln -s -v /cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana/virtual-env virtual-env
 'virtual-env' -> '/cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana/virtual-env'
 
-$ ls /cygdrive/d/Google/GAE/Python/market/virtual-env
+$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python/market/virtual-env
 bin   get-pip.py  include  lib  pyvenv.cfg  requirements.txt  share
 
-$ ls /cygdrive/d/Google/GAE/Python/market/virtual-env/bin
+$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python/market/virtual-env/bin
 __pycache__      easy_install-3.7  pybabel       rst2man.py
 activate         faker             pycodestyle   rst2odt.py
 activate.csh     gprof2dot         pygmentize    rst2odt_prepstyles.py
@@ -301,7 +309,7 @@ easy_install     pip3.7            rst2latex.py  weasyprint
 * [[Python 'Virtual-Env' works to run Saleor on Cygwin|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
 
 ```
-$ ls /cygdrive/d/Google/GAE/Python/market
+$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python/market
 _common.env                  LICENSE               scripts
 apollo.config.js             locale                setup.cfg
 app.json                     manage.py             static
@@ -315,8 +323,8 @@ docker-compose.yml           requirements_dev.txt  webpack.config.js
 Dockerfile                   runtime.txt           webpack.d.ts
 docs                         saleor                webpack-bundle.json
 
-$ ln -s -v /cygdrive/d/Google/GAE/Python/market /srv
-'/srv' -> '/cygdrive/d/Google/GAE/Python/market'
+$ ln -s -v /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python/market /srv
+'/srv' -> '/cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python/market'
 
 $ ls /
 bin  dev  home  sbin  tmp  var  etc  lib  srv  usr
