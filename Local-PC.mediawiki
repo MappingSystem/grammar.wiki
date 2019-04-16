@@ -139,7 +139,7 @@ Junction created for cwgwin <<===>> D:\Cygwin
 ====System====
 * [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
 
-Untuk menampilkan isi direktori, Anda dapat menggunakan perintah ls atau dir. ls -la akan memberikan rincian lebih lanjut, termasuk izin akses file, ukuran dan tanggal modifikasi.
+Untuk menampilkan isi direktori, Anda dapat menggunakan perintah <code>ls</code> atau <code>dir</code>. <code>ls -la</code> akan memberikan rincian lebih lanjut, termasuk izin akses file, ukuran dan tanggal modifikasi.
 
 ```
 
@@ -152,12 +152,10 @@ $ ls -la /
 lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:41 / -> /cygdrive/d/Cygwin
 
 ```
-Perhatikan bahwa drive di Cygwin diperlakukan sebagai direktori, dan penggunaan garis miring di tempat backslash DOS (d: / Cygwin bukannya d: \ Cygwin).
+Perhatikan bahwa drive di Cygwin diperlakukan sebagai direktori, dan penggunaan garis miring di tempat backslash DOS (<code>d:/Cygwin</code> bukannya <code>d:\Cygwin</code>).
 
 ====Cygdrive====
-Anda dapat menggunakan spesifikasi direktori canonic Cygwin, yang memetakan semua drive sistem ke subdirektori di direktori / cygdrive /. Yaitu. Drive DOS C: dapat diakses di Cygwin dengan / cygdrive / c, D: as / cygdrive / d, dll.
-
-
+Anda dapat menggunakan spesifikasi direktori canonic Cygwin, yang memetakan semua drive sistem ke subdirektori di direktori <code>/cygdrive/</code>. Yaitu. Drive <code>DOS C:</code> dapat diakses di Cygwin dengan <code>/cygdrive/c</code>, atau D: <code>/cygdrive/d</code>, dll.
 
 ```
 $ ls /cygdrive
