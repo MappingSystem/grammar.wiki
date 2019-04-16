@@ -112,7 +112,8 @@ Jika Anda mengembangkan projek dengan sistem Windows maka Anda akan banyak menem
 [[<img src=https://user-images.githubusercontent.com/36441664/56179202-08dde500-602f-11e9-9e99-6ada35ae31f1.png>|https://cygwin.com/install.html]]
 
 ===Struktur===
-* [[Windows - mklink|https://en.wikipedia.org/wiki/NTFS_symbolic_link]] vs [[Unix - ln|https://en.wikipedia.org/wiki/Ln_(Unix)]]
+* * [[Symbolic link|https://en.wikipedia.org/wiki/Symbolic_link]]:
+ [[Windows - mklink|https://en.wikipedia.org/wiki/NTFS_symbolic_link]] vs [[Unix - ln|https://en.wikipedia.org/wiki/Ln_(Unix)]]
 * [[“directory junction” vs “directory symbolic link”?|https://superuser.com/questions/343074/directory-junction-vs-directory-symbolic-link]]
 
 ```
@@ -177,7 +178,6 @@ drwxrwx---+ 1 Chetabahana None                0 Apr 14 14:48 var
 Perhatikan bahwa drive di Cygwin diperlakukan sebagai direktori, dan penggunaan garis miring di tempat backslash DOS (<code>d:/Cygwin</code> bukannya <code>d:\Cygwin</code>).
 
 ====Cygdrive====
-* [[Symbolic link|https://en.wikipedia.org/wiki/Symbolic_link]]
 * [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
 
 Anda dapat menggunakan spesifikasi direktori canonic Cygwin, yang memetakan semua drive ke subdirektori di direktori <code>/cygdrive/</code>. Contoh: <code>DOS C:</code> dapat diakses di Cygwin dengan <code>/cygdrive/c</code>, atau D: <code>/cygdrive/d</code>, dll.
