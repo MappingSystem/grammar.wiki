@@ -108,6 +108,7 @@ Pada dasarnya ada perbedaan signifikan antara sistem operasi dari pengguna inter
 <br><br>
 Jika Anda mengembangkan projek dengan sistem Windows maka Anda akan banyak menemukan konflik konfigurasi dengan Linux. Untuk mengatasi hal ini maka kita perlu sistem dengan pola Unix yang bekerja dengan Sistem Windows. Salah satu projek yang dikenal adalah [[Cygwin|https://www.cygwin.com/]].
 
+[[<img src=https://user-images.githubusercontent.com/36441664/56179202-08dde500-602f-11e9-9e99-6ada35ae31f1.png>|https://user-images.githubusercontent.com/36441664/56179202-08dde500-602f-11e9-9e99-6ada35ae31f1.png]]
 
 ===Struktur===
 * [[Windows - mklink|https://en.wikipedia.org/wiki/NTFS_symbolic_link]] vs [[Unix - ln|https://en.wikipedia.org/wiki/Ln_(Unix)]]
