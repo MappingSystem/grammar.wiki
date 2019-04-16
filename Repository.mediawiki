@@ -6,8 +6,11 @@ __TOC__
 * [[gitignore - sample|https://github.com/github/gitignore/blob/master/Python.gitignore]]
 * [[gitignore - review|https://realpython.com/python-git-github-intro]]
 
-/
 ===Google===
+* [[skip_files - sample|https://cloud.google.com/appengine/docs/standard/python/config/appref#skip_files]]
+* [[gcloudignore - sample|https://cloud.google.com/sdk/gcloud/reference/topic/gcloudignore]]
+
+
 ==Auth==
 ===GitHub===
 ===Google===
