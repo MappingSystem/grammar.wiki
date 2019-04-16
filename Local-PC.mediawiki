@@ -110,19 +110,34 @@ Jika Anda mengembangkan projek dengan sistem Windows maka Anda akan banyak menem
 
 
 ===Struktur===
-* [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
-Symlinks
+* [[Windows - mklink|https://en.wikipedia.org/wiki/NTFS_symbolic_link]] vs [[Unix - ln|https://en.wikipedia.org/wiki/Ln_(Unix)]]
+* [[“directory junction” vs “directory symbolic link”?|https://superuser.com/questions/343074/directory-junction-vs-directory-symbolic-link]]
+
 ```
-$ export CYGWIN="winsymlinks:native"
-$ ln -s -v target mylink
-`mylink' -> `target'
-$ echo content > target
+C:\> MKLINK
+Creates a symbolic link.
+
+MKLINK [[/D] | [/H] | [/J]] Link Target
+
+        /D      Creates a directory symbolic link.  Default is a file
+                symbolic link.
+        /H      Creates a hard link instead of a symbolic link.
+        /J      Creates a Directory Junction.
+        Link    specifies the new symbolic link name.
+        Target  specifies the path (relative or absolute) that the new link
+                refers to.
+
+C:\> mklink /j cwgwin D:\Cygwin
+```
+====System====
+* [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
+
 ```
 
-====System====
-```
 $ ls /
 bin  dev  home  sbin  tmp  var  etc  lib  usr
+
+$ export CYGWIN="winsymlinks:native"
 
 $ ls -la /
 lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:41 / -> /cygdrive/d/Cygwin
@@ -219,9 +234,6 @@ backend
 ```
 
 ===Konfigurasi===
-* [[Windows - mklink|https://en.wikipedia.org/wiki/NTFS_symbolic_link]] vs [[Unix - ln|https://en.wikipedia.org/wiki/Ln_(Unix)]]
-* [[“directory junction” vs “directory symbolic link”?|https://superuser.com/questions/343074/directory-junction-vs-directory-symbolic-link]]
-
 ====Public====
 
 ```
