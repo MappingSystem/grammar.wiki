@@ -32,7 +32,6 @@ Startup :-> unattended-upgrades
 Startup :-> uuidd
 ```
 
-==Scanning==
 
 ===Container===
 * [[Launch phppgadmin Container|http://tleyden.github.io/blog/2017/06/14/running-postgresql-in-docker/]]
@@ -109,6 +108,7 @@ PostgreSQL init process complete; ready for start up.
 ...
 ...
 ```
+==Scanning==
 
 ===TCP Traffic===
 * [[Monitor TCP Traffic on specific port|https://superuser.com/questions/604998/monitor-tcp-traffic-on-specific-port]]
