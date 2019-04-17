@@ -36,8 +36,8 @@ Success. You can now start the database server using:
 
 waiting for server to start....2019-04-17 17:00:31.218 UTC [40] 
 LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
-2019-04-17 17:00:31.352 UTC [41] LOG:  database system was shut down at 2019-04-17 17:00:29 UTC
-2019-04-17 17:00:31.382 UTC [40] LOG:  database system is ready to accept connections
+2019-04-17 17:00:31.352 UTC [41] LOG:  database was shut down at 2019-04-17 17:00:29 UTC
+2019-04-17 17:00:31.382 UTC [40] LOG:  database is ready to accept connections
  done
 server started
 CREATE DATABASE
