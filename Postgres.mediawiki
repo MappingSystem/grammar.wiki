@@ -3,7 +3,7 @@ __TOC__
 * [[Postgres - Docker Official Images|https://hub.docker.com/_/postgres/]]
 
 ===Running===
-* [[Using a mounted volume for persistence|http://tleyden.github.io/blog/2017/06/14/running-postgresql-in-docker/]]
+* [[Launch phppgadmin Container|http://tleyden.github.io/blog/2017/06/14/running-postgresql-in-docker/]]
 
 ```
 $ docker run -e POSTGRES_USER=saleor -e POSTGRES_PASSWORD=saleor -p 5432:5432 postgres
