@@ -142,4 +142,4 @@ Flags [.], ack 1, win 229, options [nop,nop,TS val 451453989 ecr 2412144], lengt
 * [[Web Security Scanner API|https://cloud.google.com/security-scanner/]]
 
 ===Firewall Rules===
-* [[Gcloud firewall-rules|https://cloud.google.com/sdk/gcloud/reference/compute/firewall-rules/]]
+* [[Gcloud firewall-rules create|https://cloud.google.com/sdk/gcloud/reference/compute/firewall-rules/]]
