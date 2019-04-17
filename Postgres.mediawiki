@@ -177,6 +177,6 @@ PostgreSQL init process complete; ready for start up.
 2019-04-17 19:05:06.136 UTC [1] LOG:  database system is ready to accept connections
 
 ```
-===Web Security API===
+===Security Scanner===
 * [[Web Security Scanner API|https://cloud.google.com/security-scanner/]]
 
