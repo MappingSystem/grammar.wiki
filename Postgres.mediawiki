@@ -6,7 +6,7 @@ __TOC__
 [[Using a mounted volume for persistence|http://tleyden.github.io/blog/2017/06/14/running-postgresql-in-docker/]]
 
 ===Services===
-[[Checking running services|http://tleyden.github.io/blog/2017/06/14/running-postgresql-in-docker/]]
+[[Checking running services|https://unix.stackexchange.com/questions/82378/what-is-the-recommended-way-of-checking-running-services]]
 
 ===TCP Traffic===
 
