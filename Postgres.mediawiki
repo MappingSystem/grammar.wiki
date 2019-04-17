@@ -135,3 +135,5 @@ Flags [.], ack 1, win 229, options [nop,nop,TS val 451453989 ecr 2412144], lengt
 ...
 
 ```
+===Firewall Rules===
+* [[Static IP Addresses and App Engine apps|https://cloud.google.com/appengine/kb/#static-ip]]
