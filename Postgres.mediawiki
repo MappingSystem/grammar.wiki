@@ -46,8 +46,10 @@ CREATE DATABASE
 /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
 
 2019-04-17 17:00:33.697 UTC [40] LOG:  received fast shutdown request
-waiting for server to shut down....2019-04-17 17:00:33.700 UTC [40] LOG:  aborting any active transactions
-2019-04-17 17:00:33.706 UTC [40] LOG:  background worker "logical replication launcher" (PID 47) exited with exit code 1
+waiting for server to shut down....2019-04-17 17:00:33.700 UTC [40] 
+LOG:  aborting any active transactions
+2019-04-17 17:00:33.706 UTC [40] LOG:  background worker "logical replication launcher" 
+(PID 47) exited with exit code 1
 2019-04-17 17:00:33.707 UTC [42] LOG:  shutting down
 2019-04-17 17:00:33.729 UTC [40] LOG:  database system is shut down
  done
@@ -57,7 +59,7 @@ PostgreSQL init process complete; ready for start up.
 
 2019-04-17 17:00:33.845 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
 2019-04-17 17:00:33.845 UTC [1] LOG:  listening on IPv6 address "::", port 5432
-2019-04-17 17:00:33.858 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2019-04-17 17:00:33.858 UTC [1] LOG:  listening on "/var/run/postgresql/.s.PGSQL.5432"
 2019-04-17 17:00:33.878 UTC [58] LOG:  database system was shut down at 2019-04-17 17:00:33 UTC
 2019-04-17 17:00:33.885 UTC [1] LOG:  database system is ready to accept connections
 2019-04-17 17:00:34.772 UTC [65] FATAL:  password authentication failed for user "postgres"
