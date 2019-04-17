@@ -8,7 +8,7 @@ __TOC__
 ```
 $ docker run --name postgres1 --network postgres-network -v \
 /tmp/pgdata:/var/lib/postgresql/data -e POSTGRES_PASSWORD=*************** -d postgres
-
+```
 
 ===Services===
 [[Checking running services|https://unix.stackexchange.com/questions/82378/what-is-the-recommended-way-of-checking-running-services]]
