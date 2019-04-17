@@ -6,14 +6,15 @@ __TOC__
 [[Using a mounted volume for persistence|http://tleyden.github.io/blog/2017/06/14/running-postgresql-in-docker/]]
 
 ```
-$ docker run --name postgres1 --network postgres-network -v \
-/tmp/pgdata:/var/lib/postgresql/data -e POSTGRES_PASSWORD=*************** -d postgres
+$ docker run postgres1 -d -e POSTGRES_USER=saleor -e POSTGRES_PASSWORD=saleor\
+--network postgres-network -v /tmp/pgdata:/var/lib/postgresql/data --ports 5432:5432 postgres
 ```
 
 ===Services===
 [[Checking running services|https://unix.stackexchange.com/questions/82378/what-is-the-recommended-way-of-checking-running-services]]
 ```
-$ ls -1 /etc/rc$(runlevel| cut -d" " -f2).d/S* | awk -F'[0-9][0-9]' '{print "Startup :-> " $2}'
+$ ls -1 /etc/rc$(runlevel| cut -d" " -f2).d/S* | \
+awk -F'[0-9][0-9]' '{print "Startup :-> " $2}'
 Startup :-> acpid
 Startup :-> apport
 Startup :-> atd
