@@ -109,7 +109,6 @@ PostgreSQL init process complete; ready for start up.
 ```
 
 ===TCP Traffic===
-* [[Web Security Scanner API|https://cloud.google.com/security-scanner/]]
 * [[Monitor TCP Traffic on specific port|https://superuser.com/questions/604998/monitor-tcp-traffic-on-specific-port]]
 
 ```
@@ -135,5 +134,9 @@ Flags [.], ack 1, win 229, options [nop,nop,TS val 451453989 ecr 2412144], lengt
 ...
 
 ```
+
+===Web Security===
+* [[Web Security Scanner API|https://cloud.google.com/security-scanner/]]
+
 ===Firewall Rules===
 * [[Static IP Addresses and App Engine apps|https://cloud.google.com/appengine/kb/#static-ip]]
