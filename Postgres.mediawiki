@@ -145,9 +145,38 @@ Flags [.], ack 1, win 229, options [nop,nop,TS val 451453989 ecr 2412144], lengt
 * [[Gcloud firewall-rules create|https://cloud.google.com/sdk/gcloud/reference/compute/firewall-rules/]]
 ```
 SYNOPSIS
-gcloud compute firewall-rules create NAME (--action=ACTION     | --allow=PROTOCOL[:PORT[-PORT]],[…]) [--description=DESCRIPTION] [--destination-ranges=CIDR_RANGE,[CIDR_RANGE,…]] [--direction=DIRECTION] [--disabled] [--enable-logging] [--network=NETWORK; default="default"] [--priority=PRIORITY] [--rules=PROTOCOL[:PORT[-PORT]],[…]] [--source-ranges=CIDR_RANGE,[CIDR_RANGE,…]] [--source-service-accounts=EMAIL,[EMAIL,…]] [--source-tags=TAG,[TAG,…]] [--target-service-accounts=EMAIL,[EMAIL,…]] [--target-tags=TAG,[TAG,…]] [GCLOUD_WIDE_FLAG …]
+gcloud compute firewall-rules create NAME (--action=ACTION     |
+ --allow=PROTOCOL[:PORT[-PORT]],[…]) [--description=DESCRIPTION] 
+[--destination-ranges=CIDR_RANGE,[CIDR_RANGE,…]] [--direction=DIRECTION] 
+[--disabled] [--enable-logging] [--network=NETWORK; default="default"] 
+[--priority=PRIORITY] [--rules=PROTOCOL[:PORT[-PORT]],[…]] 
+[--source-ranges=CIDR_RANGE,[CIDR_RANGE,…]] [--source-service-accounts=EMAIL,[EMAIL,…]] 
+[--source-tags=TAG,[TAG,…]] [--target-service-accounts=EMAIL,[EMAIL,…]] 
+[--target-tags=TAG,[TAG,…]] [GCLOUD_WIDE_FLAG …]
 
 $ gcloud compute firewall-rules create default-allow-sql --priority=1000 \
 --action=ALLOW --direction=INGRESS --allow tcp:3306,5432,6379 \
 --target-service-accounts=EMAIL --source-service-accounts=EMAIL
+
+$ gcloud compute firewall-rules list
+NAME                    NETWORK  DIRECTION  PRIORITY  ALLOW                         DENY  DISABLED
+default-allow-http      default  INGRESS    1000      tcp:80,tcp:8000,tcp:8080            False
+default-allow-https     default  INGRESS    1000      tcp:443                             False
+default-allow-icmp      default  INGRESS    65534     icmp                                False
+default-allow-internal  default  INGRESS    65534     tcp:0-65535,udp:0-65535,icmp        False
+default-allow-rdp       default  INGRESS    65534     tcp:3389                            False
+default-allow-sql       default  INGRESS    1000      tcp:3306,tcp:5432,tcp:6379          False
+default-allow-ssh       default  INGRESS    1000      tcp:22                              False
+
+$ docker run -e POSTGRES_USER=saleor -e POSTGRES_PASSWORD=saleor -p 5432:5432 postgres
+...
+...
+PostgreSQL init process complete; ready for start up.
+
+2019-04-17 19:05:06.041 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2019-04-17 19:05:06.042 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2019-04-17 19:05:06.071 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2019-04-17 19:05:06.122 UTC [58] LOG:  database system was shut down at 2019-04-17 19:05:05 UTC
+2019-04-17 19:05:06.136 UTC [1] LOG:  database system is ready to accept connections
+
 ```
