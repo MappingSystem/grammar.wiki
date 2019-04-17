@@ -159,14 +159,14 @@ $ gcloud compute firewall-rules create default-allow-sql --priority=1000 \
 --target-service-accounts=EMAIL --source-service-accounts=EMAIL
 
 $ gcloud compute firewall-rules list
-NAME                    NETWORK  DIRECTION  PRIORITY  ALLOW                         DISABLED
-default-allow-http      default  INGRESS    1000      tcp:80,tcp:8000,tcp:8080      False
-default-allow-https     default  INGRESS    1000      tcp:443                       False
-default-allow-icmp      default  INGRESS    65534     icmp                          False
-default-allow-internal  default  INGRESS    65534     tcp:0-65535,udp:0-65535,icmp  False
-default-allow-rdp       default  INGRESS    65534     tcp:3389                      False
-default-allow-sql       default  INGRESS    1000      tcp:3306,tcp:5432,tcp:6379    False
-default-allow-ssh       default  INGRESS    1000      tcp:22                        False
+NAME                    NETWORK  DIRECTION  PRIORITY  ALLOW                         
+default-allow-http      default  INGRESS    1000      tcp:80,tcp:8000,tcp:8080      
+default-allow-https     default  INGRESS    1000      tcp:443                       
+default-allow-icmp      default  INGRESS    65534     icmp                          
+default-allow-internal  default  INGRESS    65534     tcp:0-65535,udp:0-65535,icmp  
+default-allow-rdp       default  INGRESS    65534     tcp:3389                      
+default-allow-sql       default  INGRESS    1000      tcp:3306,tcp:5432,tcp:6379    
+default-allow-ssh       default  INGRESS    1000      tcp:22
 
 $ docker run -e POSTGRES_USER=saleor -e POSTGRES_PASSWORD=saleor -p 5432:5432 postgres
 ...
