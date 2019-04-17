@@ -7,6 +7,33 @@ __TOC__
 
 ===Services===
 [[Checking running services|https://unix.stackexchange.com/questions/82378/what-is-the-recommended-way-of-checking-running-services]]
+```
+$ ls -1 /etc/rc$(runlevel| cut -d" " -f2).d/S* | \
+> awk -F'[0-9][0-9]' '{print "Startup :-> " $2}'
+Startup :-> acpid
+Startup :-> apport
+Startup :-> atd
+Startup :-> cgroupfs-mount
+Startup :-> chrony
+Startup :-> console-setup.sh
+Startup :-> cron
+Startup :-> dbus
+Startup :-> docker
+Startup :-> grub-common
+Startup :-> lvm2-lvmetad
+Startup :-> lvm2-lvmpolld
+Startup :-> lxcfs
+Startup :-> lxd
+Startup :-> mdadm
+Startup :-> open-vm-tools
+Startup :-> plymouth
+Startup :-> rsync
+Startup :-> rsyslog
+Startup :-> ssh
+Startup :-> sshguard
+Startup :-> unattended-upgrades
+Startup :-> uuidd
+```
 
 ===TCP Traffic===
 
