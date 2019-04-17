@@ -1,9 +1,9 @@
 __TOC__
 ==Running==
-[[Postgres - Docker Official Images|https://hub.docker.com/_/postgres/]]
+* [[Postgres - Docker Official Images|https://hub.docker.com/_/postgres/]]
 
 ===Expose===
-[[Using a mounted volume for persistence|http://tleyden.github.io/blog/2017/06/14/running-postgresql-in-docker/]]
+* [[Using a mounted volume for persistence|http://tleyden.github.io/blog/2017/06/14/running-postgresql-in-docker/]]
 
 ```
 $ docker run -e POSTGRES_USER=saleor -e POSTGRES_PASSWORD=saleor -p 5432:5432 postgres
@@ -79,7 +79,7 @@ PostgreSQL init process complete; ready for start up.
 ```
 
 ===Services===
-[[Checking running services|https://unix.stackexchange.com/questions/82378/what-is-the-recommended-way-of-checking-running-services]]
+* [[Checking running services|https://unix.stackexchange.com/questions/82378/what-is-the-recommended-way-of-checking-running-services]]
 ```
 $ ls -1 /etc/rc$(runlevel| cut -d" " -f2).d/S* | \
 awk -F'[0-9][0-9]' '{print "Startup :-> " $2}'
@@ -109,8 +109,8 @@ Startup :-> uuidd
 ```
 
 ===TCP Traffic===
-[[Web Security Scanner API|https://cloud.google.com/security-scanner/]]
-[[Monitor TCP Traffic on specific port|https://superuser.com/questions/604998/monitor-tcp-traffic-on-specific-port]]
+* [[Web Security Scanner API|https://cloud.google.com/security-scanner/]]
+* [[Monitor TCP Traffic on specific port|https://superuser.com/questions/604998/monitor-tcp-traffic-on-specific-port]]
 
 ```
 $ sudo tcpdump port 5432 and '(tcp-syn|tcp-ack)!=0'
