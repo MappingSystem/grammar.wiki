@@ -2,12 +2,75 @@ __TOC__
 ==Running==
 [[Postgres - Docker Official Images|https://hub.docker.com/_/postgres/]]
 
-===Volume===
+===Expose===
 [[Using a mounted volume for persistence|http://tleyden.github.io/blog/2017/06/14/running-postgresql-in-docker/]]
 
 ```
-$ docker run postgres1 -d -e POSTGRES_USER=saleor -e POSTGRES_PASSWORD=saleor\
---network postgres-network -v /tmp/pgdata:/var/lib/postgresql/data --ports 5432:5432 postgres
+$ docker run -e POSTGRES_USER=saleor -e POSTGRES_PASSWORD=saleor -p 5432:5432 postgres
+The files belonging to this database system will be owned by user "postgres".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "en_US.utf8".
+The default database encoding has accordingly been set to "UTF8".
+The default text search configuration will be set to "english".
+
+Data page checksums are disabled.
+
+fixing permissions on existing directory /var/lib/postgresql/data ... ok
+creating subdirectories ... ok
+selecting default max_connections ... 100
+selecting default shared_buffers ... 128MB
+selecting dynamic shared memory implementation ... posix
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+WARNING: enabling "trust" authentication for local connections
+You can change this by editing pg_hba.conf or using the option -A, or
+--auth-local and --auth-host, the next time you run initdb.
+
+Success. You can now start the database server using:
+
+    pg_ctl -D /var/lib/postgresql/data -l logfile start
+
+waiting for server to start....2019-04-17 17:00:31.218 UTC [40] 
+LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2019-04-17 17:00:31.352 UTC [41] LOG:  database system was shut down at 2019-04-17 17:00:29 UTC
+2019-04-17 17:00:31.382 UTC [40] LOG:  database system is ready to accept connections
+ done
+server started
+CREATE DATABASE
+
+
+/usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+
+2019-04-17 17:00:33.697 UTC [40] LOG:  received fast shutdown request
+waiting for server to shut down....2019-04-17 17:00:33.700 UTC [40] LOG:  aborting any active transactions
+2019-04-17 17:00:33.706 UTC [40] LOG:  background worker "logical replication launcher" (PID 47) exited with exit code 1
+2019-04-17 17:00:33.707 UTC [42] LOG:  shutting down
+2019-04-17 17:00:33.729 UTC [40] LOG:  database system is shut down
+ done
+server stopped
+
+PostgreSQL init process complete; ready for start up.
+
+2019-04-17 17:00:33.845 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2019-04-17 17:00:33.845 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2019-04-17 17:00:33.858 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2019-04-17 17:00:33.878 UTC [58] LOG:  database system was shut down at 2019-04-17 17:00:33 UTC
+2019-04-17 17:00:33.885 UTC [1] LOG:  database system is ready to accept connections
+2019-04-17 17:00:34.772 UTC [65] FATAL:  password authentication failed for user "postgres"
+2019-04-17 17:00:34.772 UTC [65] DETAIL:  Role "postgres" does not exist.
+        Connection matched pg_hba.conf line 95: "host all all all md5"
+2019-04-17 17:00:35.436 UTC [66] FATAL:  password authentication failed for user "postgres"
+2019-04-17 17:00:35.436 UTC [66] DETAIL:  Role "postgres" does not exist.
+        Connection matched pg_hba.conf line 95: "host all all all md5"
+2019-04-17 17:00:37.036 UTC [67] FATAL:  password authentication failed for user "postgres"
+2019-04-17 17:00:37.036 UTC [67] DETAIL:  Role "postgres" does not exist.
+        Connection matched pg_hba.conf line 95: "host all all all md5"
+...
+...
 ```
 
 ===Services===
