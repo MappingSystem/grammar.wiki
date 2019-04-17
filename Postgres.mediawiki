@@ -1,0 +1,21 @@
+[[Monitor TCP Traffic on specific port|https://superuser.com/questions/604998/monitor-tcp-traffic-on-specific-port]]
+
+```
+$ sudo tcpdump port 5432 and '(tcp-syn|tcp-ack)!=0'
+tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
+listening on ens4, link-type EN10MB (Ethernet), capture size 262144 bytes
+16:19:26.472838 IP 50-224-110-50-static.hfc.comcastbusiness.net.39903 > 
+backend.us-central1-c.c.chetabahana.internal.postgresql: 
+Flags [S], seq 1779566115, win 29200, 
+options [mss 1380,sackOK,TS val 451453976 ecr 0,nop,wscale 7], length 0
+
+16:19:26.473135 IP backend.us-central1-c.c.chetabahana.internal.postgresql > 
+50-224-110-50-static.hfc.comcastbusiness.net.39903: 
+Flags [S.], seq 4028889669, ack 1779566116, win 28960, 
+options [mss 1460,sackOK,TS val 2412144 ecr 451453976,
+nop,wscale 7], length 0
+
+16:19:26.525816 IP 50-224-110-50-static.hfc.comcastbusiness.net.39903 > 
+backend.us-central1-c.c.chetabahana.internal.postgresql: 
+Flags [.], ack 1, win 229, options [nop,nop,TS val 451453989 ecr 2412144], length 0
+```
