@@ -5,6 +5,8 @@ __TOC__
 ===Volume===
 [[Using a mounted volume for persistence|http://tleyden.github.io/blog/2017/06/14/running-postgresql-in-docker/]]
 
+===Services===
+[[Checking running services|http://tleyden.github.io/blog/2017/06/14/running-postgresql-in-docker/]]
 
 ===TCP Traffic===
 
