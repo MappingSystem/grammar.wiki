@@ -179,4 +179,4 @@ PostgreSQL init process complete; ready for start up.
 ```
 ===Security Scanner===
 * [[Web Security Scanner API|https://cloud.google.com/security-scanner/]]
-
+* [[Special Configurations for VM Instances|https://cloud.google.com/vpc/docs/special-configurations]]
