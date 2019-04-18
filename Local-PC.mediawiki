@@ -375,12 +375,14 @@ Struktur seperti yang diuraikan di atas dibuat sedemikian rupa untuk nantinya di
 ====Workspace====
 * [[How to manage a development project using Notepad++|http://docs.notepad-plus-plus.org/index.php/Project_Management]]
 
-Nama folder dan file akan menjadi point penting. Dengan bantuan module [[Workspace Management|http://docs.notepad-plus-plus.org/index.php/Project_Management#Workspace_management]] dapat dihasilkan ''[[Workspace files - 10MB|https://raw.githubusercontent.com/MarketLeader/Google-Sites-API/master/kelola_atribut/data_terkini/Workspace]]'' dengan cepat dan mudah.
+Nama folder dan file akan menjadi point penting. Dengan bantuan module [[Workspace Management|http://docs.notepad-plus-plus.org/index.php/Project_Management#Workspace_management]] dapat dihasilkan ''[[Workspace files|https://raw.githubusercontent.com/MarketLeader/Google-Sites-API/master/kelola_atribut/data_terkini/Workspace]]'' sampaiukuran 10MB dengan cepat dan mudah. 
 
 [[<img src=https://chetabahana.github.io/images/cygwin/Workspace.png>|https://chetabahana.github.io/images/cygwin/Workspace.png]]
 
 
 ====Skema Kerja====
+Secara lengkap skema projek akan mengikuti bagan berikut:
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/05/diagram.png>|https://chetabahana.github.io/#chetabahana-skema]]
+
 Untuk menuju ke pola ini maka kita perlu siapkan sarananya. Di sesi ini selanjutnya kita bahas secara detil untuk tema 'Buka Toko' sedangjan tema lain akan kita bahas pada sesi² berikutnya.
