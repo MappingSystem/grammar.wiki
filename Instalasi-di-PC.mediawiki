@@ -85,7 +85,7 @@ Jika terdapat error fixing-fork-failures
 2 [main] python3.7m 1771 child_info_fork::abort: address space needed by 
 'cygcrypto-1.1.dll' (0x830000) is already occupied
 ```
-Maka lakukan [[rebaseall|https://cygwin.com/faq/faq.html#faq.using.fixing-fork-failures]]
+Maka lakukan [[full rebase|https://cygwin.com/faq/faq.html#faq.using.fixing-fork-failures]] atau [[fixing bloda|https://cygwin.com/faq/faq.html#faq.using.bloda]] bila perlu
 # jalankan <code>rebase-trigger fullrebase</code>, matikan semua proses dan layanan Cygwin, run setup
 # start ash atau dash (jangan gunakan bash atau terminal emulator seperti rxvt atau mintty). 
 # cara termudah untuk melakukan ini adalah menggunakan Windows Explorer dan arahkan ke tingkat atas instalasi cygwin Anda, dan klik dua kali ash.exe atau dash.exe di direktori bin /.
