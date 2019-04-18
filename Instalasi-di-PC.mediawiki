@@ -89,7 +89,7 @@ Maka lakukan [[full rebase|https://cygwin.com/faq/faq.html#faq.using.fixing-fork
 # run <code>rebase-trigger fullrebase</code>, matikan semua proses dan layanan Cygwin, jalankan setup
 # start ash atau dash (jangan gunakan bash atau terminal emulator seperti rxvt atau mintty). 
 # cara termudah untuk melakukan ini adalah menggunakan Windows Explorer dan arahkan ke tingkat atas instalasi cygwin Anda, dan klik dua kali ash.exe atau dash.exe di direktori bin /.
-# jalankan /bin/rebaseall (di jendela ash / dash)
+# jalankan /bin/rebaseall (di jendela ash / dash), restart komputer
 
 
 ===Database===
