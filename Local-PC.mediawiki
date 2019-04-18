@@ -385,4 +385,4 @@ Secara lengkap skema projek akan mengikuti bagan berikut:
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/05/diagram.png>|https://chetabahana.github.io/#chetabahana-skema]]
 
-Untuk menuju ke pola ini maka kita perlu siapkan sarananya. Di sesi ini selanjutnya kita bahas secara detil untuk tema 'Buka Toko' sedangjan tema lain akan kita bahas pada sesi² berikutnya.
+Untuk menuju ke pola ini maka kita perlu siapkan sarananya. Di sesi ini selanjutnya kita bahas secara detil untuk tema ''[[Tutorial-Buka-Toko|Buka Toko]]' sedangjan tema lain akan kita bahas pada sesi² berikutnya.
