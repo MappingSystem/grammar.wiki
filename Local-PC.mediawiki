@@ -375,4 +375,4 @@ lrwxrwxrwx 1 /usr/bin/python3.7-config -> python3.7m-config
 
 
 ====Bagan Proses====
-[[<img src=chetabahana.github.io/images/cygwin/Workspace.png>|https://raw.githubusercontent.com/MarketLeader/Google-Sites-API/master/kelola_atribut/data_terkini/Workspace]]
+[[<img src=https://chetabahana.github.io/images/cygwin/Workspace.png>|https://raw.githubusercontent.com/MarketLeader/Google-Sites-API/master/kelola_atribut/data_terkini/Workspace]]
