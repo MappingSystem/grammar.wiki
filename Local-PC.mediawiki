@@ -375,6 +375,8 @@ lrwxrwxrwx 1 /usr/bin/python3.7-config -> python3.7m-config
 
 
 ====Bagan Proses====
-''[[Workspace|https://raw.githubusercontent.com/MarketLeader/Google-Sites-API/master/kelola_atribut/data_terkini/Workspace]]''
+* [[How to manage a development project using Notepad++|http://docs.notepad-plus-plus.org/index.php/Project_Management]]
+
+[[How to manage a development project using Notepad++|http://docs.notepad-plus-plus.org/index.php/Project_Management#Workspace_management]] ''[[Workspace files - 10MB|https://raw.githubusercontent.com/MarketLeader/Google-Sites-API/master/kelola_atribut/data_terkini/Workspace]]''
 
 [[<img src=https://chetabahana.github.io/images/cygwin/Workspace.png>|https://chetabahana.github.io/images/cygwin/Workspace.png]]
