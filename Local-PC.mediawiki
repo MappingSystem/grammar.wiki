@@ -369,7 +369,7 @@ lrwxrwxrwx 1 /usr/bin/python3.7-config -> python3.7m-config
 ```
 ===Pengembangan===
 * [[Bagan Projek|https://marketleader.github.io/#bagan-projek]]
-Struktur seperti yang diuraikan di atas dibuat sedemikian rupa untuk nantinya dikembangkan sebagai dasar dari ''[[Bagan Project|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]]'' yang sudahdi bahas di sesi sebelumnya.
+Struktur seperti yang diuraikan di atas dibuat sedemikian rupa untuk nantinya dikembangkan sebagai dasar dari ''[[Bagan Project|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]]'' yang sudah dibahas pada sesi sebelumnya.
 
 
 ====Management====
