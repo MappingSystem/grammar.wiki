@@ -383,3 +383,4 @@ Nama folder dan file akan menjadi point penting. Dengan bantuan module [[Workspa
 ====Skema Kerja====
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/05/diagram.png>|https://chetabahana.github.io/#chetabahana-skema]]
+Untuk menuju ke pola ini maka kita perlu siapkan sarananya. Di sesi ini selanjutnya kita bahas secara detil untuk tema 'Buka Toko' sedangjan tema lain akan kita bahas pada sesi² berikutnya.
