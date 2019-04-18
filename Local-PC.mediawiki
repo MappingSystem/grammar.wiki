@@ -275,6 +275,9 @@ Shell
 $ ls /cygdrive/c/Users/Chetabahana/Project/Google/GCE/Shell
 backend
 
+$ cd /cygdrive/c/Users/Chetabahana/Project/Google/GCE/Shell/backend 
+$ ln -s -v  ~/.ssh .ssh
+'.ssh' -> '/home/Chetabahana/.ssh'
 ```
 
 ===Konfigurasi===
