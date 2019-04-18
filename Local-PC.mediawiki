@@ -372,7 +372,7 @@ lrwxrwxrwx 1 /usr/bin/python3.7-config -> python3.7m-config
 Struktur seperti yang diuraikan di atas dibuat sedemikian rupa untuk nantinya dikembangkan sebagai dasar dari [[Bagan Projek|https://marketleader.github.io/#bagan-projek]].
 
 
-====Workspace====
+====Management====
 * [[How to manage a development project using Notepad++|http://docs.notepad-plus-plus.org/index.php/Project_Management]]
 
 Nama folder dan file akan menjadi point penting. Dengan bantuan module [[Workspace Management|http://docs.notepad-plus-plus.org/index.php/Project_Management#Workspace_management]] dapat dihasilkan ''[[Workspace files|https://raw.githubusercontent.com/MarketLeader/Google-Sites-API/master/kelola_atribut/data_terkini/Workspace]]'' sampaiukuran 10MB dengan cepat dan mudah. 
