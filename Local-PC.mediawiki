@@ -227,7 +227,7 @@ lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:23 Google -> /cygdrive/d/Google
 * [[About your profile|https://help.github.com/en/articles/about-your-profile]]
 * [[About your organization's profile|https://help.github.com/en/articles/about-your-organizations-profile]]
 
-====Profile====
+====Public====
 * [[Chetabahana - User profile|https://github.com/chetabahana]]
 * [[MarketLeader - Organization profile|https://github.com/MarketLeader]]
 
@@ -250,9 +250,11 @@ Google-AdWords-API  Google-Sites-API    Google-Trends-API  Google-Content-API
 Toko-Chetabahana    Tutorial-Buka-Toko
 ```
 
-====Platform====
+====Private====
 * [[Google Cloud Platform - Products|https://cloud.google.com/products/]]
 * [[Google Cloud Platform - Documentation|https://cloud.google.com/docs/]]
+
+Google Cloud Platform
 ```
 $ ls /cygdrive/d/Google
 GAE  GCE  GCR  GCS
@@ -283,7 +285,8 @@ C:\ mklink /j Chetabahana D:\Cygwin\home\Chetabahana
 ```
 
 ===Konfigurasi===
-====Public====
+====Virtual-Env====
+* [[Python 'Virtual-Env' works to run Saleor on Cygwin|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
 
 ```
 $ ls /cygdrive/c/Users/Chetabahana/Project/GitHub/MarketLeader/Toko-Chetabahana
@@ -311,8 +314,7 @@ easy_install     pip3.7            rst2latex.py  weasyprint
 
 ```
 
-====Private====
-* [[Python 'Virtual-Env' works to run Saleor on Cygwin|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
+====Runtime Server====
 
 ```
 $ ls /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python/market
@@ -372,6 +374,7 @@ lrwxrwxrwx 1 /usr/bin/python3.7-config -> python3.7m-config
 -rwxr-xr-x 1 /usr/bin/python3.7m.exe
 -rwxr-xr-x 1 /usr/bin/python3.7m-config
 ```
+
 ===Pengembangan===
 * [[Bagan Projek|https://marketleader.github.io/#bagan-projek]]
 Struktur seperti yang diuraikan di atas dibuat sedemikian rupa untuk nantinya dikembangkan sebagai dasar dari ''[[Bagan Project|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]]'' yang sudah dibahas pada sesi sebelumnya.
