@@ -274,10 +274,12 @@ Shell
 
 $ ls /cygdrive/c/Users/Chetabahana/Project/Google/GCE/Shell
 backend
-
-$ cd /cygdrive/c/Users/Chetabahana/Project/Google/GCE/Shell/backend 
-$ ln -s -v  ~/.ssh .ssh
-'.ssh' -> '/home/Chetabahana/.ssh'
+```
+home
+```
+C:\ cd C:\Users/Chetabahana\Project\Google\GCE\Shell\backend 
+C:\ mkdir -p windows/cygwin/home && cd windows/cygwin/home
+C:\ mklink /j Chetabahana D:\Cygwin\home\Chetabahana
 ```
 
 ===Konfigurasi===
