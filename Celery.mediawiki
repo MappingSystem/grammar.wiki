@@ -32,6 +32,8 @@ Step #1: . celery.product.thumbnails.create_product_thumbnails
 ```
 
 ===Cara Kerja===
+* [[Celery and Django and Docker|https://www.revsys.com/tidbits/celery-and-django-and-docker-oh-my/]]
+
 Celery bekerja berdasarkan sinkronisasi pengiriman pesan yang didistribusikan. Ini difokuskan pada operasi real-time, tetapi mendukung penjadwalan juga.
 
 Unit eksekusi, yang disebut tugas, dieksekusi bersamaan pada satu atau lebih server pekerja menggunakan multiprosesor, Eventlet, atau gevent. 
