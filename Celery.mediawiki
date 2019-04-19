@@ -14,21 +14,23 @@ Hal-hal yang dijalankan Celery dalam antrian secara default meliputi:
 * menghasilkan file umpan (umpan Google Merchant)
 
 ```
-Step #1: worker: (MainProcess)
-Step #1: . celery.account.thumbnails.create_user_avatar_thumbnails
-Step #1: . celery.core.analytics.ga_report
-Step #1: . celery.core.utils.update_conversion_rates_from_openexchangerates
-Step #1: . celery.dashboard.emails.send_promote_customer_to_staff_email
-Step #1: . celery.dashboard.emails.send_set_password_customer_email
-Step #1: . celery.dashboard.emails.send_set_password_staff_email
-Step #1: . celery.order.emails.send_fulfillment_confirmation
-Step #1: . celery.order.emails.send_fulfillment_update
-Step #1: . celery.order.emails.send_order_confirmation
-Step #1: . celery.order.emails.send_payment_confirmation
-Step #1: . celery.product.tasks.update_variants_names
-Step #1: . celery.product.thumbnails.create_category_background_image_thumbnails
-Step #1: . celery.product.thumbnails.create_collection_background_image_thumbnails
-Step #1: . celery.product.thumbnails.create_product_thumbnails
+Step #1: [tasks]
+Step #1:   . saleor.account.emails.send_account_delete_confirmation_email
+Step #1:   . saleor.account.emails.send_password_reset_email
+Step #1:   . saleor.account.thumbnails.create_user_avatar_thumbnails
+Step #1:   . saleor.core.analytics.ga_report
+Step #1:   . saleor.core.utils.update_conversion_rates_from_openexchangerates
+Step #1:   . saleor.dashboard.emails.send_promote_customer_to_staff_email
+Step #1:   . saleor.dashboard.emails.send_set_password_customer_email
+Step #1:   . saleor.dashboard.emails.send_set_password_staff_email
+Step #1:   . saleor.order.emails.send_fulfillment_confirmation
+Step #1:   . saleor.order.emails.send_fulfillment_update
+Step #1:   . saleor.order.emails.send_order_confirmation
+Step #1:   . saleor.order.emails.send_payment_confirmation
+Step #1:   . saleor.product.tasks.update_variants_names
+Step #1:   . saleor.product.thumbnails.create_category_background_image_thumbnails
+Step #1:   . saleor.product.thumbnails.create_collection_background_image_thumbnails
+Step #1:   . saleor.product.thumbnails.create_product_thumbnails
 ```
 
 ===Cara Kerja===
