@@ -1,8 +1,8 @@
 __TOC__
 
-* Histori: [[usulan|https://github.com/mirumee/saleor/issues/1153]] dan [[konfirmasi|https://github.com/mirumee/saleor/pull/1157]]
 
 ==Antrian==
+* Histori: [[usulan|https://github.com/mirumee/saleor/issues/1153]] dan [[konfirmasi|https://github.com/mirumee/saleor/pull/1157]]
 Hampir setiap proyek membutuhkan antrian tugas begitu juga Saleor. 
 
 [[Celery|https://en.wikipedia.org/wiki/Celery_(software)]] adalah salah satu [[project antrian|https://en.wikipedia.org/wiki/Celery_(software)]] paling populer untuk Python dan juga mudah untuk diintegrasikan dan digunakan. 
