@@ -169,6 +169,6 @@ Global Options:
 Type 'celery <command> --help' for help using a specific command.
 ```
 
-===User Guide===
-* [[User Guide - User Guide|http://docs.celeryproject.org/en/latest/userguide/daemonizing.html]]
+===Daemonization===
+* [[User Guide - Daemonization|http://docs.celeryproject.org/en/latest/userguide/daemonizing.html]]
 
