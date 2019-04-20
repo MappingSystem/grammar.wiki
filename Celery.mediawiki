@@ -45,7 +45,7 @@ Tugas dapat dieksekusi sbb
 * secara sinkron (tunggu sampai siap).
 
 ===Pialang pesan===
-* [[generating the thumbnails|https://stackoverflow.com/a/55764254/4058484]]
+* [[Generating the thumbnails|https://stackoverflow.com/a/55764254/4058484]]
 
 Da lam melakukan tugasnya, celery bekerja via [[pialang pesan|https://en.wikipedia.org/wiki/Message_broker]]. Pialang pesan yang disarankan adalah [[RabbitMQ|https://en.wikipedia.org/wiki/RabbitMQ]] atau [[Redis|https://en.wikipedia.org/wiki/RabbitMQ]]. 
 
