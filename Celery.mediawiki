@@ -199,7 +199,13 @@ CELERY_CREATE_DIRS=1
 
 ====Running Worker====
 * [[Celery user permission denied to /bin/celery|https://stackoverflow.com/a/51855648/4058484]]
+
 ```
+$ docker exec -it backend_celery_1 bash
+saleor@0abb19d50414:/app$ id
+saleor@0abb19d50414:/app$ id
+uid=999(saleor) gid=999(saleor) groups=999(saleor)
+
 saleor@0abb19d50414:/app$ celery -A saleor worker --app=saleor.celeryconf:app \
     --loglevel=info
  
