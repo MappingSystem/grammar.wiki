@@ -58,6 +58,8 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Language]]
         * [[Repository]]
    * [[Setel Lingkungan]]
+        * [[Firewall]]
+        * [[Permission]]
    * [[Setel Tema Halaman]]
    * [[Setel Menu Taxonomy]]
    * [[Setel Cara Pembayaran]]
