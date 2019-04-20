@@ -390,7 +390,7 @@ Dengan menggunakan module [[Workspace Management|http://docs.notepad-plus-plus.o
 [[<img src=https://chetabahana.github.io/images/cygwin/Workspace.png>|https://chetabahana.github.io/images/cygwin/Workspace.png]]
 <br><br>
 Dengan [[plugin git|https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/]] yang tersedia untuk dipasang di Notepad++ maka kita bisa update sekaligus build tanpa harus keluar dari editor untuk mencari repository yang terkait.
-
+<br><br>
 Dengan demikian penyusunan projek kedalam Workspace seperti ini akan memudahkan kita fokus untuk menyempurnakan setiap bagian yang diperlukan untuk sampai ke tujuan dari projek ini. 
 
 ====Bagan Esekusi====
