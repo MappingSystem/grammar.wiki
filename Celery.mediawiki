@@ -217,3 +217,49 @@ CELERYD_GROUP="celery"
 # and owned by the userid/group configured.
 CELERY_CREATE_DIRS=1
 ```
+
+====Running Worker====
+```
+saleor@0abb19d50414:/app$ celery -A saleor worker --app=saleor.celeryconf:app --loglevel=info
+ 
+ -------------- celery@0abb19d50414 v4.3.0 (rhubarb)
+---- **** ----- 
+--- * ***  * -- Linux-4.15.0-1029-gcp-x86_64-with-debian-9.8 2019-04-20 17:38:35
+-- * - **** --- 
+- ** ---------- [config]
+- ** ---------- .> app:         saleor:0x7ff1fbacfeb8
+- ** ---------- .> transport:   redis://redis:6379/1
+- ** ---------- .> results:     
+- *** --- * --- .> concurrency: 1 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . saleor.account.emails.send_account_delete_confirmation_email
+  . saleor.account.emails.send_password_reset_email
+  . saleor.account.thumbnails.create_user_avatar_thumbnails
+  . saleor.core.analytics.ga_report
+  . saleor.core.utils.update_conversion_rates_from_openexchangerates
+  . saleor.dashboard.emails.send_promote_customer_to_staff_email
+  . saleor.dashboard.emails.send_set_password_customer_email
+  . saleor.dashboard.emails.send_set_password_staff_email
+  . saleor.order.emails.send_fulfillment_confirmation
+  . saleor.order.emails.send_fulfillment_update
+  . saleor.order.emails.send_order_confirmation
+  . saleor.order.emails.send_payment_confirmation
+  . saleor.product.tasks.update_variants_names
+  . saleor.product.thumbnails.create_category_background_image_thumbnails
+  . saleor.product.thumbnails.create_collection_background_image_thumbnails
+  . saleor.product.thumbnails.create_product_thumbnails
+
+[2019-04-20 17:38:38,001: INFO/MainProcess] Connected to redis://redis:6379/1
+[2019-04-20 17:38:38,919: INFO/MainProcess] mingle: searching for neighbors
+[2019-04-20 17:38:40,690: INFO/MainProcess] mingle: all alone
+[2019-04-20 17:38:42,946: WARNING/MainProcess] /usr/local/lib/python3.7/site-packages/celery/fixups/django.py:202: UserWarning: Using settings.DEBUG leads to a memory leak, never use this setting in production environments!
+  warnings.warn('Using settings.DEBUG leads to a memory leak, never '
+[2019-04-20 17:38:42,955: INFO/MainProcess] celery@0abb19d50414 ready.
+
+```
