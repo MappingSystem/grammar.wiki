@@ -386,8 +386,12 @@ Struktur seperti yang diuraikan di atas dibuat sedemikian rupa untuk nantinya di
 Nama folder dan file akan menjadi point penting. Dengan bantuan module [[Workspace Management|http://docs.notepad-plus-plus.org/index.php/Project_Management#Workspace_management]] dari projek ini dapat dihasilkan ''[[Workspace files|https://raw.githubusercontent.com/MarketLeader/Google-Sites-API/master/kelola_atribut/data_terkini/Workspace]]'' sampai ke ukuran 10MB dengan cepat dan mudah. 
 <br><br>
 [[<img src=https://chetabahana.github.io/images/cygwin/Workspace.png>|https://chetabahana.github.io/images/cygwin/Workspace.png]]
+<br><br>
+Susunan Workspace seperti ini akan memudahkan kita fokus untuk update setiap bagian dari projeck ini. Dengan plugin git kita bisa update sekalaigus build tanpa harus keluar dari editor untuk mencari repository yang terkait.
 
 ====Bagan Esekusi====
+Selanjutnya dengan penyusunan files dan folder ini bisa kembangkan untuk dijadikan ke Bagan Esekusi secara otomatis. Hal ini dimungkinkan untuk dilakukan karena dalam Workspace kita bisa susun tanpa harus terikat susunan alphabet.
+
 Secara lengkap skema projek akan mengikuti bagan berikut:
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/05/diagram.png>|https://chetabahana.github.io/#chetabahana-skema]]
