@@ -64,7 +64,7 @@ VATLAYER_ACCESS_KEY
 ```
 
 ==Setelan==
-[[Update history|https://github.com/mirumee/saleor/pull/1157/files/f15e8f99f6f0d9c9ec84129be521bd209f005a3e]] meliputi file berikut
+* [[Update history|https://github.com/mirumee/saleor/pull/1157/files/f15e8f99f6f0d9c9ec84129be521bd209f005a3e]] meliputi file berikut
 * saleor/settings.py
 * saleor/celeryconf.py
 * saleor/userprofile/management/commands/__init__.py
@@ -73,6 +73,8 @@ VATLAYER_ACCESS_KEY
 
 Setelan secara lengkap bisa diikuti via [[search repo|https://github.com/mirumee/saleor/search?q=celery&unscoped_q=celery]]
 
+
+===Arguments===
 ```
 $ docker ps
 CONTAINER ID        IMAGE                COMMAND                  NAMES
@@ -166,3 +168,7 @@ Global Options:
 
 Type 'celery <command> --help' for help using a specific command.
 ```
+
+===User Guide===
+* [[User Guide - User Guide|http://docs.celeryproject.org/en/latest/userguide/daemonizing.html]]
+
