@@ -198,6 +198,7 @@ CELERY_CREATE_DIRS=1
 ```
 
 ====Running Worker====
+* [[Celery user permission denied to /bin/celery|https://stackoverflow.com/a/51855648/4058484]]
 ```
 saleor@0abb19d50414:/app$ celery -A saleor worker --app=saleor.celeryconf:app \
     --loglevel=info
