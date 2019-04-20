@@ -389,15 +389,15 @@ Dengan menggunakan module [[Workspace Management|http://docs.notepad-plus-plus.o
 <br><br>
 [[<img src=https://chetabahana.github.io/images/cygwin/Workspace.png>|https://chetabahana.github.io/images/cygwin/Workspace.png]]
 <br><br>
-Susunan Workspace seperti ini akan memudahkan kita fokus untuk menyempurnakan setiap bagian dari projek ini. 
-
 Dengan [[plugin git|https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/git-with-notepad/]] yang tersedia untuk dipasang di Notepad++ maka kita bisa update sekaligus build tanpa harus keluar dari editor untuk mencari repository yang terkait.
 
-====Bagan Esekusi====
-Selanjutnya dengan penyusunan files dan folder ini bisa kembangkan untuk dijadikan ke Bagan Esekusi secara otomatis. Hal ini dimungkinkan untuk dilakukan karena dalam Workspace kita bisa susun tanpa harus terikat susunan alphabet.
+Dengan demikian penyusunan projek kedalam Workspace seperti ini akan memudahkan kita fokus untuk menyempurnakan setiap bagian yang diperlukan untuk sampai ke tujuan dari projek ini. 
 
-Secara lengkap skema projek akan mengikuti bagan berikut:
+====Bagan Esekusi====
+Selanjutnya dengan penyusunan files dan folder ini bisa kembangkan untuk dijadikan ke Bagan Esekusi ''[[secara otomatis|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]]''. Secara lengkap skema projek akan mengikuti bagan berikut:
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/05/diagram.png>|https://chetabahana.github.io/#chetabahana-skema]]
 
-Untuk menuju ke pola ini maka kita perlu siapkan sarananya. Di sesi ini selanjutnya kita bahas secara detil untuk tema ''[[Home|Buka Toko]]'' sedangkan tema lain akan kita bahas pada sesi² berikutnya.
+Hal ini dimungkinkan untuk dilakukan karena dalam Workspace kita bisa susun tanpa harus terikat susunan alphabet.
+
+Untuk menuju ke pola ini maka kita perlu siapkan sarana dari tiap bagian bagan. Pada sesi ini selanjutnya kita bahas secara detil untuk tema ''[[Home|Buka Toko]]'' sedangkan tema lain akan kita bahas pada sesi² berikutnya.
