@@ -383,7 +383,9 @@ Struktur seperti yang diuraikan di atas dibuat sedemikian rupa untuk nantinya di
 ====Management====
 * [[How to manage a development project using Notepad++|http://docs.notepad-plus-plus.org/index.php/Project_Management]]
 
-Nama folder dan file akan menjadi point penting. Dengan bantuan module [[Workspace Management|http://docs.notepad-plus-plus.org/index.php/Project_Management#Workspace_management]] dari projek ini dapat dihasilkan ''[[Workspace files|https://raw.githubusercontent.com/MarketLeader/Google-Sites-API/master/kelola_atribut/data_terkini/Workspace]]'' sampai ke ukuran 10MB dengan cepat dan mudah. 
+Untuk menyusun repository ke bagan-projek maka nama folder dan file akan menjadi point penting. 
+
+Dengan menggunakan module [[Workspace Management|http://docs.notepad-plus-plus.org/index.php/Project_Management#Workspace_management]] dari Notepad++ maka pnyusunan file dan folder kedalam projek ini dapat dihasilkan ''[[Workspace files|https://raw.githubusercontent.com/MarketLeader/Google-Sites-API/master/kelola_atribut/data_terkini/Workspace]]'' sampai ke ukuran 10MB dengan cepat dan mudah. 
 <br><br>
 [[<img src=https://chetabahana.github.io/images/cygwin/Workspace.png>|https://chetabahana.github.io/images/cygwin/Workspace.png]]
 <br><br>
