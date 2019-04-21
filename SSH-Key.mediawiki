@@ -85,6 +85,7 @@ Hi chetabahana! You've successfully authenticated,
 ```
 
 ====Expect====
+* [[interactive login|https://stackoverflow.com/a/55779022/4058484]]
 * [[ssh-add automatically|https://unix.stackexchange.com/questions/90853/how-can-i-run-ssh-add-automatically-without-a-password-prompt]]
 ~/.ssh/agent
 ```
