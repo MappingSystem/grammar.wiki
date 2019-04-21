@@ -39,3 +39,16 @@ volumes:
     <tr><td><code>rprivate</code></td><td>Default. Sama seperti <code>private</code>, yang berarti bahwa tidak ada titik pemasangan di mana pun di dalam titik pemasangan asli atau replika merambat di kedua arah.</td></tr>
    </tbody>
 </table>
+
+
+```
+$ docker run -d \
+  -it \
+  --name devtest \
+  -v "$(pwd)"/target:/app \
+  -v "$(pwd)"/target:/app2:ro,rslave \
+  nginx:latest
+
+$ docker run -d -it --name devtest -v /tmp/volume/media/:/app/media:ro,rslave celery
+
+```
