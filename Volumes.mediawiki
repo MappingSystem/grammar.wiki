@@ -3,7 +3,7 @@ __TOC__
 
 ===Binding===
 
-[[<img src=https://docs.docker.com/storage/images/types-of-mounts-bind.png>|https://docs.docker.com/storage/bind-mounts/]]
+* [[<img src=https://docs.docker.com/storage/images/types-of-mounts-bind.png>|https://docs.docker.com/storage/bind-mounts/]]
 
 ====Cara Pasang==== 
 * Cara pasang [[volumes|https://docs.docker.com/compose/compose-file/#volumes]]
@@ -27,3 +27,15 @@ volumes:
 ```
 
 ====Propagation==== 
+* [[Configure bind propagation|https://docs.docker.com/storage/bind-mounts/#configure-bind-propagation]]
+<table>
+  <thead><tr><th>Jenis</th><th>Deskripsi</th></tr></thead>
+  <tbody>  
+    <tr><td>-</td><td>-</td></tr>
+    <tr><td>-</td><td>-</td></tr>
+    <tr><td>-</td><td>-</td></tr>
+    <tr><td>-</td><td>-</td></tr>
+    <tr><td>-</td><td>-</td></tr>
+    <tr><td>-</td><td>-</td></tr>
+   </tbody>
+</table>
