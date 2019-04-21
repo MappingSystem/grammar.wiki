@@ -53,4 +53,32 @@ $ docker run -d \
 
 $ docker run -d -it --name saleor_media -v /tmp/volume/media/:/app/media:rw,rshared saleor
 
+`docker-compose.yml` and `docker-compose.override.yml`
+
+version: "3.2"
+
+services:
+  container:
+    volumes: 
+      - /tmp/volume/media/:/app/media:rw,rshared
 ```
+
+Describe volume
+```
+$ docker inspect container_1
+..
+..
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/tmp/volume/media",
+                "Destination": "/app/media",
+                "Mode": "rw,rshared",
+                "RW": true,
+                "Propagation": "rshared"
+            }
+
+
+```
+
+
