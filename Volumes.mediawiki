@@ -31,11 +31,11 @@ volumes:
 <table>
   <thead><tr><th>Jenis</th><th>Deskripsi</th></tr></thead>
   <tbody>  
-    <tr><td>shared</td><td>-</td></tr>
+    <tr><td><code>shared</code></td><td>-</td></tr>
     <tr><td><code>slave</code></td><td>-</td></tr>
-    <tr><td>-</td><td>-</td></tr>
-    <tr><td>-</td><td>-</td></tr>
-    <tr><td>-</td><td>-</td></tr>
-    <tr><td>-</td><td>-</td></tr>
+    <tr><td><code>private</code></td><td>-</td></tr>
+    <tr><td><code>rshared</code></td><td>-</td></tr>
+    <tr><td><code>rslave</code></td><td>-</td></tr>
+    <tr><td><code>rprivate</code></td><td>-</td></tr>
    </tbody>
 </table>
