@@ -82,3 +82,11 @@ $ docker inspect container_1
 ===Selinux===
 * [[Configure selinux label|https://docs.docker.com/storage/bind-mounts/#configure-the-selinux-label]]
 * [[Introduction to SELinux|https://web.mit.edu/rhel-doc/5/RHEL-5-manual/Deployment_Guide-en-US/ch-selinux.html]]
+
+```
+$ docker run -d \
+  -it \
+  --name devtest \
+  -v "$(pwd)"/target:/app:z \
+  nginx:latest
+```
