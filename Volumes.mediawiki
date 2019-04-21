@@ -49,6 +49,6 @@ $ docker run -d \
   -v "$(pwd)"/target:/app2:ro,rslave \
   nginx:latest
 
-$ docker run -d -it --name devtest -v /tmp/volume/media/:/app/media:ro,rslave celery
+$ docker run -d -it --name saleor_media -v /tmp/volume/media/:/app/media:rw,rslave saleor
 
 ```
