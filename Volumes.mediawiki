@@ -1,6 +1,8 @@
 [[<img src=https://docs.docker.com/storage/images/types-of-mounts-bind.png>|https://docs.docker.com/storage/bind-mounts/]]
 
-====Cara/Jenis Volumes==== 
+===Volumes===
+
+====Cara Pasang==== 
 * Cara pasang [[volumes|https://docs.docker.com/compose/compose-file/#volumes]]
 * Special volume: [[external|https://docs.docker.com/compose/compose-file/#external]], [[driver|https://docs.docker.com/compose/compose-file/#driver]], [[shared z: / Z:|https://stackoverflow.com/a/35222815/4058484]]
 ```
@@ -21,3 +23,4 @@ volumes:
   - datavolume:/var/lib/mysql
 ```
 
+====Propagation==== 
