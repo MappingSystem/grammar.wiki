@@ -28,6 +28,8 @@ volumes:
 
 ====Propagation==== 
 * [[Configure bind propagation|https://docs.docker.com/storage/bind-mounts/#configure-bind-propagation]]
+* [[add bind-propagation to docker-compose|https://github.com/moby/moby/issues/34936#issuecomment-485236908]]
+
 <table>
   <thead><tr><th>Jenis</th><th>Deskripsi</th></tr></thead>
   <tbody>  
