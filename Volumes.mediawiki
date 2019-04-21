@@ -32,10 +32,10 @@ volumes:
   <thead><tr><th>Jenis</th><th>Deskripsi</th></tr></thead>
   <tbody>  
     <tr><td><code>shared</code></td><td>Sub-mount dari mount asli terkena replika mount, dan sub-mount dari replika mount juga disebarkan ke mount asli.</td></tr>
-    <tr><td><code>slave</code></td><td>mirip dengan mount bersama, tetapi hanya dalam satu arah. Jika mount asli memperlihatkan sub-mount, replika mount dapat melihatnya. Namun, jika mount replika memperlihatkan sub-mount, mount asli tidak dapat melihatnya.</td></tr>
-    <tr><td><code>private</code></td><td>Mount bersifat pribadi. Sub-mount di dalamnya tidak terkena replika mount, dan sub-mount replika mount tidak terkena mount asli.</td></tr>
-    <tr><td><code>rshared</code></td><td>Sama seperti yang dibagikan, tetapi propagasi juga meluas ke dan dari titik pemasangan yang bersarang di dalam salah satu titik pemasangan asli atau replika.</td></tr>
-    <tr><td><code>rslave</code></td><td>Sama seperti slave, tetapi propagasi juga meluas ke dan dari titik mount yang bersarang di dalam salah satu titik mount asli atau replika.</td></tr>
-    <tr><td><code>rprivate</code></td><td>Default. Sama seperti pribadi, yang berarti bahwa tidak ada titik pemasangan di mana pun di dalam titik pemasangan asli atau replika merambat di kedua arah.</td></tr>
+    <tr><td><code>slave</code></td><td>mirip dengan <code>shared</code>, tetapi hanya dalam satu arah. Jika mount asli memperlihatkan sub-mount, replika mount dapat melihatnya. Namun, jika mount replika memperlihatkan sub-mount, mount asli tidak dapat melihatnya.</td></tr>
+    <tr><td><code>private</code></td><td>Mount bersifat <code>private</code>. Sub-mount di dalamnya tidak terkena replika mount, dan sub-mount replika mount tidak terkena mount asli.</td></tr>
+    <tr><td><code>rshared</code></td><td>Sama seperti <code>shared</code>, tetapi propagasi juga meluas ke dan dari titik pemasangan yang bersarang di dalam salah satu titik pemasangan asli atau replika.</td></tr>
+    <tr><td><code>rslave</code></td><td>Sama seperti <code>rslave</code>, tetapi propagasi juga meluas ke dan dari titik mount yang bersarang di dalam salah satu titik mount asli atau replika.</td></tr>
+    <tr><td><code>rprivate</code></td><td>Default. Sama seperti <code>private</code>, yang berarti bahwa tidak ada titik pemasangan di mana pun di dalam titik pemasangan asli atau replika merambat di kedua arah.</td></tr>
    </tbody>
 </table>
