@@ -31,8 +31,8 @@ volumes:
 <table>
   <thead><tr><th>Jenis</th><th>Deskripsi</th></tr></thead>
   <tbody>  
-    <tr><td>-</td><td>-</td></tr>
-    <tr><td>-</td><td>-</td></tr>
+    <tr><td>shared</td><td>-</td></tr>
+    <tr><td><code>slave</code></td><td>-</td></tr>
     <tr><td>-</td><td>-</td></tr>
     <tr><td>-</td><td>-</td></tr>
     <tr><td>-</td><td>-</td></tr>
