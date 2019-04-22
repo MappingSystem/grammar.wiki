@@ -254,6 +254,8 @@ saleor@0abb19d50414:/app$ celery -A saleor worker --app=saleor.celeryconf:app \
 
 ==Deploy==
 ===Scaling===
+* [[Scaling elements|https://cloud.google.com/appengine/docs/standard/php7/config/appref#scaling_elements]]
+
 ```
 service: celery
 runtime: python37
