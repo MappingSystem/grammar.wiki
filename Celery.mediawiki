@@ -251,3 +251,18 @@ saleor@0abb19d50414:/app$ celery -A saleor worker --app=saleor.celeryconf:app \
 [2019-04-20 17:38:42,955: INFO/MainProcess] celery@0abb19d50414 ready.
 
 ```
+
+==Deploy==
+===Scaling===
+```
+service: celery
+runtime: python37
+instance_class: B1
+entrypoint: celery -A saleor worker --app=saleor.celeryconf:app --loglevel=info
+
+basic_scaling:
+  max_instances: 1
+  idle_timeout: 10m
+  
+
+```
