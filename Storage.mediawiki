@@ -357,19 +357,19 @@ Catatan:
 * Sejauh ini support untuk Google Storage belum dilakukan oleh pengembang Saleor
 * Salah satu yang [[pernah diajukan|https://github.com/mirumee/saleor/pull/2626]] adalah [[PR #2626|https://github.com/mirumee/saleor/pull/2626/files]] namun test [[reponya|https://github.com/sergioisidoro/saleor/tree/gcloud-storage]] belum sempurna
 
-===Via Static Files===
-* [[Serving Static Files|https://cloud.google.com/appengine/docs/standard/go111/serving-static-files]]
-```
-https://storage.googleapis.com/<your-bucket-name>/static/...
-https://storage.cloud.google.com/<your-bucket-name>/file
-```
-
 ===Via Mapping===
 * [[Copy file to local google storage via command line|https://stackoverflow.com/a/41466685/4058484]]
 ```
  localhost:port/_ah/gcs/bucket_name/file_suffi
 ```
 Di mana port secara default 8080, dan file ditulis ke: / bucket_name / file_suffix
+
+===Via Static Files===
+* [[Serving Static Files|https://cloud.google.com/appengine/docs/standard/go111/serving-static-files]]
+```
+https://storage.googleapis.com/<your-bucket-name>/static/...
+https://storage.cloud.google.com/<your-bucket-name>/file
+```
 
 ===Via Subdomain===
 * [[working with a bucket configured as a website|https://cloud.google.com/storage/docs/static-website#tip-subdomain]]
