@@ -358,7 +358,9 @@ Catatan:
 * Salah satu yang [[pernah diajukan|https://github.com/mirumee/saleor/pull/2626]] adalah [[PR #2626|https://github.com/mirumee/saleor/pull/2626/files]] namun test [[reponya|https://github.com/sergioisidoro/saleor/tree/gcloud-storage]] belum sempurna
 
 ===Via Mapping===
+* [[Google Cloud Storage on Appengine Dev Server|https://stackoverflow.com/a/47823681/4058484]]
 * [[Copy file to local google storage via command line|https://stackoverflow.com/a/41466685/4058484]]
+
 ```
  localhost:port/_ah/gcs/bucket_name/file_suffi
 ```
