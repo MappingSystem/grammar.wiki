@@ -262,12 +262,7 @@ Copying gs://my-awesome-bucket/kitten.png...
 Downloading file://Desktop/kitten2.png:               0 B/164.3 KiB
 Downloading file://Desktop/kitten2.png:               164.3 KiB/164.3 KiB
 ```
-===Via Mapping===
-* [[Copy file to local google storage via command line|https://stackoverflow.com/a/41466685/4058484]]
-```
- localhost:port/_ah/gcs/bucket_name/file_suffi
-```
-Di mana port secara default 8080, dan file ditulis ke: / bucket_name / file_suffix
+
 ===Via Handler===
 * app.yaml Reference: [[Handlers element|https://cloud.google.com/appengine/docs/standard/go/config/appref#handlers_element]]
 ```
@@ -368,6 +363,13 @@ Catatan:
 https://storage.googleapis.com/<your-bucket-name>/static/...
 https://storage.cloud.google.com/<your-bucket-name>/file
 ```
+
+===Via Mapping===
+* [[Copy file to local google storage via command line|https://stackoverflow.com/a/41466685/4058484]]
+```
+ localhost:port/_ah/gcs/bucket_name/file_suffi
+```
+Di mana port secara default 8080, dan file ditulis ke: / bucket_name / file_suffix
 
 ===Via Subdomain===
 * [[working with a bucket configured as a website|https://cloud.google.com/storage/docs/static-website#tip-subdomain]]
