@@ -1,6 +1,8 @@
 Pada sesi ini kita akan bahas tentang setelan untuk Google Storage
 ==Tools==
 ===GsUtil===
+* [[Top-Level Command-Line Options|https://cloud.google.com/storage/docs/gsutil/addlhelp/TopLevelCommandLineOptions]]
+* [[Copy file to local google storage via command line|https://stackoverflow.com/a/41466685/4058484]]
 
 ====Size==== 
 *[[du - Display object size usage|https://cloud.google.com/storage/docs/gsutil/commands/du]]
