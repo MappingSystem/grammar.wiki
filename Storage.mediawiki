@@ -364,8 +364,9 @@ Catatan:
 ```
  localhost:port/_ah/gcs/bucket_name/file_suffi
 ```
-Di mana port secara default 8080, dan file ditulis ke: / bucket_name / file_suffix
-```def create_file(self, filename):
+Di mana port secara default 8080, dan file ditulis ke: <code>/bucket_name/file_suffix</code>
+```
+def create_file(self, filename):
     """Create a file."""
 
        self.response.write('Creating file {}\n'.format(filename))
@@ -388,7 +389,7 @@ Di mana port secara default 8080, dan file ditulis ke: / bucket_name / file_suff
                    cloudstorage_file.write('abcde\n')
                    cloudstorage_file.write('f'*1024*4 + '\n')
 ```
-
+Di mana nama file adalah <code>/bucket_name/file_suffix</code>
 
 ===Via Static Files===
 * [[Serving Static Files|https://cloud.google.com/appengine/docs/standard/go111/serving-static-files]]
