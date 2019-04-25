@@ -41,7 +41,7 @@ saleor/
 ```
 ===Cara Kerja===
 
-====Wsgi====
+====Gunicorn====
 * [[WSGI master|https://www.slideshare.net/GrahamDumpleton/secrets-of-a-wsgi-master]]<br>
 [[Web Server Gateway Interface (WSGI)|https://en.wikipedia.org/wiki/Web_Server_Gateway_Interface]] adalah konvensi untuk meneruskan URL ke aplikasi web atau kerangka kerja yang ditulis dalam bahasa pemrograman Python.
 
