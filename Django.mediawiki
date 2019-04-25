@@ -1,6 +1,6 @@
 ==Arsitektur==
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
-===Project===
+===Basic===
 ```
 $ django-admin startproject saleor
 saleor/
@@ -14,7 +14,7 @@ saleor/
     templates/
 ```
 
-===Aplikasi===
+===Project===
 ```
 $ cd saleor 
 $ python manage.py runserver
