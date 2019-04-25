@@ -56,6 +56,7 @@ saleor/
 
 ==Konfigurasi==
 ===Struktur===
+===Requirement===
 
 ===Lingkungan===
 ```
@@ -63,9 +64,6 @@ SCRIPT_NAME=/market
 MEDIA_URL=/market/media/
 STATIC_URL=/market/static/
 ```
-
-
-==Requirement==
 ==Static URL==
 
 ===Building===
@@ -119,8 +117,6 @@ TEMPLATES
   'DIRS': ['/srv/templates'],
 ```
 [[<img src=https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png>|https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png]]
-
-==Template==
 
 ==Pengembangan==
 ===Struktur===
