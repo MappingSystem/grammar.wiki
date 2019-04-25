@@ -53,7 +53,9 @@ saleor/
 Untuk pemetaan URL aplikasi, Django membuat modul Python yang disebut URLconf (konfigurasi URL). Modul ini  merupakan mapping antara ekspresi jalur URL ke fungsi Python (views).
 
 [[<img src=http://res.cloudinary.com/dyd911kmh/image/upload/f_auto,q_auto:best/v1536268058/basic-django_vgrgc9.png>|https://www.datacamp.com/community/tutorials/web-development-django]]
-
+<table>
+  <thead><tr><th>implementasi</th></tr></thead>
+</table>
 
 <table>
   <thead><tr><th>file</th><th>mapping</th><th>dokumentasi</th></tr></thead>
