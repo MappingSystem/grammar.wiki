@@ -88,8 +88,6 @@ STATIC_URL=/market/static/
 ```
 
 ===Requirement===
-[[<img src=https://static.vndeveloper.com/uploads/2017/07/django-behind-uwsgi-nginx.png>|https://www.vndeveloper.com/django-behind-uwsgi-nginx-centos-7/]]
-
 [[<img src=https://clarklabs.lib.umich.edu/wp-content/uploads/sites/5/2016/02/django_tree-1024x1010.jpg>|https://clarklabs.lib.umich.edu/2016/02/24/migrating-from-php-to-django/]]
 
 
@@ -125,6 +123,8 @@ http://server/django/sample/django/sample/admin
 ```
 
 ====Nginx====
+[[<img src=https://static.vndeveloper.com/uploads/2017/07/django-behind-uwsgi-nginx.png>|https://www.vndeveloper.com/django-behind-uwsgi-nginx-centos-7/]]
+
 setelan untuk [[nginx.conf|https://codeday.me/bug/20190107/490403.html]] sbb:
 ```
 location /django/sample {
