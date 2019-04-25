@@ -54,7 +54,7 @@ saleor/
 
 ==Konfigurasi==
 ===Struktur===
-[[<img src=https://i.stack.imgur.com/tSjPa.png>|https://i.stack.imgur.com/tSjPa.png]]
+
 ===Lingkungan===
 ```
 SCRIPT_NAME=/market
@@ -284,4 +284,9 @@ TEMPLATES
 [[<img src=https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png>|https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png]]
 
 ==Template==
+
+==Pengembangan==
+===Struktur===
+[[<img src=https://i.stack.imgur.com/tSjPa.png>|https://i.stack.imgur.com/tSjPa.png]]
+
 ==''Referensi''==
