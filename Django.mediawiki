@@ -37,7 +37,7 @@ saleor/
     templates/
         products/
 ```
-===Project===
+===Cara Kerja===
 
 ====Wsgi====
 * [[WSGI master|https://www.slideshare.net/GrahamDumpleton/secrets-of-a-wsgi-master]]<br>
