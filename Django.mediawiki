@@ -51,6 +51,9 @@ saleor/
 
 
 ===Static URL===
+[[<img src=https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png>|https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png]]
+
+
 ===Templates===
 [[<img src=https://learnbatta.com/media/cache/10/73/107391fd54a85f2fa6ed34ec937906c5.png>|https://learnbatta.com/blog/understanding-request-response-lifecycle-in-django-29/]]
 
@@ -284,7 +287,6 @@ TEMPLATES
 [{'BACKEND': 'django.template.backends.django.DjangoTemplates',
   'DIRS': ['/srv/templates'],
 ```
-[[<img src=https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png>|https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png]]
 
 
 ==''Referensi''==
