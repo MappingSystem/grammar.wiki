@@ -13,6 +13,8 @@ saleor/
     static/
     templates/
 ```
+
+
 ====Setting====
 ====Urls====
 
@@ -46,7 +48,8 @@ saleor/
 ===Templates===
 
 ==Konfigurasi==
-
+===Struktur===
+[[<img src=https://i.stack.imgur.com/tSjPa.png>|https://i.stack.imgur.com/tSjPa.png]]
 ===Lingkungan===
 ```
 SCRIPT_NAME=/market
