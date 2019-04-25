@@ -42,6 +42,9 @@ saleor/
     templates/
         products/
 ```
+===Static===
+===Templates===
+
 ==Konfigurasi==
 
 ===Lingkungan===
@@ -81,7 +84,7 @@ hasil
 http://server/django/sample/django/sample/admin
 ```
 
-===Nginx===
+====Nginx====
 setelan untuk [[nginx.conf|https://codeday.me/bug/20190107/490403.html]] sbb:
 ```
 location /django/sample {
@@ -91,7 +94,7 @@ location /django/sample {
 }
 ```
 
-===Apache===
+====Apache====
 setelan untuk [[apache.conf|https://opensourcemissions.wordpress.com/2010/03/12/finally-a-working-django-non-root-url-with-mod_wsgi/]] sbb:
 
 settings.py:
