@@ -3,7 +3,7 @@ Dalam sesi ini, kita akan bahas tentang penyetelan untuk kerangka kerja Django P
 ==Arsitektur==
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
 ===Basic===
-====Start====
+====Project====
 ```
 $ django-admin startproject saleor
 saleor/
