@@ -1,3 +1,5 @@
+Dalam sesi ini, kita akan bahas tentang kerangka kerja Django Python Web.
+
 ==Arsitektur==
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
 ===Basic===
@@ -46,7 +48,7 @@ saleor/
 [[<img src=https://learnbatta.com/media/cache/10/73/107391fd54a85f2fa6ed34ec937906c5.png>|https://learnbatta.com/blog/understanding-request-response-lifecycle-in-django-29/]]
 
 
-====Urls Routers====
+====Urls Router====
 
 [[<img src=http://res.cloudinary.com/dyd911kmh/image/upload/f_auto,q_auto:best/v1536268058/basic-django_vgrgc9.png>|https://www.datacamp.com/community/tutorials/web-development-django]]
 
