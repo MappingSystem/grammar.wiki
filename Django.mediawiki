@@ -67,14 +67,13 @@ Untuk pemetaan URL aplikasi, Django membuat modul Python yang disebut URLconf (k
 
 
 ====Project Setting====
-[[<img src=https://clarklabs.lib.umich.edu/wp-content/uploads/sites/5/2016/02/django_tree-1024x1010.jpg>|https://clarklabs.lib.umich.edu/2016/02/24/migrating-from-php-to-django/]]
+[[<img src=https://3.bp.blogspot.com/-5aJpobc_9JA/WNNBbHlui_I/AAAAAAAACD8/zfZ0bl24Mws5pw-u8VJEkbfTJTctFcQxQCLcB/s1600/django-templates-and-static-files.png>|http://django-easy-tutorial.blogspot.com/2017/03/django-templates-and-static-files.html]]
 
 
 ===Static URL===
-[[<img src=https://3.bp.blogspot.com/-5aJpobc_9JA/WNNBbHlui_I/AAAAAAAACD8/zfZ0bl24Mws5pw-u8VJEkbfTJTctFcQxQCLcB/s1600/django-templates-and-static-files.png>|http://django-easy-tutorial.blogspot.com/2017/03/django-templates-and-static-files.html]]
+[[<img src=https://www.tangowithdjango.com/book17/_images/rango-template-inheritance.svg>|https://www.tangowithdjango.com/book17/chapters/templates.html]]
 
 ===Templates===
-[[<img src=https://www.tangowithdjango.com/book17/_images/rango-template-inheritance.svg>|https://www.tangowithdjango.com/book17/chapters/templates.html]]
 
 [[<img src=https://manikos.github.io/images/admin_template_inheritance.jpg>|https://www.w3school.in/django-template-system/]]
 
@@ -91,6 +90,7 @@ STATIC_URL=/market/static/
 ===Requirement===
 [[<img src=https://static.vndeveloper.com/uploads/2017/07/django-behind-uwsgi-nginx.png>|https://www.vndeveloper.com/django-behind-uwsgi-nginx-centos-7/]]
 
+[[<img src=https://clarklabs.lib.umich.edu/wp-content/uploads/sites/5/2016/02/django_tree-1024x1010.jpg>|https://clarklabs.lib.umich.edu/2016/02/24/migrating-from-php-to-django/]]
 
 
 ==Pengembangan==
