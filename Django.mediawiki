@@ -16,7 +16,7 @@ saleor/
     static/
     templates/
 ```
-
+[[<img src=https://www.pythonstudio.us/system-administration/images/6033_14_7-django-template-system.jpg>|https://www.pythonstudio.us/system-administration/creating-web-pages-with-the-jinja-templating-system.html]]
 ====Modul====
 ```
 $ cd saleor 
