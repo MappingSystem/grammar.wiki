@@ -64,7 +64,67 @@ MEDIA_URL=/market/media/
 STATIC_URL=/market/static/
 ```
 
-==Handling Url==
+
+==Requirement==
+==Static URL==
+
+===Building===
+Static_URL disetel via [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] yang diatur berdasarkan [[nilai lingkungan|https://github.com/mirumee/saleor/pull/2693/files]]
+
+```
+### Build static assets
+FROM node:10 as build-nodejs
+
+ARG STATIC_URL
+ENV STATIC_URL ${STATIC_URL:-/static/}
+```
+
+Nilai ini akan berlaku bagi template:
+```
+# Build static
+COPY ./saleor/static /app/saleor/static/
+COPY ./templates /app/templates/
+RUN STATIC_URL=${STATIC_URL} npm run build-assets --production \
+  && npm run build-emails --production
+
+```
+Yang kemudian image dikoleksi sbb:
+```
+### Final image
+FROM python:3.6-slim
+
+RUN SECRET_KEY=dummy STATIC_URL=${STATIC_URL} python3 manage.py collectstatic --no-input
+```
+====Workspace====
+[[Local-PC#symlinks|Symlinks]]
+```
+STATICFILES_DIRS	
+[('assets', '/srv/saleor/static/assets'),
+ ('favicons', '/srv/saleor/static/favicons'),
+ ('images', '/srv/saleor/static/images'),
+ ('dashboard/images', '/srv/saleor/static/dashboard/images')]
+STATICFILES_FINDERS	
+['django.contrib.staticfiles.finders.FileSystemFinder',
+ 'django.contrib.staticfiles.finders.AppDirectoriesFinder']
+STATICFILES_STORAGE	
+'django.contrib.staticfiles.storage.StaticFilesStorage'
+STATIC_ROOT	
+'/srv/static'
+STATIC_URL	
+'/market/static/'
+STRIPE	
+'stripe'
+TEMPLATES	
+[{'BACKEND': 'django.template.backends.django.DjangoTemplates',
+  'DIRS': ['/srv/templates'],
+```
+[[<img src=https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png>|https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png]]
+
+==Template==
+
+==Pengembangan==
+===Struktur===
+[[<img src=https://i.stack.imgur.com/tSjPa.png>|https://i.stack.imgur.com/tSjPa.png]]
 ===Non Root===
 * Article: Deploy Django on a [[subdirectory|https://masci.wordpress.com/2012/02/14/deploy-django-on-a-subdirectory-or-a-subpath-with-mod_python/]], or [[sub-path|https://docs.webfaction.com/software/django/config.html#mounting-a-django-application-on-a-subpath]]
 * Stackoverflow: Case-1: [[appended-twice|https://stackoverflow.com/questions/25289880/django-admin-force-script-name-is-appended-twice-to-url-when-posting]], Case-2: [[Login redirects incorrectly|https://stackoverflow.com/questions/19103470/django-admin-force-script-name-login-redirects-incorrectly]], Case [[lainnya|https://stackoverflow.com/search?q=FORCE_SCRIPT_NAME]]
@@ -228,65 +288,4 @@ if settings.DEBUG:
         (r'^site_media/(?P.*)$', 'django.views.static.serve',
             {'document_root': '/path/to/donut/static/' }),
 ```
-==Requirement==
-==Static URL==
-
-===Building===
-Static_URL disetel via [[Dockerfile|https://github.com/mirumee/saleor/blob/master/Dockerfile]] yang diatur berdasarkan [[nilai lingkungan|https://github.com/mirumee/saleor/pull/2693/files]]
-
-```
-### Build static assets
-FROM node:10 as build-nodejs
-
-ARG STATIC_URL
-ENV STATIC_URL ${STATIC_URL:-/static/}
-```
-
-Nilai ini akan berlaku bagi template:
-```
-# Build static
-COPY ./saleor/static /app/saleor/static/
-COPY ./templates /app/templates/
-RUN STATIC_URL=${STATIC_URL} npm run build-assets --production \
-  && npm run build-emails --production
-
-```
-Yang kemudian image dikoleksi sbb:
-```
-### Final image
-FROM python:3.6-slim
-
-RUN SECRET_KEY=dummy STATIC_URL=${STATIC_URL} python3 manage.py collectstatic --no-input
-```
-====Workspace====
-[[Local-PC#symlinks|Symlinks]]
-```
-STATICFILES_DIRS	
-[('assets', '/srv/saleor/static/assets'),
- ('favicons', '/srv/saleor/static/favicons'),
- ('images', '/srv/saleor/static/images'),
- ('dashboard/images', '/srv/saleor/static/dashboard/images')]
-STATICFILES_FINDERS	
-['django.contrib.staticfiles.finders.FileSystemFinder',
- 'django.contrib.staticfiles.finders.AppDirectoriesFinder']
-STATICFILES_STORAGE	
-'django.contrib.staticfiles.storage.StaticFilesStorage'
-STATIC_ROOT	
-'/srv/static'
-STATIC_URL	
-'/market/static/'
-STRIPE	
-'stripe'
-TEMPLATES	
-[{'BACKEND': 'django.template.backends.django.DjangoTemplates',
-  'DIRS': ['/srv/templates'],
-```
-[[<img src=https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png>|https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png]]
-
-==Template==
-
-==Pengembangan==
-===Struktur===
-[[<img src=https://i.stack.imgur.com/tSjPa.png>|https://i.stack.imgur.com/tSjPa.png]]
-
 ==''Referensi''==
