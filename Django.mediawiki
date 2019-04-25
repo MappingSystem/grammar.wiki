@@ -59,7 +59,6 @@ saleor/
 
 ==Konfigurasi==
 ===Struktur===
-===Requirement===
 
 ===Lingkungan===
 ```
@@ -68,6 +67,7 @@ MEDIA_URL=/market/media/
 STATIC_URL=/market/static/
 ```
 
+===Requirement===
 
 
 ==Pengembangan==
