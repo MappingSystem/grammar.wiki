@@ -16,7 +16,7 @@ saleor/
     static/
     templates/
 ```
-[[<img src=[[<img src=https://www.pythonstudio.us/system-administration/images/6033_14_7-django-template-system.jpg>|https://www.tangowithdjango.com/book17/chapters/templates.html]]
+[[<img src=https://www.pythonstudio.us/system-administration/images/6033_14_7-django-template-system.jpg>|https://www.tangowithdjango.com/book17/chapters/templates.html]]
 ====Aplikasi====
 ```
 $ cd saleor 
