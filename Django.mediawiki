@@ -47,10 +47,12 @@ saleor/
 
 ====Wsgi====
 * [[WSGI master|https://www.slideshare.net/GrahamDumpleton/secrets-of-a-wsgi-master]]<br>
-[[<img src=https://learnbatta.com/media/cache/10/73/107391fd54a85f2fa6ed34ec937906c5.png>|https://learnbatta.com/blog/understanding-request-response-lifecycle-in-django-29/]]
+[[<img src=https://static.vndeveloper.com/uploads/2017/07/django-behind-uwsgi-nginx.png>|https://www.vndeveloper.com/django-behind-uwsgi-nginx-centos-7/]]
+
 
 ===Static===
 ===Templates===
+[[<img src=https://learnbatta.com/media/cache/10/73/107391fd54a85f2fa6ed34ec937906c5.png>|https://learnbatta.com/blog/understanding-request-response-lifecycle-in-django-29/]]
 
 ==Konfigurasi==
 ===Struktur===
@@ -63,8 +65,6 @@ STATIC_URL=/market/static/
 ```
 
 ==Handling Url==
-[[<img src=https://static.vndeveloper.com/uploads/2017/07/django-behind-uwsgi-nginx.png>|https://www.vndeveloper.com/django-behind-uwsgi-nginx-centos-7/]]
-
 ===Non Root===
 * Article: Deploy Django on a [[subdirectory|https://masci.wordpress.com/2012/02/14/deploy-django-on-a-subdirectory-or-a-subpath-with-mod_python/]], or [[sub-path|https://docs.webfaction.com/software/django/config.html#mounting-a-django-application-on-a-subpath]]
 * Stackoverflow: Case-1: [[appended-twice|https://stackoverflow.com/questions/25289880/django-admin-force-script-name-is-appended-twice-to-url-when-posting]], Case-2: [[Login redirects incorrectly|https://stackoverflow.com/questions/19103470/django-admin-force-script-name-login-redirects-incorrectly]], Case [[lainnya|https://stackoverflow.com/search?q=FORCE_SCRIPT_NAME]]
