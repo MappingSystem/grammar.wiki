@@ -51,7 +51,6 @@ saleor/
 
 
 ===Static URL===
-[[<img src=https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png>|https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png]]
 
 
 ===Templates===
@@ -286,6 +285,7 @@ TEMPLATES
 [{'BACKEND': 'django.template.backends.django.DjangoTemplates',
   'DIRS': ['/srv/templates'],
 ```
+[[<img src=https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png>|https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png]]
 
 
 ==''Referensi''==
