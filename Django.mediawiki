@@ -1,4 +1,4 @@
-Dalam sesi ini, kita akan bahas tentang kerangka kerja Django Python Web.
+Dalam sesi ini, kita akan bahas tentang penyetelan untuk kerangka kerja Django Python Web.
 
 ==Arsitektur==
 https://docs.djangoproject.com/en/2.2/intro/tutorial01/
