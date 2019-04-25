@@ -219,7 +219,7 @@ if settings.DEBUG:
         (r'^site_media/(?P.*)$', 'django.views.static.serve',
             {'document_root': '/path/to/donut/static/' }),
 ```
-
+==Requirement==
 ==Static URL==
 
 ===Building===
