@@ -58,7 +58,7 @@ Untuk pemetaan URL aplikasi, Django membuat modul Python yang disebut URLconf (k
 <table>
   <thead><tr><th>file</th><th>mapping</th></tr></thead>
   <tbody>  
-    <tr><td><code>saleor/urls.py</code></td><td>from <code>django.conf</code> import settings</td></tr>
+    <tr><td>[[<code>saleor/urls.py</code>|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/saleor/urls.py]]</td><td>from <code>django.conf</code> import settings</td></tr>
    </tbody>
 </table>
 
