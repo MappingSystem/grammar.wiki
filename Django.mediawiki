@@ -70,7 +70,7 @@ Untuk pemetaan URL aplikasi, Django membuat modul Python yang disebut URLconf (k
 
 
 ===Static URL===
-
+[[<img src=https://www.webforefront.com/static/images/beginningdjango/Figure_1-4.png>|https://www.webforefront.com/django/setupdjangocontent.html]]
 
 ===Templates===
 ==Konfigurasi==
