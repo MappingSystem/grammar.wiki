@@ -16,6 +16,8 @@ saleor/
 
 
 ====Setting====
+[[<img src=https://clarklabs.lib.umich.edu/wp-content/uploads/sites/5/2016/02/django_tree-1024x1010.jpg>|https://clarklabs.lib.umich.edu/2016/02/24/migrating-from-php-to-django/]]
+
 ====Urls====
 
 [[<img src=http://res.cloudinary.com/dyd911kmh/image/upload/f_auto,q_auto:best/v1536268058/basic-django_vgrgc9.png>|https://www.datacamp.com/community/tutorials/web-development-django]]
