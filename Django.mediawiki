@@ -43,12 +43,12 @@ saleor/
 
 ====Wsgi====
 * [[WSGI master|https://www.slideshare.net/GrahamDumpleton/secrets-of-a-wsgi-master]]<br>
-[[Web Server Gateway Interface (WSGI)|https://en.wikipedia.org/wiki/Web_Server_Gateway_Interface]] adalah konvensi panggilan sederhana untuk server web untuk meneruskan permintaan ke aplikasi web atau kerangka kerja yang ditulis dalam bahasa pemrograman Python.
+[[Web Server Gateway Interface (WSGI)|https://en.wikipedia.org/wiki/Web_Server_Gateway_Interface]] adalah konvensi untuk meneruskan URL ke aplikasi web atau kerangka kerja yang ditulis dalam bahasa pemrograman Python.
 
 [[<img src=https://learnbatta.com/media/cache/10/73/107391fd54a85f2fa6ed34ec937906c5.png>|https://learnbatta.com/blog/understanding-request-response-lifecycle-in-django-29/]]
 
 
-====Urls Router====
+====URL Router====
 
 [[<img src=http://res.cloudinary.com/dyd911kmh/image/upload/f_auto,q_auto:best/v1536268058/basic-django_vgrgc9.png>|https://www.datacamp.com/community/tutorials/web-development-django]]
 
