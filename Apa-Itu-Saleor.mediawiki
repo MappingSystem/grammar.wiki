@@ -215,7 +215,7 @@ Anda dapat meminta untuk bergabung dengan tim proyek "Saleor" dengan cara sbb
 * Membagi solusi masalah pemrograman di [[Stackoverflow|https://stackoverflow.com/questions/tagged/saleor]]
 * Membantu menterjemahkan ke bahasa Indonesia di [[Transifex|https://www.transifex.com/mirumee/teams/34782/id/]]
 
-==Referensi==
+==''Referensi''==
 * [[Getting Started|https://docs.getsaleor.com/en/latest/gettingstarted.html#getting-started]]
 * [[Documentation - pdf|https://media.readthedocs.org/pdf/saleor/stable/saleor.pdf]]
 * [[Saleor Releases - zip/tar.gz|https://github.com/mirumee/saleor/releases]]
