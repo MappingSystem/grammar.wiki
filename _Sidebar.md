@@ -36,6 +36,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Django]]
         * [[Gunicorn]]
         * [[Webpack]]
+        * [[Transifex]]
    * [[Setel Charts]]
    * [[Setel Mobile]]
         * [[Saleor]]
