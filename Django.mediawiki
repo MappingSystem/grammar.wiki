@@ -5,8 +5,39 @@ Dalam sesi ini, kita akan bahas tentang penyetelan untuk kerangka kerja Django P
 
 ===Basic===
 ```
-$ python -m django --version
+$ source virtual-env/bin/activate
+(virtual-env)$ pip install Django
+(virtual-env)$ python -m django --version
 2.2
+(virtual-env)$ export DJANGO_SETTINGS_MODULE=mysite.settings
+(virtual-env)$ django-admin help
+Type 'django-admin help <subcommand>' for help on a specific subcommand.
+Available subcommands:
+[django]
+    check
+    compilemessages
+    createcachetable
+    dbshell
+    diffsettings
+    dumpdata
+    flush
+    inspectdb
+    loaddata
+    makemessages
+    makemigrations
+    migrate
+    runserver
+    sendtestemail
+    shell
+    showmigrations
+    sqlflush
+    sqlmigrate
+    sqlsequencereset
+    squashmigrations
+    startapp
+    startproject
+    test
+    testserver
 ```
 
 ====Project====
