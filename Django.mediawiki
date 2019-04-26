@@ -105,6 +105,7 @@ Untuk pemetaan URL aplikasi, Django membuat modul Python yang disebut URLconf (k
 
 ====Project Setting====
 * [[Settings|https://docs.djangoproject.com/en/2.2/ref/settings/]]<br>
+* [[Django settings|https://docs.djangoproject.com/en/2.2/topics/settings/]]
 
 [[<img src=https://3.bp.blogspot.com/-5aJpobc_9JA/WNNBbHlui_I/AAAAAAAACD8/zfZ0bl24Mws5pw-u8VJEkbfTJTctFcQxQCLcB/s1600/django-templates-and-static-files.png>|http://django-easy-tutorial.blogspot.com/2017/03/django-templates-and-static-files.html]]
 
