@@ -1,10 +1,11 @@
 Dalam sesi ini, kita akan bahas tentang penyetelan untuk kerangka kerja Django Python Web.
 
 ==Arsitektur==
-* [[Writing your first Django app|https://docs.djangoproject.com/en/2.2/intro/tutorial01/]]<br>
+* [[Tutorial|https://docs.djangoproject.com/en/2.2/intro/tutorial01/]]<br>
+* [[DJANGO_SETTINGS_MODULE|https://stackoverflow.com/a/47700674/4058484]]<br>
 
 ===Memulai===
-* [[DJANGO_SETTINGS_MODULE|https://stackoverflow.com/a/47700674/4058484]]<br>
+* [[django-admin and manage.py|https://docs.djangoproject.com/en/2.2/ref/django-admin]]<br>
 * [[using pip and virtual environments|https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/]]<br>
 ```
 $ source virtual-env/bin/activate
