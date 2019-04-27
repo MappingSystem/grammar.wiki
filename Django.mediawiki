@@ -6,8 +6,8 @@ Dalam sesi ini, kita akan bahas tentang penyetelan untuk kerangka kerja Django P
 
 ===Memulai===
 * [[Django admin and manage.py|https://docs.djangoproject.com/en/2.2/ref/django-admin]]<br>
-[[<img src=https://www.webforefront.com/static/images/beginningdjango/Figure_1-4.png>|https://www.webforefront.com/django/setupdjangocontent.html]]
 * [[Python 'Virtual-Env' works to run Saleor on Cygwin|https://github.com/MarketLeader/Toko-Chetabahana/releases]]<br>
+[[<img src=https://www.webforefront.com/static/images/beginningdjango/Figure_1-4.png>|https://www.webforefront.com/django/setupdjangocontent.html]]
 ```
 $ source virtual-env/bin/activate
 (virtual-env)$ pip install Django
