@@ -143,14 +143,7 @@ Untuk pemetaan URL aplikasi, Django membuat modul Python yang disebut URLconf (k
 ==Konfigurasi==
 [[<img src=https://clarklabs.lib.umich.edu/wp-content/uploads/sites/5/2016/02/django_tree-1024x1010.jpg>|https://clarklabs.lib.umich.edu/2016/02/24/migrating-from-php-to-django/]]
 
-===Lingkungan===
-```
-SCRIPT_NAME=/market
-MEDIA_URL=/market/media/
-STATIC_URL=/market/static/
-```
-
-===Requirement===
+===Filebase===
 ====init.py====
 ====manage.py====
 ```
@@ -177,6 +170,14 @@ if __name__ == '__main__':
     main()
 
 ```
+===Lingkungan===
+====settings.py====
+```
+SCRIPT_NAME=/market
+MEDIA_URL=/market/media/
+STATIC_URL=/market/static/
+```
+
 
 ==Pengembangan==
 [[<img src=https://i.stack.imgur.com/tSjPa.png>|https://i.stack.imgur.com/tSjPa.png]]
