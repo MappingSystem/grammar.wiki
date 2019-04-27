@@ -47,7 +47,7 @@ Available subcommands:
 * [[Start project|https://docs.djangoproject.com/en/2.2/ref/django-admin/#django-admin-startproject]]<br>
 
 ```
-$ django-admin startproject saleor
+(virtual-env)$ django-admin startproject saleor
 saleor/
     manage.py
     saleor/
@@ -75,9 +75,9 @@ saleor/
 ====Aplikasi====
 * [[Database setup|https://docs.djangoproject.com/en/2.2/intro/tutorial02/]]<br>
 ```
-$ cd saleor 
-$ python manage.py runserver
-$ python manage.py startapp products
+(virtual-env)$ cd saleor 
+(virtual-env)$ python manage.py runserver
+(virtual-env)$ python manage.py startapp products
 saleor/
     manage.py
     saleor/
