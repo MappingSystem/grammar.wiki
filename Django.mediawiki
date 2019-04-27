@@ -171,6 +171,8 @@ if __name__ == '__main__':
 
 ```
 ===Lingkungan===
+====urls.py====
+====wsgi.py====
 ====settings.py====
 ```
 SCRIPT_NAME=/market
