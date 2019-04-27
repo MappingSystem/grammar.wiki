@@ -3,6 +3,7 @@ Dalam sesi ini, kita akan bahas tentang penyetelan untuk kerangka kerja Django P
 ==Arsitektur==
 * [[Tutorial Django|https://docs.djangoproject.com/en/2.2/intro/tutorial01/]]<br>
 * [[DJANGO_SETTINGS_MODULE|https://stackoverflow.com/a/47700674/4058484]]<br>
+[[<img src=https://www.webforefront.com/static/images/beginningdjango/Figure_1-4.png>|https://www.webforefront.com/django/setupdjangocontent.html]]
 
 ===Memulai===
 * [[django-admin and manage.py|https://docs.djangoproject.com/en/2.2/ref/django-admin]]<br>
@@ -140,7 +141,7 @@ Untuk pemetaan URL aplikasi, Django membuat modul Python yang disebut URLconf (k
 [[<img src=https://manikos.github.io/images/admin_template_inheritance.jpg>|https://www.w3school.in/django-template-system/]]
 
 ==Konfigurasi==
-[[<img src=https://www.webforefront.com/static/images/beginningdjango/Figure_1-4.png>|https://www.webforefront.com/django/setupdjangocontent.html]]
+[[<img src=https://clarklabs.lib.umich.edu/wp-content/uploads/sites/5/2016/02/django_tree-1024x1010.jpg>|https://clarklabs.lib.umich.edu/2016/02/24/migrating-from-php-to-django/]]
 
 ===Lingkungan===
 ```
@@ -150,7 +151,6 @@ STATIC_URL=/market/static/
 ```
 
 ===Requirement===
-[[<img src=https://clarklabs.lib.umich.edu/wp-content/uploads/sites/5/2016/02/django_tree-1024x1010.jpg>|https://clarklabs.lib.umich.edu/2016/02/24/migrating-from-php-to-django/]]
 
 
 ==Pengembangan==
