@@ -86,8 +86,8 @@ saleor/
 ===Cara Kerja===
 
 ====Gunicorn====
-* [[How to deploy with WSGI|https://docs.djangoproject.com/en/2.2/howto/deployment/wsgi/]<br>
-* [[How to use Django with Gunicorn|https://docs.djangoproject.com/en/2.2/howto/deployment/wsgi/gunicorn/]<br>
+* [[How to deploy with WSGI|https://docs.djangoproject.com/en/2.2/howto/deployment/wsgi/]]<br>
+* [[How to use Django with Gunicorn|https://docs.djangoproject.com/en/2.2/howto/deployment/wsgi/gunicorn/]]<br>
 
 [[Web Server Gateway Interface (WSGI)|https://en.wikipedia.org/wiki/Web_Server_Gateway_Interface]] adalah konvensi untuk meneruskan URL ke aplikasi web atau kerangka kerja yang ditulis dalam bahasa pemrograman Python.
 
