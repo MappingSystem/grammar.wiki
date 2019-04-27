@@ -3,7 +3,7 @@ Dalam sesi ini, kita akan bahas tentang penyetelan untuk kerangka kerja Django P
 ==Arsitektur==
 * [[Writing your first Django app|https://docs.djangoproject.com/en/2.2/intro/tutorial01/]]<br>
 
-===Basic===
+===Perangkat===
 * [[DJANGO_SETTINGS_MODULE|https://stackoverflow.com/a/47700674/4058484]]<br>
 * [[using pip and virtual environments|https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/]]<br>
 ```
