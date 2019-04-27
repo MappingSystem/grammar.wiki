@@ -151,6 +151,7 @@ STATIC_URL=/market/static/
 ```
 
 ===Requirement===
+====init.py====
 ====manage.py====
 ```
 #!/usr/bin/env python
