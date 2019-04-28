@@ -24,11 +24,11 @@ Bahasa pemrograman Python dalam lima tahun terakhir, seperti yang terlihat oleh 
 ===Django===
 [[Django|https://en.wikipedia.org/wiki/Django_(web_framework)]] adalah ''[[Kerangka kerja web - Open Source|https://github.com/django/django]]'' berbasis-Python, yang mengikuti [[pola arsitektur|https://www.digitalocean.com/community/tutorials/how-to-serve-django-applications-with-uwsgi-and-nginx-on-ubuntu-16-04]] model-view-template, dikelola oleh [[Django Software Foundation|https://en.wikipedia.org/wiki/Django_Software_Foundation]], organisasi nirlaba.
 
+[[<img src=https://3.bp.blogspot.com/-AtUznsbX32s/WM1BnQWfETI/AAAAAAAACDk/_j_hYq82IQEDYNUj6XgqoaCSWcK5QVl6wCLcB/s1600/django-project-structure.png>|http://django-easy-tutorial.blogspot.com/2017/03/django-project-layout-and-settings.html]]
+
 Selama 5 tahun terakhir, solusi open source berbasis Django telah menjadi salah satu solusi e-commerce Python yang paling cepat berkembang di dunia. 
 
 Ia dipercaya oleh pengecer volume tinggi dari merek-merek mapan — di sektor-sektor seperti pakaian pria dan penerbitan online — serta startup yang mengganggu termasuk portal penjualan online yang diakui dalam daftar Forbes 30 Under 30. 
-
-[[<img src=https://3.bp.blogspot.com/-AtUznsbX32s/WM1BnQWfETI/AAAAAAAACDk/_j_hYq82IQEDYNUj6XgqoaCSWcK5QVl6wCLcB/s1600/django-project-structure.png>|http://django-easy-tutorial.blogspot.com/2017/03/django-project-layout-and-settings.html]]
 
 Ini adalah salah satu platform e-commerce paling populer untuk programmer, didukung oleh komunitas pengembang dari lebih dari 60 negara, dengan lebih dari 2600 bintang di Github.
 
