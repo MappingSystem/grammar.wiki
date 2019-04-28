@@ -124,7 +124,7 @@ Untuk pemetaan URL aplikasi, Django membuat modul Python yang disebut URLconf (k
    </tbody>
 </table>
 
-====WSGI Interface====
+====Web Gateway====
 * [[How to deploy with WSGI|https://docs.djangoproject.com/en/2.2/howto/deployment/wsgi/]]<br>
 * [[How to use Django with Gunicorn|https://docs.djangoproject.com/en/2.2/howto/deployment/wsgi/gunicorn/]]<br>
 
