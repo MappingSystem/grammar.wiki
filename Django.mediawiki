@@ -175,7 +175,7 @@ if __name__ == '__main__':
 
 [[<img src=https://learnbatta.com/media/cache/10/73/107391fd54a85f2fa6ed34ec937906c5.png>|https://learnbatta.com/blog/understanding-request-response-lifecycle-in-django-29/]]
 
-Untuk project saleor pengembang menggunakan ‹code›uwsgi‹/code› yang disetel fia file ''Dockerfile'' sebagai berikut:
+Untuk project saleor pengembang menggunakan <code>uwsgi</code> yang disetel fia''[[Dockerfile|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/Chetabahana/Dockerfile#L72]]'':
 ```
 CMD ["uwsgi", "--ini", "/app/saleor/wsgi/uwsgi.ini"]
 ```
