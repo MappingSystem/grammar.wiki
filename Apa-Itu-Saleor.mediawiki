@@ -29,6 +29,8 @@ Ini adalah salah satu platform e-commerce paling populer untuk programmer, diduk
 
 [[<img src=https://3.bp.blogspot.com/-AtUznsbX32s/WM1BnQWfETI/AAAAAAAACDk/_j_hYq82IQEDYNUj6XgqoaCSWcK5QVl6wCLcB/s1600/django-project-structure.png>|http://django-easy-tutorial.blogspot.com/2017/03/django-project-layout-and-settings.html]]
 
+Pembahasan lebih lanjut silahkan simak di sesi setelan [[Django]].
+
 ===GraphQL===
 [[GraphQL|https://en.wikipedia.org/wiki/GraphQL]] adalah kueri sumber dan manipulasi data sumber terbuka untuk ''[[API - Open Source|https://github.com/graphql/graphiql]]'', dan runtime untuk memenuhi kueri dengan data yang ada. GraphQL dikembangkan secara internal oleh Facebook pada tahun 2012 sebelum dirilis secara publik pada tahun 2015
 
