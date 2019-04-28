@@ -204,8 +204,12 @@ source <your-env>/bin/activate
 
 Setelan [[settings.py|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/Chetabahana/saleor/settings.py#L406]]:
 ```
-DEFAULT_FILE_STORAGE = 'saleor.core.storages.S3MediaStorage'
-STATICFILES_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
+if AWS_STORAGE_BUCKET_NAME:
+    STATICFILES_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
+
+if AWS_MEDIA_BUCKET_NAME:
+    DEFAULT_FILE_STORAGE = 'saleor.core.storages.S3MediaStorage'
+    THUMBNAIL_DEFAULT_STORAGE = DEFAULT_FILE_STORAGE
 ```
 
 Catatan:
