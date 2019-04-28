@@ -460,10 +460,10 @@ aws elasticbeanstalk update-environment --environment-name $MASTER_ENV_NAME \
 
 Jika Anda hanya hanya akan gunakan [[Google Storage|https://django-storages.readthedocs.io/en/latest/backends/gcloud.html]] maka instal
 ```
-pip install virtualenv
-virtualenv <your-env>
-source <your-env>/bin/activate
-<your-env>/bin/pip install django-storages[google]
+(virtual-env)$ pip install django-storages[google]
+Running setup.py install for googleapis-common-protos ... done
+Successfully installed cachetools-3.1.0 google-api-core-1.9.0 google-auth-1.6.3 google-cloud-core-0.29.1 google-cloud-storage-1.15.0 google-resumable-media-0.3.2 googleapis-common-protos-1.5.9 protobuf-3.7.1 pyasn1-0.4.5 pyasn1-modules-0.2.5 rsa-4.0
+
 ```
 
 Ubah [[Django#settingspy|settings.py]]  ke:
