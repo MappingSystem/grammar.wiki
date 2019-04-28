@@ -1,4 +1,4 @@
-Dalam sesi ini, kita akan bahas tentang penyetelan untuk kerangka kerja Django Python Web.
+Dalam sesi ini, kita akan bahas tentang penyetelan untuk kerangka kerja [[Apa-Itu-Saleor#django|Django]].
 
 ==Arsitektur==
 * [[Tutorial Django|https://docs.djangoproject.com/en/2.2/intro/tutorial01/]]<br>
