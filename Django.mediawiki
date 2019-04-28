@@ -179,7 +179,7 @@ Untuk project saleor pengembang menggunakan <code>uwsgi</code> yang disetel fia 
 ```
 CMD ["uwsgi", "--ini", "/app/saleor/wsgi/uwsgi.ini"]
 ```
-untuk pemasangan di GCP maka [[sesuai arahan|https://cloud.google.com/appengine/docs/flexible/python/runtime#application_startup]] kita pakai <code>gunicorn</code> yang disetel via entry di <code>app.yaml</code>:
+Untuk pemasangan di GCP maka [[sesuai arahan|https://cloud.google.com/appengine/docs/flexible/python/runtime#application_startup]] kita pakai <code>gunicorn</code> via entry di <code>app.yaml</code>:
 ```
 entrypoint: gunicorn -b :$PORT saleor.wsgi --timeout 120
 ```
