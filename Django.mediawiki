@@ -194,8 +194,26 @@ SCRIPT_NAME=/market
 MEDIA_URL=/market/media/
 STATIC_URL=/market/static/
 ```
+Sesuai file [[requirements.txt|https://github.com/mirumee/saleor/blob/master/requirements.txt]] Aplikasi Saleor menggunakan versi [[Official|https://django-storages.readthedocs.io/en/latest/index.html]]: Release [[1.7.1|https://github.com/jschneier/django-storages/releases/tag/1.7.1]] disetel ke [[AWS Storage|https://django-storages.readthedocs.io/en/latest/backends/amazon-S3.html]] via migrasi [[boto3 library|https://django-storages.readthedocs.io/en/latest/backends/amazon-S3.html#migrating-boto-to-boto3]]
+```
+pip install virtualenv
+virtualenv <your-env>
+source <your-env>/bin/activate
+<your-env>/bin/pip install django-storages
+```
+
+Setelan settings.py:
+```
+DEFAULT_FILE_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
+STATICFILES_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
+```
+
+Catatan:
+* Sejauh ini support untuk Google Storage belum dilakukan oleh pengembang Saleor
+* Salah satu yang [[pernah diajukan|https://github.com/mirumee/saleor/pull/2626]] adalah [[PR #2626|https://github.com/mirumee/saleor/pull/2626/files]] namun test [[reponya|https://github.com/sergioisidoro/saleor/tree/gcloud-storage]] belum sempurna
 
 Pembahasan lebih lanjut silahkan simak di sesi setelan [[Storage#Setelan|GCP Storage]].
+
 ===Penerapan===
 ====views.py====
 ====models.py====
