@@ -6,7 +6,7 @@ __TOC__
 
 * Demo: [[Web|https://demo.getsaleor.com/]] dan [[Mobile|https://pwa.getsaleor.com/]]
 * Developer: [[Mirumee Software|https://mirumee.com/]]
-* Case Study: [[Pretty Green: e-Commerce|https://mirumee.com/projects/pretty-green/]]
+* Case Study: [[Pretty Green - e-Commerce|https://mirumee.com/projects/pretty-green/]]
 * Running Web: https://www.prettygreen.com/
 * Tryout di: [[CircleCI|https://github.com/mirumee/saleor/wiki/Demo-deployment]]. Gratis ''[[1 Container|https://circleci.com/pricing]]'', ''[[1 Projek|https://github.com/mirumee/saleor/search?q=CircleCI&unscoped_q=CircleCI]]'', ''[[1 Image|https://cloud.docker.com/repository/docker/chetabahana/saleor]]'' 
 
