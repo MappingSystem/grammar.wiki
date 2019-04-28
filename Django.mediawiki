@@ -194,7 +194,7 @@ SCRIPT_NAME=/market
 MEDIA_URL=/market/media/
 STATIC_URL=/market/static/
 ```
-Sesuai file [[requirements.txt|https://github.com/mirumee/saleor/blob/master/requirements.txt]] Aplikasi Saleor menggunakan versi [[django-storages|https://django-storages.readthedocs.io/en/latest/index.html]]: Release [[1.7.1|https://github.com/jschneier/django-storages/releases/tag/1.7.1]] disetel ke [[AWS Storage|https://django-storages.readthedocs.io/en/latest/backends/amazon-S3.html]] via migrasi [[boto3 library|https://django-storages.readthedocs.io/en/latest/backends/amazon-S3.html#migrating-boto-to-boto3]]
+Untuk file static sesuai [[requirements.txt|https://github.com/mirumee/saleor/blob/master/requirements.txt#L45]] Aplikasi Saleor menggunakan [[django-storages|https://django-storages.readthedocs.io/en/latest/index.html]]: versi  [[1.7.1|https://github.com/jschneier/django-storages/releases/tag/1.7.1]] disetel ke [[AWS Storage|https://django-storages.readthedocs.io/en/latest/backends/amazon-S3.html]] via migrasi [[boto3 library|https://django-storages.readthedocs.io/en/latest/backends/amazon-S3.html#migrating-boto-to-boto3]]
 ```
 pip install virtualenv
 virtualenv <your-env>
