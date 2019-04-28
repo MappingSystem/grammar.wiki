@@ -194,6 +194,8 @@ SCRIPT_NAME=/market
 MEDIA_URL=/market/media/
 STATIC_URL=/market/static/
 ```
+
+Pembahasan lebih lanjut silahkan simak di sesi setelan [[Storage#Setelan|GCP Storage]].
 ===Penerapan===
 ====views.py====
 ====models.py====
