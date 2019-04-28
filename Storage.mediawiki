@@ -467,7 +467,12 @@ cachetools-3.1.0 google-api-core-1.9.0 google-auth-1.6.3 google-cloud-core-0.29.
 google-cloud-storage-1.15.0 google-resumable-media-0.3.2 googleapis-common-protos-1.5.9 
 protobuf-3.7.1 pyasn1-0.4.5 pyasn1-modules-0.2.5 rsa-4.0
 ```
-Dengan demikian kita tambahkan baris berikut di [[requirements.txt|https://github.com/MarketLeader/Toko-Chetabahana/blob/ed7f61a523f0ba6152cb71571cbf363b094b8e0c/virtual-env/requirements.txt]] spt hanya di [[PR#2626|https://github.com/mirumee/saleor/pull/2626/files]] 
+Jalankan kembali pip untuk membekukan semua paket dalam file menggunakan [[flag -r|https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#using-requirements-files]]
+```
+(virtual-env)$ pip freeze > requirements.txt
+(virtual-env)$ pip install -r requirements.txt
+```
+Dengan demikian baris berikut ditambahkan di [[requirements.txt|https://github.com/MarketLeader/Toko-Chetabahana/blob/ed7f61a523f0ba6152cb71571cbf363b094b8e0c/virtual-env/requirements.txt]] spt hanya di [[PR#2626|https://github.com/mirumee/saleor/pull/2626/files]] 
 ```
 cachetools==3.1.0
 google-api-core==1.9.0
