@@ -488,6 +488,8 @@ rsa==4.0
 ```
 
 ====Setelan GCS====
+* [[<code>saleor.core.storages.S3MediaStorage</code>|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/Chetabahana/saleor/core/storages.py#L5]]</td><td>[[Django#static-url|<code>Static URL</code>]]
+
 Ubah [[Django#settingspy|settings.py]]  ke:
 ```
 # Amazon S3 configuration
@@ -536,6 +538,8 @@ if GS_MEDIA_BUCKET_NAME:
 
 ```
 ====File storages.py====
+* [[<code>storages.backends.s3boto3.S3Boto3Storage</code>|https://github.com/MarketLeader/Toko-Chetabahana/blob/master/virtual-env/lib/python3.7/site-packages/storages/backends/s3boto3.py#L171]]<br>
+* [[<code>storages.backends.gcloud.GoogleCloudStorage</code>|https://github.com/MarketLeader/Toko-Chetabahana/blob/master/virtual-env/lib/python3.7/site-packages/storages/backends/gcloud.py#L171]]
 ```
 from django.conf import settings
 from storages.backends.s3boto3 import S3Boto3Storage
