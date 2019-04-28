@@ -167,6 +167,11 @@ if __name__ == '__main__':
 ```
 ===Setelan===
 ====urls.py====
+```
+SCRIPT_NAME=/market
+MEDIA_URL=/market/media/
+STATIC_URL=/market/static/
+```
 ====wsgi.py====
 * [[How to deploy with WSGI|https://docs.djangoproject.com/en/2.2/howto/deployment/wsgi/]]<br>
 * [[How to use Django with Gunicorn|https://docs.djangoproject.com/en/2.2/howto/deployment/wsgi/gunicorn/]]<br>
@@ -189,11 +194,6 @@ Pembahasan lebih lanjut silahkan simak di sesi [[Gunicorn]].
 ====settings.py====
 [[<img src=https://3.bp.blogspot.com/-5aJpobc_9JA/WNNBbHlui_I/AAAAAAAACD8/zfZ0bl24Mws5pw-u8VJEkbfTJTctFcQxQCLcB/s1600/django-templates-and-static-files.png>|http://django-easy-tutorial.blogspot.com/2017/03/django-templates-and-static-files.html]]
 
-```
-SCRIPT_NAME=/market
-MEDIA_URL=/market/media/
-STATIC_URL=/market/static/
-```
 Untuk file static/media sesuai [[requirements.txt|https://github.com/mirumee/saleor/blob/master/requirements.txt#L45]] Aplikasi Saleor menggunakan [[django-storages|https://django-storages.readthedocs.io/en/latest/index.html]]: versi  [[1.7.1|https://github.com/jschneier/django-storages/releases/tag/1.7.1]] disetel di [[settings.py|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/Chetabahana/saleor/settings.py#L406]] ke [[AWS Storage|https://django-storages.readthedocs.io/en/latest/backends/amazon-S3.html]] via migrasi [[boto3 library|https://django-storages.readthedocs.io/en/latest/backends/amazon-S3.html#migrating-boto-to-boto3]] sebagai berikut:
 ```
 if AWS_STORAGE_BUCKET_NAME:
