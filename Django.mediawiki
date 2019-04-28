@@ -206,7 +206,7 @@ if AWS_MEDIA_BUCKET_NAME:
 
 Catatan:
 * Sejauh ini support untuk [[Google Cloud Storage|https://django-storages.readthedocs.io/en/latest/backends/gcloud.html]] belum dilakukan oleh pengembang
-* Salah satu yang [[pernah diajukan|https://github.com/mirumee/saleor/pull/2626]] adalah [[PR #2626|https://github.com/mirumee/saleor/pull/2626/files]] namun [[hasil test|https://github.com/sergioisidoro/saleor/tree/gcloud-storage]] belum sempurna
+* Salah satu yang [[pernah diajukan|https://github.com/sergioisidoro/saleor/tree/f977c0b76490a74b6b50fd18a0f60d125f902740]] adalah [[PR #2626|https://github.com/mirumee/saleor/pull/2626/files]] namun [[hasil test|https://github.com/mirumee/saleor/pull/2626]] belum sempurna
 
 Pembahasan lebih lanjut silahkan simak di sesi setelan [[Storage#Setelan|GCP Storage]].
 
