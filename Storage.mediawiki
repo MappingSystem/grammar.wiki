@@ -456,8 +456,8 @@ aws elasticbeanstalk update-environment --environment-name $MASTER_ENV_NAME \
 * [[Python37|https://cloud.google.com/storage/docs/reference/libraries#client-libraries-install-python]] - [[Using Storage|https://cloud.google.com/appengine/docs/standard/python3/using-cloud-storage]] via [[Client Library|https://pypi.org/project/google-cloud-storage/]] berikut [[sampel|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/app-engine-cloud-storage-sample]]
 * Django Storage - [[Official|https://django-storages.readthedocs.io/en/latest/index.html]]. Via [[GCS JSON API|https://pypi.org/project/django-gapc-storage/]], atau [[File backend |https://pypi.org/project/django-google-cloud-storage//]]
 
-
 ====Pip Install====
+* [[Python 'Virtual-Env' Add support for Google Cloud Storage|https://github.com/MarketLeader/Toko-Chetabahana/releases/tag/v1.1]]
 Jika Anda hanya hanya akan gunakan [[Google Storage|https://django-storages.readthedocs.io/en/latest/backends/gcloud.html]] maka instal
 ```
 (virtual-env)$ pip install django-storages[google]
