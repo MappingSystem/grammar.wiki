@@ -539,7 +539,7 @@ if GS_MEDIA_BUCKET_NAME:
 ```
 ====File storages.py====
 * [[<code>storages.backends.s3boto3.S3Boto3Storage</code>|https://github.com/MarketLeader/Toko-Chetabahana/blob/master/virtual-env/lib/python3.7/site-packages/storages/backends/s3boto3.py#L171]]<br>
-* [[<code>storages.backends.gcloud.GoogleCloudStorage</code>|https://github.com/MarketLeader/Toko-Chetabahana/blob/master/virtual-env/lib/python3.7/site-packages/storages/backends/gcloud.py#L171]]
+* [[<code>storages.backends.gcloud.GoogleCloudStorage</code>|https://github.com/MarketLeader/Toko-Chetabahana/blob/master/virtual-env/lib/python3.7/site-packages/storages/backends/gcloud.py#L85]]
 ```
 from django.conf import settings
 from storages.backends.s3boto3 import S3Boto3Storage
