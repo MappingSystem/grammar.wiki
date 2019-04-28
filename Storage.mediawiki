@@ -27,8 +27,6 @@ $ gsutil -o GSUtil:default_project_id=chetabahana du -shc
 
 ====Balancing====
 
-
-
 ===GcsFuse===
 
 [[<img src=https://docs.docker.com/storage/images/volumes-shared-storage.svg>|https://docs.docker.com/storage/volumes/#share-data-among-machines]]
@@ -322,41 +320,6 @@ Authorization: Bearer ya29.AHES6ZRVmB7fkLtd1XTmq6mo0S1wqZZi3-Lh_s-6Uw7p8vtgSwg
 </CorsConfig>
 ```
 
-===Via Aplikasi===
-* [[Python37|https://cloud.google.com/storage/docs/reference/libraries#client-libraries-install-python]] - [[Using Storage|https://cloud.google.com/appengine/docs/standard/python3/using-cloud-storage]] via [[Client Library|https://pypi.org/project/google-cloud-storage/]] berikut [[sampel|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/app-engine-cloud-storage-sample]]
-* Django Storage - [[Official|https://django-storages.readthedocs.io/en/latest/index.html]]. Via [[GCS JSON API|https://pypi.org/project/django-gapc-storage/]], atau [[File backend |https://pypi.org/project/django-google-cloud-storage//]]
-
-Sesuai file [[requirements.txt|https://github.com/mirumee/saleor/blob/master/requirements.txt]] Aplikasi Saleor menggunakan versi [[Official|https://django-storages.readthedocs.io/en/latest/index.html]]: Release [[1.7.1|https://github.com/jschneier/django-storages/releases/tag/1.7.1]] disetel ke [[AWS Storage|https://django-storages.readthedocs.io/en/latest/backends/amazon-S3.html]] via migrasi [[boto3 library|https://django-storages.readthedocs.io/en/latest/backends/amazon-S3.html#migrating-boto-to-boto3]]
-```
-pip install virtualenv
-virtualenv <your-env>
-source <your-env>/bin/activate
-<your-env>/bin/pip install django-storages
-```
-
-Setelan settings.py:
-```
-DEFAULT_FILE_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
-STATICFILES_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
-```
-
-Jika Anda hanya hanya akan gunakan [[Google Storage|https://django-storages.readthedocs.io/en/latest/backends/gcloud.html]] maka instal
-```
-pip install virtualenv
-virtualenv <your-env>
-source <your-env>/bin/activate
-<your-env>/bin/pip install django-storages[google]
-```
-
-Ubah settings.py ke:
-```
-DEFAULT_FILE_STORAGE = 'storages.backends.gcloud.GoogleCloudStorage'
-GS_BUCKET_NAME = 'YOUR_BUCKET_NAME_GOES_HERE'
-```
-Catatan:
-* Sejauh ini support untuk Google Storage belum dilakukan oleh pengembang Saleor
-* Salah satu yang [[pernah diajukan|https://github.com/mirumee/saleor/pull/2626]] adalah [[PR #2626|https://github.com/mirumee/saleor/pull/2626/files]] namun test [[reponya|https://github.com/sergioisidoro/saleor/tree/gcloud-storage]] belum sempurna
-
 ===Via Mapping===
 * [[Google Cloud Storage on Appengine Dev Server|https://stackoverflow.com/a/47823681/4058484]]
 * [[Copy file to local google storage via command line|https://stackoverflow.com/a/41466685/4058484]]
@@ -488,3 +451,39 @@ aws elasticbeanstalk update-environment --environment-name $MASTER_ENV_NAME \
      --version-label $VERSION
 
 ```
+
+===Via Aplikasi===
+* [[Python37|https://cloud.google.com/storage/docs/reference/libraries#client-libraries-install-python]] - [[Using Storage|https://cloud.google.com/appengine/docs/standard/python3/using-cloud-storage]] via [[Client Library|https://pypi.org/project/google-cloud-storage/]] berikut [[sampel|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/app-engine-cloud-storage-sample]]
+* Django Storage - [[Official|https://django-storages.readthedocs.io/en/latest/index.html]]. Via [[GCS JSON API|https://pypi.org/project/django-gapc-storage/]], atau [[File backend |https://pypi.org/project/django-google-cloud-storage//]]
+
+Sesuai file [[requirements.txt|https://github.com/mirumee/saleor/blob/master/requirements.txt]] Aplikasi Saleor menggunakan versi [[Official|https://django-storages.readthedocs.io/en/latest/index.html]]: Release [[1.7.1|https://github.com/jschneier/django-storages/releases/tag/1.7.1]] disetel ke [[AWS Storage|https://django-storages.readthedocs.io/en/latest/backends/amazon-S3.html]] via migrasi [[boto3 library|https://django-storages.readthedocs.io/en/latest/backends/amazon-S3.html#migrating-boto-to-boto3]]
+```
+pip install virtualenv
+virtualenv <your-env>
+source <your-env>/bin/activate
+<your-env>/bin/pip install django-storages
+```
+
+Setelan settings.py:
+```
+DEFAULT_FILE_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
+STATICFILES_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
+```
+
+Jika Anda hanya hanya akan gunakan [[Google Storage|https://django-storages.readthedocs.io/en/latest/backends/gcloud.html]] maka instal
+```
+pip install virtualenv
+virtualenv <your-env>
+source <your-env>/bin/activate
+<your-env>/bin/pip install django-storages[google]
+```
+
+Ubah settings.py ke:
+```
+DEFAULT_FILE_STORAGE = 'storages.backends.gcloud.GoogleCloudStorage'
+GS_BUCKET_NAME = 'YOUR_BUCKET_NAME_GOES_HERE'
+```
+Catatan:
+* Sejauh ini support untuk Google Storage belum dilakukan oleh pengembang Saleor
+* Salah satu yang [[pernah diajukan|https://github.com/mirumee/saleor/pull/2626]] adalah [[PR #2626|https://github.com/mirumee/saleor/pull/2626/files]] namun test [[reponya|https://github.com/sergioisidoro/saleor/tree/gcloud-storage]] belum sempurna
+
