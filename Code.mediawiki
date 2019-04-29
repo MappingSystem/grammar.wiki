@@ -30,8 +30,8 @@ while n is None:
         print("%s is not an integer." % s)
 ```
 
-===Try===
-====Except====
+===Try-Except===
+====Block====
 * [[Python Try Except|https://www.w3schools.com/python/python_try_except.asp]]
 ```
 def main():
@@ -46,7 +46,7 @@ def main():
     except ZeroDivisionError:
         print("The dividend may not be zero!")
 ```
-Specific
+====Specific====
 ```
 def main():
     Do this
