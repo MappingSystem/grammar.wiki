@@ -138,7 +138,7 @@ def main():
 ===Online===
 ====Snyk====
 https://app.snyk.io
-====Travis CI====
+====Travis====
 https://travis-ci.org/mirumee/saleor
 ====Codecov====
 https://codecov.io/gh/mirumee/saleor
