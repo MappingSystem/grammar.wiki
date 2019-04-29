@@ -135,7 +135,9 @@ def main():
 ====Pylint====
 ====Pyflakes====
 ====PyChecker====
+
 ===Online===
+* [[Test Result|https://github.com/mirumee/saleor/pull/2626]]
 ====Snyk====
 https://app.snyk.io
 ====Travis====
