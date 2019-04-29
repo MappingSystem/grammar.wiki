@@ -79,6 +79,22 @@ def main():
         # In case of any unhandled error, throw it away
         raise
 ```
+====Finally====
+* [[Re-Raising Exceptions|https://www.techbeamers.com/use-try-except-python/#raising-exceptions-in-Python]]
+
+```
+def main():
+    Do this
+    Do that
+    try:
+        age = int(input("Please enter your age: "))
+    except ValueError:
+        print("Hey, that wasn't a number!")
+    else:
+        print("I see that you are %d years old." % age)
+    finally:
+        print("It was really nice talking to you.  Goodbye!")
+```
 
 ==Search==
 ===Sourcegraph===
