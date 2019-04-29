@@ -2,6 +2,7 @@ __TOC__
 ==Syntax==
 * [[Errors and exceptions|https://python-textbok.readthedocs.io/en/1.0/Errors_and_Exceptions.html]]
 ===Checks===
+====If Else====
 ```
 myfunction(x, y):
     return x + y
@@ -16,11 +17,11 @@ if flag:
 esle:
     print("Bye!")
 ```
-
-===Except===
 ====Try====
-* [[Python Try Except|https://www.w3schools.com/python/python_try_except.asp]]
 
+===Try===
+====Except====
+* [[Python Try Except|https://www.w3schools.com/python/python_try_except.asp]]
 ```
 def main():
     Do this
