@@ -1,31 +1,37 @@
 __TOC__
 ==Test==
+===Syntax===
+```
+myfunction(x, y):
+    return x + y
+
+else:
+    print("Hello!")
+
+if mark >= 50
+    print("You passed!")
+
+if arriving:
+    print("Hi!")
+esle:
+    print("Bye!")
+
+if flag:
+print("Flag is set!")
+```
+
 ===Scripts===
+====Except====
 ```
-
-from exceptions import RuntimeError
- 
 def main():
-    # Do this
-    # Do that
- 
-    # Example: Abort execution without error
-    # if we get an error in the code below
+    Do this
+    Do that
     try:
-        # !!! Do something that might throw an
-        # error here !!!
-        x
-    except:
-        raise RuntimeError("Test case aborted: ...")
- 
-    # Example: Abort if a condition is not as we like
-    if xyz != "123":
-        raise RuntimeError("Test case aborted: xyz != \"123\"")
- 
-    # ...
+        age = int(input("Please enter your age: "))
+        print("I see that you are %d years old." % age)
+    except ValueError:
+    print("Hey, that wasn't a number!")
 ```
-
-
 
 ==Search==
 ===Sourcegraph===
