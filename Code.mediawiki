@@ -21,8 +21,8 @@ if flag:
 print("Flag is set!")
 ```
 
-===Scripts===
-====Except====
+===Except===
+====Try====
 * [[Python Try Except|https://www.w3schools.com/python/python_try_except.asp]]
 
 ```
@@ -34,6 +34,20 @@ def main():
         print("I see that you are %d years old." % age)
     except ValueError:
     print("Hey, that wasn't a number!")
+```
+
+====Raise====
+* [[Python Try Except|https://www.w3schools.com/python/python_try_except.asp]]
+
+```
+def main():
+    Do this
+    Do that
+    try:
+        file = open('input-file', 'open mode')
+    except:
+        # In case of any unhandled error, throw it away
+        raise
 ```
 
 ==Search==
