@@ -1,5 +1,6 @@
 __TOC__
 ==Test==
+* [[Errors and exceptions|https://python-textbok.readthedocs.io/en/1.0/Errors_and_Exceptions.html]]
 ===Syntax===
 ```
 myfunction(x, y):
