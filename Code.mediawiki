@@ -37,7 +37,7 @@ def main():
 ```
 
 ====Raise====
-* [[Python Try Except|https://www.w3schools.com/python/python_try_except.asp]]
+* [[Re-Raising Exceptions|https://www.techbeamers.com/use-try-except-python/#raising-exceptions-in-Python]]
 
 ```
 def main():
