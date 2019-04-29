@@ -111,9 +111,14 @@ def main():
     else:
         print("I see that you are %d years old." % age)
 ```
-
-==Search==
-===Sourcegraph===
+==Debug==
+===Ofline===
+====Pep8====
+====Pylint====
+====Pyflakes====
+====PyChecker====
+===Online===
+====Sourcegraph====
 https://sourcegraph.com/
 
 * [[Enable Sourcegraph|https://github.com/mirumee/saleor/issues/227]]
