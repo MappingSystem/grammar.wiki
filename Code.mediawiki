@@ -3,3 +3,6 @@ __TOC__
 ==Search==
 ===Sourcegraph===
 https://sourcegraph.com/
+
+* [[Enable Sourcegraph|https://github.com/mirumee/saleor/issues/227]]
+* [[saleor on @sourcegraph|https://sourcegraph.com/github.com/mirumee/saleor]]
