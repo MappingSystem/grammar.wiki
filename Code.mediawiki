@@ -26,10 +26,13 @@ def main():
     Do this
     Do that
     try:
-        age = int(input("Please enter your age: "))
-        print("I see that you are %d years old." % age)
+        dividend = int(input("Please enter the dividend: "))
+        divisor = int(input("Please enter the divisor: "))
+        print("%d / %d = %f" % (dividend, divisor, dividend/divisor))
     except ValueError:
-    print("Hey, that wasn't a number!")
+        print("The divisor and dividend have to be numbers!")
+    except ZeroDivisionError:
+        print("The dividend may not be zero!")
 ```
 
 ====Raise====
