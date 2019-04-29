@@ -138,10 +138,10 @@ def main():
 ===Online===
 ====Snyk====
 https://app.snyk.io
-====Codecov====
-https://codecov.io/gh/mirumee/saleor
 ====Travis CI====
 https://travis-ci.org/mirumee/saleor
+====Codecov====
+https://codecov.io/gh/mirumee/saleor
 ====Codeclimate====
 https://codeclimate.com/github/mirumee/saleor/pull/2626
 ====Sourcegraph====
