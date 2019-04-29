@@ -1,8 +1,8 @@
 __TOC__
 ==Syntax==
 * [[Errors and exceptions|https://python-textbok.readthedocs.io/en/1.0/Errors_and_Exceptions.html]]
-===Checks===
-====If Else====
+===If-Else===
+====Trap====
 ```
 myfunction(x, y):
     return x + y
@@ -17,7 +17,18 @@ if flag:
 esle:
     print("Bye!")
 ```
-====Try====
+====Checks====
+```
+# with checks
+
+n = None
+while n is None:
+    s = input("Please enter an integer: ")
+    if s.lstrip('-').isdigit():
+        n = int(s)
+    else:
+        print("%s is not an integer." % s)
+```
 
 ===Try===
 ====Except====
