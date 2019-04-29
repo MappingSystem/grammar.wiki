@@ -556,3 +556,8 @@ class GCSMediaStorage(GoogleCloudStorage):
         self.bucket_name = settings.GS_MEDIA_BUCKET_NAME
         super().__init__(*args, **kwargs)
 ```
+
+==''Referensi''==
+* [[Setting Up Google Cloud Storage|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/setting-up-cloud-storage]]
+* [[Boto client library plugin|https://cloud.google.com/storage/docs/boto-plugin]]
+* [[Reading and Writing to Google Cloud Storage|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/read-write-to-cloud-storage]]
