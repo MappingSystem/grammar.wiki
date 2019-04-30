@@ -173,3 +173,6 @@ https://codeclimate.com/github/mirumee/saleor/pull/2626
 ====Sourcegraph====
 * [[Enable Sourcegraph|https://github.com/mirumee/saleor/issues/227]]
 * [[saleor on @sourcegraph|https://sourcegraph.com/github.com/mirumee/saleor]]
+
+[[<img src=https://cdn-images-1.medium.com/max/800/1*pKHfud451X3oVgqEXhcjCw.png>|https://sourcegraph.com/welcome#code-navigation]]
+
