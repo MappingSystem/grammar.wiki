@@ -1,6 +1,7 @@
 __TOC__
 
 ==Fitur==
+[[Continuous Deployment to Cloud Run|https://medium.com/google-cloud/simplifying-continuous-deployment-to-cloud-run-with-cloud-build-including-custom-domain-setup-ssl-22d23bed5cd6]]
 
 Cloud Run adalah produk Serverless yang dikelola sepenuhnya yang diluncurkan oleh Google Cloud untuk ketersediaan saat ini adalah beta publik yang menawarkan untuk menjalankan gambar buruh pelabuhan di lingkungan Serverless. 
 
@@ -15,4 +16,6 @@ Cloud Run menagih Anda hanya untuk sumber daya yang Anda gunakan, dibulatkan hin
 
 Saat mengatur konkurensi lebih tinggi dari satu permintaan pada satu waktu, beberapa permintaan dapat membagikan CPU dan memori yang dialokasikan.
 
-Berkenaan dengan menyebarkan gambar kontainer dari Container Registry, sebagaimana didokumentasikan dalam harga jaringan Cloud Storage, Anda tidak akan dikenakan biaya jika Anda menggunakan ke wilayah Cloud Run yang terletak di benua yang sama dengan gambar kontainer Anda. Misalnya, penyebaran ke us-central1 dari us.gcr.io atau gcr.io tidak dikenai biaya.
+Berkenaan dengan menyebarkan gambar kontainer dari Container Registry, sebagaimana didokumentasikan dalam harga jaringan Cloud Storage. 
+
+Anda tidak akan dikenakan biaya jika Anda menggunakan ke wilayah Cloud Run yang terletak di benua yang sama dengan gambar kontainer Anda. Misalnya, penyebaran ke us-central1 dari us.gcr.io atau gcr.io tidak dikenai biaya.
