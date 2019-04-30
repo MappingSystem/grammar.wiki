@@ -156,9 +156,10 @@ logging.debug("I had eggs for breakfast.")
 * [[PyDev - Python IDE|http://www.pydev.org/]] for [[Eclipse|https://www.eclipse.org/]]
 * [[How To Debug Django Project With Eclipse And PyDev|https://www.dev2qa.com/how-to-debug-django-project-with-eclipse-and-pydev/]]
 
-[[PyDev|https://en.wikipedia.org/wiki/PyDev]] adalah plug-in pihak ketiga untuk [[Eclipse|https://id.wikipedia.org/wiki/Eclipse_(perangkat_lunak)]] yang digunakan untuk pemrograman dengan Python yang mendukung refactoring kode, debugging grafis, analisis kode di antara fitur-fitur 
+[[PyDev|https://en.wikipedia.org/wiki/PyDev]] adalah plug-in pihak ketiga untuk [[Eclipse|https://id.wikipedia.org/wiki/Eclipse_(perangkat_lunak)]] yang digunakan untuk pemrograman dengan Python yang mendukung refactoring kode, debugging grafis, analisis kode di antara fitur-fitur.
 
 [[<img src=https://www.dev2qa.com/wp-content/uploads/2018/09/right-django-project-click-debug-as-pydev-django-project-1.png>|https://www.dev2qa.com/how-to-debug-django-project-with-eclipse-and-pydev/]]
+
 ====Pyflakes====
 ====PyCharm====
 [[<img src=https://www.jetbrains.com/pycharm-edu/img/screenshots/python_intro_debug@2x.png>|http://www.jetbrains.com/pycharm/documentation/]]
