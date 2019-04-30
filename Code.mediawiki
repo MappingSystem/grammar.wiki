@@ -136,7 +136,9 @@ logging.debug("I had eggs for breakfast.")
 
 ==Debug Tools==
 ===Ofline===
+* [[Pdb & ipdb & pudb|https://www.bedjango.com/blog/how-debug-django-useful-tips/]]
 * [[Pyflakes, pylint, PyChecker and pep8|https://python-textbok.readthedocs.io/en/1.0/Errors_and_Exceptions.html#pyflakes-pylint-pychecker-and-pep8]]
+====Pdb====
 ====Pep8====
 ====Pylint====
 ====Pyflakes====
