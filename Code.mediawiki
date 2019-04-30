@@ -135,11 +135,14 @@ logging.debug("I had eggs for breakfast.")
 ```
 
 ==Debug Tools==
+* [[Using the Python debugger in Django|https://mike.tig.as/blog/2010/09/14/pdb/]]
+
 ===Ofline===
-* [[Pyflakes, pylint, PyChecker and pep8|https://python-textbok.readthedocs.io/en/1.0/Errors_and_Exceptions.html#pyflakes-pylint-pychecker-and-pep8]]
-====Pdb====
 * [[Pdb & ipdb & pudb|https://www.bedjango.com/blog/how-debug-django-useful-tips/]]
-* [[Using the Python debugger in Django|https://stackoverflow.com/a/1118271/4058484]]
+* [[Pyflakes, pylint, PyChecker and pep8|https://python-textbok.readthedocs.io/en/1.0/Errors_and_Exceptions.html#pyflakes-pylint-pychecker-and-pep8]]
+
+====Pdb====
+* [[Python Debugger (pdb)|https://stackoverflow.com/a/1118271/4058484]]
 
 [[<img src=https://lh6.googleusercontent.com/gh3clchm190X866j0bEk9uulGfM0z9EAU428Z7WzABkqYX0gja-9JFQ79hmSXKhfvcwc58j4fa_y669_ym6i7D8Tsf-7q6SBg-Dt-UE8LKqksdO5eEj2R_sXQO9DyxHxBTPLmlg>|https://www.bedjango.com/blog/how-debug-django-useful-tips/]]
 
