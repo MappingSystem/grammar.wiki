@@ -1,7 +1,7 @@
 __TOC__
 
 ==Fitur==
-[[Continuous Deployment to Cloud Run|https://medium.com/google-cloud/simplifying-continuous-deployment-to-cloud-run-with-cloud-build-including-custom-domain-setup-ssl-22d23bed5cd6]]
+* [[Continuous Deployment to Cloud Run|https://medium.com/google-cloud/simplifying-continuous-deployment-to-cloud-run-with-cloud-build-including-custom-domain-setup-ssl-22d23bed5cd6]]
 
 [[Cloud Run|https://cloud.google.com/run/]] adalah produk Serverless yang dikelola sepenuhnya yang diluncurkan oleh Google Cloud untuk ketersediaan saat ini adalah [[beta publik|https://console.cloud.google.com/run]] yang menawarkan untuk menjalankan gambar buruh pelabuhan di lingkungan Serverless. 
 
