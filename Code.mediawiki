@@ -160,6 +160,7 @@ https://travis-ci.org/mirumee/saleor
 
 ```
 $ pip install --upgrade sentry-sdk==0.7.14
+
 import sentry_sdk
 sentry_sdk.init("https://xxxxxx@sentry.io/XXXXXX")
 ```
