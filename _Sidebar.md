@@ -49,6 +49,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Sphinx]]
         * [[Drupal]]
         * [[Joomla]]
+        * [[Blogspot]]
         * [[Wordpress]]
    * [[Setel Konfigurasi]]
         * [[API]]
