@@ -1,3 +1,5 @@
+__TOC__
+
 ==Fitur==
 
 Cloud Run adalah produk Serverless yang dikelola sepenuhnya yang diluncurkan oleh Google Cloud untuk ketersediaan saat ini adalah beta publik yang menawarkan untuk menjalankan gambar buruh pelabuhan di lingkungan Serverless. 
