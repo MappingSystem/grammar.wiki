@@ -152,10 +152,10 @@ logging.debug("I had eggs for breakfast.")
 ====Pylint====
 [[<img src=https://user-images.githubusercontent.com/36441664/56910815-a75d5200-6ad5-11e9-8622-3b749e93b918.png>|https://www.pylint.org/]]
 
+====Pyflakes====
 ====PyCharm====
 [[<img src=https://www.jetbrains.com/pycharm-edu/img/screenshots/python_intro_debug@2x.png>|http://www.jetbrains.com/pycharm/documentation/]]
 
-====Pyflakes====
 ====PyChecker====
 
 ===Online===
