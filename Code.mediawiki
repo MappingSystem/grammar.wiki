@@ -152,6 +152,8 @@ logging.debug("I had eggs for breakfast.")
 https://app.snyk.io
 ====Travis====
 https://travis-ci.org/mirumee/saleor
+====Sentry====
+https://sentry.io/welcome/
 ====Codecov====
 https://codecov.io/gh/mirumee/saleor
 ====Codeclimate====
