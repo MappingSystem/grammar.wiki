@@ -163,6 +163,7 @@ $ pip install --upgrade sentry-sdk==0.7.14
 import sentry_sdk
 sentry_sdk.init("https://xxxxxx@sentry.io/XXXXXX")
 ```
+[[<img src=https://sentry.io/_assets/screenshots/features-page-dash-908c97e77f32851ac853bda396a20fe163dce86d24f4956c6db66f9269f60510.jpg>|https://sentry.io/features/]]
 
 ====Codecov====
 https://codecov.io/gh/mirumee/saleor
