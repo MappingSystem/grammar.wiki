@@ -10,6 +10,7 @@ Cloud Run dapat juga digunakan pada GKE dengan Istio dan Knative.
 
 ===Harga===
 Cloud Run menagih Anda hanya untuk sumber daya yang Anda gunakan, dibulatkan hingga 100 milidetik terdekat. Perhatikan bahwa setiap sumber daya ini memiliki kuota gratis. Total tagihan Cloud Run Anda akan menjadi jumlah sumber daya dalam tabel harga.
+chetabahana.github.io/images/google/harga-cloud-run.png
 
 Saat mengatur konkurensi lebih tinggi dari satu permintaan pada satu waktu, beberapa permintaan dapat membagikan CPU dan memori yang dialokasikan.
 
