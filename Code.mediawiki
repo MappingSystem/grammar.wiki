@@ -156,7 +156,7 @@ https://app.snyk.io
 https://travis-ci.org/mirumee/saleor
 ====Sentry====
 * [[Fitur|https://sentry.io/welcome/]]
-* [[Create Project|https://sentry.io/organizations/marketleader/projects/]]
+* [[Create|https://sentry.io/organizations/marketleader/projects/]] dan [[Install|https://sentry.io/marketleader/saleor/getting-started/python/]] Project
 
 ```
 $ pip install --upgrade sentry-sdk==0.7.14
