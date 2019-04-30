@@ -1,5 +1,7 @@
 __TOC__
 ==Logs==
+===Console===
+===Stackdriver===
 
 ```
 import logging
