@@ -1,23 +1,5 @@
 __TOC__
-==Logs==
-===Console===
-===Stackdriver===
 
-```
-import logging
-
-# log messages to a file, ignoring anything less severe than ERROR
-logging.basicConfig(filename='myprogram.log', level=logging.ERROR)
-
-# these messages should appear in our file
-logging.error("The washing machine is leaking!")
-logging.critical("The house is on fire!")
-
-# but these ones won't
-logging.warning("We're almost out of milk.")
-logging.info("It's sunny today.")
-logging.debug("I had eggs for breakfast.")
-```
 
 ==Syntax==
 * [[Errors and exceptions|https://python-textbok.readthedocs.io/en/1.0/Errors_and_Exceptions.html]]
@@ -131,6 +113,27 @@ def main():
     else:
         print("I see that you are %d years old." % age)
 ```
+
+==Logging==
+===Console===
+===Stackdriver===
+
+```
+import logging
+
+# log messages to a file, ignoring anything less severe than ERROR
+logging.basicConfig(filename='myprogram.log', level=logging.ERROR)
+
+# these messages should appear in our file
+logging.error("The washing machine is leaking!")
+logging.critical("The house is on fire!")
+
+# but these ones won't
+logging.warning("We're almost out of milk.")
+logging.info("It's sunny today.")
+logging.debug("I had eggs for breakfast.")
+```
+
 ==Debug==
 ===Ofline===
 * [[Pyflakes, pylint, PyChecker and pep8|https://python-textbok.readthedocs.io/en/1.0/Errors_and_Exceptions.html#pyflakes-pylint-pychecker-and-pep8]]
