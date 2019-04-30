@@ -136,6 +136,7 @@ logging.debug("I had eggs for breakfast.")
 
 ==Debug Tools==
 * [[What is the best way to debug a Django app?|https://www.quora.com/What-is-the-best-way-to-debug-a-Django-app]]
+* [[How to debug in Django, the good way?|https://stackoverflow.com/questions/1118183/how-to-debug-in-django-the-good-way]]
 
 ===Ofline===
 * [[Pdb & ipdb & pudb|https://www.bedjango.com/blog/how-debug-django-useful-tips/]]
@@ -148,7 +149,9 @@ logging.debug("I had eggs for breakfast.")
 [[<img src=https://lh6.googleusercontent.com/gh3clchm190X866j0bEk9uulGfM0z9EAU428Z7WzABkqYX0gja-9JFQ79hmSXKhfvcwc58j4fa_y669_ym6i7D8Tsf-7q6SBg-Dt-UE8LKqksdO5eEj2R_sXQO9DyxHxBTPLmlg>|https://www.bedjango.com/blog/how-debug-django-useful-tips/]]
 
 ====Pep8====
-
+====PyDev====
+* [[How To Debug Django Project With Eclipse And PyDev|https://www.dev2qa.com/how-to-debug-django-project-with-eclipse-and-pydev/]]
+[[<img src=https://www.dev2qa.com/wp-content/uploads/2018/09/right-django-project-click-debug-as-pydev-django-project-1.png>|https://www.dev2qa.com/how-to-debug-django-project-with-eclipse-and-pydev/]]
 ====Pylint====
 [[<img src=https://user-images.githubusercontent.com/36441664/56910815-a75d5200-6ad5-11e9-8622-3b749e93b918.png>|https://www.pylint.org/]]
 
