@@ -153,7 +153,7 @@ logging.debug("I had eggs for breakfast.")
 [[<img src=https://user-images.githubusercontent.com/36441664/56910815-a75d5200-6ad5-11e9-8622-3b749e93b918.png>|https://www.pylint.org/]]
 
 ====PyDev====
-* [[Install the PyDev plug-in for Eclipse|https://www.rose-hulman.edu/class/csse/resources/Eclipse/eclipse-python-configuration.htm]]
+* [[Install the PyDev plug-in for Eclipse|https://stackoverflow.com/a/49937770/4058484]]
 * [[How To Debug Django Project With Eclipse And PyDev|https://www.dev2qa.com/how-to-debug-django-project-with-eclipse-and-pydev/]]
 
 [[PyDev|https://en.wikipedia.org/wiki/PyDev]] adalah plug-in pihak ketiga untuk [[Eclipse|https://id.wikipedia.org/wiki/Eclipse_(perangkat_lunak)]] yang digunakan untuk pemrograman dengan Python yang mendukung refactoring kode, debugging grafis, analisis kode di antara fitur-fitur.
