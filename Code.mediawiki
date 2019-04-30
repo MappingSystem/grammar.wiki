@@ -138,7 +138,7 @@ logging.debug("I had eggs for breakfast.")
 * [[What is the best way to debug a Django app?|https://www.quora.com/What-is-the-best-way-to-debug-a-Django-app]]
 * [[How to debug in Django, the good way?|https://stackoverflow.com/questions/1118183/how-to-debug-in-django-the-good-way]]
 
-===Ofline===
+===Offline===
 * [[Pdb & ipdb & pudb|https://www.bedjango.com/blog/how-debug-django-useful-tips/]]
 * [[Pyflakes, pylint, PyChecker and pep8|https://python-textbok.readthedocs.io/en/1.0/Errors_and_Exceptions.html#pyflakes-pylint-pychecker-and-pep8]]
 
