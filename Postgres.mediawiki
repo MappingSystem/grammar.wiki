@@ -201,8 +201,8 @@ $ gcloud compute backend-services update backend_service_name --global \
 
 Dalam rilis terbaru, Cloud Security Scanner memiliki batasan berikut ini:
 # Lalu lintas dan siklus komputasi akan diperhitungkan dalam penagihan dan kuota standar.
-# Anda dapat menggunakan Cloud Security Scanner hanya untuk memindai proyek-proyek GCP.
-# Masih akan dirilis: dukungan untuk aplikasi yang dilindungi Cloud Identity-Aware Proxy.
+# Anda dapat menggunakan Cloud Security Scanner hanya untuk memindai GCP.
+# Masih akan dirilis: dukungan untuk Cloud Identity-Aware Proxy.
 # Masih akan dirilis: perpustakaan klien.
 
 ==''Referensi''==
