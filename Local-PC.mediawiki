@@ -140,6 +140,7 @@ Junction created for cwgwin <<===>> D:\Cygwin
 [[<img src=https://chetabahana.github.io/images/cygwin/Cygwin-dir.png>|https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/mklink]]
 
 Cara membuat symbolic link untuk file:
+* [[How to create a symbolic/soft link to a file not a folder|https://superuser.com/a/661197/505363]]
 ```
 C:\> cd C:\Users\Chetabahana\Project\Google\GCE\Shell\backend\windows\gcloud>
 C:\Users\Chetabahana\Project\Google\GCE\Shell\backend\windows\gcloud>
