@@ -139,7 +139,7 @@ Flags [.], ack 1, win 229, options [nop,nop,TS val 451453989 ecr 2412144], lengt
 ```
 
 ===Firewall Rules===
-* [[Gcloud firewall-rules create|https://cloud.google.com/sdk/gcloud/reference/compute/firewall-rules/]]
+* [[Cloud firewall|https://cloud.google.com/sdk/gcloud/reference/compute/firewall-rules/]] vs [[Cloud identity|https://cloud.google.com/iap/]]
 * [[Implementing iptables in linux|https://wiki.debian.org/iptables]]
 
 ```
