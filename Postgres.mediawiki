@@ -137,9 +137,11 @@ Flags [.], ack 1, win 229, options [nop,nop,TS val 451453989 ecr 2412144], lengt
 ...
 
 ```
+===Cloud identity===
+* [[Cloud Identity-Aware Proxy|https://cloud.google.com/iap/]]
 
 ===Firewall Rules===
-* [[Cloud firewall|https://cloud.google.com/sdk/gcloud/reference/compute/firewall-rules/]] vs [[Cloud identity|https://cloud.google.com/iap/]]
+* [[Cloud compute firewall-rules|https://cloud.google.com/sdk/gcloud/reference/compute/firewall-rules/]]
 * [[Implementing iptables in linux|https://wiki.debian.org/iptables]]
 
 ```
