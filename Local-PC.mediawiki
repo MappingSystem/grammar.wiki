@@ -128,7 +128,9 @@ MKLINK [[/D] | [/H] | [/J]] Link Target
         Link    specifies the new symbolic link name.
         Target  specifies the path (relative or absolute) that the new link
                 refers to.
-
+```
+Cara membuat symbolic link untuk directory:
+```
 C:\Users\Chetabahana>CD C:\
 C:\> MKDIR D:\Cygwin
 C:\> MKLINK /J cygwin D:\Cygwin
@@ -136,6 +138,15 @@ Junction created for cwgwin <<===>> D:\Cygwin
 ```
 
 [[<img src=https://chetabahana.github.io/images/cygwin/Cygwin-dir.png>|https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/mklink]]
+
+Cara membuat symbolic link untuk file:
+```
+C:\> cd C:\Users\Chetabahana\Project\Google\GCE\Shell\backend\windows\gcloud>
+C:\Users\Chetabahana\Project\Google\GCE\Shell\backend\windows\gcloud>
+MKLINK cloud_env.bat "C:\Program Files\Google\Cloud SDK\cloud_env.bat"
+symbolic link created for 
+cloud_env.bat <<===>> C:\Program Files\Google\Cloud SDK\cloud_env.bat
+```
 
 ====System====
 
