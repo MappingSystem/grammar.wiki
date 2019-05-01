@@ -137,9 +137,6 @@ Flags [.], ack 1, win 229, options [nop,nop,TS val 451453989 ecr 2412144], lengt
 ...
 
 ```
-===Cloud identity===
-* [[Cloud Identity-Aware Proxy|https://cloud.google.com/iap/]]
-
 ===Firewall Rules===
 * [[Cloud compute firewall-rules|https://cloud.google.com/sdk/gcloud/reference/compute/firewall-rules/]]
 * [[Implementing iptables in linux|https://wiki.debian.org/iptables]]
@@ -181,6 +178,11 @@ PostgreSQL init process complete; ready for start up.
 2019-04-17 19:05:06.136 UTC [1] LOG:  database system is ready to accept connections
 
 ```
+
+===Cloud identity===
+* [[Cloud Identity-Aware Proxy|https://cloud.google.com/iap/]]
+
+
 ===Security Scanner===
 * [[Web Security Scanner API|https://cloud.google.com/security-scanner/]]
 * [[Special Configurations for VM Instances|https://cloud.google.com/vpc/docs/special-configurations]]
