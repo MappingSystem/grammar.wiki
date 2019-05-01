@@ -202,8 +202,8 @@ $ gcloud compute backend-services update backend_service_name --global \
 Dalam rilis terbaru, Cloud Security Scanner memiliki batasan berikut ini:
 # Lalu lintas dan siklus komputasi akan diperhitungkan dalam penagihan dan kuota standar.
 # Anda dapat menggunakan Cloud Security Scanner hanya untuk memindai GCP.
-# Masih akan dirilis: dukungan untuk Cloud Identity-Aware Proxy.
-# Masih akan dirilis: perpustakaan klien.
+# Masih akan dirilis: suport untuk [[Cloud Identity-Aware Proxy|Postgres#Cloud_Identity]].
+# Masih akan dirilis: Client Library.
 
 ==''Referensi''==
 * [[FATAL: password authentication failed for user “postgres”|https://stackoverflow.com/questions/21137726/fatal-password-authentication-failed-for-user-postgres/55735152?noredirect=1#comment98381221_55735152]]
