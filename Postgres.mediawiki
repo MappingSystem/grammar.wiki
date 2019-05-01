@@ -200,6 +200,7 @@ $ gcloud compute backend-services update backend_service_name --global \
 * [[Special Configurations for VM Instances|https://cloud.google.com/vpc/docs/special-configurations]]
 
 Dalam rilis terbaru, Cloud Security Scanner memiliki batasan berikut ini:
+<br><br>
 # Lalu lintas dan siklus komputasi akan diperhitungkan dalam penagihan dan kuota standar.
 # Anda dapat menggunakan Cloud Security Scanner hanya untuk memindai GCP.
 # Masih akan dirilis: suport untuk [[Postgres#Cloud_Identity|Cloud Identity-Aware Proxy]].
