@@ -181,6 +181,9 @@ PostgreSQL init process complete; ready for start up.
 
 ===Cloud Identity===
 * [[Cloud Identity-Aware Proxy|https://cloud.google.com/iap/]]
+* Enabling Cloud IAP for [[GAE|https://cloud.google.com/iap/docs/app-engine-quickstart]], [[GCE|https://cloud.google.com/iap/docs/enabling-compute-howto]] and [[GKE|https://cloud.google.com/iap/docs/enabling-kubernetes-howto]]
+
+
 [[<img src=https://cloud.google.com/images/products/iap/cloud-iap.png>|https://cloud.google.com/iap/docs/]]
 
 ===Security Scanner===
