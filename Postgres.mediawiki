@@ -191,8 +191,8 @@ PostgreSQL init process complete; ready for start up.
 * [[Special Configurations for VM Instances|https://cloud.google.com/vpc/docs/special-configurations]]
 
 Dalam rilis terbaru, Cloud Security Scanner memiliki batasan berikut ini:
-# Lalu lintas dan siklus komputasi yang dihasilkan akan diperhitungkan dalam penagihan dan kuota standar.
-# Anda dapat menggunakan Cloud Security Scanner hanya untuk memindai proyek-proyek GCP Anda.
+# Lalu lintas dan siklus komputasi akan diperhitungkan dalam penagihan dan kuota standar.
+# Anda dapat menggunakan Cloud Security Scanner hanya untuk memindai proyek-proyek GCP.
 # Masih akan dirilis: dukungan untuk aplikasi yang dilindungi Cloud Identity-Aware Proxy.
 # Masih akan dirilis: perpustakaan klien.
 
