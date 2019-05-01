@@ -183,11 +183,11 @@ PostgreSQL init process complete; ready for start up.
 * [[Cloud Identity-Aware Proxy (Cloud IAP)|https://cloud.google.com/iap/]]
 * Enabling Cloud IAP for [[GAE|https://cloud.google.com/iap/docs/app-engine-quickstart]], [[GCE|https://cloud.google.com/iap/docs/enabling-compute-howto]] and [[GKE|https://cloud.google.com/iap/docs/enabling-kubernetes-howto]]
 
-[[<img src=https://cloud.google.com/images/products/iap/cloud-iap.png>|https://cloud.google.com/iap/docs/]]
+[[<img src=https://cloud.google.com/images/products/iap/cloud-iap.png>|https://cloud.google.com/iap/docs/enabling-compute-howto]]
 
 Dalam kasus yang kita bahas maka dapat dilakukan [[prosedur untuk GCE|https://cloud.google.com/iap/docs/enabling-compute-howto]] berikut ini:
 # Lakukan [[persetujuan layar OAuth|https://console.cloud.google.com/apis/credentials/consent]] jika Anda belum mengonfigurasi proyek Anda.
-# Buka [[Console Cloud IAP|https://console.cloud.google.com/security/iap]] buat [[ID Auth|https://cloud.google.com/iap/docs/enabling-compute-howto#iap-access]], [[domain Auth|https://cloud.google.com/iap/docs/enabling-compute-howto#oauth-credentials]].
+# Buka [[Console Cloud IAP|https://console.cloud.google.com/security/iap]] buat [[ID Auth|https://console.cloud.google.com/iam-admin/iam]], dan [[akses domain|https://cloud.google.com/iap/docs/enabling-compute-howto#oauth-credentials]].
 # Aktifkan Cloud IAP 
 ```
 $ gcloud auth login
