@@ -1,7 +1,7 @@
 __TOC__
 ==Expose==
 * [[Postgres - Docker Official Images|https://hub.docker.com/_/postgres/]]
-
+[[<img src=https://cloud.google.com/images/products/virtual-network/global.svg>|https://cloud.google.com/vpc/]]
 ===Services===
 * [[Checking running services|https://unix.stackexchange.com/questions/82378/what-is-the-recommended-way-of-checking-running-services]]
 ```
@@ -110,6 +110,7 @@ PostgreSQL init process complete; ready for start up.
 ```
 ==Scanning==
 * [[Static IP Addresses and App Engine apps|https://cloud.google.com/appengine/kb/#static-ip]]
+
 
 ===TCP Traffic===
 * [[Monitor TCP Traffic on specific port|https://superuser.com/questions/604998/monitor-tcp-traffic-on-specific-port]]
