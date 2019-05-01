@@ -113,7 +113,6 @@ Jika Anda mengembangkan projek dengan sistem Windows maka Anda akan banyak menem
 
 ===Struktur===
 * [[Symbolic link|https://en.wikipedia.org/wiki/Symbolic_link]]: [[Windows - mklink|https://en.wikipedia.org/wiki/NTFS_symbolic_link]] vs [[Unix - ln|https://en.wikipedia.org/wiki/Ln_(Unix)]]
-* [[“directory junction” vs “directory symbolic link”?|https://superuser.com/questions/343074/directory-junction-vs-directory-symbolic-link]]
 
 ```
 C:\Users\Chetabahana> MKLINK
@@ -130,6 +129,8 @@ MKLINK [[/D] | [/H] | [/J]] Link Target
                 refers to.
 ```
 Cara membuat symbolic link untuk directory:
+* [[MKLINK “directory junction” vs “directory symbolic link”?|https://superuser.com/questions/343074/directory-junction-vs-directory-symbolic-link]]
+
 ```
 C:\Users\Chetabahana>CD C:\
 C:\> MKDIR D:\Cygwin
