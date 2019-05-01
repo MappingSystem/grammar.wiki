@@ -179,7 +179,7 @@ PostgreSQL init process complete; ready for start up.
 
 ```
 
-===Cloud identity===
+===Cloud Identity===
 * [[Cloud Identity-Aware Proxy|https://cloud.google.com/iap/]]
 
 
