@@ -149,6 +149,7 @@ MKLINK cloud_env.bat "C:\Program Files\Google\Cloud SDK\cloud_env.bat"
 symbolic link created for 
 cloud_env.bat <<===>> C:\Program Files\Google\Cloud SDK\cloud_env.bat
 ```
+Catatan: Bila timbul error karena masalah "permission", silahkan ulangi membuka jendela CMD dengan cara "]]Run As Administrator|https://winpoin.com/apa-itu-run-as-administrator-apa-fungsinya-dan-bagaimana-mengaktifkannya/]]".
 
 ====System====
 
