@@ -181,7 +181,7 @@ PostgreSQL init process complete; ready for start up.
 
 ===Cloud Identity===
 * [[Cloud Identity-Aware Proxy|https://cloud.google.com/iap/]]
-
+[[<img src=https://cloud.google.com/images/products/iap/cloud-iap.png>|https://cloud.google.com/iap/docs/]]
 
 ===Security Scanner===
 * [[Web Security Scanner API|https://cloud.google.com/security-scanner/]]
