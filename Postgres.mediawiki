@@ -196,10 +196,10 @@ $ gcloud compute backend-services update backend_service_name --global \
   --iap=enabled,oauth2-client-id=client_id,oauth2-client-secret=client_secret
 ```
 ===Security Scanner===
-* [[Web Security Scanner API|https://cloud.google.com/security-scanner/]]
+* [[Using Cloud Security Scanner|https://cloud.google.com/security-scanner/docs/scanning]]
 * [[Special Configurations for VM Instances|https://cloud.google.com/vpc/docs/special-configurations]]
 
-Cloud Security Scanner adalah pemindai keamanan web GAE, GCE, dan GKE yang dapat secara otomatis memindai dan mendeteksi empat kerentanan umum, yaitu cross-site-scripting (XSS), injeksi Flash, konten campuran (HTTP dalam HTTPS), dan pustaka yang usang / tidak aman. 
+[[Cloud Security Scanner|https://cloud.google.com/security-scanner/]] adalah pemindai keamanan web GAE, GCE, dan GKE yang dapat secara otomatis memindai dan mendeteksi empat kerentanan umum, yaitu cross-site-scripting (XSS), injeksi Flash, konten campuran (HTTP dalam HTTPS), dan pustaka yang usang / tidak aman. 
 <br><br>
 Ini memungkinkan identifikasi awal dan memberikan tingkat positif palsu yang sangat rendah. Anda dapat dengan mudah mengatur, menjalankan, menjadwalkan, dan mengelola pemindaian keamanan dan gratis untuk pengguna Google Cloud Platform.
 <br><br>
