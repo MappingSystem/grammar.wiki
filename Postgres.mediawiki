@@ -190,5 +190,11 @@ PostgreSQL init process complete; ready for start up.
 * [[Web Security Scanner API|https://cloud.google.com/security-scanner/]]
 * [[Special Configurations for VM Instances|https://cloud.google.com/vpc/docs/special-configurations]]
 
+Dalam rilis terbaru, Cloud Security Scanner memiliki batasan berikut ini:
+# Lalu lintas dan siklus komputasi yang dihasilkan dalam penerapan Anda oleh Cloud Security Scanner akan diperhitungkan dalam penagihan dan kuota standar.
+# Anda dapat menggunakan Cloud Security Scanner hanya untuk memindai proyek-proyek GCP yang Anda miliki.
+# Masih akan dirilis: perpustakaan klien.
+# Masih akan dirilis: dukungan untuk aplikasi yang dilindungi oleh Cloud Identity-Aware Proxy (Cloud IAP).
+
 ==''Referensi''==
 * [[FATAL: password authentication failed for user “postgres”|https://stackoverflow.com/questions/21137726/fatal-password-authentication-failed-for-user-postgres/55735152?noredirect=1#comment98381221_55735152]]
