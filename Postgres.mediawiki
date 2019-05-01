@@ -187,10 +187,13 @@ PostgreSQL init process complete; ready for start up.
 
 Dalam kasus yang kita bahas maka dapat dilakukan [[prosedur untuk GCE|https://cloud.google.com/iap/docs/enabling-compute-howto]] berikut ini:
 # Lakukan [[persetujuan layar OAuth|https://console.cloud.google.com/apis/credentials/consent]] jika Anda belum mengonfigurasi proyek Anda.
-# Buka [[Console Cloud IAP|https://console.cloud.google.com/security/iap]] buat [[ID Auth|https://console.cloud.google.com/apis/credentials/oauthclient]], [[domain Auth|https://console.cloud.google.com/apis/credentials/oauthclient]] dan akses [[Cloud SDK|https://console.developers.google.com/apis/credentials]].
+# Buka [[Console Cloud IAP|https://console.cloud.google.com/security/iap]] buat [[ID Auth|https://cloud.google.com/iap/docs/enabling-compute-howto#iap-access]], [[domain Auth|https://cloud.google.com/iap/docs/enabling-compute-howto#oauth-credentials]].
 # Aktifkan Cloud IAP 
 ```
-gcloud auth login
+$ gcloud auth login
+$ gcloud config set project project_id
+$ gcloud compute backend-services update backend_service_name --global \
+  --iap=enabled,oauth2-client-id=client_id,oauth2-client-secret=client_secret
 ```
 ===Security Scanner===
 * [[Web Security Scanner API|https://cloud.google.com/security-scanner/]]
