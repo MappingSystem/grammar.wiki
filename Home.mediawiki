@@ -29,7 +29,7 @@ Sebenarnya teknologi ini sudah lama ada, namun baru menjadi hype ketika ''[[Apa 
 
 [[Apa Itu Docker|<img src=https://cdn-images-1.medium.com/max/1000/1*K_QSn5hR6vdyxaLJH_Wqgg.png>]]
 
-===Kenapa Kubernetes===
+===Kenapa Google Cloud===
 Dari semua [[jenis server|https://en.wikipedia.org/wiki/Server_(computing)]] yang disewakan ke publik maka jenis yang bisa kita tempatkan aplikasi yang sudah dikonfigurasi dalam kontainer adalah ''Cloud Computing''. Istilah populernya ''[[CLOUD|https://en.wikipedia.org/wiki/Cloud_computing]]''.
 
 Dari berbagai tempat penginangan server yang menyediakan ''[[sumber daya cloud|https://en.wikipedia.org/wiki/Category:Cloud_computing_providers]]'' kita akan pilih provider yang paling banyak diminati publik. Cara simpel adalah dengan melihat ke ''[[tag populer stackoferflow|https://stackoverflow.com/tags?tab=popular]]'', tempat dimana orang² yang bergelut di dunia pemrograman berinteraksi. 
