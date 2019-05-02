@@ -38,15 +38,15 @@ Di tag populer tersebut kita masukan kata ''<code>cloud</code>'' maka akan terli
 
 [[<img src=https://raw.githubusercontent.com/MarketLeader/Toko-Chetabahana/master/docs/cloud/analysis/cloud-computing-7.jpg>|https://raw.githubusercontent.com/MarketLeader/Toko-Chetabahana/master/docs/cloud/analysis/cloud-computing-7.jpg]]
 
+Kemudian kita cek apakah GCP support ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]''. Di layanan GCP terdapat 4 jenis komputasi yaitu App Engine,  Compute Engine, Kubernetes Engine dan Cloud Function. 
+
+Dari keempat jenis layanan ini didapat bahwa tempat terbaik untuk penempatan adalah di cluster dari ''[[Kubernetes-Engine|Kubernetes]]''.
+
 Berita baiknya ada cabang ''[[GCP - Jakarta|https://m.detik.com/inet/business/d-4242136/google-buka-cloud-region-di-indonesia-apa-itu]]'' cloud region ke-8 setelah Mumbai, Singapura, Taiwan, Sydney, Tokyo, Osaka dan Hong Kong. Jadi kita akan diuntungkan, berupa tingkat latency rendah dan kinerja tinggi dalam penggunaan dan data berbasis cloud
 
 [[<img src=https://cloud.google.com/images/locations/regions.png>|https://cloud.google.com/about/locations/?region=asia-pacific#meet-our-network]]
 
 GCP enggan menyebutkan jumlah pelanggan mereka di Indonesia, namun mereka menyebutkan nama Blue Bird Group, CT Corp, Sale Stock, Go-Jek, Emtek, Tokopedia, dan Traveloka..
-
-Kemudian kita cek apakah GCP support ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]''. Di layanan GCP terdapat 4 jenis komputasi yaitu App Engine,  Compute Engine, Kubernetes Engine dan Cloud Function. 
-
-Dari keempat jenis layanan ini didapat bahwa tempat terbaik untuk penempatan adalah di cluster dari ''[[Apa Itu Kubernetes|Kubernetes]]''.
 
 === Kenapa HELM Charts===
 Sebelum kita melangkah lebih jauh kita perlu simak bagaimana kondisi Aplikasi Saleor jika ''[[Image Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' ditempatkan di Kubernetes.
