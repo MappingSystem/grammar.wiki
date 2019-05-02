@@ -50,6 +50,8 @@ $ appcfg.py --application=[APPLICATION_ID] --version=[VERSION_ID] \
 ==Cara Kolaborasi==
 
 ===Menjaga Master===
+* [[git push origin HEAD|https://stackoverflow.com/a/41542674/4058484]]
+
 Jika Anda berkolaborasi dengan suatu tim dalam mengembangkan aplikasi secara bersama maka sebaiknya Anda fork sumbernya sebagai master. Kemudian buat lagi cabang dari master tsb untuk di <code>clone</code> sebagai tempat Anda bekerja sehingga tidak akan interferensi Master. 
 
 Contoh <code>clone</code>: 
