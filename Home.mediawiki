@@ -29,6 +29,14 @@ Sebenarnya teknologi ini sudah lama ada, namun baru menjadi hype ketika ''[[Apa 
 
 [[Apa Itu Docker|<img src=https://cdn-images-1.medium.com/max/1000/1*K_QSn5hR6vdyxaLJH_Wqgg.png>]]
 
+===Kenapa Kubernetes===
+Di layanan publik umumnya terdapat 4 jenis komputasi yaitu App Engine, Compute Engine, Kubernetes Engine dan Cloud Function. Dari keempat jenis layanan ini didapat bahwa tempat terbaik untuk ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]'' adalah di cluster dari ''[[Kubernetes-Engine|Kubernetes]]''.
+
+Sebelum kita melangkah lebih jauh kita perlu simak bagaimana kondisi Aplikasi Saleor jika ''[[Image Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' ditempatkan di Kubernetes.
+
+Dari sumber yang didapat ternyata Saleor belum dikonfigurasi sepenuhnya untuk Lingkungan. Dengan hal tersebut maka kita perlu metoda yang untuk menyempurnakan kinerja yang dinamakan ''[[Apa Itu HELM Charts|HELM Charts]]''.
+
+
 ===Kenapa Google Cloud===
 Dari semua [[jenis server|https://en.wikipedia.org/wiki/Server_(computing)]] yang disewakan ke publik maka jenis yang bisa kita tempatkan aplikasi yang sudah dikonfigurasi dalam kontainer adalah ''Cloud Computing''. Istilah populernya ''[[CLOUD|https://en.wikipedia.org/wiki/Cloud_computing]]''.
 
@@ -44,19 +52,12 @@ Laporan tersebut mengevaluasi kemampuan dan fitur keamanan asli penyedia cloud p
 
 Dari tujuh vendor: Alibaba, Amazon Web Services (AWS), CenturyLink, Google, IBM, Microsoft, and Rackspace, Google Cloud mendapat nilai tertinggi dalam kategori Strategi.
 
-Di layanan GCP terdapat 4 jenis komputasi yaitu App Engine, Compute Engine, Kubernetes Engine dan Cloud Function. Dari keempat jenis layanan ini didapat bahwa tempat terbaik untuk ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]'' adalah di cluster dari ''[[Kubernetes-Engine|Kubernetes]]''.
-
 Berita baiknya ada cabang ''[[GCP - Jakarta|https://m.detik.com/inet/business/d-4242136/google-buka-cloud-region-di-indonesia-apa-itu]]'' cloud region ke-8 setelah Mumbai, Singapura, Taiwan, Sydney, Tokyo, Osaka dan Hong Kong. Jadi kita akan diuntungkan, berupa tingkat latency rendah dan kinerja tinggi dalam penggunaan dan data berbasis cloud
 
 [[<img src=https://cloud.google.com/images/locations/regions.png>|https://cloud.google.com/about/locations/?region=asia-pacific#meet-our-network]]
 
-GCP enggan menyebutkan jumlah pelanggan mereka di Indonesia, namun mereka menyebutkan nama Blue Bird Group, CT Corp, Sale Stock, Go-Jek, Emtek, Tokopedia, dan Traveloka..
+GCP enggan menyebutkan jumlah pelanggan mereka di Indonesia, namun mereka menyebutkan nama Blue Bird Group, CT Corp, Sale Stock, Go-Jek, Emtek, Tokopedia, dan Traveloka.
 
-Sebelum kita melangkah lebih jauh kita perlu simak bagaimana kondisi Aplikasi Saleor jika ''[[Image Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]'' ditempatkan di Kubernetes.
-
-Dari sumber yang didapat ternyata Saleor belum dikonfigurasi sepenuhnya untuk Lingkungan Google Cloud. 
-
-Dengan hal tersebut maka kita perlu metoda yang untuk menyempurnakan kinerja yang dinamakan ''[[Apa Itu HELM Charts|HELM Charts]]''.
 ==Cara Instalasi==
 Ada begitu banyak cara yang diuraikan untuk memasang Saleor ke dalam kontainer ke Kebernetes. 
 Berikut ini adalah cara instalasi yang diuraikan secara garis besar saja. Detilnya bisa Anda ikuti di halaman² selanjutnya
