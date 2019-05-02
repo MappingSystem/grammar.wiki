@@ -144,6 +144,10 @@ Cara membuat symbolic link untuk file:
 * [[How to create a symbolic/soft link to a file not a folder|https://superuser.com/a/661197/505363]]
 ```
 C:\> cd "C:\Program Files\Google\Cloud SDK"
+
+C:\Program Files\Google\Cloud SDK>MOVE cloud_env.bat
+"C:\Users\Chetabahana\Project\Google\GCE\Shell\backend\windows\gcloud"
+
 C:\Program Files\Google\Cloud SDK>MKLINK cloud_env.bat 
 "C:\Users\Chetabahana\Project\Google\GCE\Shell\backend\windows\gcloud\cloud_env.bat"
 symbolic link created for cloud_env.bat <<===>> 
