@@ -38,9 +38,7 @@ Di tag populer tersebut kita masukan kata ''<code>cloud</code>'' maka akan terli
 
 [[<img src=https://raw.githubusercontent.com/MarketLeader/Toko-Chetabahana/master/docs/cloud/analysis/cloud-computing-7.jpg>|https://raw.githubusercontent.com/MarketLeader/Toko-Chetabahana/master/docs/cloud/analysis/cloud-computing-7.jpg]]
 
-Kemudian kita cek apakah GCP support ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]''. Di layanan GCP terdapat 4 jenis komputasi yaitu App Engine,  Compute Engine, Kubernetes Engine dan Cloud Function. 
-
-Dari keempat jenis layanan ini didapat bahwa tempat terbaik untuk penempatan adalah di cluster dari ''[[Kubernetes-Engine|Kubernetes]]''.
+Kemudian kita cek apakah GCP support ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]''. Di layanan GCP terdapat 4 jenis komputasi yaitu App Engine,  Compute Engine, Kubernetes Engine dan Cloud Function. Dari keempat jenis layanan ini didapat bahwa tempat terbaik adalah di cluster dari ''[[Kubernetes-Engine|Kubernetes]]''.
 
 Berita baiknya ada cabang ''[[GCP - Jakarta|https://m.detik.com/inet/business/d-4242136/google-buka-cloud-region-di-indonesia-apa-itu]]'' cloud region ke-8 setelah Mumbai, Singapura, Taiwan, Sydney, Tokyo, Osaka dan Hong Kong. Jadi kita akan diuntungkan, berupa tingkat latency rendah dan kinerja tinggi dalam penggunaan dan data berbasis cloud
 
