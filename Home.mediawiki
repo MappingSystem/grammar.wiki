@@ -40,9 +40,11 @@ Di tag populer tersebut kita masukan kata ''<code>cloud</code>'' maka akan terli
 
 Dari segi keamanan [[Forrester Wave ™ Research|https://forrester.com]] menyebut Google Cloud sebagai yang terbaik dalam [[Platform Cloud Publik Native Security Wave Q2 2018|https://go.google-mkto.com/Eb20T36UPFT0A0VC1s0BC0v]]. 
 
-Laporan tersebut mengevaluasi kemampuan dan fitur keamanan asli penyedia cloud publik, seperti enkripsi, identitas dan manajemen akses (IAM) dan keamanan beban kerja. Dari tujuh vendor: Alibaba, Amazon Web Services (AWS), CenturyLink, Google, IBM, Microsoft, and Rackspace, Google Cloud mendapat nilai tertinggi dalam kategori Strategi.
+Laporan tersebut mengevaluasi kemampuan dan fitur keamanan asli penyedia cloud publik, seperti enkripsi, identitas dan manajemen akses (IAM) dan keamanan beban kerja. 
 
-Di layanan GCP terdapat 4 jenis komputasi yaitu App Engine,  Compute Engine, Kubernetes Engine dan Cloud Function. Dari keempat jenis layanan ini didapat bahwa tempat terbaik untuk ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]'' adalah di cluster dari ''[[Kubernetes-Engine|Kubernetes]]''.
+Dari tujuh vendor: Alibaba, Amazon Web Services (AWS), CenturyLink, Google, IBM, Microsoft, and Rackspace, Google Cloud mendapat nilai tertinggi dalam kategori Strategi.
+
+Di layanan GCP terdapat 4 jenis komputasi yaitu App Engine, Compute Engine, Kubernetes Engine dan Cloud Function. Dari keempat jenis layanan ini didapat bahwa tempat terbaik untuk ''[[Teknologi Container|https://cloud.google.com/compute/docs/containers/deploying-containers#limitations]]'' adalah di cluster dari ''[[Kubernetes-Engine|Kubernetes]]''.
 
 Berita baiknya ada cabang ''[[GCP - Jakarta|https://m.detik.com/inet/business/d-4242136/google-buka-cloud-region-di-indonesia-apa-itu]]'' cloud region ke-8 setelah Mumbai, Singapura, Taiwan, Sydney, Tokyo, Osaka dan Hong Kong. Jadi kita akan diuntungkan, berupa tingkat latency rendah dan kinerja tinggi dalam penggunaan dan data berbasis cloud
 
