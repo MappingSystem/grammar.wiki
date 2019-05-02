@@ -158,7 +158,59 @@ steps:
 ```
 
 ===Pre Run Docker===
+* [[GC Cloud Build custom build process with internal repostory|https://stackoverflow.com/a/53228467/4058484]]
+
 Opsi ini kita ambil untuk ''Aplikasi Saleor''. ''[[Run build image|https://cloud.google.com/cloud-build/docs/create-custom-build-steps]]'' dari registry sebelum deploy.
+
+```
+steps:
+# Move our code to instance inside the project to have access to the private repo
+- name: gcr.io/${PROJECT_NAME}/remote-builder
+  env:
+  - COMMAND=sudo bash workspace/download-dependencies.bash:
+  - ZONE=us-east1-b
+  - INSTANCE_NAME=remote-cloud-build
+  - INSTANCE_ARGS=--image-project centos-cloud --image-family centos-7
+#Build image with downloaded deps
+- name: gcr.io/cloud-builders/docker
+  args: ['build', '-t', 'gcr.io/${PROJECT_NAME}/${APP_NAME}', '.']
+#Push image to project repo
+- name: gcr.io/cloud-builders/docker
+  args: ['push', 'gcr.io/${PROJECT_NAME}/${APP_NAME}']
+#Deploy image to AppEngine
+- name: gcr.io/cloud-builders/gcloud
+  args: ['app', 'deploy', 'app.yaml', '--image-url=gcr.io/${PROJECT_NAME}/${APP_NAME}']
+images: ['gcr.io/${PROJECT_NAME}/${APP_NAME}']
+timeout: '1800s'
+```
+
+download-dependencies.bash
+```
+#!/usr/bin/env bash
+easy_install pip
+
+pip install --upgrade pip
+pip install --upgrade setuptools
+pip install wheel
+#Download private deps and save it to volume (share folder between steps)
+pip wheel --no-deps -r workspace/private-dependencies.txt -w workspace/lib --no-binary :all:
+```
+Dockerfile:
+```
+FROM gcr.io/google-appengine/python
+COPY . /${APP_NAME}
+RUN virtualenv /env
+
+
+ENV VIRTUAL_ENV /env
+ENV PATH /env/bin:$PATH
+
+RUN pip install -r /${APP_NAME}/workspace/public-dependencies.txt
+#Install private deps from volume
+RUN pip install -f /${APP_NAME}/workspace/lib --no-index ${LIBRARY_NAME}
+
+CMD gunicorn -b :$PORT main:app
+```
 
 ===Deploy GCE/GKE===
 Lihat continuous-deployment ke GCE ''[[via scp|https://documentation.codeship.com/pro/continuous-deployment/google-compute-engine/]]'' dan ''[[cloud build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-compute-engine-a95bf4fd1821]]''
