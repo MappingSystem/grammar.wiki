@@ -162,6 +162,16 @@ steps:
 
 Opsi ini kita ambil untuk ''Aplikasi Saleor''. ''[[Run build image|https://cloud.google.com/cloud-build/docs/create-custom-build-steps]]'' dari registry sebelum deploy.
 
+app.yaml:
+```
+runtime: python
+env: flex
+entrypoint: python main.py
+service: service-name
+runtime_config:
+  python_version: 3
+```
+cloudbuild.yaml:
 ```
 steps:
 # Move our code to instance inside the project to have access to the private repo
@@ -200,7 +210,6 @@ Dockerfile:
 FROM gcr.io/google-appengine/python
 COPY . /${APP_NAME}
 RUN virtualenv /env
-
 
 ENV VIRTUAL_ENV /env
 ENV PATH /env/bin:$PATH
