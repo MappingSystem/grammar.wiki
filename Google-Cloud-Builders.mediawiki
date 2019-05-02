@@ -158,8 +158,8 @@ steps:
 ```
 
 ===Pre Run Docker===
+* [[Google App Engine Standard Python Cloud Build|https://stackoverflow.com/a/52819249/4058484]]
 * [[GC Cloud Build custom build process with internal repostory|https://stackoverflow.com/a/53228467/4058484]]
-
 Opsi ini kita ambil untuk ''Aplikasi Saleor''. ''[[Run build image|https://cloud.google.com/cloud-build/docs/create-custom-build-steps]]'' dari registry sebelum deploy.
 
 app.yaml:
