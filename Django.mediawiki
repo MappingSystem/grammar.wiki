@@ -172,7 +172,7 @@ if __name__ == '__main__':
 ```
 ===Setelan===
 ====urls.py====
-* [[Django url debugger|https://stackoverflow.com/a/3616586/4058484]]<br>
+* [[Django url debugger|https://stackoverflow.com/a/3616586/4058484]]
 ```
 urlpatterns = non_translatable_urlpatterns + i18n_patterns(
     *translatable_urlpatterns)
@@ -186,7 +186,7 @@ if settings.DEBUG:
             '/media/', document_root=settings.MEDIA_ROOT)
 ```
 Anda dapat mengasumsikan, bahwa request melewati <code>urlpatterns</code> dari atas ke bawah dengan pola yang pertama yang cocok (Y) akan dieksekusi seperti analogi berikut:
-
+<br><br>
 * jika Y sebelum X: maka pola Y akan dieksekusi (tetapi tidak selalu seharusnya)
 * jika X adalah sebelum Y: pola X tidak cocok dengan url (tetapi harus didahulukan)
 
