@@ -221,7 +221,6 @@ TOTAL: 3 objects, 2296 bytes (2.24 KiB)
 ```
 
 ===SSH Reverse===
-* [[unprotected private key file|https://stackoverflow.com/questions/25869207/unprotected-private-key-file]].
 cloudbuild.yaml
 ```
 steps:
@@ -311,6 +310,28 @@ $ gsutil cp --help
                   lalai menentukan opsi untuk unduhan akan menyebabkan
                   gsutil untuk menyalin objek apa pun di direktori bucket saat ini
                   tingkatkan, dan lewati setiap subdirektori.
+```
+* [[unprotected private key file|https://stackoverflow.com/questions/25869207/unprotected-private-key-file]].
+
+```
+$ mkdir dummy
+$ export BOTO_CONFIG=/dev/null
+$ export BUCKET_NAME=appspot.chetabahana.com
+$ gsutil cp -rv gs://${BUCKET_NAME}/builder/.ssh dummy
+$ chmod 400 dummy/.ssh/*
+$ gsutil cp -rPv dummy/.ssh gs://${BUCKET_NAME}/builder
+Copying file://dummy/.ssh/google_compute_known_hosts [Content-Type=application/octet-stream]...
+Created: gs://appspot.chetabahana.com/builder/.ssh/google_compute_known_hosts#1557034548447582
+Copying file://dummy/.ssh/google_compute_engine.ppk [Content-Type=application/octet-stream]...
+Created: gs://appspot.chetabahana.com/builder/.ssh/google_compute_engine.ppk#1557034548618063
+Copying file://dummy/.ssh/google_compute_engine [Content-Type=application/octet-stream]...
+Created: gs://appspot.chetabahana.com/builder/.ssh/google_compute_engine#1557034548912606
+Copying file://dummy/.ssh/google_compute_engine.pub [Content-Type=application/octet-stream]...
+Created: gs://appspot.chetabahana.com/builder/.ssh/google_compute_engine.pub#1557034549362622
+
+Operation completed over 4 objects/3.7 KiB.  
+$ rm -rf dummy
+
 ```
 
 ====Result====
