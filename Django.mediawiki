@@ -104,6 +104,7 @@ saleor/
 
 ====Setting====
 * [[Django settings|https://docs.djangoproject.com/en/2.2/topics/settings/]]
+* [[Django ALLOWED_HOSTS IPs range|https://stackoverflow.com/a/37033587/4058484]]
 
 [[<img src=https://miro.medium.com/max/706/1*ogBWTa2xptrsZXMB34Pzgw.png>|https://medium.com/wemake-services/managing-djangos-settings-e2b7f496120d]]
 
