@@ -100,9 +100,9 @@ saleor/
 [[<img src=https://www.pythonstudio.us/system-administration/images/6033_14_7-django-template-system.jpg>|https://www.pythonstudio.us/system-administration/creating-web-pages-with-the-jinja-templating-system.html]]
 
 ===Cara Kerja===
+* [[Settings|https://docs.djangoproject.com/en/2.2/ref/settings/]]<br>
 
 ====Setting====
-* [[Settings|https://docs.djangoproject.com/en/2.2/ref/settings/]]<br>
 * [[Django settings|https://docs.djangoproject.com/en/2.2/topics/settings/]]
 
 [[<img src=https://miro.medium.com/max/706/1*ogBWTa2xptrsZXMB34Pzgw.png>|https://medium.com/wemake-services/managing-djangos-settings-e2b7f496120d]]
