@@ -488,7 +488,8 @@ rsa==4.0
 ```
 
 ====Setelan GCS====
-* [[<code>saleor.core.storages.S3MediaStorage</code>|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/Chetabahana/saleor/core/storages.py#L5]]</td><td>[[Django#static-url|<code>Static URL</code>]]
+* [[<code>saleor.core.storages.S3MediaStorage</code>|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/Chetabahana/saleor/core/storages.py#L5]][[Django#static-url|<code>Static URL</code>]]
+* [[Serving static files in Django|https://www.agiliq.com/blog/2013/03/serving-static-files-in-django/]]
 
 Ubah [[Django#settingspy|settings.py]]  ke:
 ```
