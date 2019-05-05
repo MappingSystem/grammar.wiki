@@ -282,10 +282,7 @@ ERROR: build step 1 "gcr.io/cloud-builders/gcloud" failed: exit status 255
 ====Atribut====
 * [[cp - Copy files and objects|https://cloud.google.com/storage/docs/gsutil/commands/cp]]
 
-```
-  args: ["cp", "-rPv", "gs://${_BUCKET_NAME}/builder/.ssh", "/builder/home/"]
-```
-$ cp -rPv
+Jika Anda menemui masalah di atas maka kita harus merubah type isi file ssh namun bukan di gcs tapi di lokasi lain dan di copy dengan bendera -P.
 ```
 $ gsutil cp --help
 
