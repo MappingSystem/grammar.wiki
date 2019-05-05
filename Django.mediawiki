@@ -131,8 +131,6 @@ Untuk pemetaan URL aplikasi, Django membuat modul Python yang disebut URLconf (k
 
 ===Static URL===
 * [[Static for production|https://github.com/mirumee/saleor/issues/1538#issuecomment-415610213]]<br>
-Dengan <code>DEBUG</code> diaktifkan, Django menyajikan file statis untuk Anda. Jika Anda menonaktifkannya, server Anda harus ambil-alih. 
-
 
 ====Gambar====
 ```
@@ -144,12 +142,6 @@ STATIC_URL=/market/static/
 ====File js/css====
 [[<img src=https://what-problem-does-it-solve.com/webpack/images/webpack_configs.png>|https://what-problem-does-it-solve.com/webpack/production.html]]
 
-[[Webpack|https://webpack.js.org/guides/getting-started/]] digunakan untuk mengkompilasi modul JavaScript. Setelah diinstal, Anda dapat berinteraksi dengan  baik dari CLI atau API-nya.
-
-# Pastikan file <code>webpack.config.js</code> Anda terbaru. Tetapi, jika Anda tidak menggunakan cabang master, gunakan versi <code>webpack.config.js</code> karena file lokal tidak akan kompatibel dengan master terbaru (<= 2018.07);
-# Anda perlu mengatur <code>STATIC_URL</code> ke URL bucket Anda (ke direktori aset induk);
-# Jalankan <code>npm run build-assets --produksi</code>; Pastikan file aset bucket Anda dikompilasi menggunakan --produksi<code>django.conf</code>, jika tidak, jalankan kembali <code>collectstatics</code> untuk memperbarui bucket;
-# Start ulang Saleor.
 
 ===Templates===
 [[<img src=https://www.tangowithdjango.com/book17/_images/rango-template-inheritance.svg>|https://www.tangowithdjango.com/book17/chapters/templates.html]]
@@ -208,6 +200,13 @@ Anda dapat mengasumsikan, bahwa request melewati <code>urlpatterns</code> dari a
 * jika Y sebelum X: maka pola Y akan dieksekusi (tetapi tidak selalu seharusnya)
 * jika X adalah sebelum Y: pola X tidak cocok dengan url (tetapi harus didahulukan)
 
+Dengan <code>DEBUG</code> diaktifkan, Django menyajikan file statis untuk Anda. Jika Anda menonaktifkannya, server Anda harus ambil-alih. 
+[[Webpack|https://webpack.js.org/guides/getting-started/]] digunakan untuk mengkompilasi modul JavaScript. Setelah diinstal, Anda dapat berinteraksi dengan  baik dari CLI atau API-nya.
+
+# Pastikan file <code>webpack.config.js</code> Anda terbaru. Tetapi, jika Anda tidak menggunakan cabang master, gunakan versi <code>webpack.config.js</code> karena file lokal tidak akan kompatibel dengan master terbaru (<= 2018.07);
+# Anda perlu mengatur <code>STATIC_URL</code> ke URL bucket Anda (ke direktori aset induk);
+# Jalankan <code>npm run build-assets --produksi</code>; Pastikan file aset bucket Anda dikompilasi menggunakan --produksi<code>django.conf</code>, jika tidak, jalankan kembali <code>collectstatics</code> untuk memperbarui bucket;
+# Start ulang Saleor.
 ====wsgi.py====
 * [[How to deploy with WSGI|https://docs.djangoproject.com/en/2.2/howto/deployment/wsgi/]]<br>
 * [[How to use Django with Gunicorn|https://docs.djangoproject.com/en/2.2/howto/deployment/wsgi/gunicorn/]]<br>
