@@ -131,7 +131,11 @@ Untuk pemetaan URL aplikasi, Django membuat modul Python yang disebut URLconf (k
 
 ===Static URL===
 [[<img src=https://www.tangowithdjango.com/book17/_images/rango-template-inheritance.svg>|https://www.tangowithdjango.com/book17/chapters/templates.html]]
-
+```
+SCRIPT_NAME=/market
+MEDIA_URL=/market/media/
+STATIC_URL=/market/static/
+```
 ===Templates===
 
 [[<img src=https://manikos.github.io/images/admin_template_inheritance.jpg>|https://www.w3school.in/django-template-system/]]
@@ -168,11 +172,24 @@ if __name__ == '__main__':
 ```
 ===Setelan===
 ====urls.py====
+* [[Django url debugger|https://stackoverflow.com/a/3616586/4058484]]<br>
 ```
-SCRIPT_NAME=/market
-MEDIA_URL=/market/media/
-STATIC_URL=/market/static/
+urlpatterns = non_translatable_urlpatterns + i18n_patterns(
+    *translatable_urlpatterns)
+
+if settings.DEBUG:
+    import debug_toolbar
+    urlpatterns += [
+        url(r'^__debug__/', include(debug_toolbar.urls)),
+        # static files (images, css, javascript, etc.)
+        url(r'^static/(?P<path>.*)$', serve)] + static(
+            '/media/', document_root=settings.MEDIA_ROOT)
 ```
+Anda dapat mengasumsikan, bahwa request melewati urlpatterns dari atas ke bawah dan yang pertama yang cocok akan dieksekusi dengan pola seperti berikut:
+
+* jika Y sebelum X: pola Y cocok dengan url (tetapi tidak selalu seharusnya)
+* jika X adalah sebelum Y: pola X tidak cocok dengan url (tetapi harus didahulukan)
+
 ====wsgi.py====
 * [[How to deploy with WSGI|https://docs.djangoproject.com/en/2.2/howto/deployment/wsgi/]]<br>
 * [[How to use Django with Gunicorn|https://docs.djangoproject.com/en/2.2/howto/deployment/wsgi/gunicorn/]]<br>
