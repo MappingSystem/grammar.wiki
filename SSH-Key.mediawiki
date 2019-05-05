@@ -128,7 +128,7 @@ cloudbuild.yaml
   "--command", "pwd"]
 
 - name: 'gcr.io/cloud-builders/gsutil'
-  args: ["cp", "-rPv", "/builder/home/.ssh", "gs://${_BUCKET_NAME}/builder/home/"]
+  args: ["cp", "-rPv", "/builder/home/.ssh", "gs://${_BUCKET_NAME}/builder/"]
 
 substitutions:
   _ZONE: us-central1-c
@@ -182,19 +182,19 @@ Step #2: Copying file:///builder/home/.ssh/google_compute_known_hosts \
          [Content-Type=application/octet-stream]...
 Step #2: / [0 files][    0.0 B/  222.0 B]                                                
          / [1 files][  222.0 B/  222.0 B]                                                
-         Created: gs://appspot.chetabahana.com/builder/home/.ssh/
+         Created: gs://appspot.chetabahana.com/builder/.ssh/
          google_compute_known_hosts#1555082519040128
 Step #2: Copying file:///builder/home/.ssh/google_compute_engine \
          [Content-Type=application/octet-stream]...
 Step #2: / [1 files][  222.0 B/  1.9 KiB]                                                
          / [2 files][  1.9 KiB/  1.9 KiB]                                                
-         Created: gs://appspot.chetabahana.com/builder/home/.ssh/
+         Created: gs://appspot.chetabahana.com/builder/.ssh/
          google_compute_engine#1555082519405651
-Step #2: Copying file:///builder/home/.ssh/google_compute_engine.pub 
+Step #2: Copying file:///builder/.ssh/google_compute_engine.pub 
          [Content-Type=application/octet-stream]...
 Step #2: - [2 files][  1.9 KiB/  2.2 KiB]                                                
          - [3 files][  2.2 KiB/  2.2 KiB]                                                
-         Created: gs://appspot.chetabahana.com/builder/home/.ssh/
+         Created: gs://appspot.chetabahana.com/builder/.ssh/
          google_compute_engine.pub#1555082519727233
 Step #2: Operation completed over 3 objects/2.2 KiB.                                      
 Finished Step #2
@@ -204,18 +204,18 @@ DONE
 
 ====Result====
 ```
-$ gsutil ls gs://appspot.chetabahana.com/builder/home/.ssh/
-gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine
-gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine.pub
-gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_known_hosts
+$ gsutil ls gs://appspot.chetabahana.com/builder/.ssh/
+gs://appspot.chetabahana.com/builder/.ssh/google_compute_engine
+gs://appspot.chetabahana.com/builder/.ssh/google_compute_engine.pub
+gs://appspot.chetabahana.com/builder/.ssh/google_compute_known_hosts
 
-$ gsutil ls -alR gs://appspot.chetabahana.com/builder/home/.ssh/
-gs://appspot.chetabahana.com/builder/home/.ssh/:
-1675  2019-04-12T15:21:59Z  gs://appspot.chetabahana.com/builder/home/.ssh/
+$ gsutil ls -alR gs://appspot.chetabahana.com/builder/.ssh/
+gs://appspot.chetabahana.com/builder/.ssh/:
+1675  2019-04-12T15:21:59Z  gs://appspot.chetabahana.com/builder/.ssh/
 google_compute_engine#1555082519405651  metageneration=1
-399  2019-04-12T15:21:59Z  gs://appspot.chetabahana.com/builder/home/.ssh/
+399  2019-04-12T15:21:59Z  gs://appspot.chetabahana.com/builder/.ssh/
 google_compute_engine.pub#1555082519727233  metageneration=1
-222  2019-04-12T15:21:59Z  gs://appspot.chetabahana.com/builder/home/.ssh/
+222  2019-04-12T15:21:59Z  gs://appspot.chetabahana.com/builder/.ssh/
 google_compute_known_hosts#1555082519040128  metageneration=1
 TOTAL: 3 objects, 2296 bytes (2.24 KiB)
 ```
@@ -226,7 +226,7 @@ cloudbuild.yaml
 ```
 steps:
 - name: "gcr.io/cloud-builders/gsutil"
-  args: ["cp", "-rv", "gs://${_BUCKET_NAME}/builder/home/.ssh", "/builder/home/"]
+  args: ["cp", "-rv", "gs://${_BUCKET_NAME}/builder/.ssh", "/builder/home/"]
 
 - name: "gcr.io/cloud-builders/gcloud"
   args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", 
@@ -247,15 +247,15 @@ timeout: "1800s"
 ```
 Starting Step #0
 Step #0: Already have image (with digest): gcr.io/cloud-builders/gsutil
-Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine...
+Step #0: Copying gs://appspot.chetabahana.com/builder/.ssh/google_compute_engine...
 Step #0: / [0 files][ 0.0 B/ 1.6 KiB] 
 / [1 files][ 1.6 KiB/ 1.6 KiB] 
 Created: file:///builder/home/.ssh/google_compute_engine
-Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine.pub
+Step #0: Copying gs://appspot.chetabahana.com/builder/.ssh/google_compute_engine.pub
 Step #0: / [1 files][ 1.6 KiB/ 2.0 KiB] 
 / [2 files][ 2.0 KiB/ 2.0 KiB] 
 Created: file:///builder/home/.ssh/google_compute_engine.pub
-Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_known_hosts
+Step #0: Copying gs://appspot.chetabahana.com/builder/.ssh/google_compute_known_hosts
 Step #0: / [2 files][ 2.0 KiB/ 2.2 KiB] 
 -
 - [3 files][ 2.2 KiB/ 2.2 KiB] 
@@ -284,7 +284,7 @@ ERROR: build step 1 "gcr.io/cloud-builders/gcloud" failed: exit status 255
 * [[cp - Copy files and objects|https://cloud.google.com/storage/docs/gsutil/commands/cp]]
 
 ```
-  args: ["cp", "-rPv", "gs://${_BUCKET_NAME}/builder/home/.ssh", "/builder/home/"]
+  args: ["cp", "-rPv", "gs://${_BUCKET_NAME}/builder/.ssh", "/builder/home/"]
 ```
 $ cp -rPv
 ```
@@ -318,15 +318,15 @@ $ gsutil cp --help
 ```
 Starting Step #0
 Step #0: Already have image (with digest): gcr.io/cloud-builders/gsutil
-Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine...
+Step #0: Copying gs://appspot.chetabahana.com/builder/.ssh/google_compute_engine...
 Step #0: / [0 files][ 0.0 B/ 1.6 KiB] 
          / [1 files][ 1.6 KiB/ 1.6 KiB] 
          Created: file:///builder/home/.ssh/google_compute_engine
-Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_engine.pub
+Step #0: Copying gs://appspot.chetabahana.com/builder/.ssh/google_compute_engine.pub
 Step #0: / [1 files][ 1.6 KiB/ 2.0 KiB] 
          / [2 files][ 2.0 KiB/ 2.0 KiB] 
          Created: file:///builder/home/.ssh/google_compute_engine.pub
-Step #0: Copying gs://appspot.chetabahana.com/builder/home/.ssh/google_compute_known_hosts
+Step #0: Copying gs://appspot.chetabahana.com/builder/.ssh/google_compute_known_hosts
 Step #0: / [2 files][ 2.0 KiB/ 2.2 KiB] 
          / [3 files][ 2.2 KiB/ 2.2 KiB] 
          Created: file:///builder/home/.ssh/google_compute_known_hosts
