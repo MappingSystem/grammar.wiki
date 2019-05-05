@@ -130,12 +130,20 @@ Untuk pemetaan URL aplikasi, Django membuat modul Python yang disebut URLconf (k
 
 
 ===Static URL===
+* [[Static for production|https://github.com/mirumee/saleor/issues/1538#issuecomment-415610213]]<br>
 [[<img src=https://www.tangowithdjango.com/book17/_images/rango-template-inheritance.svg>|https://www.tangowithdjango.com/book17/chapters/templates.html]]
 ```
 SCRIPT_NAME=/market
 MEDIA_URL=/market/media/
 STATIC_URL=/market/static/
 ```
+Dengan DEBUG<code>django.conf</code> diaktifkan, Django menyajikan file statis untuk Anda. Jika Anda menonaktifkannya, server Anda harus ambil-alih. 
+
+# Pastikan file <code>webpack.config.js</code> Anda terbaru. Tetapi, jika Anda tidak menggunakan cabang master, gunakan versi <code>webpack.config.js</code> karena file lokal tidak akan kompatibel dengan master terbaru (<= 2018.07);
+# Anda perlu mengatur <code>STATIC_URL</code> ke URL bucket Anda (ke direktori aset induk);
+# Jalankan <code>npm run build-assets --produksi</code>; Pastikan file aset bucket Anda dikompilasi menggunakan --produksi<code>django.conf</code>, jika tidak, jalankan kembali collectstatics<code>django.conf</code> untuk memperbarui bucket;
+# Start ulang Saleor.
+
 ===Templates===
 
 [[<img src=https://manikos.github.io/images/admin_template_inheritance.jpg>|https://www.w3school.in/django-template-system/]]
