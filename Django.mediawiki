@@ -194,7 +194,7 @@ Pembahasan lebih lanjut silahkan simak di sesi [[Gunicorn]].
 
 ====settings.py====
 * [[<code>saleor.core.storages.S3MediaStorage</code>|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/Chetabahana/saleor/core/storages.py#L5]]
-
+* [[<code>storages.backends.s3boto3.S3Boto3Storage</code>|https://github.com/MarketLeader/Toko-Chetabahana/blob/master/virtual-env/lib/python3.7/site-packages/storages/backends/s3boto3.py#L171]]
 
 [[<img src=https://3.bp.blogspot.com/-5aJpobc_9JA/WNNBbHlui_I/AAAAAAAACD8/zfZ0bl24Mws5pw-u8VJEkbfTJTctFcQxQCLcB/s1600/django-templates-and-static-files.png>|http://django-easy-tutorial.blogspot.com/2017/03/django-templates-and-static-files.html]]
 
