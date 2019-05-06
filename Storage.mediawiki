@@ -558,6 +558,15 @@ class GCSMediaStorage(GoogleCloudStorage):
 ```
 
 ===Debug===
+====Non Debug====
+Dengan <code>DEBUG</code> diaktifkan, Django menyajikan file statis untuk Anda. Jika Anda menonaktifkannya, server Anda harus ambil-alih. 
+<br><br>
+# Pastikan file <code>webpack.config.js</code> Anda terbaru. Tetapi, jika Anda tidak menggunakan cabang master, gunakan versi <code>webpack.config.js</code> karena file lokal tidak akan kompatibel dengan master terbaru (<= 2018.07);
+# Anda perlu mengatur <code>STATIC_URL</code> ke URL bucket Anda (ke direktori aset induk);
+# Jalankan <code>npm run build-assets --produksi</code>; Pastikan file aset bucket Anda dikompilasi menggunakan --produksi<code>django.conf</code>, jika tidak, jalankan kembali <code>collectstatics</code> untuk memperbarui bucket;
+# Start ulang Saleor.
+[[<img src=https://what-problem-does-it-solve.com/webpack/images/webpack_configs.png>|https://what-problem-does-it-solve.com/webpack/production.html]]
+
 ====Not found====
 ```
 logName:  "projects/chetabahana/logs/stderr"  
