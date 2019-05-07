@@ -591,66 +591,33 @@ django.urls.exceptions.Resolver404: {'tried': [
 
 ====Startswith====
 ```
-logName:  "projects/chetabahana/logs/stderr"  
- receiveTimestamp:  "2019-05-06T05:20:46.089574038Z"  
- resource: {…}  
- textPayload:  "Traceback (most recent call last):
-  File "/env/lib/python3.7/site-packages/django/core/handlers/exception.py", line 34, in inner
-    response = get_response(request)
-  File "/srv/saleor/graphql/middleware.py", line 28, in middleware
-    return get_response(request)
-  File "/env/lib/python3.7/site-packages/django/core/handlers/exception.py", line 36, in inner
-    response = response_for_exception(request, exc)
-  File "/env/lib/python3.7/site-packages/django/core/handlers/exception.py", line 100, in response_for_exception
-    response = response.render()
-  File "/env/lib/python3.7/site-packages/django/template/response.py", line 106, in render
-    self.content = self.rendered_content
-  File "/env/lib/python3.7/site-packages/django/template/response.py", line 83, in rendered_content
-    content = template.render(context, self._request)
-  File "/env/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
-    return self.template.render(context)
-  File "/env/lib/python3.7/site-packages/django/template/base.py", line 171, in render
-    return self._render(context)
-  File "/env/lib/python3.7/site-packages/django/template/base.py", line 163, in _render
-    return self.nodelist.render(context)
-  File "/env/lib/python3.7/site-packages/django/template/base.py", line 937, in render
-    bit = node.render_annotated(context)
-  File "/env/lib/python3.7/site-packages/django/template/base.py", line 904, in render_annotated
-    return self.render(context)
-  File "/env/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
-    return compiled_parent._render(context)
-  File "/env/lib/python3.7/site-packages/django/template/base.py", line 163, in _render
-    return self.nodelist.render(context)
-  File "/env/lib/python3.7/site-packages/django/template/base.py", line 937, in render
-    bit = node.render_annotated(context)
-  File "/env/lib/python3.7/site-packages/django/template/base.py", line 904, in render_annotated
-    return self.render(context)
-  File "/env/lib/python3.7/site-packages/django/template/loader_tags.py", line 188, in render
-    return template.render(context)
-  File "/env/lib/python3.7/site-packages/django/template/base.py", line 173, in render
-    return self._render(context)
-  File "/env/lib/python3.7/site-packages/django/template/base.py", line 163, in _render
-    return self.nodelist.render(context)
-  File "/env/lib/python3.7/site-packages/django/template/base.py", line 937, in render
-    bit = node.render_annotated(context)
-  File "/env/lib/python3.7/site-packages/django/template/base.py", line 904, in render_annotated
-    return self.render(context)
-  File "/env/lib/python3.7/site-packages/django/templatetags/static.py", line 106, in render
-    url = self.url(context)
-  File "/env/lib/python3.7/site-packages/django/templatetags/static.py", line 103, in url
-    return self.handle_simple(path)
-  File "/env/lib/python3.7/site-packages/django/templatetags/static.py", line 118, in handle_simple
-    return staticfiles_storage.url(path)
-  File "/env/lib/python3.7/site-packages/django/utils/functional.py", line 256, in inner
+$ python3 manage.py collectstatic --noinput --clear --verbosity 3
+Traceback (most recent call last):
+  File "manage.py", line 10, in <module>
+    execute_from_command_line(sys.argv)
+  File "/usr/local/lib/python3.7/site-packages/django/core/management/__init__.py", line 381, in execute_from_command_line
+    utility.execute()
+  File "/usr/local/lib/python3.7/site-packages/django/core/management/__init__.py", line 375, in execute
+    self.fetch_command(subcommand).run_from_argv(self.argv)
+  File "/usr/local/lib/python3.7/site-packages/django/core/management/base.py", line 323, in run_from_argv
+    self.execute(*args, **cmd_options)
+  File "/usr/local/lib/python3.7/site-packages/django/core/management/base.py", line 364, in execute
+    output = self.handle(*args, **options)
+  File "/usr/local/lib/python3.7/site-packages/django/contrib/staticfiles/management/commands/collectstatic.py", line 188, in handle
+    collected = self.collect()
+  File "/usr/local/lib/python3.7/site-packages/django/contrib/staticfiles/management/commands/collectstatic.py", line 96, in collect
+    self.clear_dir('')
+  File "/usr/local/lib/python3.7/site-packages/django/contrib/staticfiles/management/commands/collectstatic.py", line 222, in clear_dir
+    if not self.storage.exists(path):
+  File "/usr/local/lib/python3.7/site-packages/django/utils/functional.py", line 256, in inner
     self._setup()
-  File "/env/lib/python3.7/site-packages/django/contrib/staticfiles/storage.py", line 498, in _setup
+  File "/usr/local/lib/python3.7/site-packages/django/contrib/staticfiles/storage.py", line 498, in _setup
     self._wrapped = get_storage_class(settings.STATICFILES_STORAGE)()
-  File "/env/lib/python3.7/site-packages/storages/backends/gcloud.py", line 110, in __init__
+  File "/usr/local/lib/python3.7/site-packages/storages/backends/gcloud.py", line 110, in __init__
     check_location(self)
-  File "/env/lib/python3.7/site-packages/storages/utils.py", line 82, in check_location
+  File "/usr/local/lib/python3.7/site-packages/storages/utils.py", line 82, in check_location
     if storage.location.startswith('/'):
-AttributeError: 'NoneType' object has no attribute 'startswith'" 
-```
+AttributeError: 'NoneType' object has no attribute 'startswith'```
 
 ====Non Debug====
 * [[Authentication|https://googleapis.github.io/google-cloud-python/latest/core/auth.html]]<br>
