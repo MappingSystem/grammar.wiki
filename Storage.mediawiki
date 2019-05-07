@@ -651,6 +651,7 @@ AttributeError: 'NoneType' object has no attribute 'startswith'"
 ```
 
 ====Non Debug====
+* [[Static for production|https://github.com/mirumee/saleor/issues/1538#issuecomment-415610213]]<br>
 Dengan <code>DEBUG</code> diaktifkan, Django menyajikan file statis untuk Anda. Jika Anda menonaktifkannya, server Anda harus ambil-alih. 
 <br><br>
 # Pastikan file <code>webpack.config.js</code> Anda terbaru. Tetapi, jika Anda tidak menggunakan cabang master, gunakan versi <code>webpack.config.js</code> karena file lokal tidak akan kompatibel dengan master terbaru (<= 2018.07);
