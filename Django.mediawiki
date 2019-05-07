@@ -130,7 +130,6 @@ Untuk pemetaan URL aplikasi, Django membuat modul Python yang disebut URLconf (k
 
 
 ===Static URL===
-* [[Static for production|https://github.com/mirumee/saleor/issues/1538#issuecomment-415610213]]<br>
 
 ====Gambar====
 ```
