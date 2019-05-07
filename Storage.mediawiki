@@ -5,8 +5,8 @@ Pada sesi ini kita akan bahas tentang setelan untuk Google Storage
 * [[Copy file to local google storage via command line|https://stackoverflow.com/a/41466685/4058484]]
 
 ====Size==== 
-*[[du - Display object size usage|https://cloud.google.com/storage/docs/gsutil/commands/du]]
-*[[How Much Total Space Am I Using?|https://stackoverflow.com/questions/33082788/google-cloud-storage-how-much-total-space-am-i-using]]
+* [[du - Display object size usage|https://cloud.google.com/storage/docs/gsutil/commands/du]]
+* [[How Much Total Space Am I Using?|https://stackoverflow.com/questions/33082788/google-cloud-storage-how-much-total-space-am-i-using]]
 ```
 $ export BOTO_CONFIG=/dev/null
 $ gsutil -o GSUtil:default_project_id=chetabahana du -shc
@@ -558,6 +558,8 @@ class GCSMediaStorage(GoogleCloudStorage):
 ```
 
 ===Debug===
+* [[App Identity Python API Overview|https://cloud.google.com/appengine/docs/standard/python/appidentity/]]
+
 ====Not found====
 ```
 logName:  "projects/chetabahana/logs/stderr"  
