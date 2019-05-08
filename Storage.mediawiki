@@ -587,7 +587,8 @@ class GSStaticStorage(GoogleCloudStorage):
 
     def url(self, name):
         """.url that doesn't call Google."""
-        return urljoin(settings.STATIC_URL, name)```
+        return urljoin(settings.STATIC_URL, name)
+```
 
 ===Debug===
 * [[App Identity Python API Overview|https://cloud.google.com/appengine/docs/standard/python/appidentity/]]
