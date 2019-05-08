@@ -415,6 +415,8 @@ handlers:
 ```
 
 ====Delivery====
+* [[Deploying Cloud Storage bucket|https://cloud.google.com/python/django/kubernetes-engine#deploying_the_app_to_]]
+
 Di AWS Storage bisa dilakukan [[deploy|https://github.com/mirumee/saleor/blob/master/scripts/deploy_master.sh]] dan [[push|https://github.com/mirumee/saleor/blob/master/scripts/push_static.sh]] seperti ini
 
 ```
@@ -495,7 +497,7 @@ rsa==4.0
 ```
 
 ====Setelan GCS====
-* [[Deploying Cloud Storage bucket|https://cloud.google.com/python/django/kubernetes-engine#deploying_the_app_to_]]
+* [[Deploying django-pipeline|https://stackoverflow.com/questions/24700604/django-manage-py-collectstatic-not-uploading-to-google-cloud-storage]]
 * [[Configure Django and Google Cloud Storage?|https://stackoverflow.com/questions/34247702/configure-django-and-google-cloud-storage]]
 
 Ubah [[Django#settingspy|settings.py]]  ke:
