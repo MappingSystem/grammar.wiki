@@ -130,7 +130,7 @@ Untuk pemetaan URL aplikasi, Django membuat modul Python yang disebut URLconf (k
 
 
 ===Static URL===
-
+* [[Serving static files in Django|https://www.agiliq.com/blog/2013/03/serving-static-files-in-django/]]
 ====Gambar====
 ```
 SCRIPT_NAME=/market
