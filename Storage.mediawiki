@@ -488,6 +488,7 @@ rsa==4.0
 ```
 
 ====Setelan GCS====
+* [[Deploying Cloud Storage bucket|https://cloud.google.com/python/django/kubernetes-engine#deploying_the_app_to_]]
 * [[Serving static files in Django|https://www.agiliq.com/blog/2013/03/serving-static-files-in-django/]]
 
 Ubah [[Django#settingspy|settings.py]]  ke:
@@ -590,6 +591,7 @@ django.urls.exceptions.Resolver404: {'tried': [
 ```
 
 ====Startswith====
+
 ```
 $ python3 manage.py collectstatic --noinput --clear --verbosity 3
 Traceback (most recent call last):
