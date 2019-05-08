@@ -591,7 +591,7 @@ django.urls.exceptions.Resolver404: {'tried': [
 ```
 
 ====Startswith====
-
+* [[Setting STATIC_URL|https://stackoverflow.com/a/42552956/4058484]]<br>
 ```
 $ python3 manage.py collectstatic --noinput --clear --verbosity 3
 Traceback (most recent call last):
