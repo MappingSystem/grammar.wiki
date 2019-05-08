@@ -647,3 +647,4 @@ Dengan <code>DEBUG</code> diaktifkan, Django menyajikan file statis untuk Anda. 
 * [[Setting Up Google Cloud Storage|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/setting-up-cloud-storage]]
 * [[Boto client library plugin - Python XML API|https://cloud.google.com/storage/docs/boto-plugin]]
 * [[Reading and Writing to Google Cloud Storage|https://cloud.google.com/appengine/docs/standard/python/googlecloudstorageclient/read-write-to-cloud-storage]]
+* [[Use a Google Cloud Storage Backend with Your Django Project|https://eldarion-gondor.github.io/docs/how-to/configure-gcs-backend/]]
