@@ -554,6 +554,7 @@ if GS_MEDIA_BUCKET_NAME:
 from django.conf import settings
 from storages.backends.s3boto3 import S3Boto3Storage
 from storages.backends.gcloud import GoogleCloudStorage
+from storages.utils import setting
 from urllib.parse import urljoin
 
 class S3MediaStorage(S3Boto3Storage):
@@ -568,7 +569,7 @@ class GSMediaStorage(GoogleCloudStorage):
     def __init__(self, *args, **kwargs):
         if not settings.MEDIA_URL:
             raise Exception('MEDIA_URL has not been configured')
-        kwargs['bucket_name'] = settings('GS_MEDIA_BUCKET_NAME', strict=True)
+        kwargs['bucket_name'] = setting('GS_MEDIA_BUCKET_NAME', strict=True)
         super(GSMediaStorage, self).__init__(*args, **kwargs)
 
     def url(self, name):
@@ -582,7 +583,7 @@ class GSStaticStorage(GoogleCloudStorage):
     def __init__(self, *args, **kwargs):
         if not settings.STATIC_URL:
             raise Exception('STATIC_URL has not been configured')
-        kwargs['bucket_name'] = settings('GS_STATIC_BUCKET_NAME', strict=True)
+        kwargs['bucket_name'] = setting('GS_STATIC_BUCKET_NAME', strict=True)
         super(GSStaticStorage, self).__init__(*args, **kwargs)
 
     def url(self, name):
