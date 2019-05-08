@@ -26,7 +26,7 @@ $ gsutil -o GSUtil:default_project_id=chetabahana du -shc
 [[Cloud CDN and HTTP(S) load balancing|https://cloud.google.com/cdn/docs/overview]]
 
 ====Balancing====
-
+[[Adding a Cloud Storage bucket to content-based load balancing|https://cloud.google.com/load-balancing/docs/https/adding-a-backend-bucket-to-content-based-load-balancing]]
 ===GcsFuse===
 
 [[<img src=https://docs.docker.com/storage/images/volumes-shared-storage.svg>|https://docs.docker.com/storage/volumes/#share-data-among-machines]]
