@@ -727,7 +727,7 @@ Jika pada sesi konsep hal yang tersulit adalah tentang [[<code>bagan project</co
 
 Kesulitan yang utama adalah juga sama seperti halnya pada <code>bagan project</code>, ini karena sampai saat tulisan ini dibuat, belum bisa ditemukan bagaimana caranya agar Aplikasi Saleor menempatkan file static dan media di ''Google Storage''. 
 
-Bahkan pengembang sendiri yang melakukannya pada <code>Amazon AWS</code> di platform <code>heroku</code> juga belum bisa membagikan caranya di ''Google Storage''.
+Bahkan pengembang sendiri yang melakukannya pada <code>Amazon AWS</code> di platform <code>heroku</code> juga ketika ditanya spt [[Issue#2533|https://github.com/mirumee/saleor/issues/2533]] belum bisa membagikan caranya di ''Google Storage''.
 
 Sekalipun sudah ada user yang berhasil menempatkan di ''Google Storage''. Namun setelah membagi caranya masih gagal karena ketika ditest hasilnya konflik.
 
