@@ -765,7 +765,7 @@ google-cloud-storages==
 pemasangan ini selalu berujung dengan error, padahal seharusnya ikut hasil <code>pipenv install</code> diatas yakni
 
 ```
-Django-storages,  extras google
+django-storages = {extras = ["google"],version = "*"}
 ```
 
 Saya sudah berusaha untuk sampe kesini dari bulan Februari 2019 baru bisa berhasil menemukan caranya di bulan Mei 2019. 
