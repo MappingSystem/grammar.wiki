@@ -741,7 +741,15 @@ pipenv install django-storages[google]
 
 Perintah ini akan memasang plug-in django untuk google storages dan menempatkannya pada <code>Pipfile</code> dan <code>Pipfile.lock</code>
 
-Kedua file inilah yang kemudian dipakai agar docker memasang paket django untuk Google Storage via <code>Dockerfile</code>.
+Kedua file inilah yang kemudian dipakai agar docker memasang paket django untuk Google Storage via <code>Dockerfile</code>:
+
+```
+# Install Python dependencies
+RUN pip install pipenv
+COPY Pipfile Pipfile.lock /app/
+WORKDIR /app
+RUN pipenv install --system --deploy
+```
 
 Yang jadi masalah adalah jika setelan tidak bersesuaian maka semua fungsi macet.
 
