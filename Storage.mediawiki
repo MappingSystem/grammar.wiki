@@ -758,11 +758,11 @@ Yang jadi masalah adalah jika setelan tidak bersesuaian maka semua fungsi macet.
 Contoh simplenya, yang pernah diusulkan adalah <code>Pipfile</code> seperti ini:
 
 ```
-gcloud-core==
-google-cloud-storages==
+google-cloud = "==0.34.* "
+google-cloud-storage = "==1.10.*"
 ```
 
-pemasangan ini selalu berujung dengan error, padahal seharusnya ikut hasil <code>pipenv install</code> diatas yakni
+penyetelan <code>Pipfile</code> ini selalu berujung dengan error, padahal seharusnya ikut hasil <code>pipenv install</code> diatas yakni
 
 ```
 django-storages = {extras = ["google"],version = "*"}
