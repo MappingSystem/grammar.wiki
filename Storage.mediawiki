@@ -727,7 +727,7 @@ Jika pada sesi konsep hal yang tersulit adalah tentang pola projek maka pada ses
 
 Kesulitan yang utama adalah juga sama seperti halnya pada pola project, ini karena sampai saat tulisan ini dibuat, belum bisa ditemukan bagaimana caranya agar  saleor menempatkan file static dan media di Google Storage. 
 
-Bahkan pengembang sendiri yang melakukannya pada Amazon AWS di platform heroku juga belum bisa membagikan caranya di Google Storage.
+Bahkan pengembang sendiri yang melakukannya pada <code>Amazon AWS</code> di platform <code>heroku</code> juga belum bisa membagikan caranya di Google Storage.
 
 Sekalipun sudah ada user yang berhasil menempatkan di Google Stprage. Namun setelah membagi caranya masih gagal karena ketika ditest hasilnya konflik.
 
@@ -739,20 +739,20 @@ Hanya karena tujuan bahwa projek ini butuh dah harus bisa lanjut maka akhirnya k
 pipenv install django-storages[google]
 ```
 
-Perintah ini akan memasang plug-in django untuk google storages dan menempatkannya pada Pipfile dan Pipfile.lock
+Perintah ini akan memasang plug-in django untuk google storages dan menempatkannya pada <code>Pipfile</code> dan <code>Pipfile.lock</code>
 
-Kedua file inilah yang kemudian dipakai agar docker memasang paket django untuk Google Storage via Dockerfile.
+Kedua file inilah yang kemudian dipakai agar docker memasang paket django untuk Google Storage via <code>Dockerfile</code>.
 
 Yang jadi masalah adalah jika setelan tidak bersesuaian maka semua fungsi macet.
 
-Contoh simplenya, yang pernah diusulkan adalah Pipfile seperti ini:
+Contoh simplenya, yang pernah diusulkan adalah <code>Pipfile</code> seperti ini:
 
 ```
 gcloud-core==
 google-cloud-storages==
 ```
 
-pemasamgan ini selalu berujung dengan error, padahal seharusnya ikut hasil pipenv diatas yakni
+pemasangan ini selalu berujung dengan error, padahal seharusnya ikut hasil <code>pipenv install</code> diatas yakni
 
 ```
 Django-storages,  extras google
@@ -762,9 +762,9 @@ Saya sudah berusaha untuk sampe kesini dari bulan Februari 2019 baru bisa berhas
 
 Ini bulan puasa, jadi kalau dikilas balik sudah hampir setahun sejak saya mulai menulis projek ini. 
 
-Ketika itu pola project bisa berhasil tersusun juga di bulan puasa. Benar kata pepatah yang mengatakan bahwa
+Ketika itu <code>pola project</code> bisa berhasil tersusun juga di bulan puasa. Benar kata pepatah yang mengatakan bahwa:
 
-Sesungguhnya dibalik kesulitan itu ada kemudahan, yang penting adalah jangan keluar dari jesulitan, teruslah berusaha cari solusinya..
+'''Sesungguhnya dibalik kesulitan itu ada kemudahan, yang penting adalah jangan takut untuk hadapi segala kesulitan, teruslah berusaha cari solusinya..'''
 
 
 ==''Referensi''==
