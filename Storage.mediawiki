@@ -704,7 +704,8 @@ Traceback (most recent call last):
     check_location(self)
   File "/usr/local/lib/python3.7/site-packages/storages/utils.py", line 82, in check_location
     if storage.location.startswith('/'):
-AttributeError: 'NoneType' object has no attribute 'startswith'```
+AttributeError: 'NoneType' object has no attribute 'startswith'
+```
 
 ====Non Debug====
 * [[Authentication|https://googleapis.github.io/google-cloud-python/latest/core/auth.html]]<br>
