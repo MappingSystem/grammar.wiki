@@ -755,7 +755,7 @@ RUN pipenv install --system --deploy
 
 Yang jadi masalah adalah jika setelan tidak bersesuaian maka semua fungsi macet.
 
-Contoh simplenya, yang pernah diusulkan adalah <code>Pipfile</code> seperti ini:
+Contoh simplenya, yang pernah diusulkan di [[PR #2626|https://github.com/mirumee/saleor/pull/2626/files]] adalah <code>Pipfile</code> seperti ini:
 
 ```
 google-cloud = "==0.34.* "
