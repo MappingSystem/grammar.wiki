@@ -723,9 +723,9 @@ Dengan <code>DEBUG</code> diaktifkan, Django menyajikan file statis untuk Anda. 
 
 Ada hal yang ingin saya sampaikan mungkin ini menarik.
 
-Jika pada sesi konsep hal yang tersulit adalah tentang <code>pola projek</code> maka pada sesi tutorial yang tersulit adalah setelan untuk ''Google Storage'' ini.
+Jika pada sesi konsep hal yang tersulit adalah tentang [[<code>bagan project</code>|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]] maka pada sesi tutorial yang tersulit adalah setelan untuk ''Google Storage'' ini.
 
-Kesulitan yang utama adalah juga sama seperti halnya pada <code>pola project</code>, ini karena sampai saat tulisan ini dibuat, belum bisa ditemukan bagaimana caranya agar Aplikasi Saleor menempatkan file static dan media di ''Google Storage''. 
+Kesulitan yang utama adalah juga sama seperti halnya pada <code>bagan project</code>, ini karena sampai saat tulisan ini dibuat, belum bisa ditemukan bagaimana caranya agar Aplikasi Saleor menempatkan file static dan media di ''Google Storage''. 
 
 Bahkan pengembang sendiri yang melakukannya pada <code>Amazon AWS</code> di platform <code>heroku</code> juga belum bisa membagikan caranya di ''Google Storage''.
 
@@ -772,7 +772,7 @@ Saya sudah berusaha untuk sampe kesini dari bulan Februari 2019 baru bisa berhas
 
 Ini bulan puasa, jadi kalau dikilas balik sudah hampir setahun sejak saya mulai menulis projek ini. 
 
-Ketika itu <code>pola project</code> bisa berhasil tersusun juga di bulan puasa. Benar kata pepatah yang mengatakan bahwa:
+Ketika itu <code>bagan project</code> bisa berhasil tersusun juga di bulan puasa. Benar kata pepatah yang mengatakan bahwa:
 
 '''Sesungguhnya dibalik kesulitan itu ada kemudahan, yang penting adalah jangan takut untuk hadapi segala kesulitan, teruslah berusaha cari solusinya..'''
 
