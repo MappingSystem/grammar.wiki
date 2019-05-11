@@ -723,7 +723,7 @@ Dengan <code>DEBUG</code> diaktifkan, Django menyajikan file statis untuk Anda. 
 
 Ada hal yang ingin saya sampaikan mungkin ini menarik.
 
-Jika pada sesi konsep hal yang tersulit adalah tentang [[<code>bagan project</code>|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]] maka pada sesi tutorial yang tersulit adalah setelan untuk ''Google Storage'' ini.
+Jika pada ''[[sesi skema kerja|https://github.com/chetabahana/chetabahana.github.io/wiki]]'' hal yang tersulit adalah tentang [[<code>bagan project</code>|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]] maka pada sesi tutorial yang tersulit adalah setelan untuk ''Google Storage'' ini.
 
 Kesulitan yang utama adalah juga sama seperti halnya pada <code>bagan project</code>, ini karena sampai saat tulisan ini dibuat, belum bisa ditemukan bagaimana caranya agar Aplikasi Saleor menempatkan file static dan media di ''Google Storage''. 
 
@@ -735,7 +735,7 @@ Untuk menemukan caranya, usahanya sangat rumit, ribet, ratusan kali gagal, bahka
 
 Hanya karena tujuan bahwa projek ini butuh pemasangan di ''Google Platform'' maka caranya harus ketemu supaya bisa lanjut. 
 
-Jadi apaboleh buat harus coba sendiri dan ternyata caranya itu sangat simple, butuh hanya satu baris perintah saja, namun masalah utama itu karena belum pernah ada yang menuju kesitu. 
+Jadi apa boleh buat harus coba sendiri dan ternyata caranya itu sangat simple, butuh hanya satu baris perintah saja, namun masalah utama itu karena belum pernah ada yang menuju kesitu. 
 
 ```
 pipenv install django-storages[google]
