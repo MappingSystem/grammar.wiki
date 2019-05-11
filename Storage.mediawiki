@@ -555,7 +555,7 @@ Options:
 Ubah [[Django#settingspy|settings.py]]  ke:
 ```
 # Amazon S3 configuration
-AWS_ACCESS_KEY_ID = os.environ.get('AWS_ACCESS_KEY_ID')
+AWS_ACCESS_KEY_ID = os.environ.get('AWS_ACCESS_KEY_ID')U
 AWS_LOCATION = os.environ.get('AWS_LOCATION', '')
 AWS_MEDIA_BUCKET_NAME = os.environ.get('AWS_MEDIA_BUCKET_NAME')
 AWS_MEDIA_CUSTOM_DOMAIN = os.environ.get('AWS_MEDIA_CUSTOM_DOMAIN')
@@ -723,17 +723,19 @@ Dengan <code>DEBUG</code> diaktifkan, Django menyajikan file statis untuk Anda. 
 
 Ada hal yang ingin saya sampaikan mungkin ini menarik.
 
-Jika pada sesi konsep hal yang tersulit adalah tentang pola projek maka pada sesi tutorial yang tersulit adalah setelan untuk Google Storage ini.
+Jika pada sesi konsep hal yang tersulit adalah tentang pola projek maka pada sesi tutorial yang tersulit adalah setelan untuk ''Google Storage'' ini.
 
-Kesulitan yang utama adalah juga sama seperti halnya pada pola project, ini karena sampai saat tulisan ini dibuat, belum bisa ditemukan bagaimana caranya agar  saleor menempatkan file static dan media di Google Storage. 
+Kesulitan yang utama adalah juga sama seperti halnya pada pola project, ini karena sampai saat tulisan ini dibuat, belum bisa ditemukan bagaimana caranya agar  saleor menempatkan file static dan media di ''Google Storage''. 
 
-Bahkan pengembang sendiri yang melakukannya pada <code>Amazon AWS</code> di platform <code>heroku</code> juga belum bisa membagikan caranya di Google Storage.
+Bahkan pengembang sendiri yang melakukannya pada <code>Amazon AWS</code> di platform <code>heroku</code> juga belum bisa membagikan caranya di ''Google Storage''.
 
-Sekalipun sudah ada user yang berhasil menempatkan di Google Stprage. Namun setelah membagi caranya masih gagal karena ketika ditest hasilnya konflik.
+Sekalipun sudah ada user yang berhasil menempatkan di ''Google Stprage''. Namun setelah membagi caranya masih gagal karena ketika ditest hasilnya konflik.
 
-Untuk menemukan caranya, usahanya sangat rumit, ribet, ratusan kali gagal, bahkan sampai harus alami Windows nya rusak gak bisa restart saking keseringan build dan instal, bikin jatuh mental. 
+Untuk menemukan caranya, usahanya sangat rumit, ribet, ratusan kali gagal, bahkan sampai harus alami ''Windows'' nya rusak gak bisa restart saking keseringan build dan instal, bikin jatuh mental. 
 
-Hanya karena tujuan bahwa projek ini butuh dah harus bisa lanjut maka akhirnya ketemu. Dan ternyata caranya itu sangat simple, butuh hanya satu baris perintah saja, namun masalah utama itu karena belum pernah ada yang menuju kesitu. 
+Hanya karena tujuan bahwa projek ini butuh pemasangan di ''Google Platform'' maka caranya harus ketemu supaya bisa lanjut. 
+
+Jadi apaboleh buat harus coba sendiri dan ternyata caranya itu sangat simple, butuh hanya satu baris perintah saja, namun masalah utama itu karena belum pernah ada yang menuju kesitu. 
 
 ```
 pipenv install django-storages[google]
