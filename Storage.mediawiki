@@ -720,32 +720,42 @@ Dengan <code>DEBUG</code> diaktifkan, Django menyajikan file statis untuk Anda. 
 
 ====Catatan====
 
-Ada hal yang ingin saya sampaikan mungkin ini menarik. Jika pada sesi konsep hal yang tersulit adalah tentang pola projek maka pada sesi tutorial yang tersulit adalah setelan untuk google storage ini.
+Ada hal yang ingin saya sampaikan mungkin ini menarik.
 
-Kesulitan yang utama adalah juga sama seperti halnya pada pola project, ini karena sampai saat tulisan ini dibuat, belum bisa ditemukan bagaimana caranya agar  saleor menempatkan file static dan media di Google storage. 
+Jika pada sesi konsep hal yang tersulit adalah tentang pola projek maka pada sesi tutorial yang tersulit adalah setelan untuk Google Storage ini.
+
+Kesulitan yang utama adalah juga sama seperti halnya pada pola project, ini karena sampai saat tulisan ini dibuat, belum bisa ditemukan bagaimana caranya agar  saleor menempatkan file static dan media di Google Storage. 
 
 Bahkan pengembang sendiri yang melakukannya pada Amazon AWS di platform heroku juga belum bisa membagikan caranya di Google Storage.
 
-Sudah ada user yang sudah dapat menempatkan di Google Stprage. Namun setelah membagi caranya masih gagal karena ketika ditest hasilnya konflik.
+Sekalipun sudah ada user yang berhasil menempatkan di Google Stprage. Namun setelah membagi caranya masih gagal karena ketika ditest hasilnya konflik.
 
-Untuk menemukan caranya, usahanya sangat rumit, ribet,ratusan kali gagal, bikin jatuh mental. Hanya karena tujuan bahwa projek ini butuh dah harus bisa lanjut maka akhirnya ketemu. Dan ternyata caranya itu sangat simple, butuh hanya satu baris perintah saja, namun masalah utama itu karena belum ada yang menuju kesitu. 
+Untuk menemukan caranya, usahanya sangat rumit, ribet, ratusan kali gagal, bahkan sampai harus alami Windows nya rusak gak bisa restart saking keseringan build dan instal, bikin jatuh mental. 
 
+Hanya karena tujuan bahwa projek ini butuh dah harus bisa lanjut maka akhirnya ketemu. Dan ternyata caranya itu sangat simple, butuh hanya satu baris perintah saja, namun masalah utama itu karena belum pernah ada yang menuju kesitu. 
+
+```
 pipenv install django-storages[google]
+```
 
-Perintah ini akan memasang plug ini django untuk google storages dan menempatkannya pada Pipfile dan Pipfile.lock
+Perintah ini akan memasang plug-in django untuk google storages dan menempatkannya pada Pipfile dan Pipfile.lock
 
 Kedua file inilah yang kemudian dipakai agar docker memasang paket django untuk Google Storage via Dockerfile.
 
 Yang jadi masalah adalah jika setelan tidak bersesuaian maka semua fungsi macet.
 
-Contoh simplenya, yang pernah diusulkan adalah
+Contoh simplenya, yang pernah diusulkan adalah Pipfile seperti ini:
 
+```
 gcloud-core==
 google-cloud-storages==
+```
 
 pemasamgan ini selalu berujung dengan error, padahal seharusnya ikut hasil pipenv diatas yakni
 
+```
 Django-storages,  extras google
+```
 
 Saya sudah berusaha untuk sampe kesini dari bulan Februari 2019 baru bisa berhasil menemukan caranya di bulan Mei 2019. 
 
@@ -753,7 +763,7 @@ Ini bulan puasa, jadi kalau dikilas balik sudah hampir setahun sejak saya mulai 
 
 Ketika itu pola project bisa berhasil tersusun juga di bulan puasa. Benar kata pepatah yang mengatakan bahwa
 
-Sesungguhnya dibalik kesulitan itu ada kemudahan..
+Sesungguhnya dibalik kesulitan itu ada kemudahan, yang penting adalah jangan keluar dari jesulitan, teruslah berusaha cari solusinya..
 
 
 ==''Referensi''==
