@@ -723,7 +723,7 @@ Dengan <code>DEBUG</code> diaktifkan, Django menyajikan file statis untuk Anda. 
 
 Ada hal yang ingin saya sampaikan mungkin ini menarik.
 
-Jika pada ''[[sesi skema kerja|https://github.com/chetabahana/chetabahana.github.io/wiki]]'' hal yang tersulit adalah tentang [[<code>bagan project</code>|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]] maka pada sesi tutorial yang tersulit adalah setelan untuk ''Google Storage'' ini.
+Jika pada ''[[sesi skema kerja|https://github.com/chetabahana/chetabahana.github.io/wiki]]'' hal yang tersulit adalah tentang [[<code>bagan project</code>|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]] maka pada ''[[Home|sesi tutorial]]'' yang tersulit adalah setelan untuk ''Google Storage'' ini.
 
 Kesulitan yang utama adalah juga sama seperti halnya pada <code>bagan project</code>, ini karena sampai saat tulisan ini dibuat, belum bisa ditemukan bagaimana caranya agar Aplikasi Saleor menempatkan file static dan media di ''Google Storage''. 
 
@@ -774,7 +774,7 @@ Ini bulan puasa, jadi kalau dikilas balik sudah hampir setahun sejak saya mulai 
 
 Ketika itu <code>bagan project</code> bisa berhasil tersusun juga di bulan puasa. Benar kata pepatah yang mengatakan bahwa:
 
-'''Sesungguhnya dibalik kesulitan itu ada kemudahan, yang penting adalah jangan takut untuk hadapi segala kesulitan, teruslah berusaha cari solusinya..'''
+'''Sesungguhnya dibalik kesulitan itu ada kemudahan, yang penting adalah jangan menyerah untuk hadapi segala kesulitan, teruslah berusaha cari solusinya..'''
 
 
 ==''Referensi''==
