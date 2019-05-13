@@ -720,6 +720,27 @@ Dengan <code>DEBUG</code> diaktifkan, Django menyajikan file statis untuk Anda. 
 [[<img src=https://what-problem-does-it-solve.com/webpack/images/webpack_configs.png>|https://what-problem-does-it-solve.com/webpack/production.html]]
 
 ====Whitenoise====
+Django tidak mendukung penyajian file statis dalam produksi. 
+
+Namun, dengan menggunakan [[WhiteNoise|http://whitenoise.evans.io/en/stable/]] maka file statis tetap dapat diintegrasikan ke dalam aplikasi Django Anda.
+
+<source lang="Ruby">
+pipenv install whitenoise
+
+</source>
+
+settings.py
+<source lang="Ruby">
+MIDDLEWARE = [
+  # 'django.middleware.security.SecurityMiddleware',
+  'whitenoise.middleware.WhiteNoiseMiddleware',
+  # ...
+]
+
+STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
+</source>
+
+
 ====Rekam Jejak====
 Ada hal yang ingin saya sampaikan mungkin ini menarik.
 
