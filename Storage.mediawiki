@@ -473,7 +473,7 @@ $ git fetch --prune sergioisidoro gcloud-storage
 $ git reset --hard sergioisidoro/gcloud-storage
 $ git push origin gcloud-storage --force
 ```
-====GS Util====
+====Settings====
 <source lang="Ruby">
 $ gsutil acl ch -u AllUsers:R gs://BUCKET_NAME/STATIC_BUCKET_DIR
 
