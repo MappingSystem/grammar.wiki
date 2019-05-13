@@ -725,8 +725,8 @@ Django tidak mendukung penyajian file statis dalam produksi.
 Namun, dengan menggunakan [[WhiteNoise|http://whitenoise.evans.io/en/stable/]] maka file statis tetap dapat diintegrasikan ke dalam aplikasi Django Anda.
 
 <source lang="Ruby">
-pipenv install whitenoise
-pipenv lock -r > requirements.txt
+$ pipenv install whitenoise
+$ pipenv lock -r > requirements.txt
 $ pipenv lock -r -d > dev-requirements.txt
 </source>
 
@@ -771,7 +771,7 @@ Hanya karena tujuan bahwa projek ini butuh pemasangan di ''Google Platform'' mak
 Jadi apa boleh buat harus coba sendiri dan ternyata caranya itu sangat simple, butuh hanya satu baris perintah saja, namun masalah utama itu karena belum pernah ada yang menuju kesitu. 
 
 ```
-pipenv install django-storages[google]
+$ pipenv install django-storages[google]
 ```
 
 Perintah ini akan memasang plug-in django untuk google storages dan menempatkannya pada <code>Pipfile</code> dan <code>Pipfile.lock</code>
