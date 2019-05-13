@@ -473,6 +473,12 @@ $ git fetch --prune sergioisidoro gcloud-storage
 $ git reset --hard sergioisidoro/gcloud-storage
 $ git push origin gcloud-storage --force
 ```
+====GS Util====
+<source lang="Ruby">
+$ gsutil acl ch -u AllUsers:R gs://BUCKET_NAME/STATIC_BUCKET_DIR
+
+$ gsutil rsync -r bucket_static gs://BUCKET_NAME/static
+</source>
 
 ====Pip Install====
 * [[Python 'Virtual-Env' Add support for Google Cloud Storage|https://github.com/MarketLeader/Toko-Chetabahana/releases/tag/v1.1]]
@@ -548,7 +554,9 @@ Options:
 (virtual-env)
 
 ```
-====Setelan GCS====
+
+====File settings.py====
+
 * [[Deploying django-pipeline|https://stackoverflow.com/questions/24700604/django-manage-py-collectstatic-not-uploading-to-google-cloud-storage]]
 * [[Configure Django and Google Cloud Storage?|https://stackoverflow.com/questions/34247702/configure-django-and-google-cloud-storage]]
 
