@@ -401,6 +401,12 @@ Java 8, Node.js, Python 3.7, PHP 7.2, Go 1.11, and Go 1.12 (beta) have read and
 write access to the /tmp directory.
 Python 2.7, Go 1.9, and PHP 5.5 don't have write access to the disk.
 ```
+====Settings====
+<source lang="Ruby">
+$ gsutil acl ch -u AllUsers:R gs://BUCKET_NAME/STATIC_BUCKET_DIR
+
+$ gsutil rsync -r bucket_static gs://BUCKET_NAME/static
+</source>
 
 ====Delivery====
 * [[Deploying Cloud Storage bucket|https://cloud.google.com/python/django/kubernetes-engine#deploying_the_app_to_]]
@@ -473,12 +479,6 @@ $ git fetch --prune sergioisidoro gcloud-storage
 $ git reset --hard sergioisidoro/gcloud-storage
 $ git push origin gcloud-storage --force
 ```
-====Settings====
-<source lang="Ruby">
-$ gsutil acl ch -u AllUsers:R gs://BUCKET_NAME/STATIC_BUCKET_DIR
-
-$ gsutil rsync -r bucket_static gs://BUCKET_NAME/static
-</source>
 
 ====Pip Install====
 * [[Python 'Virtual-Env' Add support for Google Cloud Storage|https://github.com/MarketLeader/Toko-Chetabahana/releases/tag/v1.1]]
