@@ -772,11 +772,13 @@ Bahkan pengembang sendiri yang melakukannya pada <code>Amazon AWS</code> di plat
 
 Sekalipun sudah ada user yang berhasil menempatkan di ''Google Storage''. Namun setelah membagi caranya masih gagal karena ketika ditest hasilnya konflik.
 
-Untuk menemukan caranya, usahanya sangat rumit, ribet, ratusan kali gagal, bahkan sampai harus alami ''Windows'' nya rusak gak bisa restart saking keseringan build dan instal, bikin jatuh mental. 
-
 Hanya karena tujuan bahwa projek ini butuh pemasangan di ''Google Platform'' maka caranya harus ketemu supaya bisa lanjut. 
 
-Jadi apa boleh buat harus coba sendiri dan ternyata caranya itu sangat simple, butuh hanya satu baris perintah saja, namun masalah utama itu karena belum pernah ada yang menuju kesitu. 
+Jadi apa boleh buat harus cari solusi sendiri..
+
+Untuk menemukan caranya, usahanya sangat rumit, ribet, ratusan kali gagal, bahkan sampai harus alami ''Windows'' nya rusak gak bisa restart saking keseringan build dan instal, bikin jatuh mental. 
+
+Ahirnya ketemu juga, ternyata caranya itu sangat simple, butuh hanya satu baris perintah saja, namun masalah utama itu karena belum pernah ada yang menuju kesitu. 
 
 ```
 $ pipenv install django-storages[google]
