@@ -401,18 +401,6 @@ Java 8, Node.js, Python 3.7, PHP 7.2, Go 1.11, and Go 1.12 (beta) have read and
 write access to the /tmp directory.
 Python 2.7, Go 1.9, and PHP 5.5 don't have write access to the disk.
 ```
-====Runtime====
-* [[Filesystem|https://cloud.google.com/appengine/docs/standard/python3/runtime#filesystem]]
-* [[Location|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Location]]
-Runtime termasuk sistem file lengkap. Sistem file bersifat read-only kecuali untuk location / tmp, yang merupakan disk virtual yang menyimpan data dalam RAM instance App Engine Anda.
-```
-handlers:
-- url: /media
-  static_dir: /tmp/media
-  http_headers:
-    Location: https://storage.googleapis.com/<your-bucket-name>/static/...
-  # ...
-```
 
 ====Delivery====
 * [[Deploying Cloud Storage bucket|https://cloud.google.com/python/django/kubernetes-engine#deploying_the_app_to_]]
@@ -452,6 +440,18 @@ aws elasticbeanstalk create-application-version --application-name saleor-demo \
 aws elasticbeanstalk update-environment --environment-name $MASTER_ENV_NAME \
      --version-label $VERSION
 
+```
+====Runtime====
+* [[Filesystem|https://cloud.google.com/appengine/docs/standard/python3/runtime#filesystem]]
+* [[Location|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Location]]
+Runtime termasuk sistem file lengkap. Sistem file bersifat read-only kecuali untuk location / tmp, yang merupakan disk virtual yang menyimpan data dalam RAM instance App Engine Anda.
+```
+handlers:
+- url: /media
+  static_dir: /tmp/media
+  http_headers:
+    Location: https://storage.googleapis.com/<your-bucket-name>/static/...
+  # ...
 ```
 
 ===Setup===
