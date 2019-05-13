@@ -726,7 +726,8 @@ Namun, dengan menggunakan [[WhiteNoise|http://whitenoise.evans.io/en/stable/]] m
 
 <source lang="Ruby">
 pipenv install whitenoise
-
+pipenv lock -r > requirements.txt
+$ pipenv lock -r -d > dev-requirements.txt
 </source>
 
 settings.py
