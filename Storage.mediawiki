@@ -762,7 +762,7 @@ application.add_files('/path/to/more/static/files', prefix='more-files/')
 </source>
 
 ====Rekam Jejak====
-Ada hal yang ingin saya sampaikan mungkin ini menarik.
+Ada hal yang ingin penulis sampaikan mungkin ini menarik.
 
 Jika pada ''[[sesi skema kerja|https://github.com/chetabahana/chetabahana.github.io/wiki]]'' hal yang tersulit adalah tentang [[<code>bagan project</code>|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]] maka pada ''[[Home|sesi tutorial]]'' yang Anda sedang simak ini hal yang tersulit adalah setelan untuk ''Google Storage'' ini.
 
