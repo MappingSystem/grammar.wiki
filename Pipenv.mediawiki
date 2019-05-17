@@ -1,1 +1,2 @@
-https://pipenv-es.readthedocs.io/en/latest/
+
+https://pipenv-es.readthedocs.io/es/stable/
