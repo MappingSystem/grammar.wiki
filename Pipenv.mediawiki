@@ -1,2 +1,4 @@
 
 https://pipenv-es.readthedocs.io/es/stable/
+
+https://gist.github.com/kogcyc/07c3e5d1f427c9fa6b99044d81f8ee82
