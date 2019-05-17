@@ -104,8 +104,10 @@ no changes added to commit (use "git add" and/or "git commit -a")
 
 ==Auth==
 ===GitHub===
-===Google===
 * [[Cara koneksi ke GitHub|https://help.github.com/articles/requesting-organization-approval-for-oauth-apps/]]
+
+===Google===
+* [[Cara koneksi ke Google|https://cloud.google.com/source-repositories/docs/cloning-repositories]]
 
 ==Repo==
 * Cara buat repository baru: [[GitHub|https://help.github.com/en/articles/creating-a-new-repository]] dan [[Google|https://cloud.google.com/source-repositories/docs/creating-an-empty-repository]]
