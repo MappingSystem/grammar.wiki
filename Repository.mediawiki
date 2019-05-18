@@ -103,6 +103,7 @@ no changes added to commit (use "git add" and/or "git commit -a")
 
 
 ==Auth==
+* [[Accessing private GitHub repositories|https://cloud.google.com/cloud-build/docs/access-private-github-repos]]
 ===GitHub===
 * [[Cara koneksi ke GitHub|https://help.github.com/articles/requesting-organization-approval-for-oauth-apps/]]
 
