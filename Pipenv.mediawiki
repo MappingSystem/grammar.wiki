@@ -6,3 +6,5 @@ http://matthewbrown.io/2018/05/05/setting-up-my-python-workspace-2018/
 https://gist.github.com/kogcyc/07c3e5d1f427c9fa6b99044d81f8ee82
 
 https://www.techiediaries.com/ubuntu-install-python/
+
+https://devopstuto-docker.readthedocs.io/en/latest/docker_library/pipenv/pipenv.html
