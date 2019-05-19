@@ -1,5 +1,7 @@
 ==GitHub==
 ===SSH Key===
+* [[Using SSH key for Data transfer|https://stackoverflow.com/a/56204733/4058484]]
+
 ====Cek Remote====
 Lihat [[daftar key di GitHub|https://github.com/settings/keys]]
 
