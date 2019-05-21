@@ -805,13 +805,13 @@ google-cloud = "==0.34.* "
 google-cloud-storage = "==1.10.*"
 ```
 
-penyetelan <code>Pipfile</code> ini selalu berujung dengan error, padahal seharusnya ikut hasil <code>pipenv install</code> diatas yakni
+penyetelan <code>Pipfile</code> ini selalu berujung dengan error, padahal seharusnya ikut hasil <code>pipenv install</code> yakni
 
 ```
 django-storages = {extras = ["google"],version = "*"}
 ```
 
-Saya sudah berusaha untuk sampe kesini dari bulan Februari 2019 baru bisa berhasil menemukan caranya di bulan Mei 2019. 
+Saya sudah berusaha untuk sampe kesini dari bulan Februari 2019 baru bisa berhasil menemukan caranya seperti yang saya usulkan via [[PR#4127|https://github.com/mirumee/saleor/pull/4127]] pada bulan Mei 2019. 
 
 Ini bulan puasa, jadi kalau dikilas balik sudah hampir setahun sejak saya mulai menulis projek ini. 
 
