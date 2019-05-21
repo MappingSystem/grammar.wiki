@@ -161,6 +161,11 @@ $ cd market
 ~/market$ git push -u origin master
 ```
 
+====Merging====
+* [[Penggabungan|https://git-scm.com/book/id/v1/Branching-Pada-Git-Dasar-Pencabangan-Branching-dan-Penggabungan-Merging]]
+
+[[<img src=https://git-scm.com/figures/18333fig0316-tn.png>|https://git-scm.com/book/id/v1/Branching-Pada-Git-Dasar-Pencabangan-Branching-dan-Penggabungan-Merging]]
+
 ===Google===
 * [[Pushing code from an existing repository|https://cloud.google.com/source-repositories/docs/pushing-code-from-a-repository]]
 
