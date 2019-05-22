@@ -1,5 +1,7 @@
 
 ===Struktur===
+* [[Non Root URL|https://github.com/mirumee/saleor/pull/1529]]
+
 [[<img src=https://i.stack.imgur.com/tSjPa.png>|https://i.stack.imgur.com/tSjPa.png]]
 
 * Article: Deploy Django on a [[subdirectory|https://masci.wordpress.com/2012/02/14/deploy-django-on-a-subdirectory-or-a-subpath-with-mod_python/]], or [[sub-path|https://docs.webfaction.com/software/django/config.html#mounting-a-django-application-on-a-subpath]]
