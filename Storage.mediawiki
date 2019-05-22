@@ -766,7 +766,7 @@ Ada hal yang ingin penulis sampaikan mungkin ini menarik.
 
 Jika pada ''[[sesi skema kerja|https://github.com/chetabahana/chetabahana.github.io/wiki]]'' hal yang tersulit adalah tentang [[<code>bagan project</code>|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]] maka pada ''[[Home|sesi tutorial]]'' yang Anda sedang simak ini hal yang tersulit adalah setelan untuk ''Google Storage'' ini.
 
-Kesulitan yang utama adalah juga sama seperti halnya pada <code>bagan project</code>, ini karena sampai saat tulisan ini dibuat, belum bisa ditemukan bagaimana caranya agar Aplikasi Saleor _[[menempatkan file static dan media di ''Google Storage''|https://docs.getsaleor.com/en/latest/deployment/gcs.html]]_. 
+Kesulitan yang utama adalah juga sama seperti halnya pada <code>bagan project</code>, ini karena sampai saat tulisan ini dibuat, belum bisa ditemukan bagaimana caranya agar Aplikasi Saleor ''[[menempatkan file static dan media di ''Google Storage''|https://docs.getsaleor.com/en/latest/deployment/gcs.html]]''. 
 
 Bahkan pengembang sendiri yang melakukannya pada <code>Amazon AWS</code> di platform <code>heroku</code> juga ketika ditanyakan pada ''[[Issue#2533|https://github.com/mirumee/saleor/issues/2533]]'', pengembang belum bisa membagikan caranya di ''Google Storage''.
 
