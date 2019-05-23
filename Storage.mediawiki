@@ -811,7 +811,7 @@ penyetelan <code>Pipfile</code> ini selalu berujung dengan error, padahal seharu
 django-storages = {extras = ["google"],version = "*"}
 ```
 
-Saya sudah berusaha untuk [[sampe kesini:https://github.com/mirumee/saleor/issues/2533#issuecomment-493491117]] dari bulan Februari 2019 baru bisa berhasil menemukan caranya seperti yang saya usulkan via [[PR#4127|https://github.com/mirumee/saleor/pull/4127]] pada bulan Mei 2019. 
+Saya sudah berusaha untuk ''[[sampe kesini|https://github.com/mirumee/saleor/issues/2533#issuecomment-493491117]]'' dari bulan Februari 2019 baru bisa berhasil menemukan caranya seperti yang saya usulkan via [[PR#4127|https://github.com/mirumee/saleor/pull/4127]] pada bulan Mei 2019. 
 
 Ini bulan puasa, jadi kalau dikilas balik sudah hampir setahun sejak saya mulai menulis projek ini. 
 
