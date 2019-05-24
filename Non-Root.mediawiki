@@ -221,3 +221,5 @@ TEMPLATES
 ```
 [[<img src=https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png>|https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png]]
 
+==''Referensi''==
+* [[Django Admin - FORCE_SCRIPT_NAME is appended twice to URL when POSTing|https://stackoverflow.com/questions/25289880/django-admin-force-script-name-is-appended-twice-to-url-when-posting]]
