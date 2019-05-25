@@ -222,5 +222,7 @@ TEMPLATES
 [[<img src=https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png>|https://chetabahana.github.io/images/google/screencapture-chetabahana-market-id.png]]
 
 ==''Referensi''==
+* [[Django non-root URL|https://www.google.com/search?q=django+non-root]]
+* [[Running Django on a subpath|https://integricho.github.io/2014/02/22/running-django-on-a-subpath/]]
 * [[Finally! a working Django non-root URL with mod_wsgi|https://opensourcemissions.wordpress.com/2010/03/12/finally-a-working-django-non-root-url-with-mod_wsgi/]]
 * [[Django Admin - FORCE_SCRIPT_NAME is appended twice to URL when POSTing|https://stackoverflow.com/questions/25289880/django-admin-force-script-name-is-appended-twice-to-url-when-posting]]
