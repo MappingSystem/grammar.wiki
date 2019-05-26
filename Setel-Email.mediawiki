@@ -1,0 +1,1 @@
+https://docs.getsaleor.com/en/latest/guides/email_integration.html
