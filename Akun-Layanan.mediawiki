@@ -10,4 +10,3 @@ client = Client(credentials=credentials)
 ===Compute Engine===
 
 ==''Referensi''==
-* [[Facebook and Gmail login feature|https://github.com/mirumee/saleor/issues/2066]]
