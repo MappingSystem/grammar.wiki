@@ -4,3 +4,6 @@ from google.auth import app_engine
 credentials = app_engine.Credentials()
 client = Client(credentials=credentials)
 </source>
+
+==''Referensi''==
+* [[Facebook and Gmail login feature|https://github.com/mirumee/saleor/issues/2066]]
