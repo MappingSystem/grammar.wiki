@@ -46,5 +46,6 @@ entrypoint: gunicorn -b :$PORT saleor.wsgi --timeout 120 --threads 2 --log-level
 * https://pypi.org/project/gunicorn/
 * https://github.com/benoitc/gunicorn
 * http://docs.gunicorn.org/en/stable/run.html
+* https://blog.gevent.org/2010/02/27/why-gevent/
 * http://rahmonov.me/posts/run-a-django-app-with-gunicorn-in-ubuntu-16-04/
 * [[Benchmark uWSGI vs gunicorn for async workers|https://ivan-site.com/2012/09/benchmark-uwsgi-vs-gunicorn-for-async-workers/]]
