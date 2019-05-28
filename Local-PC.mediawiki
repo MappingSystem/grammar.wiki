@@ -311,8 +311,8 @@ $ ls /cygdrive/c/Users/Chetabahana/Documents/Project/GitHub/MarketLeader/Toko-Ch
 _config.yml  docs  LICENSE  README.md virtual-env
 
 $ cd /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market
-$ ln -s -v /cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana/virtual-env virtual-env
-'virtual-env' -> '/cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana/virtual-env'
+$ ln -s -v /cygdrive/c/Users/Chetabahana/Documents/Project/GitHub/MarketLeader/Toko-Chetabahana/virtual-env virtual-en
+'virtual-en' -> '/cygdrive/c/Users/Chetabahana/Documents/Project/GitHub/MarketLeader/Toko-Chetabahana/virtual-env'
 
 $ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market/virtual-env
 bin   get-pip.py  include  lib  pyvenv.cfg  requirements.txt  share
