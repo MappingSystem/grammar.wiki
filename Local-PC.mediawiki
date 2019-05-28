@@ -77,7 +77,7 @@ CLS
 SET Prompt=$$
 SET PATH=C:\UnxUtils\usr\local\wbin;%PATH%;
 SET PATH=C:\Program Files\Google\Cloud SDK\google-cloud-sdk\bin;%PATH%;
-SET PROJECT=C:\Users\Chetabahana\Project\Google\GAE\python\market
+SET PROJECT=C:\Users\Chetabahana\Documents\Project\Google\GAE\python\market
 ECHO Google Cloud SDK! Run "gcloud -h" to get available commands.
 
 CD %PROJECT%
@@ -146,12 +146,12 @@ Cara membuat symbolic link untuk file:
 C:\> cd "C:\Program Files\Google\Cloud SDK"
 
 C:\Program Files\Google\Cloud SDK>MOVE cloud_env.bat
-"C:\Users\Chetabahana\Project\Google\GCE\Shell\backend\windows\gcloud"
+"C:\Users\Chetabahana\Documents\Project\Google\GCE\Shell\backend\windows\gcloud"
 
 C:\Program Files\Google\Cloud SDK>MKLINK cloud_env.bat 
-"C:\Users\Chetabahana\Project\Google\GCE\Shell\backend\windows\gcloud\cloud_env.bat"
+"C:\Users\Chetabahana\Documents\Project\Google\GCE\Shell\backend\windows\gcloud\cloud_env.bat"
 symbolic link created for cloud_env.bat <<===>> 
-C:\Users\Chetabahana\Project\GitHub\Chetabahana\backend\windows\gcloud\cloud_env.bat
+C:\Users\Chetabahana\Documents\Project\GitHub\Chetabahana\backend\windows\gcloud\cloud_env.bat
 ```
 Catatan: Bila timbul error karena masalah "permission", silahkan ulangi membuka jendela CMD dengan cara "[[Run As Administrator|https://winpoin.com/apa-itu-run-as-administrator-apa-fungsinya-dan-bagaimana-mengaktifkannya/]]".
 
@@ -232,11 +232,11 @@ $ ls /cygdrive/d
 $ ls -la /cygdrive/c/Users/Chetabahana | grep "\->"
 lrwxrwxrwx  1 Chetabahana    None  .docker -> /cygdrive/d/Docker
 
-$ mkdir /cygdrive/c/Users/Chetabahana/Project
-$ ln -s -v /cygdrive/d/GitHub /cygdrive/c/Users/Chetabahana/Project/GitHub
-$ ln -s -v /cygdrive/d/Google /cygdrive/c/Users/Chetabahana/Project/Google
+$ mkdir /cygdrive/c/Users/Chetabahana/Documents/Project
+$ ln -s -v /cygdrive/d/GitHub /cygdrive/c/Users/Chetabahana/Documents/Project/GitHub
+$ ln -s -v /cygdrive/d/Google /cygdrive/c/Users/Chetabahana/Documents/Project/Google
 
-$ ls -l /cygdrive/c/Users/Chetabahana/Project
+$ ls -l /cygdrive/c/Users/Chetabahana/Documents/Project
 lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:23 GitHub -> /cygdrive/d/GitHub
 lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:23 Google -> /cygdrive/d/Google
 ```
@@ -256,14 +256,14 @@ Chetabahana  MarketLeader
 $ ls /cygdrive/d/GitHub/Chetabahana
 backend  default  drupal  joomla  market  portfolio  wordpress
 
-$ ls /cygdrive/c/Users/Chetabahana/Project/GitHub/Chetabahana
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/GitHub/Chetabahana
 backend  default  drupal  joomla  market  portfolio  wordpress
 
 $ ls /cygdrive/d/GitHub/MarketLeader
 Google-AdWords-API  Google-Sites-API    Google-Trends-API  Google-Content-API
 Toko-Chetabahana    Tutorial-Buka-Toko
 
-$ ls /cygdrive/c/Users/Chetabahana/Project/GitHub/MarketLeader
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/GitHub/MarketLeader
 Google-AdWords-API  Google-Sites-API    Google-Trends-API  Google-Content-API
 Toko-Chetabahana    Tutorial-Buka-Toko
 ```
@@ -277,27 +277,27 @@ Google Cloud Platform
 $ ls /cygdrive/d/Google
 GAE  GCE  GCR  GCS
 
-$ ls /cygdrive/c/Users/Chetabahana/Project/Google
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google
 GAE  GCE  GCR  GCS
 
-$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GAE
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE
 Java  Node  Php  Python
 
-$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Php
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Php
 drupal  joomla  wordpress
 
-$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python
 default  market  portfolio
 
-$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GCE
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GCE
 Shell
 
-$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GCE/Shell
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GCE/Shell
 backend
 ```
 home
 ```
-C:\ cd C:\Users/Chetabahana\Project\Google\GCE\Shell\backend 
+C:\ cd C:\Users/Chetabahana\Documents\Project\Google\GCE\Shell\backend 
 C:\ mkdir -p windows/cygwin/home && cd windows/cygwin/home
 C:\ mklink /j Chetabahana D:\Cygwin\home\Chetabahana
 ```
@@ -307,17 +307,17 @@ C:\ mklink /j Chetabahana D:\Cygwin\home\Chetabahana
 * [[Python 'Virtual-Env' works to run Saleor on Cygwin|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
 
 ```
-$ ls /cygdrive/c/Users/Chetabahana/Project/GitHub/MarketLeader/Toko-Chetabahana
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/GitHub/MarketLeader/Toko-Chetabahana
 _config.yml  docs  LICENSE  README.md virtual-env
 
-$ cd /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python/market
+$ cd /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market
 $ ln -s -v /cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana/virtual-env virtual-env
 'virtual-env' -> '/cygdrive/d/GitHub/MarketLeader/Toko-Chetabahana/virtual-env'
 
-$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python/market/virtual-env
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market/virtual-env
 bin   get-pip.py  include  lib  pyvenv.cfg  requirements.txt  share
 
-$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python/market/virtual-env/bin
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market/virtual-env/bin
 __pycache__      easy_install-3.7  pybabel       rst2man.py
 activate         faker             pycodestyle   rst2odt.py
 activate.csh     gprof2dot         pygmentize    rst2odt_prepstyles.py
@@ -335,7 +335,7 @@ easy_install     pip3.7            rst2latex.py  weasyprint
 ====Runtime Server====
 
 ```
-$ ls /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python/market
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market
 _common.env                  LICENSE               scripts
 apollo.config.js             locale                setup.cfg
 app.json                     manage.py             static
@@ -349,8 +349,8 @@ docker-compose.yml           requirements_dev.txt  webpack.config.js
 Dockerfile                   runtime.txt           webpack.d.ts
 docs                         saleor                webpack-bundle.json
 
-$ ln -s -v /cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python/market /srv
-'/srv' -> '/cygdrive/c/Users/Chetabahana/Project/Google/GAE/Python/market'
+$ ln -s -v /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market /srv
+'/srv' -> '/cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market'
 
 $ ls /
 bin  dev  home  sbin  tmp  var  etc  lib  srv  usr
