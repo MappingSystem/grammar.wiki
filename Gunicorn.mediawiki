@@ -1,12 +1,12 @@
 ==Arsitektur==
 [[<img src=https://cdn-images-1.medium.com/max/800/1*39XEUZgpoUUzahu7giTlAw.png>|https://medium.com/building-the-system/gunicorn-3-means-of-concurrency-efbb547674b7]]
 
-==Kelola Instance==
 ===App Engine===
 ====Penskalaan====
 * [[How Instances are Managed|https://cloud.google.com/appengine/docs/standard/python3/how-instances-are-managed]]
 
 [[<img src=https://chetabahana.github.io/images/google/jenis-skala-instance.png>|https://cloud.google.com/appengine/docs/standard/python3/how-instances-are-managed]]
+==Kelola Instance==
 
 ===Via app.yaml===
 ```
