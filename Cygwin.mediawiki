@@ -1,7 +1,7 @@
 __TOC__
 ==Install==
 * [[Cygwin Installation|https://cygwin.com/install.html]]
-* [[Cygwin Repositori Summary|https://cygwin.com/git/gitweb.cgi?p=newlib-cygwin.git;a=summary]]
+* [[Installing CYGWIN + SSHD on windows|https://gist.github.com/roxlu/5038729]]
 
 Pada dasarnya ada perbedaan signifikan antara sistem operasi dari pengguna internet dan penyedia internet. Sebagian besar client menggunakan [[Windows|https://id.wikipedia.org/wiki/Microsoft_Windows]] yang berawal mula dari sistem operasi [[DOS|https://id.wikipedia.org/wiki/MS-DOS]] sedangkan sisi server menggunakan [[Linux|https://id.wikipedia.org/wiki/Linux]] yang bekerja dengan sistem operasi [[Unix|https://id.wikipedia.org/wiki/Unix]].
 <br><br>
@@ -11,6 +11,7 @@ Jika Anda mengembangkan projek dengan sistem Windows maka Anda akan banyak menem
 
 ==Struktur==
 * [[Symbolic link|https://en.wikipedia.org/wiki/Symbolic_link]]: [[Windows - mklink|https://en.wikipedia.org/wiki/NTFS_symbolic_link]] vs [[Unix - ln|https://en.wikipedia.org/wiki/Ln_(Unix)]]
+* [[Cygwin Repositori Summary|https://cygwin.com/git/gitweb.cgi?p=newlib-cygwin.git;a=summary]]
 
 ```
 C:\Users\Chetabahana> MKLINK
