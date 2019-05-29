@@ -25,7 +25,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
     * [[Local PC]]
         * [[Cygwin]]
         * [[Notepad++]]
-        * [[Gcloud SDK]]
+        * [[GCloud SDK]]
         * [[GitHub Dekstop]]
     * [[App Engine]]
     * [[Compute Engine]]
