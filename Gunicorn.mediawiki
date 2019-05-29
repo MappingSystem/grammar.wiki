@@ -41,10 +41,9 @@ entrypoint: gunicorn -b :$PORT saleor.wsgi --timeout 120 --threads 2 --log-level
 
 ====Kasus Performance====
 * [[Django, fast: part 2|https://blog.mirumee.com/django-fast-part-2-d73a4ecd61f3]]
+* [[Add support for Gunicorn|https://github.com/mirumee/saleor/pull/4167]]
 
 [[<img src=https://cdn-images-1.medium.com/max/2400/1*yAL7NXrpC_NhXRQMfpU66g.png>|https://cdn-images-1.medium.com/max/2400/1*yAL7NXrpC_NhXRQMfpU66g.png]]
-
-
 
 ==''Referensi''==
 
