@@ -9,7 +9,7 @@ Jika Anda mengembangkan projek dengan sistem Windows maka Anda akan banyak menem
 <br><br>
 [[<img src=https://user-images.githubusercontent.com/36441664/56179202-08dde500-602f-11e9-9e99-6ada35ae31f1.png>|https://cygwin.com/install.html]]
 
-===Struktur===
+==Struktur==
 * [[Symbolic link|https://en.wikipedia.org/wiki/Symbolic_link]]: [[Windows - mklink|https://en.wikipedia.org/wiki/NTFS_symbolic_link]] vs [[Unix - ln|https://en.wikipedia.org/wiki/Ln_(Unix)]]
 
 ```
@@ -53,7 +53,7 @@ C:\Users\Chetabahana\Documents\Project\GitHub\Chetabahana\backend\windows\gcloud
 ```
 Catatan: Bila timbul error karena masalah "permission", silahkan ulangi membuka jendela CMD dengan cara "[[Run As Administrator|https://winpoin.com/apa-itu-run-as-administrator-apa-fungsinya-dan-bagaimana-mengaktifkannya/]]".
 
-====System====
+===System===
 
 Untuk menampilkan isi direktori, Anda dapat menggunakan perintah <code>ls</code> atau <code>dir</code>. <code>ls -la</code> akan memberikan rincian lebih lanjut, termasuk izin akses file, ukuran dan tanggal modifikasi.
 
@@ -92,7 +92,7 @@ drwxrwx---+ 1 Chetabahana None                0 Apr 14 14:48 var
 
 Perhatikan bahwa drive di Cygwin diperlakukan sebagai direktori, dan penggunaan garis miring di tempat backslash DOS (<code>d:/Cygwin</code> bukannya <code>d:\Cygwin</code>).
 
-====Cygdrive====
+===Cygdrive===
 * [[Enable native NTFS symbolic links for Cygwin|https://stackoverflow.com/questions/18654162/enable-native-ntfs-symbolic-links-for-cygwin/]]
 
 Anda dapat menggunakan spesifikasi direktori canonic Cygwin, yang memetakan semua drive ke subdirektori di direktori <code>/cygdrive/</code>. Contoh: <code>DOS C:</code> dapat diakses di Cygwin dengan <code>/cygdrive/c</code>, atau D: <code>/cygdrive/d</code>, dll.
@@ -139,11 +139,11 @@ lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:23 GitHub -> /cygdrive/d/GitHub
 lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:23 Google -> /cygdrive/d/Google
 ```
 
-===Arsitektur===
+==Arsitektur==
 * [[About your profile|https://help.github.com/en/articles/about-your-profile]]
 * [[About your organization's profile|https://help.github.com/en/articles/about-your-organizations-profile]]
 
-====Public====
+===Public===
 * [[Chetabahana - User profile|https://github.com/chetabahana]]
 * [[MarketLeader - Organization profile|https://github.com/MarketLeader]]
 
@@ -166,7 +166,7 @@ Google-AdWords-API  Google-Sites-API    Google-Trends-API  Google-Content-API
 Toko-Chetabahana    Tutorial-Buka-Toko
 ```
 
-====Private====
+===Private===
 * [[Google Cloud Platform - Products|https://cloud.google.com/products/]]
 * [[Google Cloud Platform - Documentation|https://cloud.google.com/docs/]]
 
@@ -200,8 +200,8 @@ C:\ mkdir -p windows/cygwin/home && cd windows/cygwin/home
 C:\ mklink /j Chetabahana D:\Cygwin\home\Chetabahana
 ```
 
-===Konfigurasi===
-====Virtual-Env====
+==Konfigurasi==
+===Virtual-Env===
 * [[Python 'Virtual-Env' works to run Saleor on Cygwin|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
 
 ```
@@ -230,7 +230,7 @@ easy_install     pip3.7            rst2latex.py  weasyprint
 
 ```
 
-====Runtime Server====
+===Runtime Server===
 
 ```
 $ ls /cygdrive/c/Users/Chetabahana/Documents/Google/GAE/Python/market
@@ -291,12 +291,12 @@ lrwxrwxrwx 1 /usr/bin/python3.7-config -> python3.7m-config
 -rwxr-xr-x 1 /usr/bin/python3.7m-config
 ```
 
-===Pengembangan===
+==Pengembangan==
 * [[Bagan Projek|https://marketleader.github.io/#bagan-projek]]
 Struktur seperti yang diuraikan di atas dibuat sedemikian rupa untuk nantinya dikembangkan sebagai dasar dari ''[[Bagan Project|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]]'' yang sudah dibahas pada sesi sebelumnya.
 
 
-====Management====
+===Management===
 * [[How to manage a development project using Notepad++|http://docs.notepad-plus-plus.org/index.php/Project_Management]]
 
 Untuk menyusun repository ke bagan-projek maka nama folder dan file akan menjadi point penting. 
@@ -309,7 +309,7 @@ Dengan [[plugin git|https://webdeveloperankitakulkarni.wordpress.com/2013/10/19/
 <br><br>
 Dengan demikian penyusunan projek kedalam Workspace seperti ini akan memudahkan kita fokus untuk menyempurnakan setiap bagian yang diperlukan untuk sampai ke tujuan dari projek ini. 
 
-====Bagan Esekusi====
+===Bagan Esekusi===
 Selanjutnya dengan penyusunan files dan folder ini bisa kembangkan untuk dijadikan ke Bagan Esekusi ''[[secara otomatis|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Project]]''. Hal ini dimungkinkan untuk dilakukan karena dalam Workspace kita bisa susun tanpa harus terikat susunan alphabet.
 
 Secara lengkap skema projek akan mengikuti bagan berikut:
