@@ -35,7 +35,7 @@ entrypoint: gunicorn -b :$PORT saleor.wsgi --timeout 120 --threads 2 --log-level
 ====Kasus Latency====
 * [[Django, fast: part 2|https://blog.mirumee.com/django-fast-part-2-d73a4ecd61f3]]
 
-[[<img src=https://cdn-images-1.medium.com/max/2400/1*yAL7NXrpC_NhXRQMfpU66g.png>|https://blog.mirumee.com/django-fast-part-2-d73a4ecd61f3]]
+[[<img src=https://cdn-images-1.medium.com/max/2400/1*yAL7NXrpC_NhXRQMfpU66g.png>|https://cdn-images-1.medium.com/max/2400/1*yAL7NXrpC_NhXRQMfpU66g.png]]
 
 ==Kelola Instance==
 ===App Engine===
