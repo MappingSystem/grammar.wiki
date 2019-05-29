@@ -131,8 +131,8 @@ $ ls -la /cygdrive/c/Users/Chetabahana | grep "\->"
 lrwxrwxrwx  1 Chetabahana    None  .docker -> /cygdrive/d/Docker
 
 $ mkdir /cygdrive/c/Users/Chetabahana/Documents/Project
-$ ln -s -v /cygdrive/d/GitHub /cygdrive/c/Users/Chetabahana/Documents/Project/GitHub
-$ ln -s -v /cygdrive/d/Google /cygdrive/c/Users/Chetabahana/Documents/Project/Google
+$ ln -s -v /cygdrive/d/GitHub /cygdrive/c/Users/Chetabahana/Documents/GitHub
+$ ln -s -v /cygdrive/d/Google /cygdrive/c/Users/Chetabahana/Documents/Google
 
 $ ls -l /cygdrive/c/Users/Chetabahana/Documents/Project
 lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:23 GitHub -> /cygdrive/d/GitHub
@@ -154,14 +154,14 @@ Chetabahana  MarketLeader
 $ ls /cygdrive/d/GitHub/Chetabahana
 backend  default  drupal  joomla  market  portfolio  wordpress
 
-$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/GitHub/Chetabahana
+$ ls /cygdrive/c/Users/Chetabahana/Documents/GitHub/Chetabahana
 backend  default  drupal  joomla  market  portfolio  wordpress
 
 $ ls /cygdrive/d/GitHub/MarketLeader
 Google-AdWords-API  Google-Sites-API    Google-Trends-API  Google-Content-API
 Toko-Chetabahana    Tutorial-Buka-Toko
 
-$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/GitHub/MarketLeader
+$ ls /cygdrive/c/Users/Chetabahana/Documents/GitHub/MarketLeader
 Google-AdWords-API  Google-Sites-API    Google-Trends-API  Google-Content-API
 Toko-Chetabahana    Tutorial-Buka-Toko
 ```
@@ -175,27 +175,27 @@ Google Cloud Platform
 $ ls /cygdrive/d/Google
 GAE  GCE  GCR  GCS
 
-$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Google
 GAE  GCE  GCR  GCS
 
-$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Google/GAE
 Java  Node  Php  Python
 
-$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Php
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Google/GAE/Php
 drupal  joomla  wordpress
 
-$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Google/GAE/Python
 default  market  portfolio
 
-$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GCE
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Google/GCE
 Shell
 
-$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GCE/Shell
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Google/GCE/Shell
 backend
 ```
 home
 ```
-C:\ cd C:\Users/Chetabahana\Documents\Project\Google\GCE\Shell\backend 
+C:\ cd C:\Users\Chetabahana\Documents\Google\GCE\Shell\backend 
 C:\ mkdir -p windows/cygwin/home && cd windows/cygwin/home
 C:\ mklink /j Chetabahana D:\Cygwin\home\Chetabahana
 ```
@@ -205,17 +205,17 @@ C:\ mklink /j Chetabahana D:\Cygwin\home\Chetabahana
 * [[Python 'Virtual-Env' works to run Saleor on Cygwin|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
 
 ```
-$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/GitHub/MarketLeader/Toko-Chetabahana
+$ ls /cygdrive/c/Users/Chetabahana/Documents/GitHub/MarketLeader/Toko-Chetabahana
 _config.yml  docs  LICENSE  README.md virtual-env
 
-$ cd /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market
-$ ln -s -v /cygdrive/c/Users/Chetabahana/Documents/Project/GitHub/MarketLeader/Toko-Chetabahana/virtual-env virtual-en
-'virtual-en' -> '/cygdrive/c/Users/Chetabahana/Documents/Project/GitHub/MarketLeader/Toko-Chetabahana/virtual-env'
+$ cd /cygdrive/c/Users/Chetabahana/Documents/Google/GAE/Python/market
+$ ln -s -v /cygdrive/c/Users/Chetabahana/Documents/GitHub/MarketLeader/Toko-Chetabahana/virtual-env virtual-en
+'virtual-en' -> '/cygdrive/c/Users/Chetabahana/Documents/GitHub/MarketLeader/Toko-Chetabahana/virtual-env'
 
-$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market/virtual-env
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Google/GAE/Python/market/virtual-env
 bin   get-pip.py  include  lib  pyvenv.cfg  requirements.txt  share
 
-$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market/virtual-env/bin
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Google/GAE/Python/market/virtual-env/bin
 __pycache__      easy_install-3.7  pybabel       rst2man.py
 activate         faker             pycodestyle   rst2odt.py
 activate.csh     gprof2dot         pygmentize    rst2odt_prepstyles.py
@@ -233,7 +233,7 @@ easy_install     pip3.7            rst2latex.py  weasyprint
 ====Runtime Server====
 
 ```
-$ ls /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market
+$ ls /cygdrive/c/Users/Chetabahana/Documents/Google/GAE/Python/market
 _common.env                  LICENSE               scripts
 apollo.config.js             locale                setup.cfg
 app.json                     manage.py             static
@@ -247,8 +247,8 @@ docker-compose.yml           requirements_dev.txt  webpack.config.js
 Dockerfile                   runtime.txt           webpack.d.ts
 docs                         saleor                webpack-bundle.json
 
-$ ln -s -v /cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market /srv
-'/srv' -> '/cygdrive/c/Users/Chetabahana/Documents/Project/Google/GAE/Python/market'
+$ ln -s -v /cygdrive/c/Users/Chetabahana/Documents/Google/GAE/Python/market /srv
+'/srv' -> '/cygdrive/c/Users/Chetabahana/Documents/Google/GAE/Python/market'
 
 $ ls /
 bin  dev  home  sbin  tmp  var  etc  lib  srv  usr
