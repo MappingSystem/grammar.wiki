@@ -16,7 +16,7 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 
 ===Step-1===
 * [[Repository Mirroring - GitLab|https://docs.gitlab.com/ee/workflow/repository_mirroring.html]]
-* [[Scheduling job in Jenkins|https://www.baeldung.com/jenkins-job-schedule]]
+* [[Scheduling Jobs in Jenkins|https://www.baeldung.com/jenkins-job-schedule]]
 * [[Google Cloud Scheduler|https://cloud.google.com/scheduler/]]
 ===Step-4===
 
