@@ -14,6 +14,10 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 * Step-6: Proses kirim ke ''[[GCR|https://cloud.google.com/container-registry/]]'' disetel juga untuk update git via ''[[Codefresh API|https://g.codefresh.io/api/]]'' atau ''[[Command Line (Cli)|https://github.com/codefresh-io/cli]]'' ke repository tersendiri yang menampung dan mengetes file hasil compile dari image.
 * Step-7: Update git disetel untuk aktifkan ''[[Google-Cloud-Builders|Cloud Build]]'' ke instance secara ''[[Setel-Otomatisasi-Deploy#Internal|Internal]]''.
 
+===Step-1===
+* [[Repository Mirroring - GitLab|https://docs.gitlab.com/ee/workflow/repository_mirroring.html]]
+
+
 ===Step-4===
 
 Pada step ini kita setel Codefresh untuk mulai alur ''[[pipeline|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/]]'' berdasarkan webhook.
@@ -45,7 +49,6 @@ Pada projeck ini alur Webhooks dipilih berdasarkan pertimbangan sesuai tabel ber
     <tr><td>Free Tier</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>-</td><td>-</td></tr>
   </tbody>
 </table>
-
 
 ===Step-5===
 Lihat:
@@ -169,6 +172,7 @@ docker-compose up -d
 ```
 ==''Referensi''==
 * https://github.com/MarketLeader/docker
+* https://docs.gitlab.com/ee/workflow/repository_mirroring.html
 * https://stackoverflow.com/a/48030992/4058484
 * https://cloud.google.com/sdk/gcloud/reference/compute/ssh
 * https://cloud.google.com/cloud-build/docs/access-private-github-repos
