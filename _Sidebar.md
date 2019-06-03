@@ -82,6 +82,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Setel Menu Taxonomy]]
    * [[Setel Cara Pembayaran]]
    * [[Setel Otomatisasi Deploy]]
+        * [[Trigger]]
         * [[Pipenv]]
         * [[SSH Key]]
         * [[Build Log]]
