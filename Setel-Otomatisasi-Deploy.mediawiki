@@ -1,14 +1,13 @@
 __TOC__
 ==Arsitektur==
 
-
-
-
 Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di sumber code (upstream) maupun custom design/chart di cabang yang kita buat dari master fork repository.
 
 [[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-flow.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-flow.svg]]
 
-==Eksternal==
+
+==Konfigurasi==
+===Eksternal===
 * Step-1: Pantau perubahan di ''[[sumber saleor|https://github.com/mirumee/saleor]]'' sebagai upstream dari [[master|https://github.com/MarketLeader/Tutorial-Buka-Toko]] dan [[cabang|https://github.com/MarketLeader/Tutorial-Buka-Toko/tree/Chetabahana]].
 * Step-2: Perubahan mendasar di upstream terutama ''[[publikasi release terbaru|https://help.github.com/en/articles/watching-and-unwatching-releases-for-a-repository]]'' akan dijadikan triger supaya ''[[Penyetelan-Aplikasi#force-update-master|update master]]'' dan penyesuaian di cabang berdasarkan ''[[id dari commitnya|https://github.com/mirumee/saleor/releases]]''.
 * Step-3: Update dari master disetel sebagai trigger ''[[Apa-itu-Docker#registry|Docker Hub]]'' untuk [[membuat image|https://docs.docker.com/docker-hub/builds/]].
@@ -17,7 +16,7 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 * Step-6: Proses kirim ke ''[[GCR|https://cloud.google.com/container-registry/]]'' disetel juga untuk update git via ''[[Codefresh API|https://g.codefresh.io/api/]]'' atau ''[[Command Line (Cli)|https://github.com/codefresh-io/cli]]'' ke repository tersendiri yang menampung dan mengetes file hasil compile dari image.
 * Step-7: Update git disetel untuk aktifkan ''[[Google-Cloud-Builders|Cloud Build]]'' ke instance secara ''[[Setel-Otomatisasi-Deploy#Internal|Internal]]''.
 
-===Step-1===
+====Step-1====
 * [[Memahami Crontab|https://www.codepolitan.com/memahami-perintah-perintah-crontab-paling-lengkap-59f69445130a0]]
 ```
 $ crontab -e
@@ -26,7 +25,7 @@ $ crontab -l
 0 * * * * sh ~/.docker/git.sh
 ```
 
-===Step-2===
+====Step-2====
 git.sh
 ```
 #Environtment
@@ -81,7 +80,7 @@ git push origin "${NEXT}" --force
 cd .. && rm -rf saleor
 ```
 
-===Step-4===
+====Step-4====
 
 Pada step ini kita setel Codefresh untuk mulai alur ''[[pipeline|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/]]'' berdasarkan webhook.
 
@@ -113,7 +112,7 @@ Pada projeck ini alur Webhooks dipilih berdasarkan pertimbangan sesuai tabel ber
   </tbody>
 </table>
 
-===Step-5===
+====Step-5====
 Lihat:
 * https://docs.getsaleor.com/en/latest/customization/docker.html
 * https://docs.getsaleor.com/en/latest/customization/tests.html
@@ -138,20 +137,20 @@ docker-compose run web tox
 docker-compose up -d
 ```
 
-===Step-6===
+====Step-6====
 Dengan menyetel variable lingkungan di file ''[[app.yaml|https://cloud.google.com/appengine/docs/standard/python3/config/appref]]'' maka file yang ditampung dapat di ''[[Instalasi-di-GAE#via-build-image|deploy di App Engine]]''. Oleh karena itu repository ini sebaiknya ''[[dibuat private|https://github.blog/2019-01-07-new-year-new-github/]]'' sehingga dapat menyimpan file atau kunci rahasia seperti [[SECRET_KEY|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]] untuk jalankan ''[[Apa-Itu-Saleor#Django|Django]]'' dalam aplikasi ''Saleor''.
 
-===Step-7===
+====Step-7====
 Setelah semua perangkat yang diperlukan tersedia didalam sistem maka CloudBuilder dapat ditrigger untuk melakukan proses update secara internal.
 
-==Internal==
+===Internal===
 * [[CI/CD on Google Cloud|https://cloud.google.com/docs/ci-cd/]]
 
 
 Proses internal dilakukan bedasarkan konsep ''[[Continuous Delivery]]''
 [[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg]]
 
-===Gcloud===
+====Gcloud====
 Gcloud dapat digunakan untuk koneksi via ''[[SSH Key]]'', namun untuk gcloud dalam script nya kita harus pakai yang ada dalam instance. Walaupun gcloud sudah tersedia namun tidak dapat digunakan.
 ```
 $ gcloud.components.update
@@ -171,7 +170,7 @@ google-cloud-sdk-datalab google-cloud-sdk-app-engine-java
 
 Karena itu kita harus melakukan instalasi terpisah agar dapat dijalankan didalam script oleh Cloud Builder. Lihat caranya di ''[[Instalasi-di-GCE#Separasi|Separasi]]''
 
-===Shell Script===
+====Shell Script====
 ~/.docker/git.sh
 ```
 whoami
@@ -213,7 +212,7 @@ substitutions:
 timeout: "1600s"  
 ```
 
-===Setup Boot Disk===
+====Setup Boot Disk====
 ```
 docker-compose down --volumes
 sudo umount /dev/disk/by-id/google-backend
