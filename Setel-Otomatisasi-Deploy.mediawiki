@@ -144,7 +144,7 @@ Proses update di atur setiap terjadi perubahan kode di upstream ke master dan ca
 # Current
 # Next
 
-Proses update dari masing² repository diatur via <code>Pipfile.lock</code> sbb:
+Proses update dari masing² repository diatur via <code>Pipfile.lock</code> sbb:<br><br>
 
 * Update master mengikuti perubahan kode di upstream
 
