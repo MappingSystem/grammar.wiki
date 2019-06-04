@@ -129,7 +129,7 @@ $ crontab -l
 0 * * * * sh ~/.docker/git.sh
 ```
 
-====Step-2====
+====Step-2: Upstream====
 git.sh
 ```
 #Environtment
