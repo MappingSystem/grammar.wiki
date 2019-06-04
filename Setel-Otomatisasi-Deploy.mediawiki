@@ -17,6 +17,9 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 ===Step-1===
 * [[Memahami Crontab|https://www.codepolitan.com/memahami-perintah-perintah-crontab-paling-lengkap-59f69445130a0]]
 ```
+$ crontab -e
+$ 0 * * * * sh ~/.docker/init.sh
+$crontab -l
 0 * * * * sh ~/.docker/init.sh
 ```
 
