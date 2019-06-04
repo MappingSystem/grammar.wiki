@@ -18,27 +18,13 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 * [[Memahami Crontab|https://www.codepolitan.com/memahami-perintah-perintah-crontab-paling-lengkap-59f69445130a0]]
 ```
 $ crontab -e
-$ 0 * * * * sh ~/.docker/init.sh
+$ 0 * * * * sh ~/.docker/git.sh
 $ crontab -l
-0 * * * * sh ~/.docker/init.sh
-```
-init.sh
-```
-#!/bin/sh
-if [ -d ~/.docker/backend ]; then
-   cd ~/.docker/backennd
-   docker-compose down --volumes
-fi
-
-cd ~/.docker
-rm -rf backend
-gcloud source repos clone github_chetabahana_backend backend
-cd ~/.docker/backend/scripts/google
-./main.sh
+0 * * * * sh ~/.docker/git.sh
 ```
 
 ===Step-2===
-main.sh
+git.sh
 ```
 #Environtment
 export CURRENT=gunicorn
