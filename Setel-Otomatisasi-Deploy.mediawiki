@@ -22,6 +22,18 @@ $ 0 * * * * sh ~/.docker/init.sh
 $ crontab -l
 0 * * * * sh ~/.docker/init.sh
 ```
+init.sh
+```
+#!/bin/sh
+if [ -d ~/.docker/backend ]; then
+   cd ~/.docker/backend && docker-compose down --volumes
+fi
+
+cd ~/.docker
+rm -rf backend
+gcloud source repos clone github_chetabahana_backend backend
+cd ~/.docker/backend/scripts/google && ./main.sh
+```
 
 ===Step-4===
 
