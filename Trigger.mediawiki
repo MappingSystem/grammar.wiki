@@ -1,0 +1,8 @@
+__TOC__
+
+==''Referensi''==
+* [[Google - Cloud Scheduler|https://cloud.google.com/scheduler/]]
+
+* [[Jenkins - Scheduling Jobs|https://www.baeldung.com/jenkins-job-schedule]]
+
+* [[GitLab - Repository Mirroring|https://docs.gitlab.com/ee/workflow/repository_mirroring.html]]
