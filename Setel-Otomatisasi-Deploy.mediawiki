@@ -110,15 +110,6 @@ gcloud compute instances start backend
 run git.sh
 docker-compose up -d
 ```
-==''Referensi''==
-* https://github.com/MarketLeader/docker
-* https://docs.gitlab.com/ee/workflow/repository_mirroring.html
-* https://stackoverflow.com/a/48030992/4058484
-* https://cloud.google.com/sdk/gcloud/reference/compute/ssh
-* https://cloud.google.com/cloud-build/docs/access-private-github-repos
-* https://cloud.google.com/cloud-build/docs/securing-builds/set-service-account-permissions
-* http://howtoinstallthisapp.blogspot.com/2018/01/django-not-able-to-run-collectstatic-on.html
-* https://github.com/suecharo/SAPPORO#what-does-useful-for-continuous-testing-of-workflows-mean
 
 ===Eksternal===
 * Step-1: Pantau perubahan di ''[[sumber saleor|https://github.com/mirumee/saleor]]'' sebagai upstream dari [[master|https://github.com/MarketLeader/Tutorial-Buka-Toko]] dan [[cabang|https://github.com/MarketLeader/Tutorial-Buka-Toko/tree/Chetabahana]].
@@ -256,3 +247,12 @@ Dengan menyetel variable lingkungan di file ''[[app.yaml|https://cloud.google.co
 ====Step-7====
 Setelah semua perangkat yang diperlukan tersedia didalam sistem maka CloudBuilder dapat ditrigger untuk melakukan proses update secara internal.
 
+==''Referensi''==
+* https://github.com/MarketLeader/docker
+* https://docs.gitlab.com/ee/workflow/repository_mirroring.html
+* https://stackoverflow.com/a/48030992/4058484
+* https://cloud.google.com/sdk/gcloud/reference/compute/ssh
+* https://cloud.google.com/cloud-build/docs/access-private-github-repos
+* https://cloud.google.com/cloud-build/docs/securing-builds/set-service-account-permissions
+* http://howtoinstallthisapp.blogspot.com/2018/01/django-not-able-to-run-collectstatic-on.html
+* https://github.com/suecharo/SAPPORO#what-does-useful-for-continuous-testing-of-workflows-mean
