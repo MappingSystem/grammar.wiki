@@ -19,7 +19,7 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 ```
 $ crontab -e
 $ 0 * * * * sh ~/.docker/init.sh
-$crontab -l
+$ crontab -l
 0 * * * * sh ~/.docker/init.sh
 ```
 
