@@ -5,6 +5,19 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 
 [[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-flow.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-flow.svg]]
 
+Secara garus besar otomatisasi deploy akan meliputi 4 (empat) bagian yang terintegrasi. 
+
+===Materisasi===
+Adalah mekanisme yang dilakukan untuk memperoleh update secara berkesinambungan antara master project dengan upstream dari repository. 
+
+===Pipenv Lock===
+Adalah mekanisme yang dilakukan untuk update cabang dari master yang akan dipakai untuk membuat image docker. Docker Hub akan otomatis di trigger begitu cabang di update. 
+
+===Docker-Compose===
+Setelah image docker selesai dibuat maka otomatisasi dilanjutkan dengan membuat compose. Yaitu integrasi Saleor dengan Postgres, Redis, dan Celery. 
+
+===Backend-Compose===
+Step ini adalah step yang memindahkan compose di container docker ke sistem secara permanen. 
 
 ==Konfigurasi==
 ===Eksternal===
