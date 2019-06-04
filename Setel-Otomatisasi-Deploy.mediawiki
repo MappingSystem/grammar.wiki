@@ -10,7 +10,7 @@ Seperti yang digambarkan di atas maka secara garis besar otomatisasi deploy akan
 ===Masterisasi===
 Adalah mekanisme yang dilakukan untuk memperoleh update secara berkesinambungan antara master project dengan upstream dari repository. 
 
-===Pipenv Lock===
+===Pip-Environment===
 Adalah mekanisme yang dilakukan untuk update cabang dari master yang akan dipakai untuk membuat image docker. Docker Hub akan otomatis di trigger begitu cabang di update. 
 
 ===Docker-Compose===
