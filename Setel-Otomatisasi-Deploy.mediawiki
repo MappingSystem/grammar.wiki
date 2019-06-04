@@ -20,6 +20,106 @@ Setelah image docker selesai dibuat maka otomatisasi dilanjutkan dengan membuat 
 Step ini adalah step yang memindahkan compose di container docker ke sistem secara permanen. 
 
 ==Konfigurasi==
+
+===Internal===
+* [[CI/CD on Google Cloud|https://cloud.google.com/docs/ci-cd/]]
+
+
+Proses internal dilakukan bedasarkan konsep ''[[Continuous Delivery]]''
+[[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg]]
+
+====Gcloud====
+Gcloud dapat digunakan untuk koneksi via ''[[SSH Key]]'', namun untuk gcloud dalam script nya kita harus pakai yang ada dalam instance. Walaupun gcloud sudah tersedia namun tidak dapat digunakan.
+```
+$ gcloud.components.update
+ERROR: (gcloud.components.update) 
+You cannot perform this action because the Cloud SDK component manager 
+is disabled for this installation. You can run the following command 
+to achieve the same result for this installation: 
+
+$ sudo apt-get update && sudo apt-get --only-upgrade install \
+kubectl google-cloud-sdk google-cloud-sdk-app-engine-grpc \
+google-cloud-sdk-pubsub-emulator google-cloud-sdk-app-engine-go \
+google-cloud-sdk-cloud-build-local google-cloud-sdk-datastore-emulator \
+google-cloud-sdk-app-engine-python google-cloud-sdk-cbt \
+google-cloud-sdk-bigtable-emulator google-cloud-sdk-app-engine-python-extras \
+google-cloud-sdk-datalab google-cloud-sdk-app-engine-java
+```
+
+Karena itu kita harus melakukan instalasi terpisah agar dapat dijalankan didalam script oleh Cloud Builder. Lihat caranya di ''[[Instalasi-di-GCE#Separasi|Separasi]]''
+
+====Shell Script====
+~/.docker/git.sh
+```
+whoami
+pwd
+id
+df -h
+nmap scanme.nmap.org
+sudo netstat -plnt
+docker ps
+docker images
+
+TAGNAME="backend"
+WORKDIR=/home/chetabahana/.docker/$TAGNAME
+
+if [ -d $WORKDIR ]; then 
+  cd $WORKDIR && docker-compose down --volumes
+  cd .. && sudo rm -rf $WORKDIR 
+fi
+
+gcloud version
+sudo apt-get update && sudo apt-get --only-upgrade install
+gcloud source repos clone github_chetabahana_$TAGNAME $TAGNAME
+cd $WORKDIR && chmod +x compose.sh && ./compose.sh
+
+```
+cloudbuild.yaml
+```
+steps:
+- name: "gcr.io/cloud-builders/gcloud"
+  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", \
+"--command", "cd ${_DOCKER_DIRECTORY} && ./git.sh"]
+
+substitutions:
+  _ZONE: us-east1-b
+  _USER_NAME: chetabahana # default value
+  _INSTANCE_NAME: backend # default value 
+  _DOCKER_DIRECTORY: /home/chetabahana/.docker # default value
+
+timeout: "1600s"  
+```
+
+====Setup Boot Disk====
+```
+docker-compose down --volumes
+sudo umount /dev/disk/by-id/google-backend
+gcloud compute instances stop backend
+gcloud compute instances detach-disk backend --device-name=backend
+
+gcloud compute instances attach-disk compute --disk=backend --boot
+gcloud compute instances start compute
+run compose.sh
+docker-compose down
+sudo umount /dev/disk/by-id/google-backend
+gcloud compute instances stop compute
+gcloud compute instances detach-disk compute --device-name=backend
+
+gcloud compute instances attach-disk backend --disk=backend --boot
+gcloud compute instances start backend
+run git.sh
+docker-compose up -d
+```
+==''Referensi''==
+* https://github.com/MarketLeader/docker
+* https://docs.gitlab.com/ee/workflow/repository_mirroring.html
+* https://stackoverflow.com/a/48030992/4058484
+* https://cloud.google.com/sdk/gcloud/reference/compute/ssh
+* https://cloud.google.com/cloud-build/docs/access-private-github-repos
+* https://cloud.google.com/cloud-build/docs/securing-builds/set-service-account-permissions
+* http://howtoinstallthisapp.blogspot.com/2018/01/django-not-able-to-run-collectstatic-on.html
+* https://github.com/suecharo/SAPPORO#what-does-useful-for-continuous-testing-of-workflows-mean
+
 ===Eksternal===
 * Step-1: Pantau perubahan di ''[[sumber saleor|https://github.com/mirumee/saleor]]'' sebagai upstream dari [[master|https://github.com/MarketLeader/Tutorial-Buka-Toko]] dan [[cabang|https://github.com/MarketLeader/Tutorial-Buka-Toko/tree/Chetabahana]].
 * Step-2: Perubahan mendasar di upstream terutama ''[[publikasi release terbaru|https://help.github.com/en/articles/watching-and-unwatching-releases-for-a-repository]]'' akan dijadikan triger supaya ''[[Penyetelan-Aplikasi#force-update-master|update master]]'' dan penyesuaian di cabang berdasarkan ''[[id dari commitnya|https://github.com/mirumee/saleor/releases]]''.
@@ -156,101 +256,3 @@ Dengan menyetel variable lingkungan di file ''[[app.yaml|https://cloud.google.co
 ====Step-7====
 Setelah semua perangkat yang diperlukan tersedia didalam sistem maka CloudBuilder dapat ditrigger untuk melakukan proses update secara internal.
 
-===Internal===
-* [[CI/CD on Google Cloud|https://cloud.google.com/docs/ci-cd/]]
-
-
-Proses internal dilakukan bedasarkan konsep ''[[Continuous Delivery]]''
-[[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg]]
-
-====Gcloud====
-Gcloud dapat digunakan untuk koneksi via ''[[SSH Key]]'', namun untuk gcloud dalam script nya kita harus pakai yang ada dalam instance. Walaupun gcloud sudah tersedia namun tidak dapat digunakan.
-```
-$ gcloud.components.update
-ERROR: (gcloud.components.update) 
-You cannot perform this action because the Cloud SDK component manager 
-is disabled for this installation. You can run the following command 
-to achieve the same result for this installation: 
-
-$ sudo apt-get update && sudo apt-get --only-upgrade install \
-kubectl google-cloud-sdk google-cloud-sdk-app-engine-grpc \
-google-cloud-sdk-pubsub-emulator google-cloud-sdk-app-engine-go \
-google-cloud-sdk-cloud-build-local google-cloud-sdk-datastore-emulator \
-google-cloud-sdk-app-engine-python google-cloud-sdk-cbt \
-google-cloud-sdk-bigtable-emulator google-cloud-sdk-app-engine-python-extras \
-google-cloud-sdk-datalab google-cloud-sdk-app-engine-java
-```
-
-Karena itu kita harus melakukan instalasi terpisah agar dapat dijalankan didalam script oleh Cloud Builder. Lihat caranya di ''[[Instalasi-di-GCE#Separasi|Separasi]]''
-
-====Shell Script====
-~/.docker/git.sh
-```
-whoami
-pwd
-id
-df -h
-nmap scanme.nmap.org
-sudo netstat -plnt
-docker ps
-docker images
-
-TAGNAME="backend"
-WORKDIR=/home/chetabahana/.docker/$TAGNAME
-
-if [ -d $WORKDIR ]; then 
-  cd $WORKDIR && docker-compose down --volumes
-  cd .. && sudo rm -rf $WORKDIR 
-fi
-
-gcloud version
-sudo apt-get update && sudo apt-get --only-upgrade install
-gcloud source repos clone github_chetabahana_$TAGNAME $TAGNAME
-cd $WORKDIR && chmod +x compose.sh && ./compose.sh
-
-```
-cloudbuild.yaml
-```
-steps:
-- name: "gcr.io/cloud-builders/gcloud"
-  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", \
-"--command", "cd ${_DOCKER_DIRECTORY} && ./git.sh"]
-
-substitutions:
-  _ZONE: us-east1-b
-  _USER_NAME: chetabahana # default value
-  _INSTANCE_NAME: backend # default value 
-  _DOCKER_DIRECTORY: /home/chetabahana/.docker # default value
-
-timeout: "1600s"  
-```
-
-====Setup Boot Disk====
-```
-docker-compose down --volumes
-sudo umount /dev/disk/by-id/google-backend
-gcloud compute instances stop backend
-gcloud compute instances detach-disk backend --device-name=backend
-
-gcloud compute instances attach-disk compute --disk=backend --boot
-gcloud compute instances start compute
-run compose.sh
-docker-compose down
-sudo umount /dev/disk/by-id/google-backend
-gcloud compute instances stop compute
-gcloud compute instances detach-disk compute --device-name=backend
-
-gcloud compute instances attach-disk backend --disk=backend --boot
-gcloud compute instances start backend
-run git.sh
-docker-compose up -d
-```
-==''Referensi''==
-* https://github.com/MarketLeader/docker
-* https://docs.gitlab.com/ee/workflow/repository_mirroring.html
-* https://stackoverflow.com/a/48030992/4058484
-* https://cloud.google.com/sdk/gcloud/reference/compute/ssh
-* https://cloud.google.com/cloud-build/docs/access-private-github-repos
-* https://cloud.google.com/cloud-build/docs/securing-builds/set-service-account-permissions
-* http://howtoinstallthisapp.blogspot.com/2018/01/django-not-able-to-run-collectstatic-on.html
-* https://github.com/suecharo/SAPPORO#what-does-useful-for-continuous-testing-of-workflows-mean
