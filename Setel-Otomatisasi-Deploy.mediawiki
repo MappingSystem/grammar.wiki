@@ -26,13 +26,15 @@ init.sh
 ```
 #!/bin/sh
 if [ -d ~/.docker/backend ]; then
-   cd ~/.docker/backend && docker-compose down --volumes
+   cd ~/.docker/backennd
+   docker-compose down --volumes
 fi
 
 cd ~/.docker
 rm -rf backend
 gcloud source repos clone github_chetabahana_backend backend
-cd ~/.docker/backend/scripts/google && ./main.sh
+cd ~/.docker/backend/scripts/google
+./main.sh
 ```
 
 ===Step-2===
