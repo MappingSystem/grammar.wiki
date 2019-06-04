@@ -5,7 +5,7 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 
 [[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-flow.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-flow.svg]]
 
-Secara garus besar otomatisasi deploy akan meliputi 4 (empat) bagian yang terintegrasi dimana trigger untuk prosesnya diatur secara berjenjang. 
+Secara garIs besar otomatisasi deploy akan meliputi 4 (empat) bagian yang terintegrasi dimana trigger untuk masuk ke proses berikutnya diatur sedemikian rupa secara berjenjang. 
 
 ===Materisasi===
 Adalah mekanisme yang dilakukan untuk memperoleh update secara berkesinambungan antara master project dengan upstream dari repository. 
