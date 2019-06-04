@@ -120,7 +120,7 @@ docker-compose up -d
 * Step-6: Proses kirim ke ''[[GCR|https://cloud.google.com/container-registry/]]'' disetel juga untuk update git via ''[[Codefresh API|https://g.codefresh.io/api/]]'' atau ''[[Command Line (Cli)|https://github.com/codefresh-io/cli]]'' ke repository tersendiri yang menampung dan mengetes file hasil compile dari image.
 * Step-7: Update git disetel untuk aktifkan ''[[Google-Cloud-Builders|Cloud Build]]'' ke instance secara ''[[Setel-Otomatisasi-Deploy#Internal|Internal]]''.
 
-====Step-1====
+====Step-1: Crontab====
 * [[Memahami Crontab|https://www.codepolitan.com/memahami-perintah-perintah-crontab-paling-lengkap-59f69445130a0]]
 ```
 $ crontab -e
