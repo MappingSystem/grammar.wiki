@@ -136,7 +136,13 @@ $ crontab -l
 
 ====Step-2: Upstream====
 
-Proses update di atur setiap terjadi perubahan kode di upstream ke master dan cabang. 
+Proses update di atur setiap terjadi perubahan kode di upstream ke master dan cabang sbb:
+
+1. Master 
+2. Cabang
+3. Remote
+4. Current
+5. Next
 
 - Update master 
 
