@@ -36,6 +36,7 @@ cd ~/.docker/backend/scripts/google && ./main.sh
 ```
 
 ===Step-2===
+main.sh
 ```
 #Environtment
 export CURRENT=gunicorn
