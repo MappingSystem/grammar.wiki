@@ -15,11 +15,8 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 * Step-7: Update git disetel untuk aktifkan ''[[Google-Cloud-Builders|Cloud Build]]'' ke instance secara ''[[Setel-Otomatisasi-Deploy#Internal|Internal]]''.
 
 ===Step-1===
-* [[Google - Cloud Scheduler|https://cloud.google.com/scheduler/]]
+* [[Memahami Crontab|https://www.codepolitan.com/memahami-perintah-perintah-crontab-paling-lengkap-59f69445130a0]]
 
-* [[Jenkins - Scheduling Jobs|https://www.baeldung.com/jenkins-job-schedule]]
-
-* [[GitLab - Repository Mirroring|https://docs.gitlab.com/ee/workflow/repository_mirroring.html]]
 
 ===Step-4===
 
