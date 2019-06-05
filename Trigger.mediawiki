@@ -10,7 +10,7 @@ __TOC__
 ===Trigger API===
 
 ===HTTP Trigger===
-* [[Xallunf HTTP|https://cloud.google.com/functions/docs/calling/http]]
+* [[Calling HTTP|https://cloud.google.com/functions/docs/calling/http]]
 
 ===Cloud Pub/Sub===
 
