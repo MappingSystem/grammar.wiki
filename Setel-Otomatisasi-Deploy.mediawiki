@@ -206,7 +206,7 @@ git push origin "${NEXT}" --force
 cd .. && rm -rf saleor
 ```
 
-====Step-4====
+====Step-4: CodeFresh====
 
 Pada step ini kita setel Codefresh untuk mulai alur ''[[pipeline|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/]]'' berdasarkan webhook.
 
@@ -238,7 +238,7 @@ Pada projeck ini alur Webhooks dipilih berdasarkan pertimbangan sesuai tabel ber
   </tbody>
 </table>
 
-====Step-5====
+====Step-5: Compose====
 Lihat:
 * https://docs.getsaleor.com/en/latest/customization/docker.html
 * https://docs.getsaleor.com/en/latest/customization/tests.html
@@ -263,10 +263,10 @@ docker-compose run web tox
 docker-compose up -d
 ```
 
-====Step-6====
+====Step-6: Backend====
 Dengan menyetel variable lingkungan di file ''[[app.yaml|https://cloud.google.com/appengine/docs/standard/python3/config/appref]]'' maka file yang ditampung dapat di ''[[Instalasi-di-GAE#via-build-image|deploy di App Engine]]''. Oleh karena itu repository ini sebaiknya ''[[dibuat private|https://github.blog/2019-01-07-new-year-new-github/]]'' sehingga dapat menyimpan file atau kunci rahasia seperti [[SECRET_KEY|https://docs.djangoproject.com/en/2.1/ref/settings/#s-secret-key]] untuk jalankan ''[[Apa-Itu-Saleor#Django|Django]]'' dalam aplikasi ''Saleor''.
 
-====Step-7====
+====Step-7: Internal====
 Setelah semua perangkat yang diperlukan tersedia didalam sistem maka CloudBuilder dapat ditrigger untuk melakukan proses update secara internal.
 
 ==''Referensi''==
