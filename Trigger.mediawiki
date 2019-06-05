@@ -8,6 +8,7 @@ __TOC__
 
 ===Trigger API===
 * [[Project Trigger|https://cloud.google.com/cloud-build/docs/api/reference/rest/v1/projects.triggers/run]]
+* [[Start Build Manually|https://cloud.google.com/cloud-build/docs/running-builds/start-build-manually#running_builds]]
 
 ==''Referensi''==
 * [[Google - Cloud Scheduler|https://cloud.google.com/scheduler/]]
