@@ -166,6 +166,7 @@ then
     return
 fi
 git reset --hard upstream/master && git push origin master --force
+gcloud builds submit --no-source  --config=cloudbuild.yaml --async --format=json
 ```
 
 ====Step-3: Docker Hub====
