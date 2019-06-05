@@ -9,6 +9,9 @@ __TOC__
 
 ===Trigger API===
 
+===HTTP Trigger===
+* [[Xallunf HTTP|https://cloud.google.com/functions/docs/calling/http]]
+
 ===Cloud Pub/Sub===
 
 * [[Project Trigger|https://cloud.google.com/cloud-build/docs/api/reference/rest/v1/projects.triggers/run]]
