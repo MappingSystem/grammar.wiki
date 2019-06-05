@@ -150,7 +150,6 @@ Proses update dari masing² repository diatur via <code>Pipfile.lock</code> sbb:
 
 * Update cabang <code>Pipfile.lock</code>
 
-git.sh
 ```
 #Environtment
 export CURRENT=gunicorn
@@ -174,7 +173,10 @@ then
     return
 fi
 git reset --hard upstream/master && git push origin master --force
+```
 
+====Step-3: Docker Hub====
+```
 echo "\nREMOTE\n"
 git checkout Chetabahana
 git fetch --prune origin && git reset --hard origin/master
