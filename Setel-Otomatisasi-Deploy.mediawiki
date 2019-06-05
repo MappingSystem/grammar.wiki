@@ -48,46 +48,33 @@ google-cloud-sdk-datalab google-cloud-sdk-app-engine-java
 
 Karena itu kita harus melakukan instalasi terpisah agar dapat dijalankan didalam script oleh Cloud Builder. Lihat caranya di ''[[Instalasi-di-GCE#Separasi|Separasi]]''
 
-====Shell Script====
-~/.docker/git.sh
-```
-whoami
-pwd
-id
-df -h
-nmap scanme.nmap.org
-sudo netstat -plnt
-docker ps
-docker images
-
-TAGNAME="backend"
-WORKDIR=/home/chetabahana/.docker/$TAGNAME
-
-if [ -d $WORKDIR ]; then 
-  cd $WORKDIR && docker-compose down --volumes
-  cd .. && sudo rm -rf $WORKDIR 
-fi
-
-gcloud version
-sudo apt-get update && sudo apt-get --only-upgrade install
-gcloud source repos clone github_chetabahana_$TAGNAME $TAGNAME
-cd $WORKDIR && chmod +x compose.sh && ./compose.sh
-
-```
-cloudbuild.yaml
+====Cloud Build====
 ```
 steps:
-- name: "gcr.io/cloud-builders/gcloud"
-  args: ["compute", "ssh", "${_USER_NAME}@${_INSTANCE_NAME}", "--zone", "${_ZONE}", \
-"--command", "cd ${_DOCKER_DIRECTORY} && ./git.sh"]
+
+- name: 'gcr.io/cloud-builders/git'
+  args: ['clone', '${_REPOSITORY}']
+
+- name: 'python'
+  args: ['bash', './scripts/github/init.sh']
+
+- name: 'gcr.io/cloud-builders/gcloud' 
+  args: ['compute', 'scp', '--zone', '${_ZONE}', 
+         '--recurse', '--force-key-file-overwrite', 
+         '${_LOCAL_PATH}', '${_INSTANCE_NAME}:${_INSTANCE_PATH}']
+
+- name: 'gcr.io/cloud-builders/gcloud'
+  args: ['compute', 'ssh', '--zone', '${_ZONE}', '${_INSTANCE_NAME}', 
+         '--command', 'cd ${_INSTANCE_PATH}/.docker && ./init.sh']
 
 substitutions:
-  _ZONE: us-east1-b
-  _USER_NAME: chetabahana # default value
-  _INSTANCE_NAME: backend # default value 
-  _DOCKER_DIRECTORY: /home/chetabahana/.docker # default value
+  _ZONE: us-central1-c
+  _LOCAL_PATH: /workspace/.docker
+  _INSTANCE_PATH: /home/chetabahana
+  _INSTANCE_NAME: chetabahana@backend
+  _REPOSITORY: https://github.com/mirumee/saleor.git
 
-timeout: "1600s"  
+timeout: "1800s"
 ```
 
 ====Setup Boot Disk====
