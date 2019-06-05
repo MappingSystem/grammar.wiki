@@ -1,4 +1,10 @@
 __TOC__
+==Araitektur==
+* [[Run Google Cloud Trigger|https://stackoverflow.com/questions/51915171/how-to-run-a-google-cloud-build-trigger-via-cli-rest-api-cloud-functions]]
+
+===GCloud===
+
+===Rest API===
 
 ==''Referensi''==
 * [[Google - Cloud Scheduler|https://cloud.google.com/scheduler/]]
