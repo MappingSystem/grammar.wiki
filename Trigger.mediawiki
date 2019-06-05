@@ -12,6 +12,23 @@ __TOC__
 ===HTTP Trigger===
 * [[Calling HTTP|https://cloud.google.com/functions/docs/calling/http]]
 
+request.json:
+```
+{
+  "trigger_template": {
+    "repoName": "$YOUR_REPO_NAME",
+    "branchName": "$SOME_BRANCH"
+  },
+  "filename": "$PATH_TO_CONFIG_FILE"
+}
+```
+
+Aktifkan via request:
+```
+curl -XPOST -T request.json -H"Authorization: Bearer $(gcloud config config-helper --format='value(credential.access_token)')" https://cloudbuild.googleapis.com/v1/projects/$YOUR_PROJECT_ID/triggers
+```
+
+
 ===Cloud Pub/Sub===
 
 * [[Project Trigger|https://cloud.google.com/cloud-build/docs/api/reference/rest/v1/projects.triggers/run]]
