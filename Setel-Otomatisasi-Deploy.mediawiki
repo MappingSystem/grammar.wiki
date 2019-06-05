@@ -77,25 +77,31 @@ substitutions:
 timeout: "1800s"
 ```
 
-====Setup Boot Disk====
+====Setup Aplikasi====
+
 ```
-docker-compose down --volumes
-sudo umount /dev/disk/by-id/google-backend
-gcloud compute instances stop backend
-gcloud compute instances detach-disk backend --device-name=backend
+#Environtment
+export APP="gunicorn gevent"
+export PATH=$HOME/.local/bin:$PATH
+export BRANCH=/workspace/.docker/branch
+export DEBIAN_FRONTEND=noninteractive 
+export LC_ALL=C.UTF-8 && export LANG=C.UTF-8
 
-gcloud compute instances attach-disk compute --disk=backend --boot
-gcloud compute instances start compute
-run compose.sh
-docker-compose down
-sudo umount /dev/disk/by-id/google-backend
-gcloud compute instances stop compute
-gcloud compute instances detach-disk compute --device-name=backend
+#Get Utilities
+cd /workspace/saleor
+pip3 install --user pipenv > /dev/null && pipenv sync > /dev/null
+pipenv install $APP > /dev/null && cat Pipfile
 
-gcloud compute instances attach-disk backend --disk=backend --boot
-gcloud compute instances start backend
-run git.sh
-docker-compose up -d
+#Run test
+#pipenv install --dev > /dev/null
+#pipenv run pytest > /dev/null
+#pipenv run tox > /dev/null
+pipenv check
+
+#Lock
+pipenv lock -r -d > requirements_dev.txt && cat requirements_dev.txt
+pipenv lock -r > requirements.txt && cat requirements.txt
+mv -fv Pipfile Pipfile.lock requirements.txt requirements_dev.txt -t $BRANCH
 ```
 
 ===Eksternal===
@@ -163,33 +169,6 @@ git reset --hard upstream/master && git push origin master --force
 ```
 
 ====Step-3: Docker Hub====
-pipenv.sh
-```
-
-#Environtment
-export APP="gunicorn gevent"
-export PATH=$HOME/.local/bin:$PATH
-export BRANCH=/workspace/.docker/branch
-export DEBIAN_FRONTEND=noninteractive 
-export LC_ALL=C.UTF-8 && export LANG=C.UTF-8
-
-#Get Utilities
-cd /workspace/saleor
-pip3 install --user pipenv > /dev/null && pipenv sync > /dev/null
-pipenv install $APP > /dev/null && cat Pipfile
-
-#Run test
-#pipenv install --dev > /dev/null
-#pipenv run pytest > /dev/null
-#pipenv run tox > /dev/null
-pipenv check
-
-#Lock
-pipenv lock -r -d > requirements_dev.txt && cat requirements_dev.txt
-pipenv lock -r > requirements.txt && cat requirements.txt
-mv -fv Pipfile Pipfile.lock requirements.txt requirements_dev.txt -t $BRANCH
-```
-remote.sh
 ```
 echo "\nREMOTE\n"
 git checkout Chetabahana
