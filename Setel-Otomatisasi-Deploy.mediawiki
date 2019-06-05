@@ -176,6 +176,33 @@ git reset --hard upstream/master && git push origin master --force
 ```
 
 ====Step-3: Docker Hub====
+pipenv.sh
+```
+
+#Environtment
+export APP="gunicorn gevent"
+export PATH=$HOME/.local/bin:$PATH
+export BRANCH=/workspace/.docker/branch
+export DEBIAN_FRONTEND=noninteractive 
+export LC_ALL=C.UTF-8 && export LANG=C.UTF-8
+
+#Get Utilities
+cd /workspace/saleor
+pip3 install --user pipenv > /dev/null && pipenv sync > /dev/null
+pipenv install $APP > /dev/null && cat Pipfile
+
+#Run test
+#pipenv install --dev > /dev/null
+#pipenv run pytest > /dev/null
+#pipenv run tox > /dev/null
+pipenv check
+
+#Lock
+pipenv lock -r -d > requirements_dev.txt && cat requirements_dev.txt
+pipenv lock -r > requirements.txt && cat requirements.txt
+mv -fv Pipfile Pipfile.lock requirements.txt requirements_dev.txt -t $BRANCH
+```
+remote.sh
 ```
 echo "\nREMOTE\n"
 git checkout Chetabahana
