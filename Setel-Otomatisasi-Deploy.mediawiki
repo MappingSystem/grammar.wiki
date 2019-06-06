@@ -145,7 +145,7 @@ Proses update dari masing² repository diatur via <code>Pipfile.lock</code> sbb:
 
 ```
 echo "\nAGENT\n"
-cd /home/chetabahana/.docker/backend
+WORKDIR=~/.docker/compose && cd $WORKDIR
 eval `ssh-agent` && expect ~/.ssh/agent && ssh-add -l
 
 echo "\nUPSTREAM\n"
