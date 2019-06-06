@@ -144,15 +144,6 @@ Proses update dari masing² repository diatur via <code>Pipfile.lock</code> sbb:
 * Update cabang <code>Pipfile.lock</code>
 
 ```
-#Inspect
-REPOSITORY=chetabahana/saleor
-SCOPE="https://auth.docker.io/token?service=registry.docker.io&scope=repository"
-TOKEN=$(curl -s "$SCOPE:$REPOSITORY:pull" | jq -r .token)
-BEARER="Authorization: Bearer $TOKEN"
-MANIFEST=https://index.docker.io/v2/$REPOSITORY/manifests/latest
-LATEST=`curl -s -D - -H "$BEARER" -H "Accept: application/json" "$MANIFEST" | grep Etag | sed "s/\"//g" | cut -d ' ' -f2`
-RUNNING=`docker inspect $REPOSITORY | grep Id | sed "s/\"//g" | sed "s/,//g" | tr -s ' ' | cut -d ' ' -f3`
-
 echo "\nAGENT\n"
 cd /home/chetabahana/.docker/backend
 eval `ssh-agent` && expect ~/.ssh/agent && ssh-add -l
@@ -167,12 +158,11 @@ git remote add upstream git://github.com/mirumee/saleor.git
 git fetch --prune upstream
 if [ `git rev-list HEAD...upstream/master --count` -eq 0 ]
 then
-    if [ "$RUNNING" == "$LATEST" ]
+    if [[ `docker pull chetabahana/saleor` == *"Image is up to date"* ]]
     then
         echo "all the same, do nothing"
     else
         echo "latest exist, do compose!"
-        echo "$RUNNING != $LATEST"
     fi
     cd .. && rm -rf Tutorial-Buka-Toko
     return
