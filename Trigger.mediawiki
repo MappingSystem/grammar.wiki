@@ -9,6 +9,7 @@ __TOC__
 
 ===Trigger API===
 * [[Cloud Build API|https://cloud.google.com/cloud-build/docs/api]]
+* [[Project Trigger API|https://cloud.google.com/cloud-build/docs/api/reference/rest/v1/projects.triggers/run]]
 
 ===HTTP Trigger===
 * [[Calling HTTP|https://cloud.google.com/functions/docs/calling/http]]
