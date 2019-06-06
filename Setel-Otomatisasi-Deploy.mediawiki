@@ -155,18 +155,27 @@ eval `ssh-agent` && expect ~/.ssh/agent && ssh-add -l
 echo "\nUPSTREAM\n"
 [ -d Tutorial-Buka-Toko ] && rm -rf Tutorial-Buka-Toko || echo "cloning.."
 git clone git@github.com:MarketLeader/Tutorial-Buka-Toko.git
-cd Tutorial-Buka-Toko && git checkout master
-git remote add upstream git://github.com/mirumee/saleor.git
+cd Tutorial-Buka-Toko
 
+git checkout master
+git remote add upstream git://github.com/mirumee/saleor.git
 git fetch --prune upstream
 if [ `git rev-list HEAD...upstream/master --count` -eq 0 ]
 then
-    git reset --hard upstream/master && git push origin master --force
     cd .. && rm -rf Tutorial-Buka-Toko
     return
 fi
 git reset --hard upstream/master && git push origin master --force
-gcloud builds submit --no-source  --config=cloudbuild.yaml --async --format=json
+cd .. && rm -rf Tutorial-Buka-Toko
+
+RUNNING=`docker inspect chetabahana/saleor | grep Id | sed "s/\"//g" | sed "s/,//g" | tr -s ' ' | cut -d ' ' -f3`
+if [ "$RUNNING" == "$LATEST" ]
+    echo "same, do nothing"
+else
+    echo "update!"
+    echo "$RUNNING != $LATEST"
+fi
+
 ```
 
 ====Step-3: Docker Hub====
