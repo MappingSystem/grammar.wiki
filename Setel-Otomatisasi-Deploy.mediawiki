@@ -14,7 +14,7 @@ Adalah mekanisme yang dilakukan untuk memperoleh update secara berkesinambungan 
 Adalah mekanisme yang dilakukan untuk update cabang dari master yang akan dipakai untuk membuat image docker. Docker Hub akan otomatis di trigger begitu cabang di update. 
 
 ===Docker-Compose===
-Setelah image docker selesai dibuat maka penempatan image digunakan untuk otomatisasi yanf dilanjutkan dengan membuat docker-compose. Yaitu integrasi Saleor dengan Postgres, Redis, dan Celery. 
+Setelah image docker selesai dibuat maka penempatannya dilanjutkan dengan membuat docker-compose. Yaitu integrasi Saleor dengan Postgres, Redis, dan Celery. 
 
 ===Backend-Compose===
 Step ini adalah step yang memindahkan compose di container docker ke sistem secara permanen (mode produksi). 
