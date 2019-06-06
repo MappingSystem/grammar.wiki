@@ -168,7 +168,15 @@ fi
 git reset --hard upstream/master && git push origin master --force
 cd .. && rm -rf Tutorial-Buka-Toko
 
-RUNNING=`docker inspect chetabahana/saleor | grep Id | sed "s/\"//g" | sed "s/,//g" | tr -s ' ' | cut -d ' ' -f3`
+REPOSITORY=chetabahana/saleor
+SCOPE="https://auth.docker.io/token?service=registry.docker.io&scope=repository"
+TOKEN=$(curl -s "$SCOPE:$REPOSITORY:pull" | jq -r .token)
+BEARER="Authorization: Bearer $TOKEN"
+MANIFEST=https://index.docker.io/v2/$REPOSITORY/manifests/latest
+curl -s -D - -H "$BEARER" -H "Accept: application/json" "$MANIFEST" | grep Etag
+LATEST=$LATEST
+
+RUNNING=`docker inspect $REPOSITORY | grep Id | sed "s/\"//g" | sed "s/,//g" | tr -s ' ' | cut -d ' ' -f3`
 if [ "$RUNNING" == "$LATEST" ]
     echo "same, do nothing"
 else
