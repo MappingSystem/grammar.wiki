@@ -128,7 +128,7 @@ $ crontab -l
 ```
 
 ====Step-2: Upstream====
-
+* [[Determine the image ID on Docker Hub|https://stackoverflow.com/a/41830007/4058484]]
 Proses update di atur setiap terjadi perubahan kode di upstream ke master dan cabang sbb:
 
 # Master 
@@ -180,6 +180,7 @@ LATEST=`curl -s -D - -H "$BEARER" -H "Accept: application/json" "$MANIFEST" | gr
 echo $LATEST
 
 if [ "$RUNNING" == "$LATEST" ]
+then
     echo "same, do nothing"
 else
     echo "update!"
