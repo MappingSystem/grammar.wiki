@@ -176,9 +176,11 @@ then
     fi
     cd .. && rm -rf Tutorial-Buka-Toko
     return
+else
+    echo "update exist, do delivery!"
+    git reset --hard upstream/master && git push origin master --force
+    cd .. && rm -rf Tutorial-Buka-Toko
 fi
-git reset --hard upstream/master && git push origin master --force
-cd .. && ./git.sh
 
 ```
 
