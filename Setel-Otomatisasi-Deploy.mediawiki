@@ -122,7 +122,6 @@ Berikutnya kita uraikan step di atas secara detail.
 Crontab disetel perjam:
 ```
 $ crontab -e
-$ crontab -l
 # Edit this file to introduce tasks to be run by cron.
 # 
 # Each task to run has to be defined through a single line
