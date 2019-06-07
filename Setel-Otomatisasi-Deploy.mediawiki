@@ -144,35 +144,27 @@ Proses update dari masing² repository diatur via <code>Pipfile.lock</code> sbb:
 
 ```
 #!/bin/sh
-echo "\nAGENT\n"
-WORKDIR=~/.docker/compose && cd $WORKDIR
-eval `ssh-agent` && expect ~/.ssh/agent && ssh-add -l
-
-echo "\nUPSTREAM\n"
-[ -d Tutorial-Buka-Toko ] && rm -rf Tutorial-Buka-Toko || echo "cloning.."
-git clone git@github.com:MarketLeader/Tutorial-Buka-Toko.git
-cd Tutorial-Buka-Toko
-
-git checkout master
-git remote add upstream git://github.com/mirumee/saleor.git
-git fetch --prune upstream
-if [ `git rev-list HEAD...upstream/master --count` -eq 0 ]
-then
-    if grep -Fqe "Image is up to date" << EOF
+if grep -Fqe "Image is up to date" << EOF
 `docker pull chetabahana/saleor`
 EOF
+then
+    cd ~/.docker/compose && rm -rf Tutorial-Buka-Toko
+    eval `ssh-agent` && expect ~/.ssh/agent && ssh-add -l
+    git clone git@github.com:MarketLeader/Tutorial-Buka-Toko.git && cd Tutorial-Buka-Toko
+    git checkout master && git remote add upstream git://github.com/mirumee/saleor.git
+    git fetch --prune upstream
+    if [ `git rev-list HEAD...upstream/master --count` -eq 0 ]
     then
         echo "all the same, do nothing"
     else
-        echo "latest exist, do compose!"
+        echo "update exist, do delivery!"
+        git reset --hard upstream/master && git push origin master --force
     fi
     cd .. && rm -rf Tutorial-Buka-Toko
+    eval `ssh-agent -k`
 else
-    echo "update exist, do delivery!"
-    git reset --hard upstream/master && git push origin master --force
-    cd .. && rm -rf Tutorial-Buka-Toko
+    echo "latest exist, do compose!"
 fi
-eval `ssh-agent -k`
 ```
 
 ====Step-3: Docker Hub====
