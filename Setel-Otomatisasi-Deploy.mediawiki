@@ -171,9 +171,10 @@ EOF
 then
     cd ~/.docker/compose && rm -rf Tutorial-Buka-Toko
     eval `ssh-agent` && expect ~/.ssh/agent && ssh-add -l
-    git clone git@github.com:MarketLeader/Tutorial-Buka-Toko.git && cd Tutorial-Buka-Toko
-    git checkout master && git remote add upstream git://github.com/mirumee/saleor.git
-    git fetch --prune upstream
+    git clone git@github.com:MarketLeader/Tutorial-Buka-Toko.git
+    cd Tutorial-Buka-Toko && git checkout master
+    git remote add upstream git://github.com/mirumee/saleor.git
+    git fetch --prune upstream > /dev/null
     if [ `git rev-list HEAD...upstream/master --count` -eq 0 ]
     then
         echo "all the same, do nothing"
