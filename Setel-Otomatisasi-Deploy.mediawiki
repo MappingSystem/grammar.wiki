@@ -119,8 +119,7 @@ Berikutnya kita uraikan step di atas secara detail.
 ====Step-1: Crontab====
 * [[Memahami Crontab|https://www.codepolitan.com/memahami-perintah-perintah-crontab-paling-lengkap-59f69445130a0]]
 
-Proses update di atur setiap terjadi perubahan kode di upstream ke master dan cabang sbb:
-
+Proses update di atur setiap terjadi perubahan kode di upstream ke master dan cabang sbb:<br><br>
 # Master 
 # Cabang
 # Remote
