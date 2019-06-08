@@ -12,12 +12,34 @@ Jika Anda mengembangkan projek dengan sistem Windows maka Anda akan banyak menem
 ===Users===
 ```
 $ id
-uid=197608(Chetabahana) gid=197121(None) groups=197121(None),544(Administrators),545(Users),4(INTERACTIVE),66049(CONSOLE LOGON),11(Authenticated Users),15(This Organization),4095(CurrentSession),66048(LOCAL),262154(NTLM Authentication),405504(High Mandatory Level)
+uid=197608(Chetabahana) 
+gid=197121(None) 
+groups=197121(None),
+544(Administrators),
+545(Users),
+4(INTERACTIVE),
+66049(CONSOLE LOGON),
+11(Authenticated Users),
+15(This Organization),
+4095(CurrentSession),
+66048(LOCAL),
+262154(NTLM Authentication),
+405504(High Mandatory Level)
 ```
 ===Groups===
 ```
 $ groups
-None Administrators Users INTERACTIVE CONSOLE LOGON Authenticated Users This Organization CurrentSession LOCAL NTLM Authentication High Mandatory Level
+None
+Administrators 
+Users 
+INTERACTIVE 
+CONSOLE LOGON 
+Authenticated Users 
+This Organization 
+CurrentSession 
+LOCAL 
+NTLM Authentication 
+High Mandatory Level
 ```
 ===Default===
 ```
