@@ -41,41 +41,6 @@ LOCAL
 NTLM Authentication 
 High Mandatory Level
 ```
-===Default===
-* [[Cygwin, access control, default groups|http://www.devgrok.com/2015/07/cygwin-access-control-default-groups.html]]
-```
-$ mkpasswd
-SYSTEM:*:18:18:U-NT AUTHORITY\SYSTEM,S-1-5-18:/home/SYSTEM:/bin/bash
-LOCAL SERVICE:*:19:19:U-NT AUTHORITY\LOCAL SERVICE,S-1-5-19:/:/sbin/nologin
-NETWORK SERVICE:*:20:20:U-NT AUTHORITY\NETWORK SERVICE,S-1-5-20:/:/sbin/nologin
-Administrators:*:544:544:U-BUILTIN\Administrators,S-1-5-32-544:/:/sbin/nologin
-NT SERVICE+TrustedInstaller:*:328384:328384:U-NT SERVICE\TrustedInstaller,S-1-5-80-956008885-3418522649-1831038044-1853292631-2271478464:/:/sbin/nologin
-Administrator:*:197108:197121:U-Dekstop\Administrator,S-1-5-21-3900395517-206185552-2429368915-500:/home/Administrator:/bin/bash
-Chetabahana:*:197608:197121:U-Dekstop\Chetabahana,S-1-5-21-3900395517-206185552-2429368915-1000:/home/Chetabahana:/bin/bash
-cyg_server:*:197610:197121:U-Dekstop\cyg_server,S-1-5-21-3900395517-206185552-2429368915-1002:/home/cyg_server:/bin/bash
-Guest:*:197109:197121:U-Dekstop\Guest,S-1-5-21-3900395517-206185552-2429368915-501:/home/Guest:/bin/bash
-UpdatusUser:*:197609:197121:U-Dekstop\UpdatusUser,S-1-5-21-3900395517-206185552-2429368915-1001:/home/UpdatusUser:/bin/bash
-```
-===Permission===
-```
-$ ls -al /cygdrive/d/Cygwin
-total 309
-drwxrwx---+ 1 Administrators None                0 May 29 18:44 .
-drwxrwx---+ 1 Administrators None                0 Jun  8 00:45 ..
-drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 bin
--rwxr-xr-x+ 1 Chetabahana    None               88 May 29 18:42 Cygwin.bat
--rw-r--r--  1 Chetabahana    Administrators 157097 May 29 18:44 Cygwin.ico
--rw-r--r--  1 Chetabahana    Administrators  53342 May 29 18:44 Cygwin-Terminal.ico
-drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:42 dev
-drwxrwx---+ 1 Administrators None                0 May 29 18:42 etc
-drwxrwxrwt+ 1 Chetabahana    None                0 May 29 18:44 home
-drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 lib
-drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 sbin
-drwxrwxrwt+ 1 Chetabahana    None                0 May 29 18:42 tmp
-drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 usr
-drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 var
-
-```
 
 ==Struktur==
 * [[Symbolic link|https://en.wikipedia.org/wiki/Symbolic_link]]: [[Windows - mklink|https://en.wikipedia.org/wiki/NTFS_symbolic_link]] vs [[Unix - ln|https://en.wikipedia.org/wiki/Ln_(Unix)]]
@@ -206,6 +171,41 @@ $ ln -s -v /cygdrive/d/Google /cygdrive/c/Users/Chetabahana/Documents/Google
 $ ls -l /cygdrive/c/Users/Chetabahana/Documents/Project
 lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:23 GitHub -> /cygdrive/d/GitHub
 lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:23 Google -> /cygdrive/d/Google
+```
+===Default===
+* [[Cygwin, access control, default groups|http://www.devgrok.com/2015/07/cygwin-access-control-default-groups.html]]
+```
+$ mkpasswd
+SYSTEM:*:18:18:U-NT AUTHORITY\SYSTEM,S-1-5-18:/home/SYSTEM:/bin/bash
+LOCAL SERVICE:*:19:19:U-NT AUTHORITY\LOCAL SERVICE,S-1-5-19:/:/sbin/nologin
+NETWORK SERVICE:*:20:20:U-NT AUTHORITY\NETWORK SERVICE,S-1-5-20:/:/sbin/nologin
+Administrators:*:544:544:U-BUILTIN\Administrators,S-1-5-32-544:/:/sbin/nologin
+NT SERVICE+TrustedInstaller:*:328384:328384:U-NT SERVICE\TrustedInstaller,S-1-5-80-956008885-3418522649-1831038044-1853292631-2271478464:/:/sbin/nologin
+Administrator:*:197108:197121:U-Dekstop\Administrator,S-1-5-21-3900395517-206185552-2429368915-500:/home/Administrator:/bin/bash
+Chetabahana:*:197608:197121:U-Dekstop\Chetabahana,S-1-5-21-3900395517-206185552-2429368915-1000:/home/Chetabahana:/bin/bash
+cyg_server:*:197610:197121:U-Dekstop\cyg_server,S-1-5-21-3900395517-206185552-2429368915-1002:/home/cyg_server:/bin/bash
+Guest:*:197109:197121:U-Dekstop\Guest,S-1-5-21-3900395517-206185552-2429368915-501:/home/Guest:/bin/bash
+UpdatusUser:*:197609:197121:U-Dekstop\UpdatusUser,S-1-5-21-3900395517-206185552-2429368915-1001:/home/UpdatusUser:/bin/bash
+```
+===Permission===
+```
+$ ls -al /cygdrive/d/Cygwin
+total 309
+drwxrwx---+ 1 Administrators None                0 May 29 18:44 .
+drwxrwx---+ 1 Administrators None                0 Jun  8 00:45 ..
+drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 bin
+-rwxr-xr-x+ 1 Chetabahana    None               88 May 29 18:42 Cygwin.bat
+-rw-r--r--  1 Chetabahana    Administrators 157097 May 29 18:44 Cygwin.ico
+-rw-r--r--  1 Chetabahana    Administrators  53342 May 29 18:44 Cygwin-Terminal.ico
+drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:42 dev
+drwxrwx---+ 1 Administrators None                0 May 29 18:42 etc
+drwxrwxrwt+ 1 Chetabahana    None                0 May 29 18:44 home
+drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 lib
+drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 sbin
+drwxrwxrwt+ 1 Chetabahana    None                0 May 29 18:42 tmp
+drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 usr
+drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 var
+
 ```
 
 ==Arsitektur==
