@@ -222,11 +222,11 @@ default:user::rwx
 default:group::rwx
 default:other:r-x
 EOF
-$ cd / && find $1 -type d -exec setfacl -f ~/.config/dacl {} \;
+$ cd /bin && find $1 -type d -exec setfacl -f ~/.config/dacl {} \;
 $ getfacl .
 # file: .
-# owner: Administrators
-# group: None
+# owner: Chetabahana
+# group: Administrators
 user::rwx
 group::rwx
 other::r-x
@@ -234,6 +234,23 @@ default:user::rwx
 default:group::rwx
 default:other::r-x
 
+$ ls -al /*
+-rwxr-xr-x+ 1 Chetabahana Administrators     88 May 29 18:42 /Cygwin.bat
+-rw-r--r--  1 Chetabahana Administrators 157097 May 29 18:44 /Cygwin.ico
+-rw-r--r--  1 Chetabahana Administrators  53342 May 29 18:44 /Cygwin-Terminal.ico
+
+/bin:
+total 36287
+drwxrwxr-x+ 1 Chetabahana    Administrators       0 Jun  9 03:38  .
+lrwxrwxrwx  1 Administrators None                18 May 29 14:55  .. -> /cygdrive/d/Cygwin
+-rwxr-xr-x  1 Chetabahana    Administrators   64019 Feb  4  2017 '[.exe'
+-rwxr-xr-x  1 Chetabahana    Administrators   51219 Mar 31 18:26  addftinfo.exe
+lrwxrwxrwx  1 Chetabahana    Administrators      10 May 29 18:41  apropos -> whatis.exe
+-rwxr-xr-x  1 Chetabahana    Administrators   29715 Feb  4  2017  arch.exe
+-rwxr-xr-x  2 Chetabahana    Administrators  100883 Feb 17  2017  ash.exe
+lrwxrwxrwx  1 Chetabahana    Administrators       8 May 29 18:41  awk -> gawk.exe
+...
+...
 ```
 
 ==Arsitektur==
