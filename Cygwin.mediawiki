@@ -56,7 +56,26 @@ cyg_server:*:197610:197121:U-Dekstop\cyg_server,S-1-5-21-3900395517-206185552-24
 Guest:*:197109:197121:U-Dekstop\Guest,S-1-5-21-3900395517-206185552-2429368915-501:/home/Guest:/bin/bash
 UpdatusUser:*:197609:197121:U-Dekstop\UpdatusUser,S-1-5-21-3900395517-206185552-2429368915-1001:/home/UpdatusUser:/bin/bash
 ```
+===Permission==
+```
+$ ls -al /cygdrive/d/Cygwin
+total 309
+drwxrwx---+ 1 Administrators None                0 May 29 18:44 .
+drwxrwx---+ 1 Administrators None                0 Jun  8 00:45 ..
+drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 bin
+-rwxr-xr-x+ 1 Chetabahana    None               88 May 29 18:42 Cygwin.bat
+-rw-r--r--  1 Chetabahana    Administrators 157097 May 29 18:44 Cygwin.ico
+-rw-r--r--  1 Chetabahana    Administrators  53342 May 29 18:44 Cygwin-Terminal.ico
+drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:42 dev
+drwxrwx---+ 1 Administrators None                0 May 29 18:42 etc
+drwxrwxrwt+ 1 Chetabahana    None                0 May 29 18:44 home
+drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 lib
+drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 sbin
+drwxrwxrwt+ 1 Chetabahana    None                0 May 29 18:42 tmp
+drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 usr
+drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 var
 
+```
 
 ==Struktur==
 * [[Symbolic link|https://en.wikipedia.org/wiki/Symbolic_link]]: [[Windows - mklink|https://en.wikipedia.org/wiki/NTFS_symbolic_link]] vs [[Unix - ln|https://en.wikipedia.org/wiki/Ln_(Unix)]]
