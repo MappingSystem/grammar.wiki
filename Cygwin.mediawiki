@@ -14,17 +14,9 @@ Jika Anda mengembangkan projek dengan sistem Windows maka Anda akan banyak menem
 $ id
 uid=197608(Chetabahana) 
 gid=197121(None) 
-groups=197121(None),
-544(Administrators),
-545(Users),
-4(INTERACTIVE),
-66049(CONSOLE LOGON),
-11(Authenticated Users),
-15(This Organization),
-4095(CurrentSession),
-66048(LOCAL),
-262154(NTLM Authentication),
-405504(High Mandatory Level)
+groups=197121(None),544(Administrators),545(Users),4(INTERACTIVE),66049(CONSOLE LOGON),
+11(Authenticated Users),15(This Organization),4095(CurrentSession),66048(LOCAL),
+262154(NTLM Authentication),405504(High Mandatory Level)
 ```
 ===Groups===
 ```
@@ -193,23 +185,15 @@ UpdatusUser:*:197609:197121:U-Dekstop\UpdatusUser,S-1-5-21-3900395517-206185552-
 ```
 ===Permission===
 ```
-$ ls -al /cygdrive/d/Cygwin
-total 309
-drwxrwx---+ 1 Administrators None                0 May 29 18:44 .
-drwxrwx---+ 1 Administrators None                0 Jun  8 00:45 ..
-drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 bin
--rwxr-xr-x+ 1 Chetabahana    None               88 May 29 18:42 Cygwin.bat
--rw-r--r--  1 Chetabahana    Administrators 157097 May 29 18:44 Cygwin.ico
--rw-r--r--  1 Chetabahana    Administrators  53342 May 29 18:44 Cygwin-Terminal.ico
-drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:42 dev
-drwxrwx---+ 1 Administrators None                0 May 29 18:42 etc
-drwxrwxrwt+ 1 Chetabahana    None                0 May 29 18:44 home
-drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 lib
-drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 sbin
-drwxrwxrwt+ 1 Chetabahana    None                0 May 29 18:42 tmp
-drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 usr
-drwxr-xr-x+ 1 Chetabahana    None                0 May 29 18:41 var
-
+$ mkpasswd -l -u Chetabahana >> /etc/passwd
+$ cat /etc/passwd
+$ sed -i "/197121/544/g" /etc/passwd
+$ cat /etc/passwd
+$ Chetabahana:*:197608:544:U-Dekstop\Chetabahana,S-1-5-21-3900395517-206185552-2429368915-1000:/home/Chetabahana:/bin/bash
+$ id
+uid=197608(Chetabahana) 
+gid=544(Administrators) 
+groups=544(Administrators),197121(None),..
 ```
 
 ==Arsitektur==
