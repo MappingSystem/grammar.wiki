@@ -84,6 +84,9 @@ Catatan: Bila timbul error karena masalah "permission", silahkan ulangi membuka 
 Untuk menampilkan isi direktori, Anda dapat menggunakan perintah <code>ls</code> atau <code>dir</code>. <code>ls -la</code> akan memberikan rincian lebih lanjut, termasuk izin akses file, ukuran dan tanggal modifikasi.
 
 ```
+$ uname -a | head -n 1
+CYGWIN_NT-6.1 Dekstop 3.0.7(0.338/5/3) 2019-04-30 18:08 x86_64 Cygwin
+
 $ pwd
 /home/Chetabahana
 
@@ -195,8 +198,6 @@ $ id
 uid=197608(Chetabahana) 
 gid=544(Administrators) 
 groups=544(Administrators),197121(None),..
-$ uname -a | head -n 1
-CYGWIN_NT-6.1 Dekstop 3.0.7(0.338/5/3) 2019-04-30 18:08 x86_64 Cygwin
 $ cd ~
 $ chown Chetabahana:Administrators .*
 ```
