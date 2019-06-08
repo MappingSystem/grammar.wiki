@@ -150,8 +150,7 @@ $ crontab -e
 
 ====Step-2: Upstream====
 * [[How do I update a GitHub forked repository?|https://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository/56504442#56504442]]
-* [[How to automatically update your docker containers, if base-images are updated
-|https://stackoverflow.com/a/56505030/4058484]]
+* [[How to automatically update your docker containers, if base-images are updated|https://stackoverflow.com/a/56505030/4058484]]
 
 Proses update di atur setiap terjadi perubahan kode di upstream ke master dan cabang sbb:
 
