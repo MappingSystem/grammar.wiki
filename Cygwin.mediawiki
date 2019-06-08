@@ -172,6 +172,8 @@ $ ls -l /cygdrive/c/Users/Chetabahana/Documents/Project
 lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:23 GitHub -> /cygdrive/d/GitHub
 lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:23 Google -> /cygdrive/d/Google
 ```
+
+==Setting==
 ===Default===
 * [[Cygwin, access control, default groups|http://www.devgrok.com/2015/07/cygwin-access-control-default-groups.html]]
 ```
