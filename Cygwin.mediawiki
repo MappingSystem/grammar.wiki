@@ -201,7 +201,7 @@ uid=197608(Chetabahana)
 gid=544(Administrators) 
 groups=544(Administrators),197121(None),..
 
-$ cd ~ && chown Chetabahana:Administrators .* && ls -al
+$ cd ~ && chown -R Chetabahana:Administrators /* && ls -al
 drwxrwxr-x+ 1 Chetabahana Administrators    0 Jun  9 03:40 .
 drwxrwxrwt+ 1 Chetabahana Administrators    0 May 29 18:44 ..
 -rw-------  1 Chetabahana Administrators  265 Jun  9 02:44 .bash_history
