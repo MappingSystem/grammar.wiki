@@ -201,7 +201,7 @@ uid=197608(Chetabahana)
 gid=544(Administrators) 
 groups=544(Administrators),197121(None),..
 
-$ cd ~ && chown -R Chetabahana:Administrators /* && ls -al
+$ chown -R Chetabahana:Administrators /* && cd ~ && ls -al
 drwxrwxr-x+ 1 Chetabahana Administrators    0 Jun  9 03:40 .
 drwxrwxrwt+ 1 Chetabahana Administrators    0 May 29 18:44 ..
 -rw-------  1 Chetabahana Administrators  265 Jun  9 02:44 .bash_history
@@ -210,6 +210,29 @@ drwxrwxrwt+ 1 Chetabahana Administrators    0 May 29 18:44 ..
 drwxrwxr-x+ 1 Chetabahana Administrators    0 Jun  9 03:46 .config
 -rwxr-xr-x  1 Chetabahana Administrators 1919 May 29 18:42 .inputrc
 -rwxr-xr-x  1 Chetabahana Administrators 1236 Jun  9 04:18 .profile
+
+
+$ cd ~
+$ mkdir .config
+$ cat <<'EOF' >> .config/dacl
+user::rwx
+group::rwx
+other:r-x
+default:user::rwx
+default:group::rwx
+default:other:r-x
+EOF
+$ cd / && find $1 -type d -exec setfacl -f ~/.config/dacl {} \;
+$ getfacl .
+# file: .
+# owner: Administrators
+# group: None
+user::rwx
+group::rwx
+other::r-x
+default:user::rwx
+default:group::rwx
+default:other::r-x
 
 ```
 
