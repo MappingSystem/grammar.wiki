@@ -119,6 +119,14 @@ Berikutnya kita uraikan step di atas secara detail.
 ====Step-1: Crontab====
 * [[Memahami Crontab|https://www.codepolitan.com/memahami-perintah-perintah-crontab-paling-lengkap-59f69445130a0]]
 
+Proses update di atur setiap terjadi perubahan kode di upstream ke master dan cabang sbb:
+
+# Master 
+# Cabang
+# Remote
+# Current
+# Next
+
 Crontab disetel perjam:
 ```
 $ crontab -e
@@ -151,14 +159,6 @@ $ crontab -e
 ====Step-2: Upstream====
 * [[How do I update a GitHub forked repository?|https://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository/56504442#56504442]]
 * [[How to automatically update your docker containers, if base-images are updated|https://stackoverflow.com/a/56505030/4058484]]
-
-Proses update di atur setiap terjadi perubahan kode di upstream ke master dan cabang sbb:
-
-# Master 
-# Cabang
-# Remote
-# Current
-# Next
 
 Proses update dari masing² repository diatur via <code>Pipfile.lock</code> sbb:<br><br>
 
