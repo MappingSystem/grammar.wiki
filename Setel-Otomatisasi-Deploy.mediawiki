@@ -152,7 +152,7 @@ $ crontab -e
 # 
 # m h  dom mon dow   command
 
-0 * * * * sh ~/.docker/git.sh
+0 * * * * sh ~/.docker/cron.sh
 ```
 
 ====Step-2: Upstream====
@@ -161,8 +161,8 @@ $ crontab -e
 
 Proses update dari masing² repository diatur via <code>Pipfile.lock</code> sbb:<br><br>
 
-* [[Update master|https://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository/56504442#56504442]] mengikuti perubahan kode di upstream (even).
-* Update cabang mengikuti perubahan image di Docker Hub.
+* [[Update master|https://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository/56504442#56504442]] mengikuti [[perubahan kode di upstream|https://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository/56504442#56504442]].
+* Update cabang mengikuti [[perubahan image di Docker Hub|https://stackoverflow.com/questions/26423515/how-to-automatically-update-your-docker-containers-if-base-images-are-updated/56505030#56505030]].
 
 ```
 #!/bin/sh
