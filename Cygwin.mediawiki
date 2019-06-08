@@ -42,6 +42,7 @@ NTLM Authentication
 High Mandatory Level
 ```
 ===Default===
+* [[Cygwin, access control, default groups|http://www.devgrok.com/2015/07/cygwin-access-control-default-groups.html]]
 ```
 $ mkpasswd
 SYSTEM:*:18:18:U-NT AUTHORITY\SYSTEM,S-1-5-18:/home/SYSTEM:/bin/bash
