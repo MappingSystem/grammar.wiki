@@ -12,5 +12,6 @@ https://github.com/desktop/desktop/issues/4054#issuecomment-367567297
 https://github.com/Microsoft/Git-Credential-Manager-for-Windows/releases/tag/1.18.5
 
 ==''Referensi''==
+https://stackoverflow.com/questions/29542856/gitignore-blank-in-windows-explorer
 
 https://chrisjean.com/git-submodules-adding-using-removing-and-updating/
