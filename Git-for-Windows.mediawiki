@@ -3,6 +3,8 @@ https://gitforwindows.org/
 
 [[<img src=https://user-images.githubusercontent.com/36441664/59185882-c0105b80-8b9b-11e9-8154-2646276f2535.png>|https://gitforwindows.org/]]
 
+https://dotnet.microsoft.com/download/thank-you/net48
+
 https://desktop.github.com/
 
 https://github.com/desktop/desktop/issues/4054#issuecomment-367567297
