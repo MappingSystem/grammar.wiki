@@ -3,3 +3,5 @@ https://gitforwindows.org/
 https://desktop.github.com/
 
 https://github.com/desktop/desktop/issues/4054#issuecomment-367567297
+
+https://github.com/Microsoft/Git-Credential-Manager-for-Windows/releases/tag/1.18.5
