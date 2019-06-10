@@ -1,1 +1,5 @@
+https://gitforwindows.org/
+
+https://desktop.github.com/
+
 https://github.com/desktop/desktop/issues/4054#issuecomment-367567297
