@@ -7,7 +7,7 @@ https://dotnet.microsoft.com/download/thank-you/net48
 
 https://desktop.github.com/
 
-[[<img src=chetabahana.github.io/images/github/skema/private.png>|chetabahana.github.io/images/github/skema/private.png]]
+[[<img src=https://chetabahana.github.io/images/github/skema/private.png>|https://chetabahana.github.io/images/github/skema/private.png]]
 
 https://github.com/desktop/desktop/issues/4054#issuecomment-367567297
 
