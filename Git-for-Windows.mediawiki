@@ -7,6 +7,8 @@ https://dotnet.microsoft.com/download/thank-you/net48
 
 https://desktop.github.com/
 
+[[<img src=chetabahana.github.io/images/github/skema/private.png>|chetabahana.github.io/images/github/skema/private.png]]
+
 https://github.com/desktop/desktop/issues/4054#issuecomment-367567297
 
 https://github.com/Microsoft/Git-Credential-Manager-for-Windows/releases/tag/1.18.5
