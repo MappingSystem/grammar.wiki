@@ -52,7 +52,6 @@ href="/market{{ grandchild.url }}"
 
 ====Remove====
 * [[sed delete lines not containing specific string|https://stackoverflow.com/questions/9541867/sed-delete-lines-not-containing-specific-string]]
-* [[sed: subsitute in line that contains X but does not contain Y|https://unix.stackexchange.com/questions/168180/sed-subsitute-in-line-that-contains-x-but-does-not-contain-y]]
 ```
 some text here
 blah blah 123
@@ -66,7 +65,20 @@ blah blah 123
 some other text as well
 
 ```
-
+====Replace====
+* [[sed: subsitute in line that contains X but does not contain Y|https://unix.stackexchange.com/questions/168180/sed-subsitute-in-line-that-contains-x-but-does-not-contain-y]]
+```
+$ sed '/X/ {/Y/! s/replace/with/}' << EOF
+X replace X
+X replace Y
+Y replace X
+Y replace Y
+EOF
+X with X
+X replace Y
+Y replace X
+Y replace Y
+```
 ==Otomatisasi==
 * [[Script to execute command on all files in a directory|https://stackoverflow.com/questions/10523415/bash-script-to-execute-command-on-all-files-in-a-directory/56543895#56543895]]
 
