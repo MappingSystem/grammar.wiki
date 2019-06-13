@@ -3,9 +3,9 @@ Berikut ini kita akan ulas tentang otomatisasi dalam [[Shell Script|https://en.w
 __TOC__
 
 
+==Pattern==
 
-==Regular expression==
-===Pattern===
+===Expression===
 ====Sed====
 * [[GNU sed|http://www.gnu.org/software/sed/]]
 * [[Sed pattern matching|https://unix.stackexchange.com/a/37369/158462]]
@@ -48,7 +48,7 @@ href="/market{{ grandchild.url }}"
 ```
 
 
-===Shell Script===
+===Script===
 
 ```
 $ echo `
