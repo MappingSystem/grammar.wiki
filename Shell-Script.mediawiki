@@ -84,8 +84,6 @@ bash: 13: ./product/services.sh
 bash: 14: ./xferlog.sh
 ```
 ===Unlimited===
-* [[script to execute command on all files in a directory|https://stackoverflow.com/questions/10523415/bash-script-to-execute-command-on-all-files-in-a-directory/56543895#56543895]]
-
 ```
 export DIR=/path/dir && cd $DIR && chmod -R +x *
 find . -type f -name '*.sh' | sort | bash > results.out
