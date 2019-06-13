@@ -46,10 +46,27 @@ $ echo 'href="{{ grandchild.url }}"' | \
 href="/market{{ grandchild.url }}"
 
 ```
+
+
 ====Quote====
 * How to [[escape a double quote inside double quotes|https://stackoverflow.com/questions/3834839/how-to-escape-a-double-quote-inside-double-quotes]]?
 
+====Remove====
+* [[sed delete lines not containing specific string|https://stackoverflow.com/questions/9541867/sed-delete-lines-not-containing-specific-string]]
 
+```
+some text here
+blah blah 123
+another new line
+some other text as well
+another line
+
+$ sed '/text\|blah/!d' file
+some text here
+blah blah 123
+some other text as well
+
+```
 
 ==Otomatisasi==
 * [[Script to execute command on all files in a directory|https://stackoverflow.com/questions/10523415/bash-script-to-execute-command-on-all-files-in-a-directory/56543895#56543895]]
