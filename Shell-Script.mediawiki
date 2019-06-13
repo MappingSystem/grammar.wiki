@@ -46,9 +46,40 @@ $ echo 'href="{{ grandchild.url }}"' | \
 href="/market{{ grandchild.url }}"
 
 ```
+====Quote====
+* How to [[escape a double quote inside double quotes|https://stackoverflow.com/questions/3834839/how-to-escape-a-double-quote-inside-double-quotes]]?
 
 
-===Script===
+
+==Otomatisasi==
+
+===Unlimited Depth===
+* [[script to execute command on all files in a directory|https://stackoverflow.com/questions/10523415/bash-script-to-execute-command-on-all-files-in-a-directory/56543895#56543895]]
+
+```
+export DIR=/path/dir && cd $DIR && chmod -R +x *
+find . -type f -name '*.sh' | sort | bash > results.out
+```
+urutan eksekusi
+```
+bash: 1: ./assets/main.sh
+bash: 2: ./builder/clean.sh
+bash: 3: ./builder/concept/compose.sh
+bash: 4: ./builder/concept/market.sh
+bash: 5: ./builder/concept/services.sh
+bash: 6: ./builder/curl.sh
+bash: 7: ./builder/identity.sh
+bash: 8: ./concept/compose.sh
+bash: 9: ./concept/market.sh
+bash: 10: ./concept/services.sh
+bash: 11: ./product/compose.sh
+bash: 12: ./product/market.sh
+bash: 13: ./product/services.sh
+bash: 14: ./xferlog.sh
+```
+
+
+==Eksekusi==
 
 ```
 $ echo `
@@ -63,7 +94,7 @@ $ echo `
 
 $ chmod +x init.sh
 ```
-====Via Dockerfile====
+===Via Dockerfile===
 * [[Quickstart for Docker|https://cloud.google.com/cloud-build/docs/quickstart-docker]]
 ```
 $ echo `
@@ -77,7 +108,7 @@ $ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "backend"
 chetabahana@backend:~$ /home/chetabahana/.docker && docker run gcr.io/[PROJECT_ID]/init
 ```
 
-====Via Cloud Build====
+===Via Cloud Build===
 * [[Biaya Cloud Build|https://cloud.google.com/cloud-build/pricing]]
 Biaya Cloud Build untuk build-menit yang dikonsumsi di atas ambang batas tertentu.
 
@@ -114,7 +145,7 @@ timeout: "1600s"
 ```
 
 
-====Via Gcloud Build====
+===Via Gcloud Build===
 
 ```
 steps:
@@ -141,32 +172,3 @@ timeout: "1600s"
 
 ```
 
-==Otomatisasi==
-
-===Unlimited Depth===
-* [[script to execute command on all files in a directory|https://stackoverflow.com/questions/10523415/bash-script-to-execute-command-on-all-files-in-a-directory/56543895#56543895]]
-
-```
-export DIR=/path/dir && cd $DIR && chmod -R +x *
-find . -type f -name '*.sh' | sort | bash > results.out
-```
-urutan eksekusi
-```
-bash: 1: ./assets/main.sh
-bash: 2: ./builder/clean.sh
-bash: 3: ./builder/concept/compose.sh
-bash: 4: ./builder/concept/market.sh
-bash: 5: ./builder/concept/services.sh
-bash: 6: ./builder/curl.sh
-bash: 7: ./builder/identity.sh
-bash: 8: ./concept/compose.sh
-bash: 9: ./concept/market.sh
-bash: 10: ./concept/services.sh
-bash: 11: ./product/compose.sh
-bash: 12: ./product/market.sh
-bash: 13: ./product/services.sh
-bash: 14: ./xferlog.sh
-```
-
-====Quote====
-* How to [[escape a double quote inside double quotes|https://stackoverflow.com/questions/3834839/how-to-escape-a-double-quote-inside-double-quotes]]?
