@@ -53,7 +53,7 @@ href="/market{{ grandchild.url }}"
 
 ====Remove====
 * [[sed delete lines not containing specific string|https://stackoverflow.com/questions/9541867/sed-delete-lines-not-containing-specific-string]]
-
+* [[sed: subsitute in line that contains X but does not contain Y|https://unix.stackexchange.com/questions/168180/sed-subsitute-in-line-that-contains-x-but-does-not-contain-y]]
 ```
 some text here
 blah blah 123
