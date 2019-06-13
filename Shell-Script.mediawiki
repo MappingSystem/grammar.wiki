@@ -53,12 +53,18 @@ href="/market{{ grandchild.url }}"
 
 ==Otomatisasi==
 
-===Unlimited Depth===
+===Semua===
+```
+$ export DIR=/path/dir && cd $DIR && chmod -R +x *
+$ find . -maxdepth 1 -type f -name '*.sh' -exec {} \; > results.out
+```
+
+===Urutan===
 * [[script to execute command on all files in a directory|https://stackoverflow.com/questions/10523415/bash-script-to-execute-command-on-all-files-in-a-directory/56543895#56543895]]
 
 ```
-export DIR=/path/dir && cd $DIR && chmod -R +x *
-find . -type f -name '*.sh' | sort | bash > results.out
+$ export DIR=/path/dir && cd $DIR && chmod -R +x *
+find . -maxdepth 2 -type f -name '*.sh' | sort | bash > results.out
 ```
 urutan eksekusi
 ```
@@ -77,7 +83,13 @@ bash: 12: ./product/market.sh
 bash: 13: ./product/services.sh
 bash: 14: ./xferlog.sh
 ```
+===Unlimited===
+* [[script to execute command on all files in a directory|https://stackoverflow.com/questions/10523415/bash-script-to-execute-command-on-all-files-in-a-directory/56543895#56543895]]
 
+```
+export DIR=/path/dir && cd $DIR && chmod -R +x *
+find . -type f -name '*.sh' | sort | bash > results.out
+```
 
 ==Eksekusi==
 
@@ -126,7 +138,7 @@ $ gcloud compute --project "chetabahana" ssh --zone "us-central1-c" "backend"
 chetabahana@backend:~$ /home/chetabahana/.docker && docker run gcr.io/[PROJECT_ID]/init
 ```
 
-====Via Gcloud SSH====
+===Via Gcloud SSH===
 
 ```
 steps:
