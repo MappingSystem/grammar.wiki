@@ -2,10 +2,9 @@ Berikut ini kita akan ulas tentang otomatisasi dalam [[Shell Script|https://en.w
 
 __TOC__
 
-
 ==Pattern==
-
-===Expression===
+===Regex===
+* [[Regex pattern including all special characters|https://stackoverflow.com/questions/18057962/regex-pattern-including-all-special-characters/56131930#56131930]]
 ====Sed====
 * [[GNU sed|http://www.gnu.org/software/sed/]]
 * [[Sed pattern matching|https://unix.stackexchange.com/a/37369/158462]]
