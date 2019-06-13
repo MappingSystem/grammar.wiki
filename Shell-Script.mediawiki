@@ -3,7 +3,50 @@ Berikut ini kita akan ulas tentang otomatisasi dalam [[Shell Script|https://en.w
 __TOC__
 
 
-==Otomatisasi==
+
+==Regular expression==
+===Pattern===
+====Sed====
+* [[GNU sed|http://www.gnu.org/software/sed/]]
+* [[Sed pattern matching|https://unix.stackexchange.com/a/37369/158462]]
+```
+sed 's/ [ ]* / /g'
+\_/  | \____/ | |
+ |   |    |   | \- g=globally (not just one occurence)
+ |   |    |   |
+ |   |    |   \- to
+ |   |    |
+ |   |    \- from
+ |   |
+ |   \- s=substitute
+ |
+ \- program sed
+
+
+The from part:
+/ [ ]* /
+| \_/| 
+|  | \- repeated 0-infinite times
+|  |
+|   \- group of characters
+|
+\- boundary
+
+```
+Contoh 
+* [[Simpel Tutorial|http://gilmation.com/articles/regexp-keeping-parts-of-a-pattern-in-sed/]]
+
+```
+$ echo 'href="{{ grandchild.url }}"' | \
+  sed 's|href="{{ grandchild.url }}"|href="/market{{ grandchild.url }}"|g'
+href="/market{{ grandchild.url }}"
+
+$ echo 'href="{{ grandchild.url }}"' | \
+  sed 's|href="{{ \([a-zA-Z0-9_]*\).url|href="/market{{ \1.url|g'
+href="/market{{ grandchild.url }}"
+
+```
+
 
 ===Shell Script===
 
@@ -98,47 +141,32 @@ timeout: "1600s"
 
 ```
 
-==Regular expression==
-===Pattern===
-====Sed====
-* [[GNU sed|http://www.gnu.org/software/sed/]]
-* [[Sed pattern matching|https://unix.stackexchange.com/a/37369/158462]]
-```
-sed 's/ [ ]* / /g'
-\_/  | \____/ | |
- |   |    |   | \- g=globally (not just one occurence)
- |   |    |   |
- |   |    |   \- to
- |   |    |
- |   |    \- from
- |   |
- |   \- s=substitute
- |
- \- program sed
+==Otomatisasi==
 
-
-The from part:
-/ [ ]* /
-| \_/| 
-|  | \- repeated 0-infinite times
-|  |
-|   \- group of characters
-|
-\- boundary
+===Unlimited Depth===
+* [[script to execute command on all files in a directory|https://stackoverflow.com/questions/10523415/bash-script-to-execute-command-on-all-files-in-a-directory/56543895#56543895]]
 
 ```
-Contoh 
-* [[Simpel Tutorial|http://gilmation.com/articles/regexp-keeping-parts-of-a-pattern-in-sed/]]
-
+export DIR=/path/dir && cd $DIR && chmod -R +x *
+find . -type f -name '*.sh' | sort | bash > results.out
 ```
-$ echo 'href="{{ grandchild.url }}"' | \
-  sed 's|href="{{ grandchild.url }}"|href="/market{{ grandchild.url }}"|g'
-href="/market{{ grandchild.url }}"
-
-$ echo 'href="{{ grandchild.url }}"' | \
-  sed 's|href="{{ \([a-zA-Z0-9_]*\).url|href="/market{{ \1.url|g'
-href="/market{{ grandchild.url }}"
-
+urutan eksekusi
 ```
+bash: 1: ./assets/main.sh
+bash: 2: ./builder/clean.sh
+bash: 3: ./builder/concept/compose.sh
+bash: 4: ./builder/concept/market.sh
+bash: 5: ./builder/concept/services.sh
+bash: 6: ./builder/curl.sh
+bash: 7: ./builder/identity.sh
+bash: 8: ./concept/compose.sh
+bash: 9: ./concept/market.sh
+bash: 10: ./concept/services.sh
+bash: 11: ./product/compose.sh
+bash: 12: ./product/market.sh
+bash: 13: ./product/services.sh
+bash: 14: ./xferlog.sh
+```
+
 ====Quote====
 * How to [[escape a double quote inside double quotes|https://stackoverflow.com/questions/3834839/how-to-escape-a-double-quote-inside-double-quotes]]?
