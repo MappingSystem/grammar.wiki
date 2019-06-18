@@ -24,7 +24,6 @@ Step ini adalah step yang memindahkan compose di container docker ke sistem seca
 ===Internal===
 * [[CI/CD on Google Cloud|https://cloud.google.com/docs/ci-cd/]]
 
-
 Proses internal dilakukan bedasarkan konsep ''[[Continuous Delivery]]''
 [[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg]]
 
@@ -49,6 +48,8 @@ google-cloud-sdk-datalab google-cloud-sdk-app-engine-java
 Karena itu kita harus melakukan instalasi terpisah agar dapat dijalankan didalam script oleh Cloud Builder. Lihat caranya di ''[[Instalasi-di-GCE#Separasi|Separasi]]''
 
 ====Cloud Build====
+* [[git commit with git container in google cloud build|https://stackoverflow.com/questions/51997933/git-commit-with-git-container-in-google-cloud-build/56646128#56646128]]
+
 ```
 steps:
 
