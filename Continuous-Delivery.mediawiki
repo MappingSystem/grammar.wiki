@@ -3,5 +3,6 @@ https://console.cloud.google.com/cloud-build/builds
 
 https://github.com/actions/example-gcloud/tree/master/.github
 ==''Referensi''==
-[[continuous delivery|https://cloud.google.com/kubernetes-engine/docs/tutorials/gitops-cloud-build]]
+* [[GitOps-style continuous delivery|https://cloud.google.com/kubernetes-engine/docs/tutorials/gitops-cloud-build]]
+* [[Google Cloud Build, CI/CD for static websites|https://liatas.com/posts/hugo-gc-ci-cd/]]
 
