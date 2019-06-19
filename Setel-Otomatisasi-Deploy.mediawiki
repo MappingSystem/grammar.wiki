@@ -8,6 +8,8 @@ Secara garis besar otomatisasi dilakukan untuk merespon setiap perubahan baik di
 Seperti yang digambarkan di atas maka secara garis besar otomatisasi deploy akan meliputi 4 (empat) bagian yang terintegrasi dimana trigger untuk masuk ke proses berikutnya diatur sedemikian rupa secara berjenjang. 
 
 ===Masterisasi===
+* [[Easily keep your GitHub forks synced with upstream.|https://github.com/upriver/upriver.github.io]]
+
 Adalah mekanisme yang dilakukan untuk memperoleh update secara berkesinambungan antara master project dengan upstream dari repository. 
 
 ===Pip-Environment===
