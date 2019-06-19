@@ -48,8 +48,8 @@ google-cloud-sdk-datalab google-cloud-sdk-app-engine-java
 Karena itu kita harus melakukan instalasi terpisah agar dapat dijalankan didalam script oleh Cloud Builder. Lihat caranya di ''[[Instalasi-di-GCE#Separasi|Separasi]]''
 
 ====Cloud Build====
-* [[git commit with git container in google cloud build|https://stackoverflow.com/questions/51997933/git-commit-with-git-container-in-google-cloud-build/56646128#56646128]]
-
+* [[Git commit with git container in Google Cloud Build|https://stackoverflow.com/questions/51997933/git-commit-with-git-container-in-google-cloud-build/56646128#56646128]]
+* [[How to run a Google Cloud Build trigger via CLI / API|https://stackoverflow.com/questions/51915171/how-to-run-a-google-cloud-build-trigger-via-cli-rest-api-cloud-functions]]
 ```
 steps:
 
