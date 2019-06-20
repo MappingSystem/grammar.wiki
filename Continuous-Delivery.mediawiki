@@ -1,7 +1,8 @@
 ==Local==
 https://console.cloud.google.com/cloud-build/builds
+===Cluster===
 ====GitHub Action====
-https://github.com/actions/example-gcloud/tree/master/.github
+https://github.com/actions/example-gcloud
 
 ==External==
 ===Compute===
