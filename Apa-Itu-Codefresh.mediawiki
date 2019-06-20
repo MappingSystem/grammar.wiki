@@ -51,6 +51,7 @@ help: >-
 ==Konfigurasi==
 ===Custom===
 ===Registry===
+===Integrasi===
 ===Helm Charts===
 ===Codefresh CLI===
 ====Setup====
