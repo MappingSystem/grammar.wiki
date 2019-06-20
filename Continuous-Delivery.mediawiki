@@ -91,7 +91,7 @@ Bersasarkan [[Analisa CI/CD|https://github.com/MarketLeader/Tutorial-Buka-Toko/w
 Selain yang diulas dalam [[tabel penyedia CI/CD|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Otomatisasi-Deploy#step-4-codefresh]] maka untuk GKE hal ini dapat juga dilakukan dengan [[BitBucket|https://confluence.atlassian.com/bitbucket/use-docker-images-as-build-environments-792298897.html]], [[GitLab|https://about.gitlab.com/pricing/]], [[Travis|https://travis-ci.com/]], [[Codeship|http://codeship.com/]], [[VMWare|https://docs.vmware.com/en/VMware-Code-Stream/services/Using-and-Managing-CodeStream/GUID-FAB8901C-1682-4B80-BCF5-C999F0F877EC.html]], [[CloudBees|https://www.cloudbees.com/devops/continuous-delivery/jenkins-docker]], [[Knatife|https://knative.dev/docs/serving/samples/gitwebhook-go/]] dan [[masih banyak lagi|https://www.google.com/search?q=how+to+trigger+google+cloud+build+using+docker+hub+webhook]]. 
 
 ====OpenFaaS Cloud====
-Jika Anda membangun project di GitLab maka ada baiknya untuk meninjau [[OpenFaaS Cloud|https://docs.openfaas.com/]]. Layanan ini di Kubernetes terhubung ke instance GitLab cloud publik atau pribadi sehingga Anda dapat menjalankan fungsi Serverless dan layanan microser stateless yang di-hosting-sendiri di cloud pribadi atau publik.
+Jika Anda membangun project di GitLab maka ada baiknya untuk meninjau [[OpenFaaS Cloud|https://docs.openfaas.com/]]. Layanan ini di Kubernetes terhubung ke instance GitLab sehingga Anda dapat menjalankan fungsi Server yang di-hosting-sendiri di cloud pribadi atau publik.
 
 [[<img src=https://www.openfaas.com/images/openfaas-cloud-gitlab/ofc-infra-layer.png>|https://www.openfaas.com/blog/openfaas-cloud-gitlab/]]
 ==Delivery==
