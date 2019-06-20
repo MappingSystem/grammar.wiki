@@ -44,7 +44,7 @@ You can see all components using this command:
 
     swarm status inception
 
-Use http://inception-bant.gigantic.io/bant/dev/hook on Docker Hub's hook to deploy a service.
+Use http://inception-bant.gigantic.io/bant/dev/hook on Docker Hub's to deploy a service.
 ```
 ====GitHub Action====
 * [[An example workflow, using the GitHub Action for gcloud|https://github.com/actions/example-gcloud]]
