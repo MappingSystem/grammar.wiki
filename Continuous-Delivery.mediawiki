@@ -1,6 +1,8 @@
 ==Local==
+* [[Build Triggers Overview|https://docs.okd.io/latest/dev_guide/builds/triggering_builds.html]]
+
 ===Cloud===
-====Build====
+====Cloud Build====
 * [[A quick overview on what is possible with Google Cloud Build|https://ordina-jworks.github.io/cloud/2019/03/28/Building-With-Google-Cloud-Build.html]]
 ```
 $ gcloud components install cloud-build-local
@@ -9,20 +11,6 @@ $ cloud-build-local --config=[CONFIG FILE] \
   --push \
   [SOURCE_CODE]
 ```
-====Trigger====
-* [[Build Triggers Overview|https://docs.okd.io/latest/dev_guide/builds/triggering_builds.html]]
-
-====Webhooks====
-[[<img src=https://webhookrelay.com/images/high-level.png>|https://webhookrelay.com/]]
-
-===Cluster===
-
-====Keel====
-* [[Kubernetes workflow with Github and Keel|https://itnext.io/setting-up-push-to-deploy-kubernetes-workflow-with-github-and-keel-43173d996587]]
-
-[[Keel|https://github.com/keel-hq/keel]] adalah alat untuk mengotomatisasi pembaruan penyebaran Kubernetes yang mendukung penyedia Helm Charts dan dapat dijalankan di Google Platform seperti berikut:
-
-[[<img src=https://camo.githubusercontent.com/e0c86b02e65a9302af6f5eb4d5b2fa849b260922/68747470733a2f2f6b65656c2e73682f696d672f6b65656c5f686967685f6c6576656c2e706e67>|https://keel.sh/]]
 
 ====Giant Swarm====
 * [[Continuous Deployments with Docker Hub|https://blog.giantswarm.io/continuous-deployments-with-swarm-inception-and-docker-hub/]]
@@ -46,6 +34,19 @@ You can see all components using this command:
 
 Use http://inception-bant.gigantic.io/bant/dev/hook on Docker Hub's to deploy a service.
 ```
+
+====Webhook Relay====
+[[<img src=https://webhookrelay.com/images/high-level.png>|https://webhookrelay.com/]]
+
+===Cluster===
+
+====Keel====
+* [[Kubernetes workflow with Github and Keel|https://itnext.io/setting-up-push-to-deploy-kubernetes-workflow-with-github-and-keel-43173d996587]]
+
+[[Keel|https://github.com/keel-hq/keel]] adalah alat untuk mengotomatisasi pembaruan penyebaran Kubernetes yang mendukung penyedia Helm Charts dan dapat dijalankan di Google Platform seperti berikut:
+
+[[<img src=https://camo.githubusercontent.com/e0c86b02e65a9302af6f5eb4d5b2fa849b260922/68747470733a2f2f6b65656c2e73682f696d672f6b65656c5f686967685f6c6576656c2e706e67>|https://keel.sh/]]
+
 ====GitHub Action====
 * [[An example workflow, using the GitHub Action for gcloud|https://github.com/actions/example-gcloud]]
 
