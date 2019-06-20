@@ -1,5 +1,15 @@
 ==Local==
-https://console.cloud.google.com/cloud-build/builds
+===Cloud===
+====Build====
+* [[A quick overview on what is possible with Google Cloud Build|https://ordina-jworks.github.io/cloud/2019/03/28/Building-With-Google-Cloud-Build.html]]
+```
+$ gcloud components install cloud-build-local
+$ cloud-build-local --config=[CONFIG FILE] \
+  --dryrun=false \
+  --push \
+  [SOURCE_CODE]
+```
+
 ===Cluster===
 ====GitHub Action====
 https://github.com/actions/example-gcloud
