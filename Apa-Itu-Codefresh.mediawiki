@@ -52,6 +52,7 @@ help: >-
 ===Custom===
 ===Registry===
 ===Integrasi===
+===Tes Dinamik===
 ===Helm Charts===
 ===Codefresh CLI===
 ====Setup====
