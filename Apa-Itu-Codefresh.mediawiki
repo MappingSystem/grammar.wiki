@@ -46,6 +46,7 @@ help: >-
 ==Features==
 ===Helm Charts===
 ===Codefresh CLI===
+====Setup====
 ====Syntax====
 ===Codefresh API===
 
