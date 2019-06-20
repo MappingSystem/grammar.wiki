@@ -1,4 +1,5 @@
-[[Continuous delivery|https://en.wikipedia.org/wiki/Continuous_delivery]] (CD atau CDE) adalah pendekatan rekayasa perangkat lunak untuk memastikan bahwa perangkat lunak dapat dirilis setiap saat. 
+[[Continuous delivery|https://en.wikipedia.org/wiki/Continuous_delivery]] (CD atau CDE) adalah pendekatan rekayasa perangkat lunak untuk memastikan bahwa perangkat lunak dapat dirilis setiap saat. Proses penyebaran langsung dan berulang sangat penting untuk penerapan secara terus menerus.
+
 
 ==Local==
 * [[Build Triggers Overview|https://docs.okd.io/latest/dev_guide/builds/triggering_builds.html]]
@@ -68,8 +69,7 @@ Webhook Relay memungkinkan siapa saja untuk menerima webhook dan memaparkan laya
 Untuk GKE hal ini dapat juga dilakukan dengan [[GitLab|https://about.gitlab.com/pricing/]], [[Spinnaker|https://www.spinnaker.io/setup/install/providers/docker-registry/]], [[VMWare|https://docs.vmware.com/en/VMware-Code-Stream/services/Using-and-Managing-CodeStream/GUID-FAB8901C-1682-4B80-BCF5-C999F0F877EC.html]], [[CloudBees|https://www.cloudbees.com/devops/continuous-delivery/jenkins-docker]], [[Knatife|https://knative.dev/docs/serving/samples/gitwebhook-go/]].
 
 ==Delivery==
-Dengan menggunakan layanan² di atas maka kita akan terapkan untuk mendapatkan penerapan yang berkesinambungan atau lebih dikenal dengan istilah: Continuous Delivery. Proses penyebaran langsung dan berulang sangat penting untuk penerapan secara terus menerus.
-
+Dengan menggunakan layanan² di atas maka kita akan terapkan untuk mendapatkan penerapan yang berkesinambungan. 
 ===Tujuan===
 Hal ini bertujuan untuk membangun, menguji, dan merilis perangkat lunak dengan kecepatan dan frekuensi yang lebih besar. Pendekatan ini membantu mengurangi biaya, waktu, dan risiko pengiriman perubahan dengan memungkinkan pembaruan lebih lanjut untuk aplikasi dalam produksi. 
 
