@@ -35,9 +35,6 @@ You can see all components using this command:
 Use http://inception-bant.gigantic.io/bant/dev/hook on Docker Hub's to deploy a service.
 ```
 
-====Webhook Relay====
-[[<img src=https://webhookrelay.com/images/high-level.png>|https://webhookrelay.com/]]
-
 ===Cluster===
 
 ====Keel====
@@ -58,8 +55,12 @@ Use http://inception-bant.gigantic.io/bant/dev/hook on Docker Hub's to deploy a 
 
 [[<img src=http://nirmata.com/wp-content/uploads/2015/05/dockerhubintegration-ppt.png>|http://help.nirmata.com/en/latest/Environments.html#cloud-shell]]
 
-===Kubernetes===
+====Webhook Relay====
+[[<img src=https://webhookrelay.com/images/high-level.png>|https://webhookrelay.com/]]
 
+
+===Kubernetes===
+====CodeFresh====
 Untuk GKE hal ini dapat dilakukan dengan [[GitLab|https://about.gitlab.com/pricing/]], [[Spinnaker|https://www.spinnaker.io/setup/install/providers/docker-registry/]], [[VMWare|https://docs.vmware.com/en/VMware-Code-Stream/services/Using-and-Managing-CodeStream/GUID-FAB8901C-1682-4B80-BCF5-C999F0F877EC.html]], [[CloudBees|https://www.cloudbees.com/devops/continuous-delivery/jenkins-docker]], [[Knatife|https://knative.dev/docs/serving/samples/gitwebhook-go/]].
 
 ==Delivery==
