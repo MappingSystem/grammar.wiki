@@ -56,11 +56,9 @@ Use http://inception-bant.gigantic.io/bant/dev/hook on Docker Hub's to deploy a 
 * [[Build Triggers Overview|https://docs.okd.io/latest/dev_guide/builds/triggering_builds.html]]
 * [[Installing Gogs Git Server on OpenShift|http://www.opensourcerers.org/installing-gogs-git-server-openshift-make-using-webhooks-trigger-builds/]]
 
-[[OpenShift®|https://www.openshift.com/learn/what-is-openshift]] adalah platform aplikasi cloud Kubernetes hybrid cloud mendukung Red Hat® Enterprise Linux dan standar Docker.
+[[OpenShift®|https://www.openshift.com/learn/what-is-openshift]] adalah platform aplikasi cloud Kubernetes hybrid cloud mendukung Red Hat® Enterprise Linux dan standar Docker.<br><br>
 
-[[<img src=https://www.openshift.com/hubfs/images/illustrations/marketure-diagram.svg>|https://rancher.com/docs/rancher/v1.6/en/]]
-
-
+[[<img src=https://www.openshift.com/hubfs/images/illustrations/marketure-diagram.svg>|https://www.openshift.com/learn/what-is-openshift]]
 
 ====GitHub Action====
 * [[An example workflow, using the GitHub Action for gcloud|https://github.com/actions/example-gcloud]]
