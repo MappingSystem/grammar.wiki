@@ -68,7 +68,7 @@ Webhook Relay memungkinkan siapa saja untuk menerima webhook dan memaparkan laya
 ===Kubernetes===
 
 ====CodeFresh====
-Bersasarkan [[Analisa CI/CD|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Otomatisasi-Deploy#step-4-codefresh]] Codefresh dapat dipilih untuk tujuan dalam project ini.
+Bersasarkan [[Analisa CI/CD|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Otomatisasi-Deploy#step-4-codefresh]] dari begitu banyak pilihan maka [[Apa-Itu-Codefresh|Codefresh]] dapat dipilih untuk tujuan dalam project ini.
 
 Selain Codefresh maka untuk GKE hal ini dapat juga dilakukan dengan [[GitLab|https://about.gitlab.com/pricing/]], [[Spinnaker|https://www.spinnaker.io/setup/install/providers/docker-registry/]], [[VMWare|https://docs.vmware.com/en/VMware-Code-Stream/services/Using-and-Managing-CodeStream/GUID-FAB8901C-1682-4B80-BCF5-C999F0F877EC.html]], [[CloudBees|https://www.cloudbees.com/devops/continuous-delivery/jenkins-docker]], [[Knatife|https://knative.dev/docs/serving/samples/gitwebhook-go/]]. 
 
