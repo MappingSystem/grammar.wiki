@@ -26,7 +26,7 @@ $ cloud-build-local --config=[CONFIG FILE] \
 
 ====Giant Swarm====
 * [[Continuous Deployments with Docker Hub|https://blog.giantswarm.io/continuous-deployments-with-swarm-inception-and-docker-hub/]]
-[[Swarm Inception|https://github.com/giantswarm/swarm-inception/]] adalah aplikasi yang dijalankan via Docker Hub webhook. Build dilakukan via [[Github webhooks|https://developer.github.com/webhooks/]]. Ketika selesai Docker Hub akan memanggil handler webhook dari layanan ini yang memicu pembaruan gambar.
+[[Swarm Inception|https://github.com/giantswarm/swarm-inception/]] adalah aplikasi yang dijalankan via Docker Hub webhook. Build dilakukan via [[Github webhooks|https://developer.github.com/webhooks/]]. Ketika selesai Docker Hub akan memanggil handler untuk memicu pembaruan gambar.
 
 ```
 $ git clone https://github.com/giantswarm/swarm-inception.git
