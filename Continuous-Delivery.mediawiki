@@ -76,11 +76,6 @@ Use http://inception-bant.gigantic.io/bant/dev/hook on Docker Hub's to deploy a 
 
 [[<img src=https://camo.githubusercontent.com/e0c86b02e65a9302af6f5eb4d5b2fa849b260922/68747470733a2f2f6b65656c2e73682f696d672f6b65656c5f686967685f6c6576656c2e706e67>|https://keel.sh/]]
 
-====Action====
-* [[An example workflow, using the GitHub Action for gcloud|https://github.com/actions/example-gcloud]]
-
-[[<img src=https://chetabahana.github.io/images/github/screencapture-github-actions-example-gcloud-blob-master-github-main-workflow.png>|https://github.com/actions/example-gcloud/blob/master/.github/main.workflow]]
-
 ====Rancher====
 [[Rancher|https://rancher.com]] adalah platform perangkat lunak sumber terbuka yang memungkinkan organisasi menjalankan dan mengelola Docker dan Kubernetes dalam produksi. Rancher memasok seluruh tumpukan perangkat lunak yang diperlukan untuk mengelola kontainer dalam produksi.
 
@@ -99,6 +94,12 @@ Jika Anda membangun project di GitLab maka ada baiknya untuk meninjau [[OpenFaaS
 [[OpenShift®|https://www.openshift.com/learn/what-is-openshift]] adalah platform aplikasi cloud Kubernetes hybrid cloud mendukung Red Hat® Enterprise Linux dan standar Docker.<br><br>
 
 [[<img src=https://www.openshift.com/hubfs/images/illustrations/marketure-diagram.svg>|https://www.openshift.com/learn/what-is-openshift]]
+
+====GitHub Action====
+* [[An example workflow, using the GitHub Action for gcloud|https://github.com/actions/example-gcloud]]
+Proses alur kerja, menggunakan [[GitHub Action|https://github.com/actions]] untuk gcloud untuk menyebarkan situs web statis ke Google Kubernetes Engine Cluster yang ada.
+[[<img src=https://chetabahana.github.io/images/github/screencapture-github-actions-example-gcloud-blob-master-github-main-workflow.png>|https://github.com/actions/example-gcloud/blob/master/.github/main.workflow]]
+
 
 ==Project Delivery==
 Dengan menggunakan sumber di atas maka kita akan terapkan untuk mendapatkan penerapan yang berkesinambungan. Hal ini penting untuk membangun, menguji, dan merilis perangkat lunak dengan kecepatan dan frekuensi yang lebih besar.
