@@ -4,7 +4,7 @@ __TOC__
 
 ==Local==
 ===Cloud===
-====Cloud Build====
+====Gcloud====
 * [[A quick overview on what is possible with Google Cloud Build|https://ordina-jworks.github.io/cloud/2019/03/28/Building-With-Google-Cloud-Build.html]]
 ```
 $ gcloud components install cloud-build-local
@@ -13,6 +13,11 @@ $ cloud-build-local --config=[CONFIG FILE] \
   --push \
   [SOURCE_CODE]
 ```
+
+====Strider====
+[[Strider|https://github.com/Strider-CD/strider]] adalah platform Open Source Continuous Deployment / Continuous Integration. Ini ditulis dalam Node.JS / JavaScript dan menggunakan MongoDB sebagai backing store. Ini diterbitkan di bawah lisensi BSD.
+
+[[<img src=https://github.com/Strider-CD/strider/raw/master/docs/screenshots/dashboard.jpg>|http://strider-cd.github.io/]]
 
 ====Giant Swarm====
 * [[Continuous Deployments with Docker Hub|https://blog.giantswarm.io/continuous-deployments-with-swarm-inception-and-docker-hub/]]
