@@ -52,10 +52,10 @@ help: >-
 
 ===Custom===
 ====Helm Charts====
+====Tes Dinamik====
 ===Registry===
 ===Integrasi===
 ==Menjalankan==
-===Tes Dinamik===
 ===Codefresh CLI===
 ====Setup====
 ====Syntax====
