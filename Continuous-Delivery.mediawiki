@@ -28,6 +28,24 @@ $ cloud-build-local --config=[CONFIG FILE] \
 * [[Continuous Deployments with Docker Hub|https://blog.giantswarm.io/continuous-deployments-with-swarm-inception-and-docker-hub/]]
 [[Swarm Inception|https://github.com/giantswarm/swarm-inception/]] adalah aplikasi yang dijalankan via Docker Hub webhook. Build dilakukan via [[Github webhooks|https://developer.github.com/webhooks/]]. Ketika selesai Docker Hub akan memanggil handler webhook dari layanan ini yang kemudian memicu pembaruan gambar Dockerhub ke cloud publik Giant Swarm.
 
+```
+$ git clone https://github.com/giantswarm/swarm-inception.git
+$ cd swarm-inception/
+$ make deploy
+Configuration file written to swarmconfig.py...
+docker build -t registry.giantswarm.io/bant/inception .
+...<snip>
+Creating 'inception' in the 'bant/dev' environment…
+Service created successfully!
+Starting service 'inception'…
+Waiting for 'inception' to get started…
+Service 'inception' is up.
+You can see all components using this command:
+
+    swarm status inception
+
+Use http://inception-bant.gigantic.io/bant/dev/hook on Docker Hub's hook to deploy a service.
+```
 ====GitHub Action====
 * [[An example workflow, using the GitHub Action for gcloud|https://github.com/actions/example-gcloud]]
 
