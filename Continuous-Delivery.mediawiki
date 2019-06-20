@@ -24,7 +24,7 @@ Bersasarkan [[Analisa CI/CD|https://github.com/MarketLeader/Tutorial-Buka-Toko/w
 Selain yang diulas dalam [[tabel penyedia CI/CD|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Otomatisasi-Deploy#step-4-codefresh]] maka untuk GKE hal ini dapat juga dilakukan dengan [[BitBucket|https://confluence.atlassian.com/bitbucket/use-docker-images-as-build-environments-792298897.html]], [[GitLab|https://about.gitlab.com/pricing/]], [[Travis|https://travis-ci.com/]], [[Codeship|http://codeship.com/]], [[VMWare|https://docs.vmware.com/en/VMware-Code-Stream/services/Using-and-Managing-CodeStream/GUID-FAB8901C-1682-4B80-BCF5-C999F0F877EC.html]], [[CloudBees|https://www.cloudbees.com/devops/continuous-delivery/jenkins-docker]], [[Knatife|https://knative.dev/docs/serving/samples/gitwebhook-go/]] dan [[masih banyak lagi|https://www.google.com/search?q=how+to+trigger+google+cloud+build+using+docker+hub+webhook]]. 
 
 ==Setup Server==
-Selain menggunakan layanan makan Anda juga dapat memasang server untuk mrnjalankan CI/CD. Hal ini akan memberikan keleluasaan yang lebih tinggi dalam menentukan arah project yang Anda bangun baik di Cloud maupun Cluster.
+Selain menggunakan layanan maka Anda juga dapat memasang server untuk menjalankan CI/CD. Hal ini akan memberikan keleluasaan yang lebih tinggi dalam menentukan arah project yang Anda bangun baik di Cloud maupun Cluster.
 
 ===Cloud===
 ====Gcloud====
