@@ -41,6 +41,13 @@ $ cloud-build-local --config=[CONFIG FILE] \
 Untuk GKE hal ini dapat dilakukan dengan [[GitLab|https://about.gitlab.com/pricing/]], [[Spinnaker|https://www.spinnaker.io/setup/install/providers/docker-registry/]], [[VMWare|https://docs.vmware.com/en/VMware-Code-Stream/services/Using-and-Managing-CodeStream/GUID-FAB8901C-1682-4B80-BCF5-C999F0F877EC.html]], [[CloudBees|https://www.cloudbees.com/devops/continuous-delivery/jenkins-docker]], [[Knatife|https://knative.dev/docs/serving/samples/gitwebhook-go/]].
 
 ==Delivery==
+===Tujuan===
+
+* Menampilkan produk unggulan secara dinamis sesuai Trend.
+* Tidak memerlukan database karena bisa akses dan pakai data di Google Merchant.
+* Tidak perlukan hosting berbayar karena Google Site adalah Free dan AppEngine bisa dijalankan secara gratis.
+* Jalankan SEO untuk produk unggulan dari Situs Toko via Google Site untuk berkompetisi di Google Search
+* Tampilan data terkini untuk Update Setelan AdWords Secara Otomatis guna peroleh sales return yang paling optimal.
 
 ===Detail Proses===
 Alur dari pilosopi diatur sbb:
@@ -54,13 +61,6 @@ Pendataan hasil Optimasi Promosi dari kinerja proses ke-1 dan -2 via Google AdWo
 ====Optimasi Penjualan====
 Pengelolaan atas hasil Optimasi Penjualan dari kinerja proses ke-3 via Google AppEngine.
 
-===Tujuan dan Manfaat===
-
-* Menampilkan produk unggulan secara dinamis sesuai Trend.
-* Tidak memerlukan database karena bisa akses dan pakai data di Google Merchant.
-* Tidak perlukan hosting berbayar karena Google Site adalah Free dan AppEngine bisa dijalankan secara gratis.
-* Jalankan SEO untuk produk unggulan dari Situs Toko via Google Site untuk berkompetisi di Google Search
-* Tampilan data terkini untuk Update Setelan AdWords Secara Otomatis guna peroleh sales return yang paling optimal.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/39117383-03b2a9a4-4711-11e8-9f72-1d1cb7d61634.png>|https://marketleader.github.io/Toko-Chetabahana/]]
 
