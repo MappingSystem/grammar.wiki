@@ -125,7 +125,7 @@ Pendataan hasil Optimasi Promosi dari kinerja proses ke-1 dan -2 via Google AdWo
 Pengelolaan atas hasil Optimasi Penjualan dari kinerja proses ke-3 via Google AppEngine.
 
 ===Detail Proses===
-Penerapan sumber² CI/CD baik berupa layanan maupun setup server untuk mencapai tujuan akan memerlukan pembahasan yang sangat detil. Oleh karenanya kita akan bagi ke dalam proses demi proses. 
+Penerapan sumber² CI/CD baik berupa layanan maupun setup server untuk mencapai tujuan akan memerlukan pembahasan yang sangat detil seperti hanya sesi ''[[Home|Tutorial-Buka-Toko]]'' ini. Oleh karenanya kita akan bagi ke dalam proses demi proses. 
 
 Pilosopi sederhananya bisa dijabarkan sesuai urutan berikut ini:
 ====Iklan Shopping====
