@@ -42,6 +42,18 @@ Untuk GKE hal ini dapat dilakukan dengan [[GitLab|https://about.gitlab.com/prici
 
 ==Delivery==
 
+===Proses===
+Alur dari pilosopi diatur sbb:
+
+====Optimasi Internal====
+Pengelolaan hasil Optimasi Internal Toko sesuai dengan Publikasi Sesi yg Pertama via Google Sites API.
+====Optimasi Eksternal====
+Pendataan hasil Optimasi Eksternal sesuai dengan Publikasi Sesi yg Kedua via Google Content API.
+====Optimasi Promosi====
+Pendataan hasil Optimasi Promosi dari kinerja proses ke-1 dan -2 via Google AdWords API.
+====Optimasi Penjualan====
+Pengelolaan atas hasil Optimasi Penjualan dari kinerja proses ke-3 via Google AppEngine.
+
 ===Manfaat===
 
 * Menampilkan produk unggulan secara dinamis sesuai Trend.
@@ -49,18 +61,6 @@ Untuk GKE hal ini dapat dilakukan dengan [[GitLab|https://about.gitlab.com/prici
 * Tidak perlukan hosting berbayar karena Google Site adalah Free dan AppEngine bisa dijalankan secara gratis.
 * Jalankan SEO untuk produk unggulan dari Situs Toko via Google Site untuk berkompetisi di Google Search
 * Tampilan data terkini untuk Update Setelan AdWords Secara Otomatis guna peroleh sales return yang paling optimal.
-
-===Proses===
-Alur dari pilosopi diatur sbb:
-
-====Proses ke-1====
-Pengelolaan hasil Optimasi Internal Toko sesuai dengan Publikasi Sesi yg Pertama via Google Sites API.
-====Proses ke-2====
-Pendataan hasil Optimasi Eksternal sesuai dengan Publikasi Sesi yg Kedua via Google Content API.
-====Proses ke-3====
-Pendataan hasil Optimasi Promosi dari kinerja proses ke-1 dan -2 via Google AdWords API.
-====Proses ke-4====
-Pengelolaan atas hasil Optimasi Penjualan dari kinerja proses ke-3 via Google AppEngine.
 
 ===Detail===
 Sesi ini adalah sesi penutup.
