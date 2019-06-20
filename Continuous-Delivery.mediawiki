@@ -69,7 +69,7 @@ Webhook Relay memungkinkan siapa saja untuk menerima webhook dan memaparkan laya
 ====CodeFresh====
 * [[Triggering Codefresh pipeline with DockerHub push|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/triggering-codefresh-pipeline-with-dockerhub-push]]
 
-[[Codefresh|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/#manage-dockerhub-triggers-with-codefresh-ui]] bisa disetel memicu eksekusi yang terkait dengan image Push DockerHub. Dimungkinkan jg untuk [[menggunakan klien baris perintah|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/#manage-dockerhub-triggers-with-codefresh-cli]] via [[Codefresh CLI|https://cli.codefresh.io/]] untuk mengelola pemicu dari DockerHub.
+[[Codefresh|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/#manage-dockerhub-triggers-with-codefresh-ui]] bisa disetel memicu eksekusi yang terkait dengan image Push DockerHub. Dimungkinkan jg untuk [[menggunakan klien baris perintah|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/#manage-dockerhub-triggers-with-codefresh-cli]] via [[Codefresh CLI|https://cli.codefresh.io/]] untuk mengelola pemicu.
 ```
 # get trigger-event details for previously created trigger-event
 codefresh get trigger-event -o yaml registry:dockerhub:codefresh:fortune:push:107e9db97062
