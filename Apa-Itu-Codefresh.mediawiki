@@ -4,12 +4,15 @@ __TOC__
 ==Arsitektur==
 * [[Manage GIT Triggers with Codefresh UI|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]]
 * [[Triggering Codefresh pipeline with DockerHub push|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/triggering-codefresh-pipeline-with-dockerhub-push]]
+
 ===Akun===
 ====Step====
 ====Invite====
+
 ===Build===
 ====Pipelines====
 ====Run locally====
+
 ===Deploy===
 ====Compose====
 ====Kubernetes====
@@ -53,15 +56,21 @@ help: >-
 ===Custom===
 ====Helm Charts====
 ====Tes Dinamik====
+
 ===Registry===
+====Layanan====
+====GCP Billing====
+
 ===Integrasi===
 ====Layanan====
 ====GCP Billing====
 Billing juga dapat diintegrasikan via [[Google Marketplace|https://console.cloud.google.com/marketplace/details/codefresh-gke/codefresh?filter=category:developer-tools]]
+
 ==Menjalankan==
 ===Codefresh CLI===
 ====Setup====
 ====Syntax====
+
 ===Codefresh API===
 ===Codefresh Plugin===
 
