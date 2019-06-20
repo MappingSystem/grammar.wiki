@@ -53,6 +53,7 @@ help: >-
 ===Custom===
 ===Registry===
 ===Integrasi===
+==Menjalankan==
 ===Tes Dinamik===
 ===Helm Charts===
 ===Codefresh CLI===
