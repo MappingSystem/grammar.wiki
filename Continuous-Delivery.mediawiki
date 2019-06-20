@@ -10,14 +10,14 @@ $ cloud-build-local --config=[CONFIG FILE] \
   [SOURCE_CODE]
 ```
 ====Trigger====
-*[[Build Triggers Overview|https://docs.okd.io/latest/dev_guide/builds/triggering_builds.html]]
+* [[Build Triggers Overview|https://docs.okd.io/latest/dev_guide/builds/triggering_builds.html]]
 ===Cluster===
 
 
 ====Keel====
-[[Keel|https://github.com/keel-hq/keel]] adalah alat untuk mengotomatisasi pembaruan penyebaran Kubernetes yang mendukung penyedia Helm Charts'
-
 * [[Kubernetes workflow with Github and Keel|https://itnext.io/setting-up-push-to-deploy-kubernetes-workflow-with-github-and-keel-43173d996587]]
+
+[[Keel|https://github.com/keel-hq/keel]] adalah alat untuk mengotomatisasi pembaruan penyebaran Kubernetes yang mendukung penyedia Helm Charts.
 
 [[<img src=https://camo.githubusercontent.com/e0c86b02e65a9302af6f5eb4d5b2fa849b260922/68747470733a2f2f6b65656c2e73682f696d672f6b65656c5f686967685f6c6576656c2e706e67>|http://help.nirmata.com/en/latest/Environments.html#cloud-shell]]
 
