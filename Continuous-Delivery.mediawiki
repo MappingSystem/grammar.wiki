@@ -25,7 +25,8 @@ $ cloud-build-local --config=[CONFIG FILE] \
 [[<img src=https://camo.githubusercontent.com/e0c86b02e65a9302af6f5eb4d5b2fa849b260922/68747470733a2f2f6b65656c2e73682f696d672f6b65656c5f686967685f6c6576656c2e706e67>|https://keel.sh/]]
 
 ====Giant Swarm====
-Swarm Inception adalah aplikasi yang mengimplementasikan Docker Hub webhook. Ketika selesai pembuatan image Docker Hub akan memanggil handler layanan ini, yang pada gilirannya memicu pembaruan gambar yang dibangun oleh Dockerhub ke cloud publik Giant Swarm.
+* [[Continuous Deployments with Docker Hub|https://blog.giantswarm.io/continuous-deployments-with-swarm-inception-and-docker-hub/]]
+[[Swarm Inception|https://github.com/giantswarm/swarm-inception/]] adalah aplikasi yang mengimplementasikan Docker Hub webhook. Pembuatan image dilakukan via [[Github webhooks|https://developer.github.com/webhooks/]]. Ketika selesai Docker Hub akan memanggil handler webhook dari layanan ini, yang pada gilirannya memicu pembaruan gambar yang dibangun oleh Dockerhub ke cloud publik Giant Swarm.
 
 ====GitHub Action====
 * [[An example workflow, using the GitHub Action for gcloud|https://github.com/actions/example-gcloud]]
