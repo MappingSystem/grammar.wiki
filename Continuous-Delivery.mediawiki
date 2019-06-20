@@ -48,6 +48,11 @@ Use http://inception-bant.gigantic.io/bant/dev/hook on Docker Hub's to deploy a 
 
 [[<img src=https://camo.githubusercontent.com/e0c86b02e65a9302af6f5eb4d5b2fa849b260922/68747470733a2f2f6b65656c2e73682f696d672f6b65656c5f686967685f6c6576656c2e706e67>|https://keel.sh/]]
 
+====Rancher====
+Rancher adalah platform perangkat lunak sumber terbuka yang memungkinkan organisasi menjalankan dan mengelola Docker dan Kubernetes dalam produksi. Rancher memasok seluruh tumpukan perangkat lunak yang diperlukan untuk mengelola kontainer dalam produksi.
+
+[[<img src=https://rancher.com/docs/one-point-x/img/rancher/rancher_overview_2.png>|https://rancher.com/docs/rancher/v1.6/en/]]
+
 ====GitHub Action====
 * [[An example workflow, using the GitHub Action for gcloud|https://github.com/actions/example-gcloud]]
 
