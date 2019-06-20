@@ -3,8 +3,6 @@
 __TOC__
 
 ==Local==
-* [[Build Triggers Overview|https://docs.okd.io/latest/dev_guide/builds/triggering_builds.html]]
-
 ===Cloud===
 ====Cloud Build====
 * [[A quick overview on what is possible with Google Cloud Build|https://ordina-jworks.github.io/cloud/2019/03/28/Building-With-Google-Cloud-Build.html]]
