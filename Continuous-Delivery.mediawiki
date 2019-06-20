@@ -51,7 +51,7 @@ Use http://inception-bant.gigantic.io/bant/dev/hook on Docker Hub's to deploy a 
 
 [[<img src=https://rancher.com/docs/one-point-x/img/rancher/rancher_overview_2.png>|https://rancher.com/docs/rancher/v1.6/en/]]
 
-===OpenShift===
+====OpenShift====
 
 * [[Build Triggers Overview|https://docs.okd.io/latest/dev_guide/builds/triggering_builds.html]]
 * [[Installing Gogs Git Server on OpenShift|http://www.opensourcerers.org/installing-gogs-git-server-openshift-make-using-webhooks-trigger-builds/]]
