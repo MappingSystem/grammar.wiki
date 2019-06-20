@@ -95,7 +95,6 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Chart Backend Test]]
         * [[Webhooks/Triggers]]
         * [[Perangkat Tampilan]]
-        * [[Continuous Delivery]]
 * [[Menyiapkan Frontend]]
    * [[Google Account]]
    * [[Google Analytics]]
@@ -113,3 +112,4 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Google Content API]]
    * [[Google Trends API]]
    * [[Google Sites API]]
+* [[Continuous Delivery]]
