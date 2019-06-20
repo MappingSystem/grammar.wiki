@@ -74,7 +74,7 @@ Untuk GKE hal ini dapat dilakukan dengan [[GitLab|https://about.gitlab.com/prici
 * Tidak memerlukan database karena bisa akses dan pakai data di Google Merchant.
 * Tidak perlukan hosting berbayar karena Google Site adalah Free dan AppEngine bisa dijalankan secara gratis.
 
-===Detail Proses===
+===Optimasi===
 Alur dari pilosopi diatur sbb:
 
 ====Optimasi Internal====
@@ -86,6 +86,7 @@ Pendataan hasil Optimasi Promosi dari kinerja proses ke-1 dan -2 via Google AdWo
 ====Optimasi Penjualan====
 Pengelolaan atas hasil Optimasi Penjualan dari kinerja proses ke-3 via Google AppEngine.
 
+===Detail Proses===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/39117383-03b2a9a4-4711-11e8-9f72-1d1cb7d61634.png>|https://marketleader.github.io/Toko-Chetabahana/]]
 
