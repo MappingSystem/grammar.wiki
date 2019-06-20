@@ -89,6 +89,17 @@ Pendataan hasil Optimasi Promosi dari kinerja proses ke-1 dan -2 via Google AdWo
 Pengelolaan atas hasil Optimasi Penjualan dari kinerja proses ke-3 via Google AppEngine.
 
 ===Detail Proses===
+Pilosopi sederhananya bisa dijabarkan sesuai urutan berikut ini:
+====Iklan Shopping====
+Jalankan Iklan Shopping di AdWords untuk dapat data produk yang di rekomendasikan via Google Merchant.
+====Saring Daftar Produk====
+Kemudian dari peta situs toko kita saring daftar semua produk yang memenuhi kriteria via Google AppEngine.
+====Simpan Daftar Produk====
+Hasilnya kita masukkan ke Google Merchant sehingga tersimpan menjadi database via Google Content API.
+====Pilah Peluang Terbaik====
+Dari database ini kita pilah lagi produk yang mempunyai hasil dan peluang terbaik via Google AdWords API.
+====Tampilkan Produk Unggulan====
+Selanjutnya kita tampilkan sebagai produk unggulan di Situs Toko dari Google Sites via Google Sites API.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/39117383-03b2a9a4-4711-11e8-9f72-1d1cb7d61634.png>|https://marketleader.github.io/Toko-Chetabahana/]]
 
