@@ -68,39 +68,6 @@ Webhook Relay memungkinkan siapa saja untuk menerima webhook dan memaparkan laya
 ===Kubernetes===
 
 ====CodeFresh====
-* [[Manage GIT Triggers with Codefresh UI|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]]
-* [[Triggering Codefresh pipeline with DockerHub push|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/triggering-codefresh-pipeline-with-dockerhub-push]]
-
-Seperti halnya Docker Hub atau Google Registry dll Pemicu GIT adalah jenis pemicu build. Namun dengan Codefresh Anda [[dapat memilih repositori lain|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]] selain dari milik proyek itu sendiri. Bahkan untuk memicu build pada proyek A meskipun komit terjadi pada proyek B.
-
-[[<img src=https://codefresh.io/docs/images/pipeline/triggers/add-trigger-dialog.png>|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]]
-
-[[Codefresh|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/#manage-dockerhub-triggers-with-codefresh-ui]] bisa disetel memicu eksekusi yang terkait dengan image Push DockerHub. Dimungkinkan jg untuk [[menggunakan klien baris perintah|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/#manage-dockerhub-triggers-with-codefresh-cli]] via [[Codefresh CLI|https://cli.codefresh.io/]] untuk mengelola pemicu.
-```
-# get trigger-event details for previously created trigger-event
-codefresh get trigger-event -o yaml registry:dockerhub:codefresh:fortune:push:107e9db97062
-
-uri: 'registry:dockerhub:codefresh:fortune:push:107e9db97062'
-type: registry
-kind: dockerhub
-public: false
-secret: aGao5weuez2G6WF9
-status: active
-endpoint: >-
-  https://g.codefresh.io/nomios/dockerhub?account=107e9db97062&secret=aGao5weuez2G6WF9
-description: Docker Hub codefresh/fortune push event
-help: >-
-  Docker Hub webhooks fire when an image is built in, pushed or a new tag is
-  added to, your repository.
-
-
-  Configure Docker Hub webhooks on
-  https://hub.docker.com/r/codefresh/fortune/~/settings/webhooks/
-
-
-  Add following Codefresh Docker Hub webhook endpoint
-  https://g.codefresh.io/nomios/dockerhub?account=107e9db97062&secret=aGao5weuez2G6WF9
-```
 
 Untuk GKE hal ini dapat juga dilakukan dengan [[GitLab|https://about.gitlab.com/pricing/]], [[Spinnaker|https://www.spinnaker.io/setup/install/providers/docker-registry/]], [[VMWare|https://docs.vmware.com/en/VMware-Code-Stream/services/Using-and-Managing-CodeStream/GUID-FAB8901C-1682-4B80-BCF5-C999F0F877EC.html]], [[CloudBees|https://www.cloudbees.com/devops/continuous-delivery/jenkins-docker]], [[Knatife|https://knative.dev/docs/serving/samples/gitwebhook-go/]]. 
 
