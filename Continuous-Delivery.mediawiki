@@ -19,7 +19,7 @@ $ cloud-build-local --config=[CONFIG FILE] \
 
 * [[Kubernetes workflow with Github and Keel|https://itnext.io/setting-up-push-to-deploy-kubernetes-workflow-with-github-and-keel-43173d996587]]
 
-[[<img src=https://cdn-images-1.medium.com/max/1600/0*BZj4M6pvdfDuDF3k.png>|http://help.nirmata.com/en/latest/Environments.html#cloud-shell]]
+[[<img src=https://camo.githubusercontent.com/e0c86b02e65a9302af6f5eb4d5b2fa849b260922/68747470733a2f2f6b65656c2e73682f696d672f6b65656c5f686967685f6c6576656c2e706e67>|http://help.nirmata.com/en/latest/Environments.html#cloud-shell]]
 
 ====GitHub Action====
 * [[An example workflow, using the GitHub Action for gcloud|https://github.com/actions/example-gcloud]]
