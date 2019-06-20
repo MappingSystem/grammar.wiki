@@ -54,7 +54,7 @@ Pendataan hasil Optimasi Promosi dari kinerja proses ke-1 dan -2 via Google AdWo
 ====Optimasi Penjualan====
 Pengelolaan atas hasil Optimasi Penjualan dari kinerja proses ke-3 via Google AppEngine.
 
-===Manfaat===
+===Tujuan dan Manfaat===
 
 * Menampilkan produk unggulan secara dinamis sesuai Trend.
 * Tidak memerlukan database karena bisa akses dan pakai data di Google Merchant.
@@ -62,7 +62,7 @@ Pengelolaan atas hasil Optimasi Penjualan dari kinerja proses ke-3 via Google Ap
 * Jalankan SEO untuk produk unggulan dari Situs Toko via Google Site untuk berkompetisi di Google Search
 * Tampilan data terkini untuk Update Setelan AdWords Secara Otomatis guna peroleh sales return yang paling optimal.
 
-Sesi ini adalah sesi penutup:  
+Sesi ini adalah sesi penutup:<br>  
 https://marketleader.github.io/Toko-Chetabahana/
 
 ==''Referensi''==
