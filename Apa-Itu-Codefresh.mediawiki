@@ -55,6 +55,9 @@ help: >-
 ====Tes Dinamik====
 ===Registry===
 ===Integrasi===
+====Layanan====
+====Billing====
+Billing juga dapat diintegrasikan via [[Google Marketplace|https://console.cloud.google.com/marketplace/details/codefresh-gke/codefresh?filter=category:developer-tools]]
 ==Menjalankan==
 ===Codefresh CLI===
 ====Setup====
