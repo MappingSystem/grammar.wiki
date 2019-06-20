@@ -71,7 +71,7 @@ Webhook Relay memungkinkan siapa saja untuk menerima webhook dan memaparkan laya
 * [[Manage GIT Triggers with Codefresh UI|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]]
 * [[Triggering Codefresh pipeline with DockerHub push|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/triggering-codefresh-pipeline-with-dockerhub-push]]
 
-Dengan Codefresh Anda [[dapat memilih repositori lain|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]] selain dari milik proyek itu sendiri. Dimungkinkan untuk memicu pembangunan pada proyek A meskipun komit terjadi pada proyek B.
+[[<img src=https://codefresh.io/docs/images/pipeline/triggers/add-trigger-dialog.png>|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]]
 
 [[Codefresh|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/#manage-dockerhub-triggers-with-codefresh-ui]] bisa disetel memicu eksekusi yang terkait dengan image Push DockerHub. Dimungkinkan jg untuk [[menggunakan klien baris perintah|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/#manage-dockerhub-triggers-with-codefresh-cli]] via [[Codefresh CLI|https://cli.codefresh.io/]] untuk mengelola pemicu.
 ```
@@ -100,7 +100,9 @@ help: >-
   https://g.codefresh.io/nomios/dockerhub?account=107e9db97062&secret=aGao5weuez2G6WF9
 ```
 
-Untuk GKE hal ini dapat juga dilakukan dengan [[GitLab|https://about.gitlab.com/pricing/]], [[Spinnaker|https://www.spinnaker.io/setup/install/providers/docker-registry/]], [[VMWare|https://docs.vmware.com/en/VMware-Code-Stream/services/Using-and-Managing-CodeStream/GUID-FAB8901C-1682-4B80-BCF5-C999F0F877EC.html]], [[CloudBees|https://www.cloudbees.com/devops/continuous-delivery/jenkins-docker]], [[Knatife|https://knative.dev/docs/serving/samples/gitwebhook-go/]].
+Untuk GKE hal ini dapat juga dilakukan dengan [[GitLab|https://about.gitlab.com/pricing/]], [[Spinnaker|https://www.spinnaker.io/setup/install/providers/docker-registry/]], [[VMWare|https://docs.vmware.com/en/VMware-Code-Stream/services/Using-and-Managing-CodeStream/GUID-FAB8901C-1682-4B80-BCF5-C999F0F877EC.html]], [[CloudBees|https://www.cloudbees.com/devops/continuous-delivery/jenkins-docker]], [[Knatife|https://knative.dev/docs/serving/samples/gitwebhook-go/]]. Namun Dengan Codefresh Anda [[dapat memilih repositori lain|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]] selain dari milik proyek itu sendiri. Dimungkinkan untuk memicu pembangunan pada proyek A meskipun komit terjadi pada proyek B.
+
+
 
 ==Delivery==
 Dengan menggunakan layanan² di atas maka kita akan terapkan untuk mendapatkan penerapan yang berkesinambungan. 
