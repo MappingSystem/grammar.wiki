@@ -44,11 +44,11 @@ Untuk GKE hal ini dapat dilakukan dengan [[GitLab|https://about.gitlab.com/prici
 
 ===Manfaat===
 
-* Menampilkan produk unggulan secara dinamis sesuai Trend dan Rekomendasi di Google AdWords.
-*  memerlukan database karena bisa akses dan pakai data yg sudah dimasukkan di Google Merchant
-*  perlukan hosting berbayar karena Google Site adalah Free dan AppEngine bisa dijalankan secara gratis.
-*  Jalankan SEO untuk produk unggulan dari Situs Toko via Google Site untuk berkompetisi di Google Search
-*  data terkini untuk Update Setelan AdWords Secara Otomatis guna peroleh sales return yang paling optimal.
+* Menampilkan produk unggulan secara dinamis sesuai Trend.
+* Tidak memerlukan database karena bisa akses dan pakai data di Google Merchant.
+* Tidak perlukan hosting berbayar karena Google Site adalah Free dan AppEngine bisa dijalankan secara gratis.
+* Jalankan SEO untuk produk unggulan dari Situs Toko via Google Site untuk berkompetisi di Google Search
+* Tampilan data terkini untuk Update Setelan AdWords Secara Otomatis guna peroleh sales return yang paling optimal.
 
 Sesi ini adalah sesi penutup.
 
