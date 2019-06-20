@@ -50,6 +50,7 @@ help: >-
 
 ==Konfigurasi==
 ===Custom===
+===Registry===
 ===Helm Charts===
 ===Codefresh CLI===
 ====Setup====
