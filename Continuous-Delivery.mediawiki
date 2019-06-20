@@ -98,9 +98,9 @@ Jika Anda membangun project di GitLab maka ada baiknya untuk meninjau [[OpenFaaS
 [[<img src=https://www.openshift.com/hubfs/images/illustrations/marketure-diagram.svg>|https://www.openshift.com/learn/what-is-openshift]]
 
 ==Project Delivery==
-Dengan menggunakan layanan² di atas maka kita akan terapkan untuk mendapatkan penerapan yang berkesinambungan. 
+Dengan menggunakan sumber di atas maka kita akan terapkan untuk mendapatkan penerapan yang berkesinambungan. Hal ini penting untuk membangun, menguji, dan merilis perangkat lunak dengan kecepatan dan frekuensi yang lebih besar.
+
 ===Tujuan===
-Hal ini bertujuan untuk membangun, menguji, dan merilis perangkat lunak dengan kecepatan dan frekuensi yang lebih besar.
 
 ====Produk Unggulan====
 * Menampilkan produk unggulan secara dinamis sesuai Trend.
