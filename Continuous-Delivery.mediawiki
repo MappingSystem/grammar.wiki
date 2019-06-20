@@ -1,13 +1,15 @@
-==GCP Build History==
+==Local==
 https://console.cloud.google.com/cloud-build/builds
 
 https://github.com/actions/example-gcloud/tree/master/.github
 
-
+==External==
+===Compute===
 ====Nirmata====
 [[Nirmata|https://www.nirmata.com/pricing/]] adalah layanan turnkey untuk mengelola kontainer aplikasi produksi di cloud publik dan private. Nirmata ''[[Suport GCE|https://nirmata-documentation.readthedocs.io/en/latest/Introduction.html?highlight=google+compute+engine#cloud-providers]]'' karenanya [[dapat dijalankan di Google Platform|https://nirmata-documentation.readthedocs.io/en/latest/CloudProviders.html?highlight=google+platform#gce-cloud-provider]] seperti berikut:
 [[<img src=http://nirmata.com/wp-content/uploads/2015/05/dockerhubintegration-ppt.png>|http://help.nirmata.com/en/latest/Environments.html#cloud-shell]]
 
+===Kubernetes===
 Untuk GKE hal ini dapat dilakukan dengan [[VMWare|https://docs.vmware.com/en/VMware-Code-Stream/services/Using-and-Managing-CodeStream/GUID-FAB8901C-1682-4B80-BCF5-C999F0F877EC.html]], [[Knatife|https://knative.dev/docs/serving/samples/gitwebhook-go/]].
 
 ==''Referensi''==
