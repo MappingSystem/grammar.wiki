@@ -51,11 +51,11 @@ help: >-
 ```
 
 ===Custom===
+====Helm Charts====
 ===Registry===
 ===Integrasi===
 ==Menjalankan==
 ===Tes Dinamik===
-===Helm Charts===
 ===Codefresh CLI===
 ====Setup====
 ====Syntax====
