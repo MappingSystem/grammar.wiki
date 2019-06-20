@@ -1,3 +1,9 @@
+[[Continuous delivery|https://en.wikipedia.org/wiki/Continuous_delivery]] (CD atau CDE) adalah pendekatan rekayasa perangkat lunak di mana tim memproduksi perangkat lunak dalam siklus singkat, memastikan bahwa perangkat lunak dapat dirilis andal setiap saat dan, ketika merilis perangkat lunak, melakukannya secara manual. 
+
+Hal ini bertujuan untuk membangun, menguji, dan merilis perangkat lunak dengan kecepatan dan frekuensi yang lebih besar. Pendekatan ini membantu mengurangi biaya, waktu, dan risiko pengiriman perubahan dengan memungkinkan pembaruan lebih lanjut untuk aplikasi dalam produksi. 
+
+Proses penyebaran langsung dan berulang sangat penting untuk pengiriman terus menerus.
+
 ==Local==
 * [[Build Triggers Overview|https://docs.okd.io/latest/dev_guide/builds/triggering_builds.html]]
 
