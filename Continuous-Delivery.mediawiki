@@ -5,7 +5,7 @@ https://github.com/actions/example-gcloud/tree/master/.github
 
 
 ====Nirmata====
-[[Nirmata|https://www.nirmata.com/pricing/]] adalah layanan turnkey untuk mengelola kontainer aplikasi produksi di cloud publik dan private. Nirmata ''[[Suport GCE|https://nirmata-documentation.readthedocs.io/en/latest/Introduction.html?highlight=google+compute+engine#cloud-providers]]'' karenanya [[dapat dijalankan di Google Platform|https://nirmata-documentation.readthedocs.io/en/latest/CloudProviders.html?highlight=google+cloud+platform#gce-cloud-provider]] seperti berikut:
+[[Nirmata|https://www.nirmata.com/pricing/]] adalah layanan turnkey untuk mengelola kontainer aplikasi produksi di cloud publik dan private. Nirmata ''[[Suport GCE|https://nirmata-documentation.readthedocs.io/en/latest/Introduction.html?highlight=google+compute+engine#cloud-providers]]'' karenanya [[dapat dijalankan di Google Platform|https://nirmata-documentation.readthedocs.io/en/latest/CloudProviders.html?highlight=google+platform#gce-cloud-provider]] seperti berikut:
 [[<img src=http://nirmata.com/wp-content/uploads/2015/05/dockerhubintegration-ppt.png>|http://help.nirmata.com/en/latest/Environments.html#edit-update-policy]]
 
 ==''Referensi''==
