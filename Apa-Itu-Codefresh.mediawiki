@@ -39,9 +39,10 @@ help: >-
   Add following Codefresh Docker Hub webhook endpoint
   https://g.codefresh.io/nomios/dockerhub?account=107e9db97062&secret=aGao5weuez2G6WF9
 ```
-==Deploy==
-==Compose==
-==Pipelines==
+===Pipelines===
+
+===Deploy===
+===Compose===
 ==Features==
 ===Helm Charts===
 ===Codefresh CLI===
