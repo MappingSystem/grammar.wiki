@@ -1,6 +1,6 @@
-__TOC__
-
 Codefresh adalah platform ''[[layanan CI/CD|https://en.wikipedia.org/wiki/CI/CD]]'' untuk Docker. Secara instan membangun, menguji, dan menggunakan gambar Docker.
+
+__TOC__
 
 ==Build==
 * [[Manage GIT Triggers with Codefresh UI|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]]
