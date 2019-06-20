@@ -9,7 +9,8 @@ $ cloud-build-local --config=[CONFIG FILE] \
   --push \
   [SOURCE_CODE]
 ```
-
+====Trigger====
+*[[Build Triggers Overview|https://docs.okd.io/latest/dev_guide/builds/triggering_builds.html]]
 ===Cluster===
 ====GitHub Action====
 * [[An example workflow, using the GitHub Action for gcloud|https://github.com/actions/example-gcloud]]
