@@ -41,6 +41,17 @@ $ cloud-build-local --config=[CONFIG FILE] \
 Untuk GKE hal ini dapat dilakukan dengan [[GitLab|https://about.gitlab.com/pricing/]], [[Spinnaker|https://www.spinnaker.io/setup/install/providers/docker-registry/]], [[VMWare|https://docs.vmware.com/en/VMware-Code-Stream/services/Using-and-Managing-CodeStream/GUID-FAB8901C-1682-4B80-BCF5-C999F0F877EC.html]], [[CloudBees|https://www.cloudbees.com/devops/continuous-delivery/jenkins-docker]], [[Knatife|https://knative.dev/docs/serving/samples/gitwebhook-go/]].
 
 ==Delivery==
+
+===Manfaat===
+
+* Menampilkan produk unggulan secara dinamis sesuai Trend dan Rekomendasi di Google AdWords.
+*  memerlukan database karena bisa akses dan pakai data yg sudah dimasukkan di Google Merchant
+*  perlukan hosting berbayar karena Google Site adalah Free dan AppEngine bisa dijalankan secara gratis.
+*  Jalankan SEO untuk produk unggulan dari Situs Toko via Google Site untuk berkompetisi di Google Search
+*  data terkini untuk Update Setelan AdWords Secara Otomatis guna peroleh sales return yang paling optimal.
+
+Sesi ini adalah sesi penutup.
+
 https://marketleader.github.io/Toko-Chetabahana/
 
 ==''Referensi''==
