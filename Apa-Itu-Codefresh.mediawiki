@@ -41,7 +41,7 @@ help: >-
 ```
 ===Pipelines===
 
-===Deploy===
+==Deploy==
 ===Compose===
 ==Features==
 ===Helm Charts===
