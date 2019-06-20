@@ -12,18 +12,28 @@ $ cloud-build-local --config=[CONFIG FILE] \
 ====Trigger====
 *[[Build Triggers Overview|https://docs.okd.io/latest/dev_guide/builds/triggering_builds.html]]
 ===Cluster===
+
+
+====Keel====
+[[Keel|https://github.com/keel-hq/keel]] adalah alat untuk mengotomatisasi pembaruan penyebaran Kubernetes yang mendukung penyedia Helm Charts'
+
+* [[Kubernetes workflow with Github and Keel|https://itnext.io/setting-up-push-to-deploy-kubernetes-workflow-with-github-and-keel-43173d996587]]
+
+[[<img src=https://cdn-images-1.medium.com/max/1600/0*BZj4M6pvdfDuDF3k.png>|http://help.nirmata.com/en/latest/Environments.html#cloud-shell]]
+
 ====GitHub Action====
 * [[An example workflow, using the GitHub Action for gcloud|https://github.com/actions/example-gcloud]]
-
 
 
 ==External==
 ===Compute===
 ====Nirmata====
 [[Nirmata|https://www.nirmata.com/pricing/]] adalah layanan turnkey untuk mengelola kontainer aplikasi produksi di cloud publik dan private. Nirmata ''[[Suport GCE|https://nirmata-documentation.readthedocs.io/en/latest/Introduction.html?highlight=google+compute+engine#cloud-providers]]'' karenanya [[dapat dijalankan di Google Platform|https://nirmata-documentation.readthedocs.io/en/latest/CloudProviders.html?highlight=google+platform#gce-cloud-provider]] seperti berikut:
+
 [[<img src=http://nirmata.com/wp-content/uploads/2015/05/dockerhubintegration-ppt.png>|http://help.nirmata.com/en/latest/Environments.html#cloud-shell]]
 
 ===Kubernetes===
+
 Untuk GKE hal ini dapat dilakukan dengan [[GitLab|https://about.gitlab.com/pricing/]], [[Spinnaker|https://www.spinnaker.io/setup/install/providers/docker-registry/]], [[VMWare|https://docs.vmware.com/en/VMware-Code-Stream/services/Using-and-Managing-CodeStream/GUID-FAB8901C-1682-4B80-BCF5-C999F0F877EC.html]], [[CloudBees|https://www.cloudbees.com/devops/continuous-delivery/jenkins-docker]], [[Knatife|https://knative.dev/docs/serving/samples/gitwebhook-go/]].
 
 ==''Referensi''==
