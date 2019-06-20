@@ -1,7 +1,6 @@
 [[Codefresh|https://g.codefresh.io/signup?ref=ByhLQyoQ4]] adalah platform ''[[layanan CI/CD|https://en.wikipedia.org/wiki/CI/CD]]'' untuk aplikasi berbasis [[Apa-itu-Docker|Docker]]. Secara instan membangun, menguji, dan menggunakan gambar Docker.
 
 __TOC__
-==Syntax==
 ==Build==
 * [[Manage GIT Triggers with Codefresh UI|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]]
 * [[Triggering Codefresh pipeline with DockerHub push|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/triggering-codefresh-pipeline-with-dockerhub-push]]
@@ -46,6 +45,8 @@ help: >-
 ==Features==
 ===Helm Charts===
 ===Codefresh CLI===
+====Syntax====
+
 ===Codefresh API===
 
 ==Helm==
