@@ -42,7 +42,7 @@ Untuk GKE hal ini dapat dilakukan dengan [[GitLab|https://about.gitlab.com/prici
 
 ==Delivery==
 
-===Proses===
+===Detail Proses===
 Alur dari pilosopi diatur sbb:
 
 ====Optimasi Internal====
@@ -62,9 +62,7 @@ Pengelolaan atas hasil Optimasi Penjualan dari kinerja proses ke-3 via Google Ap
 * Jalankan SEO untuk produk unggulan dari Situs Toko via Google Site untuk berkompetisi di Google Search
 * Tampilan data terkini untuk Update Setelan AdWords Secara Otomatis guna peroleh sales return yang paling optimal.
 
-===Detail===
-Sesi ini adalah sesi penutup.
-
+Sesi ini adalah sesi penutup:  
 https://marketleader.github.io/Toko-Chetabahana/
 
 ==''Referensi''==
