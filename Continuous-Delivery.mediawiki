@@ -65,12 +65,14 @@ Untuk GKE hal ini dapat dilakukan dengan [[GitLab|https://about.gitlab.com/prici
 
 ==Delivery==
 ===Tujuan===
-
+====Produk Unggulan====
 * Menampilkan produk unggulan secara dinamis sesuai Trend.
-* Tidak memerlukan database karena bisa akses dan pakai data di Google Merchant.
-* Tidak perlukan hosting berbayar karena Google Site adalah Free dan AppEngine bisa dijalankan secara gratis.
 * Jalankan SEO untuk produk unggulan dari Situs Toko via Google Site untuk berkompetisi di Google Search
 * Tampilan data terkini untuk Update Setelan AdWords Secara Otomatis guna peroleh sales return yang paling optimal.
+
+====Operasi Minimalis====
+* Tidak memerlukan database karena bisa akses dan pakai data di Google Merchant.
+* Tidak perlukan hosting berbayar karena Google Site adalah Free dan AppEngine bisa dijalankan secara gratis.
 
 ===Detail Proses===
 Alur dari pilosopi diatur sbb:
