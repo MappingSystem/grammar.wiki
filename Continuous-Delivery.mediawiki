@@ -12,7 +12,9 @@ $ cloud-build-local --config=[CONFIG FILE] \
 
 ===Cluster===
 ====GitHub Action====
-https://github.com/actions/example-gcloud
+* [[An example workflow, using the GitHub Action for gcloud|https://github.com/actions/example-gcloud]]
+
+
 
 ==External==
 ===Compute===
