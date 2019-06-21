@@ -160,7 +160,12 @@ $ cd market
 ~/market$ git commit -m "update commit"
 ~/market$ git push -u origin master
 ```
-====Synching====
+====Merging====
+* [[Penggabungan|https://git-scm.com/book/id/v1/Branching-Pada-Git-Dasar-Pencabangan-Branching-dan-Penggabungan-Merging]]
+
+[[<img src=https://git-scm.com/figures/18333fig0316-tn.png>|https://git-scm.com/book/id/v1/Branching-Pada-Git-Dasar-Pencabangan-Branching-dan-Penggabungan-Merging]]
+
+====AutoSync====
 * [[Auto Syncing a Forked Git Repository With the Parent|https://h3manth.com/new/blog/2013/auto-syncing-a-forked-git-repository-with-the-parent/]]
 ```
 #!/bin/sh
@@ -175,10 +180,6 @@ git push origin master
 eval `ssh-agent -k`
 
 ```
-====Merging====
-* [[Penggabungan|https://git-scm.com/book/id/v1/Branching-Pada-Git-Dasar-Pencabangan-Branching-dan-Penggabungan-Merging]]
-
-[[<img src=https://git-scm.com/figures/18333fig0316-tn.png>|https://git-scm.com/book/id/v1/Branching-Pada-Git-Dasar-Pencabangan-Branching-dan-Penggabungan-Merging]]
 
 ===Google===
 * [[Pushing code from an existing repository|https://cloud.google.com/source-repositories/docs/pushing-code-from-a-repository]]
