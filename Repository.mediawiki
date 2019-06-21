@@ -160,7 +160,21 @@ $ cd market
 ~/market$ git commit -m "update commit"
 ~/market$ git push -u origin master
 ```
+====Synching====
+* [[Auto Syncing a Forked Git Repository With the Parent|https://h3manth.com/new/blog/2013/auto-syncing-a-forked-git-repository-with-the-parent/]]
+```
+#!/bin/sh
+# crontab -l: 0 * * * * sh cron.sh
+cd ~/.gits/Tutorial-Buka-Toko
+eval `ssh-agent` && expect ~/.ssh/agent && ssh-add -l
+upstream=git://github.com/mirumee/saleor.git
+git remote add upstream $upstream
+git checkout master
+git pull --rebase
+git push origin master
+eval `ssh-agent -k`
 
+```
 ====Merging====
 * [[Penggabungan|https://git-scm.com/book/id/v1/Branching-Pada-Git-Dasar-Pencabangan-Branching-dan-Penggabungan-Merging]]
 
