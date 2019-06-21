@@ -24,6 +24,7 @@ steps:
     title: Updating the repo
     image: alpine/git:latest
     commands:
+      - if [ -d compose ]; then rm -Rf compose; fi
       - git clone https://chetabahana:$GITHUB_TOKEN@github.com/chetabahana/compose.git
       - cd compose && git remote rm origin
       - git config --global user.name "chetabahana"
