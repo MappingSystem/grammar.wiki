@@ -260,7 +260,7 @@ Pada projeck ini alur Webhooks dipilih berdasarkan pertimbangan sesuai tabel ber
   </tbody>
 </table>
 
-Dengan analisa seperti tabulasi di atas dan juga dengan mempertimbangkan analisa perbandingan seperti di ''[[arikel ini|https://blog.codepipes.com/hosted-ci-comparison/hosted-ci-comparison.html]] maka Codefresh bisa dipakai sebagai acuan.
+Dengan analisa seperti tabulasi di atas dan juga dengan mempertimbangkan analisa perbandingan seperti di ''[[arikel ini|https://blog.codepipes.com/hosted-ci-comparison/hosted-ci-comparison.html]]'' maka Codefresh bisa dipakai sebagai acuan untuk otomatisasi via webhooks.
 
 ====Step-5: Compose====
 Lihat:
