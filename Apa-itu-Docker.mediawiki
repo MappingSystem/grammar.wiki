@@ -25,8 +25,10 @@ Registri Docker adalah repositori untuk gambar Docker. Klien Docker terhubung ke
 
 * [[Docker Cloud|https://cloud.docker.com/]] adalah untuk meninjau skala aplikasi Anda di berbagai node. Di [[Docker Cloud|https://docs.docker.com/docker-hub/]] Anda menyeret slider untuk menambah atau mengurangi ketersediaan, kinerja, dan redundansi aplikasi. Layanan juga dapat ditautkan satu sama lain bahkan jika mereka ditempatkan di berbagai node, wilayah, atau bahkan penyedia cloud..
 
-Pendaftaran via Docker ID. Dapat bersifat publik atau pribadi. 
-
+Pendaftaran via Docker ID. Dapat bersifat publik atau pribadi. Anda juga dapat pasang dan operasikan [[registry server|https://docs.docker.com/registry/deploying/]] untuk menyimpan gambar via perintah seperti berikut ini:
+```
+docker push myregistrydomain.com:5000/saleor
+```
 
 ==Konfigurasi==
 ===Docker Engine===
