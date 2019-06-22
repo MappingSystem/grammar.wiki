@@ -78,6 +78,7 @@ help: >-
 ===Custom===
 ====Helm Charts====
 ====Tes Dinamik====
+[[<img src=https://cdn.thenewstack.io/media/2019/02/50d282a5-travisc1.png>|https://thenewstack.io/migrate-from-travisci-to-codefresh/]]
 
 ===Registry===
 ====Internal====
