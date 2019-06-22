@@ -83,7 +83,7 @@ help: >-
 [[<img src=https://cdn-images-1.medium.com/max/2600/1*h2fY9FgEXLXZyBv_L7qh_A.png>|https://cdn-images-1.medium.com/max/2600/1*h2fY9FgEXLXZyBv_L7qh_A.png]]
 
 ====Tes Dinamik====
-[[<img src=https://jaxenter.com/wp-content/uploads/2017/08/codefresh-1-1024x578.png>|https://thenewstack.io/migrate-from-travisci-to-codefresh/]]
+[[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595781/image8.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
 
 ===Registry===
 ====Internal====
