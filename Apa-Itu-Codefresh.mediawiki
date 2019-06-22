@@ -9,6 +9,22 @@ __TOC__
 ====Step====
 ====Invite====
 
+===Registry===
+[[<img src=https://codefresh.io/docs/images/artifacts/cfcr/codefresh-registry-list.png>|https://codefresh.io/docs/docs/docker-registries/codefresh-registry/]]
+====Internal====
+====External====
+
+===Integrasi===
+====Layanan====
+[[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595807/image20.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
+====GCP Billing====
+Billing juga dapat diintegrasikan via [[Google Marketplace|https://console.cloud.google.com/marketplace/details/codefresh-gke/codefresh?filter=category:developer-tools]]
+
+==Konfigurasi==
+[[<img src=https://cdn-images-1.medium.com/max/800/0*i7x8ow_IP_Yk0Fxz.png>|https://medium.com/containers-101/spinnaker-vs-codefresh-a843087008c3]]
+
+
+
 ===Build===
 ====Pipelines====
 * [[Reuse a Git token from Codefresh integrations|https://stackoverflow.com/a/56705685/4058484]]
@@ -39,9 +55,6 @@ steps:
 [[<img src=https://codefresh.io/docs/images/getting-started/quick-start-ci/docker-pushing.png>|https://codefresh.io/docs/]]
 ====Compose====
 ====Kubernetes====
-
-==Konfigurasi==
-[[<img src=https://cdn-images-1.medium.com/max/800/0*i7x8ow_IP_Yk0Fxz.png>|https://medium.com/containers-101/spinnaker-vs-codefresh-a843087008c3]]
 
 ===Trigger===
 [[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595830/image14.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
@@ -89,17 +102,6 @@ help: >-
 
 ====Helm Charts====
 [[<img src=https://cdn-images-1.medium.com/max/2600/1*h2fY9FgEXLXZyBv_L7qh_A.png>|https://cdn-images-1.medium.com/max/2600/1*h2fY9FgEXLXZyBv_L7qh_A.png]]
-
-===Registry===
-[[<img src=https://codefresh.io/docs/images/artifacts/cfcr/codefresh-registry-list.png>|https://codefresh.io/docs/docs/docker-registries/codefresh-registry/]]
-====Internal====
-====External====
-
-===Integrasi===
-====Layanan====
-[[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595807/image20.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
-====GCP Billing====
-Billing juga dapat diintegrasikan via [[Google Marketplace|https://console.cloud.google.com/marketplace/details/codefresh-gke/codefresh?filter=category:developer-tools]]
 
 ==Menjalankan==
 ===Codefresh CLI===
