@@ -83,10 +83,8 @@ help: >-
   Docker Hub webhooks fire when an image is built in, pushed or a new tag is
   added to, your repository.
 
-
   Configure Docker Hub webhooks on
   https://hub.docker.com/r/codefresh/fortune/~/settings/webhooks/
-
 
   Add following Codefresh Docker Hub webhook endpoint
   https://g.codefresh.io/nomios/dockerhub?account=107e9db97062&secret=aGao5weuez2G6WF9
