@@ -81,7 +81,7 @@ help: >-
 [[<img src=https://cdn-images-1.medium.com/max/2600/1*h2fY9FgEXLXZyBv_L7qh_A.png>|https://cdn-images-1.medium.com/max/2600/1*h2fY9FgEXLXZyBv_L7qh_A.png]]
 
 ====Tes Dinamik====
-[[<img src=https://cdn.thenewstack.io/media/2019/02/50d282a5-travisc1.png>|https://thenewstack.io/migrate-from-travisci-to-codefresh/]]
+[[<img src=https://jaxenter.com/wp-content/uploads/2017/08/codefresh-1-1024x578.png>|https://thenewstack.io/migrate-from-travisci-to-codefresh/]]
 
 ===Registry===
 ====Internal====
