@@ -104,7 +104,9 @@ Proses alur kerja, menggunakan [[GitHub Action|https://github.com/actions]] untu
 ==Project Delivery==
 Dengan menggunakan sumber di atas maka kita akan terapkan untuk mendapatkan penerapan yang berkesinambungan. Hal ini penting untuk membangun, menguji, dan merilis perangkat lunak dengan kecepatan dan frekuensi yang lebih besar.
 [[<img src=https://jaxenter.com/wp-content/uploads/2017/08/codefresh-1-1024x578.png>|https://thenewstack.io/migrate-from-travisci-to-codefresh/]]
+
 ===Alur===
+[[<img src=https://pbs.twimg.com/profile_banners/2691127848/1539363412/1500x500>|https://pbs.twimg.com/profile_banners/2691127848/1539363412/1500x500]]
 ====Git Commit====
 ====Image Push====
 
