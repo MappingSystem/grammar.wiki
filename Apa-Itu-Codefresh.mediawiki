@@ -36,11 +36,12 @@ steps:
 ====Run locally====
 
 ===Deploy===
+[[<img src=https://codefresh.io/docs/images/getting-started/quick-start-ci/docker-pushing.png>|https://codefresh.io/docs/]]
 ====Compose====
 ====Kubernetes====
 
 ==Konfigurasi==
-[[<img src=https://codefresh.io/docs/images/getting-started/quick-start-ci/docker-pushing.png>|https://codefresh.io/docs/]]
+[[<img src=https://cdn-images-1.medium.com/max/800/0*i7x8ow_IP_Yk0Fxz.png>|https://medium.com/containers-101/spinnaker-vs-codefresh-a843087008c3]]
 
 ===Trigger===
 [[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595830/image14.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
