@@ -91,6 +91,7 @@ help: >-
 
 ===Integrasi===
 ====Layanan====
+[[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595807/image20.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
 ====GCP Billing====
 Billing juga dapat diintegrasikan via [[Google Marketplace|https://console.cloud.google.com/marketplace/details/codefresh-gke/codefresh?filter=category:developer-tools]]
 
