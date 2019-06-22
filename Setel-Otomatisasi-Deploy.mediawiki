@@ -22,7 +22,7 @@ Setelah image docker selesai dibuat maka penempatannya dilanjutkan dengan membua
 Step ini adalah step yang memindahkan compose di container docker ke sistem secara permanen (mode produksi). 
 
 ==Konfigurasi==
-
+[[<img src=https://cdn-images-1.medium.com/max/800/0*y58OD5kq1wbF8Vhc.png>|https://medium.com/containers-101/spinnaker-vs-codefresh-a843087008c3]]
 ===Internal===
 * [[CI/CD on Google Cloud|https://cloud.google.com/docs/ci-cd/]]
 
