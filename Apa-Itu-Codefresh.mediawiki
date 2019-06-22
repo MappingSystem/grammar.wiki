@@ -4,7 +4,7 @@ __TOC__
 ==Arsitektur==
 * [[Manage GIT Triggers with Codefresh UI|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]]
 * [[Triggering Codefresh pipeline with DockerHub push|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/triggering-codefresh-pipeline-with-dockerhub-push]]
-
+[[<img src=https://www.wideops.com/wp-content/uploads/2017/08/codefresh-4.png>|https://wideops.com/introducing-automated-deployment-to-kubernetes-and-google-container-engine-with-codefresh/]]
 ===Akun===
 ====Step====
 ====Invite====
