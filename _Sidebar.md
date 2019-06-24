@@ -113,5 +113,5 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Google Trends API]]
    * [[Google Sites API]]
 * [[Menjalankan Toko]]
-   * [[Continuous Delivery]]
    * [[Continuous Integration]]
+   * [[Continuous Delivery]]
