@@ -51,12 +51,12 @@ steps:
 ```
 ====Run locally====
 
-===Deploy===
+===Compose===
 [[<img src=https://codefresh.io/docs/images/getting-started/quick-start-ci/docker-pushing.png>|https://codefresh.io/docs/]]
-====Compose====
+====Compute====
 ====Kubernetes====
 
-===Trigger===
+===Delivery===
 [[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595830/image14.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
 ====Git Commit====
 Seperti halnya Docker Hub atau Google Registry dll Pemicu GIT adalah jenis pemicu build. Namun dengan Codefresh Anda [[dapat memilih repositori lain|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]] selain dari milik proyek itu sendiri. Bahkan untuk memicu build pada proyek A meskipun komit terjadi pada proyek B.
@@ -90,7 +90,7 @@ help: >-
   https://g.codefresh.io/nomios/dockerhub?account=107e9db97062&secret=aGao5weuez2G6WF9
 ```
 
-===Custom===
+===Integration===
 ====Caching====
 [[<img src=https://codefresh.io/wp-content/uploads/2016/11/test_it_step.png>|https://codefresh.io/containers/caching-build-dependencies-codefresh-volumes/]]
 
