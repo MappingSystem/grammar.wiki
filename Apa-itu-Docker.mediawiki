@@ -1,4 +1,4 @@
-''[[Docker|https://en.wikipedia.org/wiki/Docker_(software)]]'' adalah platform virtualisasi tingkat sistem operasi yang digunakan oleh ''[[Apa-itu-Saleor|Saleor]'' untuk mengembangkan dan mengirimkan perangkat lunak dalam paket yang disebut kontainer.
+''[[Docker|https://en.wikipedia.org/wiki/Docker_(software)]]'' adalah platform virtualisasi tingkat sistem operasi yang digunakan oleh ''[[Apa-itu-Saleor|Saleor]]'' untuk mengembangkan dan mengirimkan perangkat lunak dalam paket yang disebut kontainer.
 
 __TOC__
 
