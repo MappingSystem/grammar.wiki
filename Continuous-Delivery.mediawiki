@@ -161,4 +161,5 @@ Proses diatas detilnya kita akan bahas satu persatu di sesi² berikutnya. Kemudi
 * [[Google Cloud Build, CI/CD for static websites|https://liatas.com/posts/hugo-gc-ci-cd/]]
 * Continuous Delivery with Containers on GCP with [[Spinnaker|https://www.spinnaker.io/guides/tutorials/codelabs/gcp-kubernetes-source-to-prod/]]
 * Continuous Deployment from GitHub to Kubernetes with [[CircleCI|https://medium.com/@dmaas/continuous-deployment-from-github-to-kubernetes-with-circleci-84c2bfdd38f6#becf]]
+* Examine the capabilities [[Spinnaker Vs. Codefresh|https://medium.com/containers-101/spinnaker-vs-codefresh-a843087008c3]] for the continuous delivery platform on Kubernetes
 
