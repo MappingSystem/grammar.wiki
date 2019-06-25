@@ -258,8 +258,11 @@ To view your application in the web browser run:
 PUSH
 DONE
 ```
-==Automate==
-* [[Automatic serverless deployments|https://cloud.google.com/blog/products/gcp/automatic-serverless-deployments-with-cloud-source-repositories-and-container-builder]]
+
+====https://cloud.google.com/source-repositories/docs/detecting-security-keys====
+
+==Security==
+* [[Detecting security keys|https://cloud.google.com/source-repositories/docs/detecting-security-keys]]
 
 
 ===GitHub===
