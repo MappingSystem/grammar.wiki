@@ -261,14 +261,14 @@ DONE
 
 ====Security====
 * [[Detecting security keys|https://cloud.google.com/source-repositories/docs/detecting-security-keys]]
-Pastikan tidak menyimpan kunci keamanan dalam [[sistem repository|https://console.cloud.google.com/cloud-resource-manager]]. Repositori Google Cloud dapat membantu Anda mencegah pengguna menyimpan kunci keamanan dalam repositori Google Cloud Platform. 
+Pastikan tidak menyimpan kunci keamanan dalam [[sistem repository|https://console.cloud.google.com/cloud-resource-manager]]. Repositori Google Cloud dapat membantu Anda mencegah pengguna menyimpan kunci keamanan dalam repositori. 
 
 ```
 gcloud init
 gcloud source project-configs update --enable-pushblock
 ```
 
-Aktifkan fitur ini untuk meminta Google Cloud Source Repository memeriksa jenis kunci keamanan berikut:
+[[Aktifkan fitur|https://cloud.google.com/source-repositories/docs/detecting-security-keys]] ini untuk meminta Google  memeriksa jenis kunci keamanan berikut:
 
 # Kredensial akun layanan Google Cloud Platform (format JSON)
 # Kunci privat berkode PEM (termasuk RSA, DSA, dan PGP)
