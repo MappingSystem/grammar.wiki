@@ -9,8 +9,10 @@ __TOC__
 * [[Cloud Build API|https://cloud.google.com/cloud-build/docs/api/reference/rest/]]
 
 ```
+PROJECT_ID={projectId}
+TRIGGER_ID={triggerId}
 URL=https://cloudbuild.googleapis.com
-PATH=v1/projects/{projectId}/triggers/{triggerId}:run
+PATH=v1/projects/$PROJECT_ID/triggers/$TRIGGER_ID:run
 curl -X POST $URL/$PATH
 
 ```
