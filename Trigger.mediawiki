@@ -6,6 +6,7 @@ __TOC__
 ===GCloud===
 
 ===Rest API===
+* [[Cloud Build API|https://cloud.google.com/cloud-build/docs/api/reference/rest/]]
 
 ===Trigger API===
 * [[Cloud Build API|https://cloud.google.com/cloud-build/docs/api]]
