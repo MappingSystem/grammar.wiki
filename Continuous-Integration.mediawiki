@@ -1,0 +1,3 @@
+
+
+[[Substituting variable values|https://cloud.google.com/cloud-build/docs/configuring-builds/substitute-variable-values#using_user-defined_substitutions]]
