@@ -22,7 +22,13 @@ Billing juga dapat diintegrasikan via [[Google Marketplace|https://console.cloud
 
 ==Konfigurasi==
 * [[Codefresh YAML|https://codefresh.io/docs/docs/codefresh-yaml/what-is-the-codefresh-yaml/]]
+
+Codefresh menawarkan format bawaannya sendiri untuk membuat saluran pipa. Spesifikasi pipa didasarkan pada sintaks YAML yang memungkinkan Anda untuk menggambarkan saluran pipa Anda dengan cara yang sepenuhnya deklaratif.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/59958357-64b16800-94cf-11e9-9215-b63ff64cf4aa.png>|https://user-images.githubusercontent.com/36441664/59958357-64b16800-94cf-11e9-9215-b63ff64cf4aa.png]]
+
+File YAML terdiri dari serangkaian langkah yang dieksekusi dalam urutan yang ditentukan.
+
 <table>
   <thead><tr><th>Fitur</th><th>Deskripsi</th></tr></thead>
   <tbody>  
