@@ -60,6 +60,7 @@ steps:
 ===Deploy===
 ====Swarm====
 * [[How to deploy to Docker Swarm with Codefresh|https://codefresh.io/docs/docs/deploy-your-containers/docker-swarm/]]
+[[<img src=https://codefresh.io/docs/images/0a66a41-image3.png>|https://codefresh.io/docs/docs/deploy-your-containers/docker-swarm/]]
 
 ====Stacks====
 
