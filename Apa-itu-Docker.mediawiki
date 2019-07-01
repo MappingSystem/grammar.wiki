@@ -63,7 +63,7 @@ Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar 
 
 ===Docker Stacks===
 
-Fungsi Docker Stack, disertakan dengan mesin Docker. Anda tidak perlu menginstal paket tambahan untuk menggunakannya Menyebarkan tumpukan buruh pelabuhan adalah bagian dari mode swarm. 
+[[Fungsi Docker Stack|https://docs.docker.com/engine/reference/commandline/stack/]], disertakan dengan mesin Docker. Anda tidak perlu menginstal paket tambahan untuk menggunakannya Menyebarkan tumpukan buruh pelabuhan adalah bagian dari mode swarm. 
 
 Ini mendukung jenis penulisan file yang sama, tetapi penanganannya terjadi pada kode Go, di dalam Docker Engine. [[Docker Stacks dan Bundel Aplikasi Terdistribusi|https://github.com/docker/cli/blob/master/experimental/docker-stacks-and-bundles.md]] adalah fitur eksperimental yang diperkenalkan di Docker 1.12 dan Docker Compose 1.8, di samping konsep mode segerombolan, dan Node dan Layanan di API Mesin.
 
