@@ -23,8 +23,6 @@ Billing juga dapat diintegrasikan via [[Google Marketplace|https://console.cloud
 ==Konfigurasi==
 [[<img src=https://user-images.githubusercontent.com/36441664/59958357-64b16800-94cf-11e9-9215-b63ff64cf4aa.png>|https://user-images.githubusercontent.com/36441664/59958357-64b16800-94cf-11e9-9215-b63ff64cf4aa.png]]
 
-
-
 ===Build===
 ====Pipelines====
 * [[Reuse a Git token from Codefresh integrations|https://stackoverflow.com/a/56705685/4058484]]
@@ -52,7 +50,10 @@ steps:
 ====Run locally====
 
 ===Compose===
+* [[Deploy Docker Compose (v3) to Swarm (mode) Cluster|https://codefresh.io/docker-tutorial/deploy-docker-compose-v3-swarm-mode-cluster/]]
+
 [[<img src=https://codefresh.io/docs/images/getting-started/quick-start-ci/docker-pushing.png>|https://codefresh.io/docs/]]
+
 ====Compute====
 ====Kubernetes====
 
