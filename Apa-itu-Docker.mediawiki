@@ -61,6 +61,16 @@ Utilitas docker node CLI memungkinkan pengguna untuk menjalankan berbagai perint
 
 Docker mengelola swarm menggunakan Algoritma Konsensus Raft. Menurut Raft, agar pembaruan dapat dilakukan, sebagian besar simpul Swarm harus menyetujui pembaruan tersebut.
 
+===Docker Stacks===
+
+Fungsi Docker Stack, disertakan dengan mesin Docker. Anda tidak perlu menginstal paket tambahan untuk menggunakannya Menyebarkan tumpukan buruh pelabuhan adalah bagian dari mode swarm. 
+
+Ini mendukung jenis penulisan file yang sama, tetapi penanganannya terjadi pada kode Go, di dalam Docker Engine. [[Docker Stacks dan Bundel Aplikasi Terdistribusi|https://github.com/docker/cli/blob/master/experimental/docker-stacks-and-bundles.md]] adalah fitur eksperimental yang diperkenalkan di Docker 1.12 dan Docker Compose 1.8, di samping konsep mode segerombolan, dan Node dan Layanan di API Mesin.
+
+Dockerfile dapat dibangun menjadi gambar, dan wadah dapat dibuat dari gambar itu. Demikian pula, docker-compose.yml dapat dibangun ke dalam bundel aplikasi terdistribusi, dan tumpukan dapat dibuat dari bundel itu. Dalam pengertian itu, bundel adalah format gambar yang dapat didistribusikan secara multi-layanan.
+
+Pada Docker 1.12 dan Compose 1.8, fitur-fiturnya masih eksperimental. Baik Docker Engine maupun Docker Registry tidak mendukung distribusi bundel.
+
 ==Dokumentasi==
 [[Dokumentasi|https://docs.docker.com/]] bisa di download [[disini|https://docs.docker.com/docsarchive/]]
 
