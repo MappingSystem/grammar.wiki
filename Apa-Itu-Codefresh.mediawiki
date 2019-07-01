@@ -22,6 +22,19 @@ Billing juga dapat diintegrasikan via [[Google Marketplace|https://console.cloud
 
 ==Konfigurasi==
 [[<img src=https://user-images.githubusercontent.com/36441664/59958357-64b16800-94cf-11e9-9215-b63ff64cf4aa.png>|https://user-images.githubusercontent.com/36441664/59958357-64b16800-94cf-11e9-9215-b63ff64cf4aa.png]]
+<table>
+  <thead><tr><th>Fitur</th><th>Deskripsi</th></tr></thead>
+  <tbody>  
+    <tr><td>[[Freestyle|https://codefresh.io/docs/docs/codefresh-yaml/steps/freestyle/]]</td><td>Menjalankan satu atau lebih perintah shell dalam wadah yang mirip dengan docker run.</td></tr>
+    <tr><td>[[Build|https://codefresh.io/docs/docs/codefresh-yaml/steps/build/]]</td><td>Membangun gambar Docker seperti build docker</td></tr>
+    <tr><td>[[Push|https://codefresh.io/docs/docs/codefresh-yaml/steps/push/]]</td><td>Mendorong gambar Docker ke registri Docker mirip dengan tag docker dan push docker</td></tr>
+    <tr><td>[[Git Clone|https://codefresh.io/docs/docs/codefresh-yaml/steps/git-clone/]]</td><td>Mengesampingkan perilaku git clone default</td></tr>
+    <tr><td>[[Composition|https://codefresh.io/docs/docs/codefresh-yaml/steps/composition/]]</td><td>Memulai Docker Komposisi seperti docker-compose. Buang begitu pipa selesai.</td></tr>
+    <tr><td>[[Launch|https://codefresh.io/docs/docs/codefresh-yaml/steps/launch-composition/]]</td><td>Komposisi Memulai komposisi Docker jangka panjang yang tetap setelah akhir pipa</td></tr>
+    <tr><td>[[Deploy|https://codefresh.io/docs/docs/codefresh-yaml/steps/deploy/]]</td><td>Menyebarkan ke cluster Kubernetes</td></tr>
+    <tr><td>[[Approval|https://codefresh.io/docs/docs/codefresh-yaml/steps/approval/]]</td><td>Menjeda pipa dan menunggu intervensi manusia</td></tr>
+ </tbody>
+</table>
 
 ===Build===
 ====Pipelines====
