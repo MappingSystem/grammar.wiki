@@ -83,7 +83,21 @@ steps:
 ====Syntax====
 
 ===Codefresh API===
+
 ===Codefresh Plugin===
+* [[Codefresh CI/CD Plug-in Directory|http://steps.codefresh.io/]]
+Codefresh juga menawarkan direktori plugin di http://steps.codefresh.io/ yang dibuat khusus untuk operasi CI / CD seperti 
+[[google-kms|https://steps.codefresh.io/plugin/google-kms]] berikut ini:
+```
+- description: example-1
+  workflow:
+    version: '1.0'
+    steps:
+      google_kms:
+        image: codefreshplugins/google-kms
+        commands:
+          - kms encrypt VALUE_1 VALUE_n
+```
 ===Codefresh Trigger===
 [[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595830/image14.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
 ====Git Commit====
