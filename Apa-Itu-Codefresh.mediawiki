@@ -56,8 +56,26 @@ steps:
 
 ====Compute====
 ====Kubernetes====
+===Deploy===
+===Integration===
+====Caching====
+[[<img src=https://codefresh.io/wp-content/uploads/2016/11/test_it_step.png>|https://codefresh.io/containers/caching-build-dependencies-codefresh-volumes/]]
 
-===Delivery===
+
+====Tes Dinamik====
+[[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595781/image8.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
+
+====Helm Charts====
+[[<img src=https://cdn-images-1.medium.com/max/2600/1*h2fY9FgEXLXZyBv_L7qh_A.png>|https://cdn-images-1.medium.com/max/2600/1*h2fY9FgEXLXZyBv_L7qh_A.png]]
+
+==Menjalankan==
+===Codefresh CLI===
+====Setup====
+====Syntax====
+
+===Codefresh API===
+===Codefresh Plugin===
+===Codefresh Trigger===
 [[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595830/image14.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
 ====Git Commit====
 Seperti halnya Docker Hub atau Google Registry dll Pemicu GIT adalah jenis pemicu build. Namun dengan Codefresh Anda [[dapat memilih repositori lain|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]] selain dari milik proyek itu sendiri. Bahkan untuk memicu build pada proyek A meskipun komit terjadi pada proyek B.
@@ -90,24 +108,5 @@ help: >-
   Add following Codefresh Docker Hub webhook endpoint
   https://g.codefresh.io/nomios/dockerhub?account=107e9db97062&secret=aGao5weuez2G6WF9
 ```
-
-===Integration===
-====Caching====
-[[<img src=https://codefresh.io/wp-content/uploads/2016/11/test_it_step.png>|https://codefresh.io/containers/caching-build-dependencies-codefresh-volumes/]]
-
-
-====Tes Dinamik====
-[[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595781/image8.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
-
-====Helm Charts====
-[[<img src=https://cdn-images-1.medium.com/max/2600/1*h2fY9FgEXLXZyBv_L7qh_A.png>|https://cdn-images-1.medium.com/max/2600/1*h2fY9FgEXLXZyBv_L7qh_A.png]]
-
-==Menjalankan==
-===Codefresh CLI===
-====Setup====
-====Syntax====
-
-===Codefresh API===
-===Codefresh Plugin===
 
 ==''Referensi''==
