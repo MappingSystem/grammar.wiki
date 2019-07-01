@@ -56,7 +56,11 @@ steps:
 
 ====Compute====
 ====Kubernetes====
+
 ===Deploy===
+====Swarm====
+====Stacks====
+
 ===Integration===
 ====Caching====
 [[<img src=https://codefresh.io/wp-content/uploads/2016/11/test_it_step.png>|https://codefresh.io/containers/caching-build-dependencies-codefresh-volumes/]]
