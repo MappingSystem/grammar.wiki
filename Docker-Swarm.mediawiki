@@ -164,7 +164,7 @@ volumes:
 
 [[<img src=https://github.com/dockersamples/example-voting-app/raw/master/architecture.png>|https://github.com/dockersamples/example-voting-app]]
 
-* Single
+====Single====
 ```
 docker-compose up
 ```
@@ -187,6 +187,8 @@ rdocker ${{RDOCKER_HOST}} docker stack deploy --compose-file docker-stack.yml ${
 ```
  
 ====YML Step====
+* [[Deploy to Docker Swarm with a YML ste|https://codefresh.io/docs/docs/deploy-your-containers/docker-swarm/]]
+
 ```
 deploy_to_swarm:
     image: codefresh/remote-docker
