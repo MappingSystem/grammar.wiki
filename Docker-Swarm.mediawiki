@@ -160,24 +160,28 @@ networks:
 volumes:
 ```
 ===Deploy===
-Single
+* [[Example-app|https://github.com/dockersamples/example-voting-app]]
+
+[[<img src=https://github.com/dockersamples/example-voting-app/raw/master/architecture.png>|https://github.com/dockersamples/example-voting-app]]
+
+* Single
 ```
 docker-compose up
 ```
 
-Swarm
+* Swarm
 ```
 docker deploy --compose-file docker-compose.yml.yml
 ```
-Stack
+* Stack
 ```
 docker stack deploy --compose-file docker-stack.yml vote
 ```
-Kubernetes
+* Kubernetes
 ```
 $ kubectl create namespace vote
 ```
-remote-docker
+* remote-docker
 ```
 rdocker ${{RDOCKER_HOST}} docker stack deploy --compose-file docker-stack.yml ${{STACK_NAME}}
 ```
