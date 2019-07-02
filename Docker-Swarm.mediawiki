@@ -63,7 +63,7 @@ docker run -it -d --name swarm_visualizer \
 
 ==Compose==
 ===File Format===
-
+* [[|https://github.com/dockersamples/example-voting-app/blob/master/docker-stack.yml]]
 ```
 version: "3"
  
@@ -160,6 +160,24 @@ networks:
 volumes:
 ```
 ===Deploy===
+Single
+```
+docker-compose up
+```
+
+Swarm
 ```
 docker deploy --compose-file docker-compose.yml.yml
+```
+Stack
+```
+docker stack deploy --compose-file docker-stack.yml vote
+```
+Kubernetes
+```
+$ kubectl create namespace vote
+```
+remote-docker
+```
+rdocker ${{RDOCKER_HOST}} docker stack deploy --compose-file docker-stack.yml ${{STACK_NAME}}
 ```
