@@ -84,7 +84,7 @@ steps:
 
 Jika Anda jalankan [[Apa-itu-Docker#docker-swarm|Docker Swarm]] di Server maka Codefresh dapat dengan mudah [[deploy aplikasi ke Docker Swarm|https://codefresh.io/docs/docs/deploy-your-containers/docker-swarm/]] menggunakan saluran pipa GUI atau YAML.
 
-* Docker-stack.yml yang berisi definisi aplikasi
+* [[Docker-stack.yml|https://stackoverflow.com/a/56844406/4058484]] yang berisi definisi aplikasi
 * Host tempat Docker Swarm Anda berjalan
 * Kunci SSH yang dapat digunakan Codefresh untuk mengakses host
 * Nama tumpukan yang akan digunakan setelah aplikasi dikerahkan.
