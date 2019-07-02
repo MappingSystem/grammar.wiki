@@ -89,7 +89,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Build Log]]
         * [[Shell Script]]
         * [[Booting Disk]]
-        * [[Docker Swarm]]
+        * [[Swarm Cluster]]
         * [[Custom Branchs]]
         * [[Upstream Integrity]]
         * [[Chart Backend Test]]
