@@ -53,7 +53,7 @@ Perintah yang terkait dengan manipulasi gambar, atau opsi interaktif pengguna, t
 File <code>docker-compose.yml</code> digunakan untuk mendefinisikan layanan aplikasi dan menyertakan berbagai opsi konfigurasi. Misalnya, opsi build mendefinisikan opsi konfigurasi seperti jalur Dockerfile, opsi perintah memungkinkan seseorang untuk menimpah (override) perintah Docker default, dan banyak lagi.
 
 ===Docker Swarm===
-Menyediakan fungsionalitas pengelompokan asli untuk wadah Docker, yang mengubah sekelompok mesin Docker menjadi mesin Docker virtual tunggal. Di Docker 1.12 dan lebih tinggi, mode Swarm terintegrasi dengan [[Apa-itu-Docker#docker-engine|Docker Engine]]. 
+Menyediakan fungsionalitas pengelompokan asli untuk wadah Docker, yang mengubah sekelompok mesin Docker menjadi mesin Docker virtual tunggal. Di Docker 1.12 dan lebih tinggi, [[mode Swarm|https://docs.docker.com/engine/swarm/]] terintegrasi dengan [[Apa-itu-Docker#docker-engine|Docker Engine]]. 
 
 Utilitas swarm CLI memungkinkan pengguna untuk menjalankan wadah Swarm, membuat token penemuan, daftar node dalam cluster, dan banyak lagi. 
 
