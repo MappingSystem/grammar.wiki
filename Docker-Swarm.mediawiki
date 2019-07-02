@@ -169,23 +169,24 @@ volumes:
 docker-compose up
 ```
 
-* Swarm
+====Swarm====
 ```
 docker deploy --compose-file docker-compose.yml.yml
 ```
-* Stack
+====Stack====
 ```
 docker stack deploy --compose-file docker-stack.yml vote
 ```
-* Kubernetes
+====Kubernetes====
 ```
 $ kubectl create namespace vote
 ```
-* remote-docker
+====remote-docker====
 ```
 rdocker ${{RDOCKER_HOST}} docker stack deploy --compose-file docker-stack.yml ${{STACK_NAME}}
 ```
-* YML step
+ 
+====YML Step====
 ```
 deploy_to_swarm:
     image: codefresh/remote-docker
