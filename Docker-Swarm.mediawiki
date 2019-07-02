@@ -2,7 +2,7 @@ __TOC__
 
 ==Cluster==
 
-===Script===
+===Bootstrap===
 
 ```
 #!/bin/bash
@@ -61,8 +61,8 @@ docker run -it -d --name swarm_visualizer \
 ```
 
 ==Compose==
-===File format===
-docker-stack.yml
+===File Format===
+
 ```
 version: "3"
  
@@ -157,4 +157,8 @@ networks:
     voteapp:
  
 volumes:
+```
+===Deploy===
+```
+docker deploy --compose-file docker-compose.yml.yml
 ```
