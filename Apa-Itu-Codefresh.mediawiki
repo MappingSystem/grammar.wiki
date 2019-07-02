@@ -86,7 +86,7 @@ Jika Anda jalankan [[Apa-itu-Docker#docker-swarm|Docker Swarm]] di Server maka C
 
 * Docker-stack.yml yang berisi definisi aplikasi
 * Host tempat Docker Swarm Anda berjalan
-* Kunci SSH yang dapat digunakan Codefresh untuk mengakses host Docker Swarm dari jarak jauh
+* Kunci SSH yang dapat digunakan Codefresh untuk mengakses host
 * Nama tumpukan yang akan digunakan setelah aplikasi dikerahkan.
 * Semua informasi ini akan diteruskan ke pipa dalam bentuk parameter build.
 
