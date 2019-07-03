@@ -99,6 +99,8 @@ Jika Anda jalankan [[Apa-itu-Docker#docker-swarm|Docker Swarm]] di Server maka C
 
 
 ====Tes Dinamik====
+* [[Codefresh + Snyk = Ship Fast and Securely|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
+
 [[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595781/image8.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
 
 ====Helm Charts====
