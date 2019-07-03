@@ -63,7 +63,7 @@ docker run -it -d --name swarm_visualizer \
 
 ==Compose==
 ===File Format===
-* [[|https://github.com/dockersamples/example-voting-app/blob/master/docker-stack.yml]]
+* [[docker-stack.yml|https://github.com/dockersamples/example-voting-app/blob/master/docker-stack.yml]]
 ```
 version: "3"
  
@@ -171,7 +171,7 @@ docker-compose up
 
 ====Swarm====
 ```
-docker deploy --compose-file docker-compose.yml.yml
+docker deploy --compose-file docker-compose.yml
 ```
 ====Stack====
 ```
