@@ -181,39 +181,5 @@ docker stack deploy --compose-file docker-stack.yml vote
 ```
 $ kubectl create namespace vote
 ```
-====remote-docker====
-```
-rdocker ${{RDOCKER_HOST}} docker stack deploy --compose-file docker-stack.yml ${{STACK_NAME}}
-```
- 
 ====YML Step====
 * [[Deploy to Docker Swarm with a YML ste|https://codefresh.io/docs/docs/deploy-your-containers/docker-swarm/]]
-* [[securely control a remote docker daemon CLI using ssh forwarding, no SSL setup needed|https://github.com/codefresh-io/remote-docker]]
-```
-deploy_to_swarm:
-    image: codefresh/remote-docker
-    working_directory: ${{main_clone}}
-    commands:
-      - rdocker ${{RDOCKER_HOST}} docker stack deploy --compose-file docker-stack.yml ${{STACK_NAME}}
-    environment:
-      - SSH_KEY=${{SSH_KEY}}
-    when:
-      branch:
-        only:
-          - master
-```
-
-Atau
-```
-deploy_to_swarm:
-    image: codefresh/remote-docker
-    working_directory: ${{main_clone}}
-    commands:
-      - rdocker ${{RDOCKER_HOST}} docker login ${{CFCR_REGISTRY}} -u ${{CF_USER_NAME}} -p ${{CFCR_PASSWORD}} \&\& docker stack deploy --compose-file docker-compose.yml --with-registry-auth ${{STACK_NAME}}
-    environment:
-      - SSH_KEY=${{SSH_KEY}}
-    when:
-      branch:
-        only:
-          - master
-```
