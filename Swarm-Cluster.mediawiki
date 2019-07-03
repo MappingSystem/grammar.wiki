@@ -159,7 +159,7 @@ networks:
  
 volumes:
 ```
-===Deploy===
+===Deploy Step===
 * [[GitHub: Example-app|https://github.com/dockersamples/example-voting-app]]
 * [[Deploy to Docker Swarm with a YML ste|https://codefresh.io/docs/docs/deploy-your-containers/docker-swarm/]]
 
