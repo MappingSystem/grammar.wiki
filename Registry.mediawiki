@@ -1,3 +1,6 @@
+==Local==
+* [[Create a private local docker registry|https://medium.com/faun/create-a-private-local-docker-registry-5c79ce912620]]
+
 ==Cleaning==
 * [[Container images delete|https://cloud.google.com/sdk/gcloud/reference/container/images/delete]]
 * [[How to remove a pushed image|https://stackoverflow.com/questions/31523945/how-to-remove-a-pushed-image-in-google-container-registry]]
