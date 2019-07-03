@@ -164,22 +164,20 @@ volumes:
 
 [[<img src=https://github.com/dockersamples/example-voting-app/raw/master/architecture.png>|https://github.com/dockersamples/example-voting-app]]
 
-====Single====
+====Single Host====
 ```
 docker-compose up
 ```
 
-====Swarm====
-```
-docker deploy --compose-file docker-compose.yml
-```
-====Stack====
+====Swarm Cluster====
 ```
 docker stack deploy --compose-file docker-stack.yml vote
 ```
-====Kubernetes====
+
+====Kubernetes Engine====
 ```
 $ kubectl create namespace vote
 ```
+
 ====YML Step====
 * [[Deploy to Docker Swarm with a YML ste|https://codefresh.io/docs/docs/deploy-your-containers/docker-swarm/]]
