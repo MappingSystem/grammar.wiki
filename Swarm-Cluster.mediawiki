@@ -160,7 +160,8 @@ networks:
 volumes:
 ```
 ===Deploy===
-* [[Example-app|https://github.com/dockersamples/example-voting-app]]
+* [[GitHub: Example-app|https://github.com/dockersamples/example-voting-app]]
+* [[Deploy to Docker Swarm with a YML ste|https://codefresh.io/docs/docs/deploy-your-containers/docker-swarm/]]
 
 [[<img src=https://github.com/dockersamples/example-voting-app/raw/master/architecture.png>|https://github.com/dockersamples/example-voting-app]]
 
@@ -178,6 +179,3 @@ docker stack deploy --compose-file docker-stack.yml vote
 ```
 $ kubectl create namespace vote
 ```
-
-====YML Step====
-* [[Deploy to Docker Swarm with a YML ste|https://codefresh.io/docs/docs/deploy-your-containers/docker-swarm/]]
