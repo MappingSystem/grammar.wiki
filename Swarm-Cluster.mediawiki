@@ -1,9 +1,9 @@
 __TOC__
 
-==Cluster==
+===Cluster===
 * [[Deploy Docker Compose (v3) to Swarm (mode) Cluster|https://codefresh.io/docker-tutorial/deploy-docker-compose-v3-swarm-mode-cluster/]]
 
-===Bootstrap===
+====Bootstrap====
 
 ```
 #!/bin/bash
@@ -61,8 +61,8 @@ docker run -it -d --name swarm_visualizer \
   manomarks/visualizer:beta
 ```
 
-==Compose==
-===File Format===
+===Compose===
+====File Format====
 * [[docker-stack.yml|https://github.com/dockersamples/example-voting-app/blob/master/docker-stack.yml]]
 ```
 version: "3"
