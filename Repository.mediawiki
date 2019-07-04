@@ -181,19 +181,8 @@ $ cd market
 
 ====AutoSync====
 * [[Auto Syncing a Forked Git Repository With the Parent|https://h3manth.com/new/blog/2013/auto-syncing-a-forked-git-repository-with-the-parent/]]
-```
-#!/bin/sh
-# crontab -l: 0 * * * * sh cron.sh
-cd ~/.gits/Tutorial-Buka-Toko
-eval `ssh-agent` && expect ~/.ssh/agent && ssh-add -l
-upstream=git://github.com/mirumee/saleor.git
-git remote add upstream $upstream
-git checkout master
-git pull --rebase
-git push origin master
-eval `ssh-agent -k`
 
-```
+[[<img src=https://i.stack.imgur.com/e4lJH.png>|https://stackoverflow.com/questions/52191307/syncing-git-repo-to-google-cloud/56880897#56880897]]
 
 ===Google===
 * [[Pushing code from an existing repository|https://cloud.google.com/source-repositories/docs/pushing-code-from-a-repository]]
