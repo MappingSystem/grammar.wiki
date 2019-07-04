@@ -101,38 +101,6 @@ no changes added to commit (use "git add" and/or "git commit -a")
 * [[skip_files - sample|https://cloud.google.com/appengine/docs/standard/python/config/appref#skip_files]]
 * [[gcloudignore - sample|https://cloud.google.com/sdk/gcloud/reference/topic/gcloudignore]]
 
-```
-[user]
-    name = Michael Wales
-    email = webmaster@michaelwales.com
-
-[credential]
-    helper = osxkeychain
-
-[alias]
-    ci = commit
-    co = checkout
-
-[push]
-    default = simple
-
-[url "https://bitbucket.org/"]
-    insteadOf = bb:
-
-[url "https://github.com/"]
-    insteadOf = gh:
-
-[url "https://gist.github.com/"]
-    insteadOf = gist:
-```
-
-Contoh command
-```
-$ git clone gh:walesmd/walesmd.github.io
-$ git clone gist:walesmd/7315613
-$ git clone bb:walesmd/codeigniter-erkana-auth
-```
-
 
 
 ==Auth==
@@ -198,6 +166,38 @@ git status && git add . && git commit -m "codefresh commit" && git push -u origi
 ====Config====
 * [[Make .gitconfig Work for You|http://michaelwales.com/articles/make-gitconfig-work-for-you/]]
 * [[Sample of git config file (Example .gitconfig)|https://gist.github.com/pksunkara/988716]]
+```
+[user]
+    name = Michael Wales
+    email = webmaster@michaelwales.com
+
+[credential]
+    helper = osxkeychain
+
+[alias]
+    ci = commit
+    co = checkout
+
+[push]
+    default = simple
+
+[url "https://bitbucket.org/"]
+    insteadOf = bb:
+
+[url "https://github.com/"]
+    insteadOf = gh:
+
+[url "https://gist.github.com/"]
+    insteadOf = gist:
+```
+
+Contoh command
+```
+$ git clone gh:walesmd/walesmd.github.io
+$ git clone gist:walesmd/7315613
+$ git clone bb:walesmd/codeigniter-erkana-auth
+```
+
 
 ====Update====
 * [[Pushing to a remote|https://help.github.com/en/articles/pushing-to-a-remote]]
