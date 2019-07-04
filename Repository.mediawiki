@@ -162,6 +162,10 @@ sed -i "s/-[0-9]\{1,\}-\([a-zA-Z0-9_]*\)'/-`date +%d%H%M`-cron'/g" cloudbuild.ya
 git status && git add . && git commit -m "codefresh commit" && git push -u origin master
 
 ```
+====Config====
+* [[Make .gitconfig Work for You|http://michaelwales.com/articles/make-gitconfig-work-for-you/]]
+* [[Sample of git config file (Example .gitconfig)|https://gist.github.com/pksunkara/988716]]
+
 ====Update====
 * [[Pushing to a remote|https://help.github.com/en/articles/pushing-to-a-remote]]
 Update repo va local PC atau via instance
