@@ -8,5 +8,6 @@ __TOC__
 ===Uji Pembelian===
 ===Uji Pengiriman===
 ==Referensi==
+* https://cloud.google.com/resource-manager/docs/cloud-asset-inventory/overview#asset
 * https://github.com/search?s=stars&type=Repositories&q=api
 * https://github.com/toddmotto/public-apis
