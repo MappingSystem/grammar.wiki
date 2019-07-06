@@ -67,21 +67,55 @@ steps:
       - sed -i "s/-[0-9]\{1,\}-\([a-zA-Z0-9_]*\)'/-`date +%d%H%M`-whatever'/g" cloudbuild.yaml
       - git status && git add . && git commit -m "fresh commit" && git push -u origin master
 ```
-====Run locally====
-
+====Shared Volume====
+* [[Accessing your project folder from a composition|https://codefresh.io/docs/docs/codefresh-yaml/steps/composition/#accessing-your-project-folder-from-a-composition]]
+```
+version: '1.0'
+steps:
+  create_test_data_step: 
+    title: Creating dummy data
+    image: alpine
+    commands:
+      - echo "Writing in shared volume" > /codefresh/volume/sample_text.txt 
+  my_sample_composition:
+    type: composition
+    title: Composition with volume
+    composition:
+      version: '2'
+      services:
+        my_sample_service:
+          image: node
+          volumes:
+            - '${{CF_VOLUME_NAME}}:${{CF_VOLUME_PATH}}'
+          working_dir: '${{CF_VOLUME_PATH}}'
+          command: bash -c "pwd && cat sample_text.txt"
+    composition_candidates:
+      my_unit_tests:
+        image: python
+        volumes:
+          - '${{CF_VOLUME_NAME}}:${{CF_VOLUME_PATH}}'
+        working_dir: '${{CF_VOLUME_PATH}}'
+        command: bash -c "pwd && echo 'Finished tests' > test_result.txt"
+  read_test_data_step:
+    title: Reading dummy data
+    image: alpine
+    commands:
+      - ls -l /codefresh/volume
+      - cat /codefresh/volume/test_result.txt 
+```
 ===Compose===
 
 [[<img src=https://codefresh.io/docs/images/getting-started/quick-start-ci/docker-pushing.png>|https://codefresh.io/docs/]]
 
 ====Compute====
-* [[Deploy Docker Compose (v3) to Swarm (mode) Cluster|https://codefresh.io/docker-tutorial/deploy-docker-compose-v3-swarm-mode-cluster/]]
+* [[Docker Swarm on Google Cloud Platform|https://engineering.galleon.ph/posts/docker-swarm-gcp/]]
 ====Kubernetes====
 
 ===Deploy===
 ====Swarm====
-* [[Docker Swarm on Google Cloud Platform|https://engineering.galleon.ph/posts/docker-swarm-gcp/]]
 * [[How to deploy to Docker Swarm with Codefresh|https://codefresh.io/docs/docs/deploy-your-containers/docker-swarm/]]
 [[<img src=https://codefresh.io/docs/images/0a66a41-image3.png>|https://codefresh.io/docs/images/0a66a41-image3.png]]
+* [[Deploy Docker Compose (v3) to Swarm (mode) Cluster|https://codefresh.io/docker-tutorial/deploy-docker-compose-v3-swarm-mode-cluster/]]
 
 Jika Anda jalankan [[Apa-itu-Docker#docker-swarm|Docker Swarm]] di Server maka Codefresh dapat dengan mudah [[deploy aplikasi ke Docker Swarm|https://codefresh.io/docs/docs/deploy-your-containers/docker-swarm/]] menggunakan saluran pipa GUI atau YAML.
 
