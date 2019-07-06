@@ -70,11 +70,11 @@ steps:
 ====Run locally====
 
 ===Compose===
-* [[Deploy Docker Compose (v3) to Swarm (mode) Cluster|https://codefresh.io/docker-tutorial/deploy-docker-compose-v3-swarm-mode-cluster/]]
 
 [[<img src=https://codefresh.io/docs/images/getting-started/quick-start-ci/docker-pushing.png>|https://codefresh.io/docs/]]
 
 ====Compute====
+* [[Deploy Docker Compose (v3) to Swarm (mode) Cluster|https://codefresh.io/docker-tutorial/deploy-docker-compose-v3-swarm-mode-cluster/]]
 ====Kubernetes====
 
 ===Deploy===
