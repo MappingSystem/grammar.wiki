@@ -315,7 +315,7 @@ gcloud source project-configs update --enable-pushblock
 Fitur ini tersedia di semua repositori tanpa biaya.
 
 ==Expansi==
-===Submodule===
+===Submodul===
 * [[Git Submodules basic explanation|https://gist.github.com/gitaarik/8735255]]
 * [[Using submodules in Git - Tutorial|https://git-lfs.github.com./]]
 
