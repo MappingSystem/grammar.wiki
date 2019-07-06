@@ -315,9 +315,10 @@ gcloud source project-configs update --enable-pushblock
 Fitur ini tersedia di semua repositori tanpa biaya.
 
 ==Expansi==
-===Sub Modul===
+===Submodule===
 * [[Git Submodules basic explanation|https://gist.github.com/gitaarik/8735255]]
 * [[Using submodules in Git - Tutorial|https://git-lfs.github.com./]]
+
 ===File Besar===
 * [[Working with large files|https://help.github.com/en/articles/working-with-large-files]]
 * [[Git Large File Storage - An open source Git extension|https://git-lfs.github.com./]]
