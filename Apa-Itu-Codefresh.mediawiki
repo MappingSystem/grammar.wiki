@@ -75,7 +75,7 @@ Variabel yang disediakan pengguna dapat didefinisikan pada 4 level:
 * Definisi langkah freestyle: menggunakan bidang lingkungan.
 * Eksekusi pipa: setelah mengklik tombol "Bangun", buka bagian "Opsi lanjutan".
 * Definisi saluran pipa: di bawah bagian “Variabel lingkungan” di tampilan saluran pipa.
-* Konfigurasi Bersama: didefinisikan di bawah pengaturan akun Anda, dan digunakan menggunakan tombol "Impor dari konfigurasi bersama" di bawah bagian "Variabel Lingkungan" di tampilan pipa.
+* Konfigurasi Bersama: didefinisikan di bawah pengaturan akun Anda.
 Opsi terdaftar sesuai urutan kepentingannya, jadi dalam kasus beberapa variabel didefinisikan di lokasi berbeda dengan nama yang sama, urutan penggantian akan seperti yang tercantum di sini.
 [[<img src=https://user-images.githubusercontent.com/36441664/60767273-cf71be80-a0df-11e9-9f3e-fc005a4cfb60.png>|https://user-images.githubusercontent.com/36441664/60767273-cf71be80-a0df-11e9-9f3e-fc005a4cfb60.png]]
 
