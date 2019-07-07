@@ -210,6 +210,7 @@ help: >-
 ====API/CLI Call====
 * [[Triggering pipelines|https://codefresh.io/docs/docs/integrations/codefresh-api/#example---triggering-pipelines]]
 [[<img src=https://codefresh.io/docs/images/integrations/api/overview.png>|https://codefresh.io/docs/images/integrations/api/overview.png]]
+Memicu Codefresh pipline
 ```
 curl 'https://g.codefresh.io/api/builds/5b1a78d1bdbf074c8a9b3458' \
 --compressed -H 'content-type:application/json; charset=utf-8' \
