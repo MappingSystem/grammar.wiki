@@ -164,11 +164,23 @@ Codefresh juga menawarkan direktori plugin di http://steps.codefresh.io/ yang di
           - kms encrypt VALUE_1 VALUE_n
 ```
 ===Codefresh Trigger===
+* [[Codefresh Trigger Types|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/]]
 [[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595830/image14.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
+
+Type Trigger
+- Git Triggers
+- Dockerhub Triggers
+- Azure Registry Triggers
+- Quay Triggers
+- Artifactory Triggers
+- Cron Trigger
+- API/CLI Trigger
+
 ====Git Commit====
 Seperti halnya Docker Hub atau Google Registry dll Pemicu GIT adalah jenis pemicu build. Namun dengan Codefresh Anda [[dapat memilih repositori lain|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]] selain dari milik proyek itu sendiri. Bahkan untuk memicu build pada proyek A meskipun komit terjadi pada proyek B.
 
 [[<img src=https://codefresh.io/docs/images/pipeline/triggers/add-trigger-dialog.png>|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]]
+
 
 ====Image Push====
 Codefresh ''[[Apa-Itu-Codefresh#pipelines|piplines]]'' bisa disetel memicu eksekusi yang terkait dengan ''[[image push|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/#manage-dockerhub-triggers-with-codefresh-ui]]'' ke DockerHub. Anda juga dapat [[menggunakan klien baris perintah|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/#manage-dockerhub-triggers-with-codefresh-cli]] via [[Codefresh CLI|https://cli.codefresh.io/]] untuk mengelola pemicu.
