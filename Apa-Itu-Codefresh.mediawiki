@@ -207,5 +207,16 @@ help: >-
   Add following Codefresh Docker Hub webhook endpoint
   https://g.codefresh.io/nomios/dockerhub?account=107e9db97062&secret=aGao5weuez2G6WF9
 ```
-====API/CLI ====
+====API/CLI Call====
+[[<img src=https://codefresh.io/docs/images/integrations/api/overview.png>|https://codefresh.io/docs/images/integrations/api/overview.png]]
+```
+curl 'https://g.codefresh.io/api/builds/5b1a78d1bdbf074c8a9b3458' \
+--compressed -H 'content-type:application/json; charset=utf-8' \
+-H 'Authorization: <your_key_here>' \
+--data-binary '{"serviceId":"5b1a78d1bdbf074c8a9b3458",\
+"type":"build","repoOwner":"kostis-codefresh",\
+"branch":"master","repoName":"nestjs-example",\
+"variables":{"sample-var1":"sample1","SAMPLE_VAR2":"SAMPLE2"}}'
+
+```
 ==''Referensi''==
