@@ -168,13 +168,13 @@ Codefresh juga menawarkan direktori plugin di http://steps.codefresh.io/ yang di
 [[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595830/image14.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
 
 Type Trigger
-- Git Triggers
-- Dockerhub Triggers
-- Azure Registry Triggers
-- Quay Triggers
-- Artifactory Triggers
-- Cron Trigger
-- API/CLI Trigger
+* Git Triggers
+* Dockerhub Triggers
+* Azure Registry Triggers
+* Quay Triggers
+* Artifactory Triggers
+* Cron Trigger
+* API/CLI Trigger
 
 ====Git Commit====
 Seperti halnya Docker Hub atau Google Registry dll Pemicu GIT adalah jenis pemicu build. Namun dengan Codefresh Anda [[dapat memilih repositori lain|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/]] selain dari milik proyek itu sendiri. Bahkan untuk memicu build pada proyek A meskipun komit terjadi pada proyek B.
