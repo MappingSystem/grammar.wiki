@@ -67,6 +67,9 @@ steps:
       - sed -i "s/-[0-9]\{1,\}-\([a-zA-Z0-9_]*\)'/-`date +%d%H%M`-whatever'/g" cloudbuild.yaml
       - git status && git add . && git commit -m "fresh commit" && git push -u origin master
 ```
+====Variable Key====
+
+
 ====Shared Volume====
 * [[Accessing your project folder from a composition|https://codefresh.io/docs/docs/codefresh-yaml/steps/composition/#accessing-your-project-folder-from-a-composition]]
 ```
@@ -221,4 +224,7 @@ curl 'https://g.codefresh.io/api/builds/5b1a78d1bdbf074c8a9b3458' \
 "variables":{"sample-var1":"sample1","SAMPLE_VAR2":"SAMPLE2"}}'
 
 ```
+Khusus untuk memicu jaringan pipa dari jarak jauh Anda dapat menemukan perintah Curl premade (termasuk kunci api) di pengaturan build untuk setiap pipa:
+[[<img src=https://codefresh.io/docs/images/integrations/api/webhook-url.png>|https://codefresh.io/docs/images/integrations/api/webhook-url.png]]
+
 ==''Referensi''==
