@@ -1,1 +1,0 @@
-[[<img src=https://cdn-images-1.medium.com/max/800/1*CRfxz7giEu_UEehnVde5IQ.png>|https://medium.com/@acep.abdurohman90/continous-integration-dengan-jenkins-dan-deployment-ke-cloud-server-pcf-cc54de120256]]
