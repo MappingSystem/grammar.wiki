@@ -455,6 +455,53 @@ RUN pip install -f /${APP_NAME}/workspace/lib --no-index ${LIBRARY_NAME}
 CMD gunicorn -b :$PORT main:app
 ```
 
+===Step Transfer===
+* [[Set an environment or substitution variable via a step in Google Cloud Build?|https://stackoverflow.com/questions/52337831/how-do-i-set-an-environment-or-substitution-variable-via-a-step-in-google-cloud/56939316#56939316]]
+```
+steps:
+- name: 'ubuntu'
+  entrypoint: 'bash'
+  args:
+  - '-c'
+  - |
+        bash test.bash
+
+- name: gcr.io/cloud-builders/docker
+  entrypoint: 'bash'
+  args:
+  - '-c'
+  - |
+        bash result.bash
+```
+test.bash
+```
+#!/bin/bash
+SHORT_SHA=myvar
+date -u +%Y%m%dT%H%M_$SHORT_SHA > /workspace/myfile.txt
+```
+result.bash
+```
+#!/bin/bash
+_BUILD_TAG=`cat /workspace/myfile.txt`
+echo "the transferred value is: $_BUILD_TAG"
+```
+Output
+```
+BUILD
+Starting Step #0
+Step #0: Pulling image: ubuntu
+Step #0: Using default tag: latest
+Step #0: latest: Pulling from library/ubuntu
+Step #0: Digest: sha256:eb70667a801686f914408558660da753cde27192cd036148e58258819b927395
+Step #0: Status: Downloaded newer image for ubuntu:latest
+Finished Step #0
+Starting Step #1
+Step #1: Already have image (with digest): gcr.io/cloud-builders/docker
+Step #1: the transferred value is: 20190708T1706_myvar
+Finished Step #1
+PUSH
+DONE
+```
 ===Deploy GCE/GKE===
 Lihat continuous-deployment ke GCE ''[[via scp|https://documentation.codeship.com/pro/continuous-deployment/google-compute-engine/]]'' dan ''[[cloud build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-compute-engine-a95bf4fd1821]]''
 
