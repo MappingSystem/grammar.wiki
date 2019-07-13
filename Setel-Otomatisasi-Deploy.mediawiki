@@ -25,6 +25,7 @@ Step ini adalah step yang memindahkan compose di container docker ke sistem seca
 [[<img src=https://cdn-images-1.medium.com/max/800/0*y58OD5kq1wbF8Vhc.png>|https://medium.com/containers-101/spinnaker-vs-codefresh-a843087008c3]]
 ===Internal===
 * [[CI/CD on Google Cloud|https://cloud.google.com/docs/ci-cd/]]
+* [[Cygwin Venv - Release: 'Run Saleor with CI/CD'|https://github.com/MarketLeader/Toko-Chetabahana/releases/tag/v1.4]]
 
 Proses internal dilakukan bedasarkan konsep ''[[Continuous Delivery]]''
 [[<img src=https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg>|https://cloud.google.com/kubernetes-engine/images/gitops-tutorial-pipeline-architecture.svg]]
