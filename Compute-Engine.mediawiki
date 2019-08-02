@@ -98,13 +98,13 @@ $ cloud compute addresses create ip4-$INSTANCE --ip-version=IPV4
 $ gcloud compute --project=chetabahana instances create $INSTANCE \
 --subnet=default --network-tier=PREMIUM --machine-type=f1-micro \
 --maintenance-policy=TERMINATE --metadata enable-oslogin=false \
---service-account=project-owner@chetabahana.iam.gserviceaccount.com \
 --scopes=https://www.googleapis.com/auth/cloud-platform \
 --image=ubuntu-1804-bionic-v20190307 --image-project=ubuntu-os-cloud \
 --tags=http-server,https-server,postgres-server,mysql-server,redis-server \
 --boot-disk-device-name=$INSTANCE --no-boot-disk-auto-delete \
 --boot-disk-type=pd-standard --boot-disk-size=30GB \
---address=<kosongkan bila belum pesan IP Address>
+--address=<abaikan bila belum pesan IP Address> \
+--service-account=<email akun layanan> \
 
 WARNING: You have selected a disk size of under [200GB]. This may result in poor I/O 
 For more information, see: https://developers.google.com/compute/docs/disks#performance.
