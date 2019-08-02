@@ -1,6 +1,14 @@
 __TOC__
 ==Layanan==
+Google Cloud Platform meluncurkan promo [[Free Tier|https://cloud.google.com/free/docs/gcp-free-tier]] untuk menarik banyak pelanggan mencoba layanan cloud secara cuma-cuma. Program ini memiliki dua bagian:
+
+* [[Uji coba gratis 12 bulan|https://cloud.google.com/free/docs/gcp-free-tier#free-trial]] dengan kredit $ 300 untuk digunakan dengan layanan GCP apa pun.
+* [[Always Free|https://cloud.google.com/free/#always-free]], yang menyediakan akses terbatas ke banyak sumber daya GCP umum, gratis.
+
+‘Always Free’ tersedia tanpa ada trial dengan waktu yang terbatas. Pelanggan dapat [[mengakses layanan cloud|https://cloud.google.com/free/#always-free]] dari Google secara cuma-cuma tanpa batas waktu, tetapi Google membatasinya pada sumber dayanya
+
 ===Free===
+‘Always Free’ untuk [[Compute Engine|https://cloud.google.com/compute/docs]] tersedia sebagai berikut:
 * 1 instance VM ''[[f1-mikro|https://cloud.google.com/compute/pricing#sharedcore]]'' '''non-[[preemptible|https://translate.google.com/translate?sl=en&tl=id&u=https%3A%2F%2Fcloud.google.com%2Fcompute%2Fdocs%2Finstances%2Fpreemptible]]''' per bulan di salah satu wilayah AS berikut:
 ** Oregon: us-west1
 ** Iowa: us-central1
