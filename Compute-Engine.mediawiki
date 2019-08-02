@@ -85,7 +85,7 @@ Rating tertinggi adalah ''[[Ubuntu 14.04|http://releases.ubuntu.com/14.04/]]''. 
 
 $ gcloud init
 $ gcloud iam service-accounts create <nama akun layanan> --display-name "<judul akun>"
-$ gcloud projects add-iam-policy-binding <project> --role roles/project.owner \
+$ gcloud projects add-iam-policy-binding <project-id> --role roles/project.owner \
 --member serviceAccount:<email akun layanan>
 $ gcloud iam service-accounts keys create key.json \
 --iam-account <email akun layanan>
@@ -95,7 +95,7 @@ $ gcloud compute disks list
 $ gcloud compute disks delete $INSTANCE
 $ gcloud compute instances delete compute $INSTANCE
 $ cloud compute addresses create ip4-$INSTANCE --ip-version=IPV4
-$ gcloud compute --project=chetabahana instances create $INSTANCE \
+$ gcloud compute --project=<project-id> instances create $INSTANCE \
 --subnet=default --network-tier=PREMIUM --machine-type=f1-micro \
 --maintenance-policy=TERMINATE --metadata enable-oslogin=false \
 --scopes=https://www.googleapis.com/auth/cloud-platform \
@@ -104,7 +104,7 @@ $ gcloud compute --project=chetabahana instances create $INSTANCE \
 --boot-disk-device-name=$INSTANCE --no-boot-disk-auto-delete \
 --boot-disk-type=pd-standard --boot-disk-size=30GB \
 --address=<abaikan bila belum pesan IP Address> \
---service-account=<email akun layanan> \
+--service-account=<email akun layanan>
 
 WARNING: You have selected a disk size of under [200GB]. This may result in poor I/O 
 For more information, see: https://developers.google.com/compute/docs/disks#performance.
@@ -113,14 +113,14 @@ Resize root repartition manually if the operating system not support automatic r
 See https://cloud.google.com/compute/docs/disks/persistent-disks#repartitionrootpd
 
 NAME     ZONE        MACHINE_TYPE  PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP   STATUS
-backend  us-east1-b  f1-micro                   10.142.0.11  34.73.69.232  RUNNING
+[nama]   us-east1-b  f1-micro                   [IP ADDRESS] [IP ADDRESS]  RUNNING
 ```
 
 Bisa [[lepas dan pasang disk|https://cloud.google.com/compute/docs/disks/detach-reattach-boot-disk]] sbb:
 ```
-$ gcloud compute instances stop backend
-$ gcloud compute instances detach-disk backend --disk=backend
-$ gcloud compute instances attach-disk backend --disk=backend --boot
+$ gcloud compute instances stop $INSTANCE
+$ gcloud compute instances detach-disk $INSTANCE --disk=$INSTANCE
+$ gcloud compute instances attach-disk $INSTANCE --disk=$INSTANCE --boot
 ```
 
 ==Koneksi==
