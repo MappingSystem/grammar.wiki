@@ -84,11 +84,11 @@ Rating tertinggi adalah ''[[Ubuntu 14.04|http://releases.ubuntu.com/14.04/]]''. 
 ```txt
 
 $ gcloud init
-$ gcloud iam service-accounts create project-owner --display-name "project-owner"
-$ gcloud projects add-iam-policy-binding chetabahana --role roles/project.owner \
---member serviceAccount:project-owner@chetabahana.iam.gserviceaccount.com
+$ gcloud iam service-accounts create <nama akun> --display-name "<nama akun>"
+$ gcloud projects add-iam-policy-binding <project> --role roles/project.owner \
+--member serviceAccount:<email akun layanan>
 $ gcloud iam service-accounts keys create key.json \
---iam-account project-owner@chetabahana.iam.gserviceaccount.com
+--iam-account <email akun layanan>
 
 $ INSTANCE=<pilih nama>
 $ gcloud compute disks list
