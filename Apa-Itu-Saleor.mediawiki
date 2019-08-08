@@ -1,8 +1,8 @@
-Pada sesi ini kita kan bahas secara detil tentang ''[[Saleor - Aplikasi eCommerce|https://getsaleor.com/]]''.
+[[Saleor|https://getsaleor.com/]] dapat diartikan sebagai sebuah ''[[Aplikasi e-Commerce - Sumber Terbuka |https://github.com/mirumee/saleor]]'' dengan etalase modular yang diklaim berkinerja tinggi yang dibangun dengan [[Apa-Itu-Saleor#python|Python]], [[Apa-Itu-Saleor#graphql|GraphQL]], [[Apa-Itu-Saleor#django|Django]], dan [[Apa-Itu-Saleor#reactjs|ReactJS]].
+
 __TOC__
 
 ==Arsitektur==
-[[Saleor|https://getsaleor.com/]] dapat diartikan sebagai sebuah ''[[Aplikasi e-Commerce - Open Source|https://github.com/mirumee/saleor]]'' dengan Etalase modular yang diklaim berkinerja tinggi dibangun dengan [[Apa-Itu-Saleor#python|Python]], [[Apa-Itu-Saleor#graphql|GraphQL]], [[Apa-Itu-Saleor#django|Django]], dan [[Apa-Itu-Saleor#reactjs|ReactJS]]
 
 * Demo: [[Web|https://demo.getsaleor.com/]] dan [[Mobile|https://pwa.getsaleor.com/]]
 * Developer: [[Mirumee Software|https://mirumee.com/]]
