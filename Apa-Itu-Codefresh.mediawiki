@@ -7,6 +7,22 @@ __TOC__
 [[<img src=https://camo.githubusercontent.com/71d430b68664a927065f7dc3f7ac0f8578c26ed7/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f302a693778386f775f49505f596b3046787a2e706e67>|https://wideops.com/introducing-automated-deployment-to-kubernetes-and-google-container-engine-with-codefresh/]]
 ===Akun===
 ====Step====
+Codefresh bekerja berdasarkan [[step|https://github.com/codefresh-io/yaml-examples/wiki/Description-step-of-yml]] (langkah) yang diformasikan kedalam [[Yml format|https://id.wikipedia.org/wiki/YAML]]. Setiap step dapat dijelaskan sbb:
+```
+step-id:
+  description: [Free-text description]
+  working-directory: [ID of another step or a relative path] 
+  environment:
+    - key=value
+  [step contents]
+  on-fail:
+    - command
+  on-success:
+    - command
+  on-finish:
+    - command
+  fail-fast: false # default true
+```
 ====Invite====
 
 ===Registry===
