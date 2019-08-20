@@ -59,6 +59,8 @@ curl example.com
 ```
 
 ==Via VPC connector==
+[[Connecting to a VPC network|https://cloud.google.com/appengine/docs/standard/python/connecting-vpc]]
+
 
 ==''Referensi''==
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
