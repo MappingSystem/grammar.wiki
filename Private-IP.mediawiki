@@ -12,7 +12,7 @@ Skema yang dijelaskan di publikasi ini dibuat melalui sebuah instance. Anda dapa
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
 ===Incoming===
 
-Buat firewall rule dengan nama allow-ssh-from-iap:
+Buat [[Firewall Rule|https://cloud.google.com/vpc/docs/firewalls]] dengan nama allow-ssh-from-iap:
 ```
 gcloud compute firewall-rules create allow-ssh-from-iap \
     --source-ranges 35.235.240.0/20 \
