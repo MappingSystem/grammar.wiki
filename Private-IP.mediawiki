@@ -3,7 +3,7 @@ __TOC__
 ==Via SSH==
 ===Incoming===
 
-Create a firewall rule named allow-ssh-from-iap:
+Buat firewall rule dengan nama allow-ssh-from-iap:
 ```
 gcloud compute firewall-rules create allow-ssh-from-iap \
     --source-ranges 35.235.240.0/20 \
@@ -11,14 +11,14 @@ gcloud compute firewall-rules create allow-ssh-from-iap \
     --allow tcp:22
 ```
 	
-In Cloud Shell, connect to instance www-1 using Cloud IAP:
+Di Cloud Shell, tes koneksi ke instance www-1 via Cloud IAP:
 ```
 gcloud beta compute ssh www-1 \
     --zone us-central1-b \
     --tunnel-through-iap
 ```
 
-Grant access to additional users  
+Grant access untuk additional users  
 
 [[<img src=https://cloud.google.com/solutions/images/building-internet-connectivity-for-private-vms-iap-in-console.png>|https://console.cloud.google.com/security/iap]]
 * Security > Identity-Aware Proxy	
@@ -27,14 +27,14 @@ Grant access to additional users
 
 ===Outgoing===
 
-Create Cloud Router instances in each region:
+Buat Cloud Router instances di setiap region:
 ```
 gcloud compute routers create nat-router-us-central1 \
     --network default \
     --region us-central1
 ```
 
-Configure the routers for [[Cloud NAT|https://console.cloud.google.com/projectselector2/net-services/nat/list]]:
+Atur setelan routers untuk [[Cloud NAT|https://console.cloud.google.com/projectselector2/net-services/nat/list]]:
 ```
 gcloud compute routers nats create nat-config \
     --router-region us-central1 \
