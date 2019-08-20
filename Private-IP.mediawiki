@@ -52,7 +52,7 @@ gcloud compute routers nats create nat-config \
      --auto-allocate-nat-external-ips
 ```
 
-Test
+Check di [[Console|https://console.cloud.google.com/networking/firewalls/list]] dan Test:
 ```
 gcloud beta compute ssh www-1 --tunnel-through-iap
 curl example.com
