@@ -1,5 +1,7 @@
 __TOC__
 
+==Koneksi IP==
+
 [[Connect Google App Engine and Google Compute Engine|https://stackoverflow.com/a/57571915/4058484]]
 
 Skema yang dijelaskan di publikasi ini dibuat melalui sebuah instance. Anda dapat melakukannya secara pribadi untuk VM Instance atau Kubernetes Engine jika tidak, biaya berikut akan berlaku untuk IP Eksternal mulai 1 Januari 2020:
