@@ -1,1 +1,48 @@
-https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms
+__TOC__
+
+Incoming
+
+Create a firewall rule named allow-ssh-from-iap:
+
+gcloud compute firewall-rules create allow-ssh-from-iap \
+    --source-ranges 35.235.240.0/20 \
+    --target-tags http-tag \
+    --allow tcp:22
+	
+In Cloud Shell, connect to instance www-1 using Cloud IAP:
+
+gcloud beta compute ssh www-1 \
+    --zone us-central1-b \
+    --tunnel-through-iap
+
+Grant access to additional users
+- Security > Identity-Aware Proxy	
+- Select the SSH and TCP Resources tab
+- On the right-hand side, click Add Member.
+
+Outgoing
+
+Create Cloud Router instances in each region:
+
+gcloud compute routers create nat-router-us-central1 \
+    --network default \
+    --region us-central1
+
+
+Configure the routers for Cloud NAT:
+
+gcloud compute routers nats create nat-config \
+    --router-region us-central1 \
+    --router nat-router-us-central1 \
+    --nat-all-subnet-ip-ranges \
+     --auto-allocate-nat-external-ips
+
+Test
+gcloud beta compute ssh www-1 --tunnel-through-iap
+curl example.com
+
+
+
+
+Referensi
+* [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
