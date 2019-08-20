@@ -4,7 +4,7 @@ __TOC__
 
 [[Connect Google App Engine and Google Compute Engine|https://stackoverflow.com/a/57571915/4058484]]
 
-Skema yang dijelaskan di publikasi ini dibuat melalui sebuah instance. Anda dapat melakukannya secara pribadi untuk VM Instance atau Kubernetes Engine jika tidak, biaya berikut akan berlaku untuk IP Eksternal mulai 1 Januari 2020:
+Skema yang dijelaskan di publikasi ini dibuat melalui sebuah instance. Anda dapat melakukannya secara pribadi untuk [[VM Instance|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]] atau [[Kubernetes Engine|https://cloud.google.com/kubernetes-engine/docs/how-to/private-clusters]] jika tidak, biaya berikut akan berlaku untuk IP Eksternal mulai 1 Januari 2020:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/63338314-c295eb00-c36c-11e9-8f08-9339a1910396.png>|https://console.cloud.google.com/networking/addresses/list]]
 
