@@ -18,9 +18,9 @@ gcloud beta compute ssh www-1 \
 ```
 
 Grant access to additional users
-- Security > Identity-Aware Proxy	
-- Select the SSH and TCP Resources tab
-- On the right-hand side, click Add Member.
+* Security > Identity-Aware Proxy	
+* Select the SSH and TCP Resources tab
+* On the right-hand side, click Add Member.
 
 ===Outgoing===
 
