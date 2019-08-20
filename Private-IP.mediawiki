@@ -1,5 +1,6 @@
 __TOC__
 
+==Via SSH==
 ===Incoming===
 
 Create a firewall rule named allow-ssh-from-iap:
