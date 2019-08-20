@@ -203,7 +203,7 @@ $ gcloud beta app deploy
 ```
 Catatan: Untuk menggunakan Akses VPC Tanpa Server, pastikan Anda menggunakan gcloud beta untuk menggunakan layanan Anda. Anda bisa mendapatkan akses ke perintah beta dengan menjalankan gcloud components install beta.  
 <br><br>
-Setelah Anda menggunakan layanan Anda, ia dapat mengirim permintaan ke alamat IP internal untuk mengakses sumber daya di [[Private-IP#VPC_Network|jaringan VPC]] Anda.
+Setelah Anda menggunakan layanan Anda, ia dapat mengirim permintaan ke alamat [[IP internal|https://cloud.google.com/vpc/docs/shared-vpc#ip_addresses]] atau [[Nama DNS|https://cloud.google.com/compute/docs/ip-addresses/#instancenames]] untuk mengakses sumber daya di [[Private-IP#VPC_Network|jaringan VPC]] Anda.
 
 ==''Referensi''==
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
