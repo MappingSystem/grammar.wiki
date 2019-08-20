@@ -70,7 +70,7 @@ $ gcloud compute networks create NETWORK_NAME \
     --bgp-routing-mode=DYNAMIC_ROUTING_MODE
 ```
 ===IP Range===
-Setiap jaringan VPC terdiri dari satu atau lebih partisi rentang IP yang berguna yang disebut subnetworks atau subnet. Setiap subnet dikaitkan dengan suatu wilayah. Sendiri, jaringan VPC tidak memiliki rentang alamat IP yang terkait dengannya. IP Range [[ditentukan untuk subnet|https://cloud.google.com/vpc/docs/vpc#manually_created_subnet_ip_ranges]].
+Setiap jaringan VPC terdiri dari satu atau lebih partisi rentang IP yang berguna yang disebut subnet. Setiap subnet dikaitkan dengan suatu wilayah. Sendiri, jaringan VPC tidak memiliki rentang alamat IP yang terkait dengannya. IP Range [[ditentukan untuk subnet|https://cloud.google.com/vpc/docs/vpc#manually_created_subnet_ip_ranges]].
 
 ===Deploy===
 
@@ -91,7 +91,7 @@ Kemudian deploy dengan menjalankan gcloud components install beta:
 $ gcloud beta app deploy
 ```
 Catatan: Untuk menggunakan Akses VPC Tanpa Server, pastikan Anda menggunakan gcloud beta untuk menggunakan layanan Anda. Anda bisa mendapatkan akses ke perintah beta dengan menjalankan gcloud components install beta.  
-
+<br><br>
 Setelah Anda menggunakan layanan Anda, ia dapat mengirim permintaan ke alamat IP internal untuk mengakses sumber daya di [[jaringan VPC|https://cloud.google.com/vpc/docs/vpc]] Anda.
 
 ==''Referensi''==
