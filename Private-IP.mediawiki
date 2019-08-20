@@ -75,6 +75,40 @@ $ gcloud compute networks create NETWORK_NAME \
 $ gcloud compute networks list
 NAME     SUBNET_MODE  BGP_ROUTING_MODE  IPV4_RANGE  GATEWAY_IPV4
 default  AUTO         REGIONAL
+
+$ gcloud compute networks describe default
+autoCreateSubnetworks: true
+creationTimestamp: '2019-02-20T05:16:29.303-08:00'
+description: Default network for the project
+id: 'XXXXXXXXXXXXXXXXXXXXX'
+kind: compute#network
+name: default
+routingConfig:
+  routingMode: REGIONAL
+selfLink: https://www.googleapis.com/compute/v1/projects/chetabahana/global/networks/default
+subnetworks:
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/europe-west4/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/us-east1/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/asia-east2/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/us-west2/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/australia-southeast1/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/asia-south1/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/asia-east1/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/southamerica-east1/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/us-east4/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/asia-southeast1/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/asia-northeast2/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/europe-west1/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/europe-north1/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/europe-west6/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/us-west1/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/us-central1/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/europe-west2/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/northamerica-northeast1/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/europe-west3/subnetworks/default
+- https://www.googleapis.com/compute/v1/projects/chetabahana/regions/asia-northeast1/subnetworks/default
+x_gcloud_bgp_routing_mode: REGIONAL
+x_gcloud_subnet_mode: AUTO
 ```
 DYNAMIC_ROUTING_MODE dapat berupa global atau regional untuk mengontrol perilaku Cloud Router di jaringan. Untuk informasi lebih lanjut, lihat [[dynamic routing mode|https://cloud.google.com/vpc/docs/vpc#routing_for_hybrid_networks]].
 
