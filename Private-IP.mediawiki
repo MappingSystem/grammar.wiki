@@ -66,6 +66,7 @@ Mulai [[9 April 2019|https://cloud.google.com/appengine/docs/standard/python/rel
 ===VPC Network===
 * [[Virtual Private Cloud (VPC) network overview|https://cloud.google.com/vpc/docs/vpc]]
 * [[Using VPC networks|https://cloud.google.com/vpc/docs/using-vpc]]
+Anda dapat memilih untuk membuat mode otomatis atau mode kustom jaringan VPC. Setiap jaringan baru yang Anda buat harus memiliki nama unik dalam proyek yang sama.
 ```
 $ gcloud compute networks create NETWORK_NAME \
     --subnet-mode=[auto|custom] \
