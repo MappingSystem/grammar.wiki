@@ -58,6 +58,8 @@ gcloud beta compute ssh www-1 --tunnel-through-iap
 curl example.com
 ```
 
+==Via VPC connector==
+
 ==''Referensi''==
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
 * [[Setting up a private cluster|https://cloud.google.com/kubernetes-engine/docs/how-to/private-clusters]]
