@@ -17,7 +17,8 @@ gcloud beta compute ssh www-1 \
     --tunnel-through-iap
 ```
 
-Grant access to additional users
+Grant access to additional users  
+
 [[<img src=https://cloud.google.com/solutions/images/building-internet-connectivity-for-private-vms-iap-in-console.png>|https://console.cloud.google.com/security/iap]]
 * Security > Identity-Aware Proxy	
 * Select the SSH and TCP Resources tab
