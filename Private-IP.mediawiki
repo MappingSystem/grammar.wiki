@@ -68,6 +68,7 @@ Mulai [[9 April 2019|https://cloud.google.com/appengine/docs/standard/python/rel
 $ gcloud compute networks create NETWORK_NAME \
     --subnet-mode=[auto|custom] \
     --bgp-routing-mode=DYNAMIC_ROUTING_MODE
+
 $ gcloud compute networks list
 NAME     SUBNET_MODE  BGP_ROUTING_MODE  IPV4_RANGE  GATEWAY_IPV4
 default  AUTO         REGIONAL
