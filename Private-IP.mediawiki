@@ -116,7 +116,7 @@ DYNAMIC_ROUTING_MODE dapat berupa global atau regional untuk mengontrol perilaku
 Setiap jaringan VPC terdiri dari satu atau lebih partisi rentang IP yang berguna yang disebut subnet. Setiap subnet dikaitkan dengan suatu wilayah. Sendiri, jaringan VPC tidak memiliki rentang alamat IP yang terkait dengannya. IP Range [[ditentukan untuk subnet|https://cloud.google.com/vpc/docs/vpc#manually_created_subnet_ip_ranges]].
 
 ```
-$ gcloud compute networks subnets list
+$ gcloud compute networks subnets list --network=default
 NAME     REGION                   NETWORK  RANGE
 default  us-west2                 default  10.168.0.0/20
 default  asia-northeast1          default  10.146.0.0/20
