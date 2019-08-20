@@ -44,5 +44,5 @@ curl example.com
 
 
 
-==Referensi==
+==''Referensi''==
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
