@@ -1,6 +1,6 @@
 __TOC__
 
-==Koneksi IP==
+==Alamat IP==
 
 [[Connect Google App Engine and Google Compute Engine|https://stackoverflow.com/a/57571915/4058484]]
 
