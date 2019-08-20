@@ -165,7 +165,7 @@ $ gcloud compute networks update NETWORK_NAME \
 ```
 ===Deploy===
 
-Untuk membuat konektor:
+Untuk membuat konektor dapat dilakukan via command atau [[console|https://console.cloud.google.com/marketplace/details/google/vpcaccess.googleapis.com]]:
 ```
 $ gcloud services enable vpcaccess.googleapis.com
 $ gcloud beta compute networks vpc-access connectors create CONNECTOR_NAME \
