@@ -64,6 +64,7 @@ curl example.com
 Mulai [[9 April 2019|https://cloud.google.com/appengine/docs/standard/python/release-notes#april_9_2019]], Anda dapat menggunakan [[konektor VPC tanpa server|https://cloud.google.com/appengine/docs/standard/python/connecting-vpc]] untuk koneksi ke sumber daya internaldi jaringan VPC Anda di Google Cloud Platform, seperti Compute Engine Mesin virtual VM, mesin Cloud Memorystore, dll ''dengan alamat IP internal''.
 
 ===VPC Network===
+* [[Virtual Private Cloud (VPC) network overview|https://cloud.google.com/vpc/docs/vpc]]
 * [[Using VPC networks|https://cloud.google.com/vpc/docs/using-vpc]]
 ```
 $ gcloud compute networks create NETWORK_NAME \
