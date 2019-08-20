@@ -156,6 +156,13 @@ $ gcloud compute networks subnets update SUBNET_NAME \
   --region=REGION \
   --add-secondary-ranges=SECONDARY_RANGE_NAME=SECONDARY_RANGE
 ```
+Anda dapat mengonversi jaringan mode otomatis ke jaringan mode kustom menggunakan prosedur ini
+```
+$ gcloud compute networks update NETWORK_NAME \
+    --switch-to-custom-subnet-mode
+$ gcloud compute networks update NETWORK_NAME \
+    --bgp-routing-mode=DYNAMIC_ROUTING_MODE
+```
 ===Deploy===
 
 Untuk membuat konektor:
