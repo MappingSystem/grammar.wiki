@@ -172,13 +172,23 @@ Untuk membuat konektor dapat dilakukan via [[console|https://console.cloud.googl
 $ gcloud services enable vpcaccess.googleapis.com
 $ gcloud beta compute networks vpc-access connectors create CONNECTOR_NAME \
 --network VPC_NETWORK --region REGION --range IP_RANGE
-$ gcloud beta compute networks vpc-access connectors describe CONNECTOR_NAME --region REGION
+
 ```
-Contoh: Perintah berikut membuat konektor Akses VPC dengan nama 'my-vpc-connector' di wilayah 'us-central1' di jaringan 'my-network' dengan IP Kisaran CIDR '10 .132.0.0 / 28 '.
+Contoh: Perintah berikut membuat konektor Akses VPC dengan nama 'my-vpc-connector' di wilayah 'us-central1' di jaringan 'my-network' dengan IP Kisaran CIDR '10.8.0.0/28'.
 ```
-$ gcloud beta compute networks vpc-access connectors create \
-my-vpc-connector --region=us-central1 --network=my-network
---range=10.132.0.0/28
+$ gcloud beta compute networks vpc-access connectors create my-vpc-connector \
+--region=us-central1 --range=10.8.0.0/28
+Create request issued for: [my-vpc-connector]
+Waiting for operation [66bba903-ccad-4ad5-a5f4-a6b784d60575] to complete...done.                                                                                           
+Created connector [my-vpc-connector]
+
+$ gcloud beta compute networks vpc-access connectors describe my-vpc-connector --region=us-central1
+ipCidrRange: 10.8.0.0/28
+maxThroughput: 1000
+minThroughput: 200
+name: projects/<project>/locations/us-central1/connectors/my-vpc-connector
+network: default
+state: READY
 ```
 Untuk menghubungkan konektor Anda ke layanan, tambahkan ini ke file app.yaml layanan Anda:
 ```
