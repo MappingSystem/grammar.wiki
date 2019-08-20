@@ -33,7 +33,7 @@ gcloud compute routers create nat-router-us-central1 \
     --region us-central1
 ```
 
-Configure the routers for Cloud NAT:
+Configure the routers for [[Cloud NAT|https://console.cloud.google.com/projectselector2/net-services/nat/list]]:
 ```
 gcloud compute routers nats create nat-config \
     --router-region us-central1 \
