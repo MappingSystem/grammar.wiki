@@ -158,7 +158,7 @@ $ gcloud compute networks subnets update SUBNET_NAME \
   --region=REGION \
   --add-secondary-ranges=SECONDARY_RANGE_NAME=SECONDARY_RANGE
 ```
-Anda dapat mengonversi jaringan mode otomatis ke jaringan mode kustom menggunakan prosedur ini
+Anda dapat mengonversi jaringan mode otomatis ke jaringan mode kustom:
 ```
 $ gcloud compute networks update NETWORK_NAME \
     --switch-to-custom-subnet-mode
