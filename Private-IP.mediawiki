@@ -174,7 +174,7 @@ $ gcloud beta compute networks vpc-access connectors create CONNECTOR_NAME \
 --network VPC_NETWORK --region REGION --range IP_RANGE
 
 ```
-Anda dapat melihat rentang IP mana yang saat ini dicadangkan di [[GCP Console}https://console.cloud.google.com/networking/networks/list]]. Anda dapat memilih rentang IP CIDR / 28 yang tidak digunakan untuk digunakan untuk konektor Anda, misalnya, 10.8.0.0/28.
+Anda dapat melihat rentang IP mana yang saat ini dicadangkan di [[GCP Console|https://console.cloud.google.com/networking/networks/list]]. Anda dapat memilih rentang IP CIDR / 28 [[yang tidak digunakan|https://cloud.google.com/appengine/docs/standard/python/connecting-vpc#creating_a_connector]] untuk digunakan untuk konektor Anda, misalnya, 10.8.0.0/28.
 
 Contoh: Perintah berikut membuat konektor Akses VPC dengan nama 'my-vpc-connector' di wilayah 'us-central1' di jaringan 'my-network' dengan IP Kisaran CIDR '10.8.0.0/28'.
 ```
