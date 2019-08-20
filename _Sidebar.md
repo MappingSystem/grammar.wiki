@@ -31,6 +31,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Quota]]
     * [[Compute Engine]]
         * [[Metadata]]
+        * [[Private IP]]
     * [[Kubernetes Engine]]
 * [[Pasang Aplikasi]]
     * [[Instalasi di PC]]
