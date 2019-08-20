@@ -61,6 +61,28 @@ curl example.com
 ==Via VPC connector==
 [[Connecting to a VPC network|https://cloud.google.com/appengine/docs/standard/python/connecting-vpc]]
 
+Mulai [[9 April 2019|https://cloud.google.com/appengine/docs/standard/python/release-notes#april_9_2019]], Anda dapat menggunakan [[konektor VPC tanpa server|https://cloud.google.com/appengine/docs/standard/python/connecting-vpc]] untuk memungkinkan aplikasi App Engine Anda terhubung ke sumber daya internal lainnya di jaringan VPC Anda di Google Cloud Platform, seperti Compute Engine Mesin virtual VM, mesin Cloud Memorystore, dan sumber daya lainnya ** dengan alamat IP internal **.
+
+Untuk membuat konektor:
+```
+$ gcloud services enable vpcaccess.googleapis.com
+$ gcloud beta compute networks vpc-access connectors create CONNECTOR_NAME \
+--network VPC_NETWORK --region REGION --range IP_RANGE
+$ gcloud beta compute networks vpc-access connectors describe CONNECTOR_NAME --region REGION
+```
+
+Untuk menghubungkan konektor Anda ke layanan, tambahkan ini ke file app.yaml layanan Anda:
+```
+vpc_access_connector:
+  name: "projects/PROJECT_ID/locations/REGION/connectors/CONNECTOR_NAME"
+```
+Deploy:
+```
+$ gcloud beta app deploy
+```
+Catatan: Untuk menggunakan Akses VPC Tanpa Server, pastikan Anda menggunakan gcloud beta untuk menggunakan layanan Anda. Anda bisa mendapatkan akses ke perintah beta dengan menjalankan gcloud components install beta..
+
+Setelah Anda menggunakan layanan Anda, ia dapat mengirim permintaan ke alamat IP internal untuk mengakses sumber daya di jaringan VPC Anda.
 
 ==''Referensi''==
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
