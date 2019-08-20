@@ -140,7 +140,22 @@ default  asia-east2               default  10.170.0.0/20
 default  northamerica-northeast1  default  10.162.0.0/20
 
 ```
-
+Perintah gcloud berikut membuat subnet baru di jaringan yang diberikan.
+```
+$ gcloud compute networks subnets create SUBNET_NAME \
+    --network=NETWORK \
+    --range=PRIMARY_RANGE \
+    --region=REGION
+```
+Perluas rentang IP primer dan sekunder dari sebuah subnet dengan perintah gcloud berikut:
+```
+$ gcloud compute networks subnets expand-ip-range SUBNET_NAME \
+  --region=REGION \
+  --prefix-length=PREFIX_LENGTH
+$ gcloud compute networks subnets update SUBNET_NAME \
+  --region=REGION \
+  --add-secondary-ranges=SECONDARY_RANGE_NAME=SECONDARY_RANGE
+```
 ===Deploy===
 
 Untuk membuat konektor:
