@@ -202,7 +202,9 @@ Kemudian deploy dengan menjalankan gcloud components install beta:
 ```
 $ gcloud beta app deploy
 ```
-Catatan: Untuk menggunakan Akses VPC Tanpa Server, pastikan Anda menggunakan gcloud beta untuk menggunakan layanan Anda. Anda bisa mendapatkan akses ke perintah beta dengan menjalankan gcloud components install beta. Anda juga dapat melakukannya via [[Google Cloud Build|https://cloud.google.com/cloud-build/docs/build-config]]  dengan setelan ''cloudbuild.yaml'' sbb: 
+Catatan: Untuk menggunakan Akses VPC Tanpa Server, pastikan Anda menggunakan gcloud beta untuk menggunakan layanan Anda. Anda bisa mendapatkan akses ke perintah beta dengan menjalankan gcloud components install beta.
+
+Anda juga dapat melakukannya via [[Google Cloud Build|https://cloud.google.com/cloud-build/docs/build-config]]  dengan setelan ''cloudbuild.yaml'' sbb: 
 ```
 steps:
 
