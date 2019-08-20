@@ -8,13 +8,15 @@ gcloud compute firewall-rules create allow-ssh-from-iap \
     --source-ranges 35.235.240.0/20 \
     --target-tags http-tag \
     --allow tcp:22
-```	
+```
+	
 In Cloud Shell, connect to instance www-1 using Cloud IAP:
 ```
 gcloud beta compute ssh www-1 \
     --zone us-central1-b \
     --tunnel-through-iap
 ```
+
 Grant access to additional users
 - Security > Identity-Aware Proxy	
 - Select the SSH and TCP Resources tab
@@ -37,12 +39,12 @@ gcloud compute routers nats create nat-config \
     --nat-all-subnet-ip-ranges \
      --auto-allocate-nat-external-ips
 ```
+
 Test
+```
 gcloud beta compute ssh www-1 --tunnel-through-iap
 curl example.com
-
-
-
+```
 
 ==''Referensi''==
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
