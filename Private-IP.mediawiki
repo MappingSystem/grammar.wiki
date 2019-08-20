@@ -62,6 +62,13 @@ curl example.com
 [[Connecting to a VPC network|https://cloud.google.com/appengine/docs/standard/python/connecting-vpc]]
 
 Mulai [[9 April 2019|https://cloud.google.com/appengine/docs/standard/python/release-notes#april_9_2019]], Anda dapat menggunakan [[konektor VPC tanpa server|https://cloud.google.com/appengine/docs/standard/python/connecting-vpc]] untuk memungkinkan aplikasi App Engine Anda terhubung ke sumber daya internal lainnya di jaringan VPC Anda di Google Cloud Platform, seperti Compute Engine Mesin virtual VM, mesin Cloud Memorystore, dan sumber daya lainnya ** dengan alamat IP internal **.
+===VPC Network===
+
+```
+$ gcloud compute networks create NETWORK_NAME \
+    --subnet-mode=auto \
+    --bgp-routing-mode=DYNAMIC_ROUTING_MODE
+```
 ===IP Range===
 Setiap jaringan VPC terdiri dari satu atau lebih partisi rentang IP yang berguna yang disebut subnetworks atau subnet. Setiap subnet dikaitkan dengan suatu wilayah. Sendiri, jaringan VPC tidak memiliki rentang alamat IP yang terkait dengannya. IP Range [[ditentukan untuk subnet|https://cloud.google.com/vpc/docs/vpc#manually_created_subnet_ip_ranges]].
 
