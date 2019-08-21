@@ -9,7 +9,7 @@ Setiap jaringan VPC memiliki [[dua aturan firewall|https://cloud.google.com/vpc/
 
 * Aturan masuk: Aturan masuk yang tindakannya ditolak, sumbernya adalah 0.0.0.0/0, dan prioritas adalah serendah mungkin (65.535) melindungi semua instance dengan memblokir lalu lintas masuk ke mereka.
 
-Aturan yang tersirat tidak dapat dihapus, tetapi mereka memiliki prioritas serendah mungkin. Aturan yang Anda buat dapat menimpanya selama aturan Anda memiliki prioritas lebih tinggi (angka prioritas kurang dari 65535).
+Aturan yang tersirat tidak dapat dihapus, tetapi mereka memiliki prioritas serendah mungkin. Aturan yang Anda buat dapat menimpanya selama aturan Anda memiliki prioritas lebih tinggi.
 
 ===External===
 [[Akses internet|https://cloud.google.com/vpc/docs/vpc#internet_access_reqs]] hanya dapat dilakukan jika salah satu dari yang berikut ini terpenuhi:
