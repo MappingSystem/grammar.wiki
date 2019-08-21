@@ -4,7 +4,7 @@ __TOC__
 [[Connect Google App Engine and Google Compute Engine|https://stackoverflow.com/a/57571915/4058484]]
 
 ===External===
-Salah satu dari yang berikut ini [[harus terpenuhi|https://cloud.google.com/vpc/docs/vpc#internet_access_reqs]]:
+[[Akses internet|https://cloud.google.com/vpc/docs/vpc#internet_access_reqs]] dapat dilakukan jika salah satu dari yang berikut ini terpenuhi:
 * Mesin virtual harus memiliki alamat IP eksternal. IP eksternal dapat ditugaskan ke sebuah instance ketika itu dibuat atau setelah itu dibuat.
 * Mesin virtual harus dapat menggunakan [[Cloud NAT|https://cloud.google.com/nat/docs]] atau proksi berbasis instance yang merupakan target untuk rute statis 0.0.0.0/0.
 
