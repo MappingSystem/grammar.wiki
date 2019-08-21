@@ -17,7 +17,7 @@ Anda dapat melakukan interkoneksi secara privat untuk [[VM Instance|https://clou
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
 ===Incoming===
 
-Buat [[Firewall Rule|https://cloud.google.com/vpc/docs/firewalls]] dengan nama allow-ssh-from-iap:
+Buat [[Firewall Rule|https://console.cloud.google.com/networking/firewalls/list]] dengan nama allow-ssh-from-iap:
 ```
 gcloud compute firewall-rules create allow-ssh-from-iap \
     --source-ranges 35.235.240.0/20 \
