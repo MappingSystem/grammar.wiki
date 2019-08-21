@@ -26,14 +26,18 @@ Privat IP memberikan [[sejumlah keunggulan|https://cloud.google.com/solutions/bu
 * Peningkatan fleksibilitas. Memperkenalkan lapisan abstraksi, seperti penyeimbang beban atau layanan NAT, memungkinkan pengiriman layanan yang lebih andal dan fleksibel bila dibandingkan dengan alamat IP eksternal statis.
 Koneksi untuk Privat IP bisa dilakukan dengan [[Cloud NAT|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms#deploying_cloud_nat_for_fetching]], [[Load Balancing|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms#creating_an_http_load-balanced_service_for_serving]] atau [[Via IAP|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms#configuring_iap_tunnels_for_interacting_with_instances]].
 
-==Koneksi Via IAP==
+==Koneksi==
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
-Koneksi menggunakan IAP untuk TCP dilakukan via SSH dimulai dari remote host langsung ke VM. Keterbatasan Cloud IAP:
+Koneksi menggunakan IAP untuk TCP dilakukan via SSH dimulai dari remote host langsung ke VM. 
+
+===Via Cloud IAP===
+
+Keterbatasan Cloud IAP:
+
 * Bandwidth: Fitur Cloud IAP TCP forwarding tidak dimaksudkan untuk transfer data massal. Cloud IAP berhak membatasi pengguna yang dianggap menyalahgunakan layanan ini.
 * Panjang koneksi: Cloud IAP tidak akan memutuskan sesi aktif kecuali untuk pemeliharaan.
 * Protokol: Cloud IAP untuk TCP tidak mendukung UDP.
 
-===Incoming===
 
 Buat [[Firewall Rule|https://console.cloud.google.com/networking/firewalls/list]] dengan nama allow-ssh-from-iap:
 ```
@@ -57,7 +61,7 @@ Grant access untuk additional users
 * Select the SSH and TCP Resources tab
 * On the right-hand side, click Add Member.
 
-===Outgoing===
+===Via Cloud NAT===
 
 Buat Cloud Router instances di setiap region:
 ```
