@@ -84,6 +84,11 @@ Check di [[Cloud NAT Console|https://console.cloud.google.com/net-services/nat/l
 gcloud beta compute ssh www-1 --tunnel-through-iap
 curl example.com
 ```
+===IAP connector===
+Untuk koneksi sumber daya Lokal / non-GCP Anda dapat menggunakan [[Konektor IAP|https://cloud.google.com/iap/docs/enabling-on-prem-howto]].
+
+Konektor Cloud IAP meneruskan permintaan ke backend lokal Anda setelah dikerahkan. Karena kebijakan akses Cloud IAM diberlakukan di konektor Cloud IAP, pastikan bahwa semua permintaan ke backend Anda telah diautentikasi dan diotorisasi oleh Cloud IAP.
+
 
 ==VPC connector==
 * [[Connecting to a VPC network|https://cloud.google.com/appengine/docs/standard/python/connecting-vpc]]
@@ -238,8 +243,6 @@ steps:
 ```
 Setelah Anda menggunakan layanan Anda, ia dapat mengirim permintaan ke alamat [[IP internal|https://cloud.google.com/vpc/docs/shared-vpc#ip_addresses]] atau [[Nama DNS|https://cloud.google.com/compute/docs/ip-addresses/#instancenames]] untuk mengakses sumber daya di [[Private-IP#VPC_Network|jaringan VPC]] Anda.
 
-==IAP connector==
-Untuk koneksi sumber daya Lokal / non-GCP Anda dapat menggunakan [[Konektor IAP|https://cloud.google.com/iap/docs/enabling-on-prem-howto]].
 
 ==''Referensi''==
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
