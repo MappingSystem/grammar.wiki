@@ -6,7 +6,7 @@ __TOC__
 ===External===
 Salah satu dari yang berikut ini [[harus terpenuhi|https://cloud.google.com/vpc/docs/vpc#internet_access_reqs]]:
 * Mesin virtual harus memiliki alamat IP eksternal. IP eksternal dapat ditugaskan ke sebuah instance ketika itu dibuat atau setelah itu dibuat.
-* Mesin virtual harus dapat menggunakan Cloud NAT atau proksi berbasis instance yang merupakan target untuk rute statis 0.0.0.0/0.
+* Mesin virtual harus dapat menggunakan [[Cloud NAT|https://cloud.google.com/nat/docs]] atau proksi berbasis instance yang merupakan target untuk rute statis 0.0.0.0/0.
 
 ===Internal===
 Anda dapat melakukan interkoneksi secara privat untuk [[VM Instance|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]] atau [[Kubernetes Engine|https://cloud.google.com/kubernetes-engine/docs/how-to/private-clusters]] jika tidak, biaya berikut akan berlaku untuk [[IP Eksternal|https://console.cloud.google.com/networking/addresses/list]] mulai 1 Januari 2020:
