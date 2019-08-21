@@ -28,8 +28,7 @@ Koneksi untuk Privat IP bisa dilakukan dengan [[Cloud NAT|https://cloud.google.c
 
 ==Koneksi Via IAP==
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
-
-Keterbatasan Cloud IAP
+Koneksi menggunakan IAP untuk TCP dilakukan via SSH dimulai dari remote host langsung ke VM. Keterbatasan Cloud IAP:
 * Bandwidth: Fitur Cloud IAP TCP forwarding tidak dimaksudkan untuk transfer data massal. Cloud IAP berhak membatasi pengguna yang dianggap menyalahgunakan layanan ini.
 * Panjang koneksi: Cloud IAP tidak akan memutuskan sesi aktif kecuali untuk pemeliharaan.
 * Protokol: Cloud IAP untuk TCP tidak mendukung UDP.
