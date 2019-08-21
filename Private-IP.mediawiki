@@ -30,7 +30,7 @@ Koneksi untuk Privat IP bisa dilakukan dengan [[Cloud NAT|https://cloud.google.c
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
 Koneksi menggunakan IAP untuk TCP dilakukan via SSH dimulai dari remote host langsung ke VM. 
 
-===Via Cloud IAP===
+===Cloud IAP===
 
 Keterbatasan Cloud IAP:
 
@@ -61,7 +61,7 @@ Grant access untuk additional users
 * Select the SSH and TCP Resources tab
 * On the right-hand side, click Add Member.
 
-===Via Cloud NAT===
+===Cloud NAT===
 
 Buat Cloud Router instances di setiap region:
 ```
