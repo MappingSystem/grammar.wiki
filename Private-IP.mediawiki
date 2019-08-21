@@ -31,7 +31,7 @@ Koneksi untuk Privat IP bisa dilakukan dengan [[Cloud NAT|https://cloud.google.c
 
 Keterbatasan Cloud IAP
 * Bandwidth: Fitur Cloud IAP TCP forwarding tidak dimaksudkan untuk transfer data massal. Cloud IAP berhak membatasi pengguna yang dianggap menyalahgunakan layanan ini.
-* Panjang koneksi: Cloud IAP tidak akan memutuskan sesi yang aktif kecuali diperlukan untuk pemeliharaan.
+* Panjang koneksi: Cloud IAP tidak akan memutuskan sesi aktif kecuali untuk pemeliharaan.
 * Protokol: Cloud IAP untuk TCP tidak mendukung UDP.
 
 ===Incoming===
