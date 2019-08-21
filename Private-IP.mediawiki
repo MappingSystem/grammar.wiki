@@ -24,9 +24,12 @@ Anda dapat melakukan interkoneksi secara privat untuk [[VM Instance|https://clou
 Privat IP memberikan [[sejumlah keunggulan|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms#introduction]] dibandingkan alamat IP publik (eksternal), termasuk:
 * Permukaan serangan berkurang. Menghapus alamat IP eksternal dari VM membuat lebih sulit bagi penyerang untuk mencapai VM dan mengeksploitasi kerentanan potensial.
 * Peningkatan fleksibilitas. Memperkenalkan lapisan abstraksi, seperti penyeimbang beban atau layanan NAT, memungkinkan pengiriman layanan yang lebih andal dan fleksibel bila dibandingkan dengan alamat IP eksternal statis.
+Koneksi untuk Privat IP bisa dilakukan dengan Cloud NAT dan Load Balancing atau secara langsung Via IAP.
 
 ==Koneksi Via IAP==
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
+
+
 ===Incoming===
 
 Buat [[Firewall Rule|https://console.cloud.google.com/networking/firewalls/list]] dengan nama allow-ssh-from-iap:
