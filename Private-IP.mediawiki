@@ -25,7 +25,7 @@ Privat IP memberikan [[sejumlah keunggulan|https://cloud.google.com/solutions/bu
 * Permukaan serangan berkurang. Menghapus alamat IP eksternal dari VM membuat lebih sulit bagi penyerang untuk mencapai VM dan mengeksploitasi kerentanan potensial.
 * Peningkatan fleksibilitas. Memperkenalkan lapisan abstraksi, seperti penyeimbang beban atau layanan NAT, memungkinkan pengiriman layanan yang lebih andal dan fleksibel bila dibandingkan dengan alamat IP eksternal statis.
 
-==Koneksi Via SSH==
+==Koneksi Via IAP==
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
 ===Incoming===
 
@@ -37,7 +37,7 @@ gcloud compute firewall-rules create allow-ssh-from-iap \
     --allow tcp:22
 ```
 	
-Di Cloud Shell, tes koneksi ke instance www-1 via Cloud IAP:
+Di Cloud Shell, tes koneksi ke instance www-1 via [[Cloud IAP}https://cloud.google.com/iap/docs/using-tcp-forwarding]]:
 ```
 gcloud beta compute ssh www-1 \
     --zone us-central1-b \
