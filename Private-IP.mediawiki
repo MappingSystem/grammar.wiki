@@ -37,7 +37,7 @@ gcloud compute firewall-rules create allow-ssh-from-iap \
     --allow tcp:22
 ```
 	
-Di Cloud Shell, tes koneksi ke instance www-1 via [[Cloud IAP}https://cloud.google.com/iap/docs/using-tcp-forwarding]]:
+Di Cloud Shell, tes koneksi ke instance www-1 via [[Cloud IAP|https://cloud.google.com/iap/docs/using-tcp-forwarding]]:
 ```
 gcloud beta compute ssh www-1 \
     --zone us-central1-b \
