@@ -238,6 +238,9 @@ steps:
 ```
 Setelah Anda menggunakan layanan Anda, ia dapat mengirim permintaan ke alamat [[IP internal|https://cloud.google.com/vpc/docs/shared-vpc#ip_addresses]] atau [[Nama DNS|https://cloud.google.com/compute/docs/ip-addresses/#instancenames]] untuk mengakses sumber daya di [[Private-IP#VPC_Network|jaringan VPC]] Anda.
 
+==IAP connector==
+Untuk koneksi sumber daya Lokal / non-GCP Anda dapat menggunakan [[Konektor IAP|https://cloud.google.com/iap/docs/enabling-on-prem-howto]].
+
 ==''Referensi''==
 * [[Building internet connectivity for private VMs|https://cloud.google.com/solutions/building-internet-connectivity-for-private-vms]]
 * [[Setting up a private cluster|https://cloud.google.com/kubernetes-engine/docs/how-to/private-clusters]]
