@@ -3,7 +3,7 @@ __TOC__
 ==Alamat IP==
 [[Connect Google App Engine and Google Compute Engine|https://stackoverflow.com/a/57571915/4058484]]
 
-Setiap jaringan VPC memiliki [[dua aturan firewall|https://cloud.google.com/vpc/docs/firewalls#default_firewall_rules]]. Aturan-aturan ini ada, tetapi tidak ditampilkan di Cloud Console:
+Setiap jaringan VPC memiliki [[dua aturan firewall|https://cloud.google.com/vpc/docs/firewalls#default_firewall_rules]] yang tidak ditampilkan di Console:
 
 * Aturan jalan keluar: Akses internet diizinkan jika tidak ada aturan firewall lain yang menyangkal lalu lintas keluar dan jika instance memiliki alamat IP eksternal atau menggunakan instance NAT. Lihat persyaratan [[Private-IP#External|Akses External]].
 
