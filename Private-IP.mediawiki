@@ -1,6 +1,6 @@
 __TOC__
 
-==Alamat IP==
+==Firewall==
 [[Connect Google App Engine and Google Compute Engine|https://stackoverflow.com/a/57571915/4058484]]
 
 Setiap jaringan VPC memiliki [[dua aturan firewall|https://cloud.google.com/vpc/docs/firewalls#default_firewall_rules]] yang berlaku tapi tidak ditampilkan di Console:
