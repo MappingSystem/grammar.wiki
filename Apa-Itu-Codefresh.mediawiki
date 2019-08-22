@@ -178,7 +178,7 @@ Jika Anda jalankan [[Apa-itu-Docker#docker-swarm|Docker Swarm]] di Server maka C
 ===Codefresh API===
 * [[Example - Triggering pipelines|https://codefresh.io/docs/docs/integrations/codefresh-api/#example---triggering-pipelines]]
 
-[[<img src=https://codefresh.io/docs/images/integrations/api/overview.png>|hhttps://codefresh.io/docs/docs/integrations/codefresh-api/]]
+[[<img src=https://codefresh.io/docs/images/integrations/api/overview.png>|https://codefresh.io/docs/docs/integrations/codefresh-api/]]
 
 Codefresh menawarkan API komprehensif yang dapat Anda gunakan untuk berintegrasi dengan aplikasi atau solusi lain yang sudah Anda miliki. Detail lengkap API didokumentasikan di https://g.codefresh.io/api/
 ```
