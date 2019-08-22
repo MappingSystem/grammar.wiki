@@ -229,8 +229,8 @@ help: >-
   Add following Codefresh Docker Hub webhook endpoint
   https://g.codefresh.io/nomios/dockerhub?account=107e9db97062&secret=aGao5weuez2G6WF9
 ```
-====API/CLI Call====
-* [[Triggering pipelines|https://codefresh.io/docs/docs/integrations/codefresh-api/#example---triggering-pipelines]]
+====Triggering pipelines====
+* [[API/CLI Call|https://codefresh.io/docs/docs/integrations/codefresh-api/#example---triggering-pipelines]]
 Codefresh menawarkan API komprehensif yang dapat Anda gunakan untuk berintegrasi dengan aplikasi atau solusi lain yang sudah Anda miliki. Detail lengkap API didokumentasikan di https://g.codefresh.io/api/
 [[<img src=https://codefresh.io/docs/images/integrations/api/overview.png>|https://codefresh.io/docs/images/integrations/api/overview.png]]
 
