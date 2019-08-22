@@ -229,9 +229,9 @@ help: >-
   Add following Codefresh Docker Hub webhook endpoint
   https://g.codefresh.io/nomios/dockerhub?account=107e9db97062&secret=aGao5weuez2G6WF9
 ```
-====Triggering pipelines====
+====Triggering====
 * [[API/CLI Call|https://codefresh.io/docs/docs/integrations/codefresh-api/#example---triggering-pipelines]]
-Codefresh menawarkan API komprehensif yang dapat Anda gunakan untuk berintegrasi dengan aplikasi atau solusi lain yang sudah Anda miliki. Detail lengkap API didokumentasikan di https://g.codefresh.io/api/
+Codefresh menawarkan API komprehensif yang dapat Anda gunakan untuk berintegrasi dengan aplikasi atau solusi lain yang sudah Anda miliki. Detail lengkap lihat [[API dokumentasi|https://g.codefresh.io/api/]].
 [[<img src=https://codefresh.io/docs/images/integrations/api/overview.png>|https://codefresh.io/docs/images/integrations/api/overview.png]]
 
 Untuk memicu jaringan pipa dari jarak jauh Anda dapat menemukan perintah Curl premade (termasuk kunci api) di pengaturan build untuk setiap pipa:
