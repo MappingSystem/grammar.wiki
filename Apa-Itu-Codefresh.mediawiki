@@ -231,9 +231,13 @@ help: >-
 ```
 ====API/CLI Call====
 * [[Triggering pipelines|https://codefresh.io/docs/docs/integrations/codefresh-api/#example---triggering-pipelines]]
+Codefresh menawarkan API komprehensif yang dapat Anda gunakan untuk berintegrasi dengan aplikasi atau solusi lain yang sudah Anda miliki. Detail lengkap API didokumentasikan di https://g.codefresh.io/api/
 [[<img src=https://codefresh.io/docs/images/integrations/api/overview.png>|https://codefresh.io/docs/images/integrations/api/overview.png]]
 
-Memicu Codefresh pipline juga dapat memasukkan variabel lingkungan tambahan menggunakan array:
+Untuk memicu jaringan pipa dari jarak jauh Anda dapat menemukan perintah Curl premade (termasuk kunci api) di pengaturan build untuk setiap pipa:
+[[<img src=https://codefresh.io/docs/images/integrations/api/webhook-url.png>|https://codefresh.io/docs/images/integrations/api/webhook-url.png]]
+
+Anda juga dapat memasukkan variabel lingkungan tambahan menggunakan array:
 ```
 curl 'https://g.codefresh.io/api/builds/5b1a78d1bdbf074c8a9b3458' \
 --compressed -H 'content-type:application/json; charset=utf-8' \
@@ -242,9 +246,6 @@ curl 'https://g.codefresh.io/api/builds/5b1a78d1bdbf074c8a9b3458' \
 "type":"build","repoOwner":"kostis-codefresh",\
 "branch":"master","repoName":"nestjs-example",\
 "variables":{"sample-var1":"sample1","SAMPLE_VAR2":"SAMPLE2"}}'
-
 ```
-Khusus untuk memicu jaringan pipa dari jarak jauh Anda dapat menemukan perintah Curl premade (termasuk kunci api) di pengaturan build untuk setiap pipa:
-[[<img src=https://codefresh.io/docs/images/integrations/api/webhook-url.png>|https://codefresh.io/docs/images/integrations/api/webhook-url.png]]
 
 ==''Referensi''==
