@@ -171,23 +171,6 @@ Jika Anda jalankan [[Apa-itu-Docker#docker-swarm|Docker Swarm]] di Server maka C
 ==Menjalankan==
 [[<img src=https://camo.githubusercontent.com/3c6d86d6739e35db0bc4b47c919fe821090c64b3/68747470733a2f2f6a6178656e7465722e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30382f636f646566726573682d312d31303234783537382e706e67>|https://camo.githubusercontent.com/3c6d86d6739e35db0bc4b47c919fe821090c64b3/68747470733a2f2f6a6178656e7465722e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30382f636f646566726573682d312d31303234783537382e706e67]]
 
-===Codefresh CLI===
-====Setup====
-====Syntax====
-
-===Codefresh API===
-* [[Example - Triggering pipelines|https://codefresh.io/docs/docs/integrations/codefresh-api/#example---triggering-pipelines]]
-
-Codefresh menawarkan API komprehensif yang dapat Anda gunakan untuk berintegrasi dengan aplikasi atau solusi lain yang sudah Anda miliki. Anda juga dapat memasukkan variabel lingkungan tambahan menggunakan array seperti berikut ini:
-```
-curl 'https://g.codefresh.io/api/builds/5b1a78d1bdbf074c8a9b3458' \
---compressed -H 'content-type:application/json; charset=utf-8' -H 'Authorization: <your_key_here>' \
---data-binary '{"serviceId":"5b1a78d1bdbf074c8a9b3458","type":"build","repoOwner":"kostis-codefresh",\
-"branch":"master","repoName":"nestjs-example","variables":{"sample-var1":"sample1","SAMPLE_VAR2":"SAMPLE2"}}'
-```
-[[<img src=https://codefresh.io/docs/images/integrations/api/overview.png>|https://codefresh.io/docs/docs/integrations/codefresh-api/]]<br>
-Untuk lengkapnya silahkan simak dokumentasi API di https://g.codefresh.io/api/
-
 ===Codefresh Plugin===
 * [[Codefresh CI/CD Plug-in Directory|http://steps.codefresh.io/]]
 Codefresh juga menawarkan direktori plugin di http://steps.codefresh.io/ yang dibuat khusus untuk operasi CI / CD seperti 
@@ -202,7 +185,7 @@ Codefresh juga menawarkan direktori plugin di http://steps.codefresh.io/ yang di
         commands:
           - kms encrypt VALUE_1 VALUE_n
 ```
-===Codefresh Trigger===
+===Codefresh API/CLI===
 * [[Codefresh Trigger Types|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/]]
 [[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595830/image14.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
 
@@ -249,7 +232,8 @@ help: >-
 ====API/CLI Call====
 * [[Triggering pipelines|https://codefresh.io/docs/docs/integrations/codefresh-api/#example---triggering-pipelines]]
 [[<img src=https://codefresh.io/docs/images/integrations/api/overview.png>|https://codefresh.io/docs/images/integrations/api/overview.png]]
-Memicu Codefresh pipline
+
+Memicu Codefresh pipline juga dapat memasukkan variabel lingkungan tambahan menggunakan array:
 ```
 curl 'https://g.codefresh.io/api/builds/5b1a78d1bdbf074c8a9b3458' \
 --compressed -H 'content-type:application/json; charset=utf-8' \
