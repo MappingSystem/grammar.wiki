@@ -1,4 +1,6 @@
 ==Benefit==
+Fungsi cloud memungkinkan Anda untuk membuat repon suatu program secara online tanpa harus menyediakan server. Respon dapat dikirim ke tempat lain  untuk mentrigger workflow seperti [[GitHub Actions|https://github.com/chetabahana/chetabahana.github.io/wiki/Akun-GitHub-Actions]] atau Codefresh.
+
 
 Fungsi Cloud diberi [[harga|https://cloud.google.com/functions/pricing]] sesuai dengan berapa lama fungsi Anda berjalan, berapa kali itu dipanggil dan berapa banyak sumber daya yang Anda berikan untuk fungsi tersebut.
 
