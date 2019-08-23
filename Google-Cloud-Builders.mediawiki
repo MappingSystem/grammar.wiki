@@ -370,7 +370,7 @@ EOF
 
 
 ==Implementasi==
-
+* [[Cloud Build API-Developer Library|https://developers.google.com/resources/api-libraries/documentation/cloudbuild/v1/python/latest/cloudbuild_v1.projects.builds.html]]
 ===Non Kontainer===
 Opsi ini kita ambil ke ''App Engine'' untuk Aplikasi ''[[non build|https://medium.com/google-cloud/continuous-delivery-in-google-cloud-platform-cloud-build-with-app-engine-8355d3a11ff5]]''.
 
