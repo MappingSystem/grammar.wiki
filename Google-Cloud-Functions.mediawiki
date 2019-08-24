@@ -16,6 +16,8 @@ Fungsi yang digunakan dengan pemicu HTTP diberikan domain yang sepenuhnya memenu
 Menggunakan Repositori Sumber Cloud Anda dapat menggunakan Fungsi Cloud langsung dari repositori GitHub atau Bitbucket Anda tanpa perlu mengunggah kode atau mengelola versi sendiri.
 
 ==Implementasi==
+* [[Requests: HTTP for Humans™|https://requests.readthedocs.io/en/latest/#requests-http-for-humans]]
+
 Salah satu implementasi [[Cloud Function|https://cloud.google.com/functions/docs/calling/http]] di projeck ini adalah untuk merespon [[Docker Webhook|https://docs.docker.com/docker-hub/webhooks/]]. 
 ===Listener===
 Lihat [[HTTP Tutorial|https://cloud.google.com/functions/docs/tutorials/http]] dan [[HTTP Functions|https://cloud.google.com/functions/docs/writing/http]]:
