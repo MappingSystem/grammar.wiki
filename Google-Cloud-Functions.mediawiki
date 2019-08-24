@@ -122,7 +122,8 @@ Untuk [[memvalidasi panggilan balik|https://docs.docker.com/docker-hub/webhooks/
   "target_url": "http://ci.acme.com/results/afd339c1c3d27"
 }
 ```
-Dengan menggunakan [[program python: request|https://stackoverflow.com/a/31764155/4058484]] ubah [[Google-Cloud-Functions#source|Source]] seperti [[Google-Cloud-Functions#Trigger|trigger curl]] sbb:
+====Respon====
+Dengan menggunakan [[program python: request|https://stackoverflow.com/a/31764155/4058484]] ubah [[Google-Cloud-Functions#source|Source]] untuk kirim respon seperti [[Google-Cloud-Functions#Trigger|trigger curl]] sbb:
 ```
 from flask import escape
 import requests
