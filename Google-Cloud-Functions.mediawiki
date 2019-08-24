@@ -3,6 +3,8 @@
 
 Respon dapat dikirim ke sumber daya lain di [[Home#kenapa-google-cloud|Google Platform]]  maupun tempat lain seperti [[GitHub Actions|https://github.com/chetabahana/chetabahana.github.io/wiki/Akun-GitHub-Actions]] atau [[Apa-Itu-Codefresh|Codefresh]]  untuk [[triggering|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Codefresh#triggering]] atau akses database seperti [[vitess|https://github.com/github/vitess-gh]].
 
+[[<img src=https://cloud.google.com/images/products/functions/how-it-works.svg>|https://cloud.google.com/images/products/functions/how-it-works.svg]]
+
 ===Harga===
 Fungsi Cloud diberi [[harga|https://cloud.google.com/functions/pricing]] sesuai dengan berapa lama fungsi Anda berjalan, berapa kali itu dipanggil dan berapa banyak sumber daya yang Anda berikan untuk fungsi tersebut.
 
