@@ -158,7 +158,7 @@ def hello_http(request):
 ====Deploy====
 Untuk jalankan dengan [[Requests|https://2.python-requests.org/en/master/]] dapat diakukan dengan salah satu dari cara berikut:
 
-* clone [[sumber|https://github.com/psf/requests]] dan masukkan file disitu atau 
+* clone [[sumber|https://github.com/psf/requests]] dan masukkan [[Google-Cloud-Functions#Respon|file]] disitu atau 
 * buat file dengan nama <code>requirements.txt</code> lalu masukkan [[versinya|https://pypi.org/project/requests/]]:
 ```
 # Function dependencies, for example:
