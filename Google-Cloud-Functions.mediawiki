@@ -140,12 +140,6 @@ def hello_http(request):
     """
     request_json = request.get_json(silent=True)
     request_args = request.args
-
-    if request_json and 'name' in request_json:
-        callback_url = request_json['callback_url']
-    elif request_args and 'name' in request_args:
-        callback_url = request_args['callback_url']
-
     payload = {
       "state": "success",
       "description": "387 tests PASSED",
@@ -153,7 +147,15 @@ def hello_http(request):
       "target_url": "http://ci.acme.com/results/afd339c1c3d27"
     }
     headers = {}
-    res = requests.post(callback_url, data=payload, headers=headers)
+
+    if request_json and 'callback_url' in request_json:
+        callback_url = request_json['callback_url']
+    elif request_args and 'callback_url' in request_args:
+        callback_url = request_args['callback_url']
+    else:
+        callback_url = 'World'
+    res = requests.post(url=callback_url, data=payload, headers=headers)
+    return 'Send payload data to: {}!'.format(escape(callback_url))
 ```
 ====Deploy====
 Untuk jalankan dengan [[Requests|https://2.python-requests.org/en/master/]] dapat diakukan salah satu dari cara berikut:
