@@ -46,7 +46,7 @@ Actifkan via Http Post
 ```
 curl -X POST "https://YOUR_REGION-YOUR_PROJECT_ID.cloudfunctions.net/FUNCTION_NAME" -H "Content-Type:application/json" --data '{"name":"Keyboard Cat"}'
 ```
-Docker Webhook Post format
+Contoh [[Docker Webhook|https://docs.docker.com/docker-hub/webhooks/#example-webhook-payload]] Post format:
 ```
 {
   "callback_url": "https://registry.hub.docker.com/u/svendowideit/testhook/hook/2141b5bi5i5b02bec211i4eeih0242eg11000a/",
@@ -79,5 +79,14 @@ Docker Webhook Post format
   }
 }
 ```
+Jika kita kirim request ini maka responnya:
+```
+Hello World
+```
+Kita ubah `'name'` di fungsi dengan `'callback_url'` maka respon daei request ini:
+```
+Hello https://registry.hub.docker.com/u/svendowideit/testhook/hook/2141b5bi5i5b02bec211i4eeih0242eg11000a/!
+```
+
 ==''Referensi''==
 * [[Cloud Functions for Firebase|https://firebase.google.com/docs/functions]]
