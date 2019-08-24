@@ -159,13 +159,15 @@ def hello_http(request):
 Untuk jalankan dengan [[Requests|https://2.python-requests.org/en/master/]] dapat diakukan dengan salah satu dari cara berikut:
 
 * clone [[sumber|https://github.com/psf/requests]] dan masukkan [[Google-Cloud-Functions#Respon|respon]] dengan nama file <code>main.yml</code> disitu atau 
-* buat file lain atau edit file <code>requirements.txt</code> di [[console|https://console.cloud.google.com/functions/list]] lalu masukkan [[versinya|https://pypi.org/project/requests/]] saja sbb:
+* buat file lain dengan nama <code>requirements.txt</code> di repository lalu masukkan [[versinya|https://pypi.org/project/requests/]] saja
+* edit file <code>requirements.txt</code> di [[console|https://console.cloud.google.com/functions/list]] sbb:
 ```
 # Function dependencies, for example:
 # package>=version
 -i https://pypi.python.org/simple
 requests>=2.22.0
 ```
+[[<img src=https://user-images.githubusercontent.com/36441664/63639256-40cef600-c6bb-11e9-9ef6-91e1da1db8d5.png>|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
 
 ==''Referensi''==
 * [[Cloud Functions for Firebase|https://firebase.google.com/docs/functions]]
