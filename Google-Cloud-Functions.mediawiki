@@ -155,5 +155,14 @@ def hello_http(request):
     }
     res = requests.post(callback_url, data=payload, headers=headers)
 ```
+====Requests====
+Untuk aktifkan dapat [[clone sumber|https://github.com/psf/requests]] atau masukkan [[versinya|https://pypi.org/project/requests/]] di file <code>requirements.txt</code>
+```
+# Function dependencies, for example:
+# package>=version
+-i https://pypi.python.org/simple
+requests>=2.22.0
+```
+
 ==''Referensi''==
 * [[Cloud Functions for Firebase|https://firebase.google.com/docs/functions]]
