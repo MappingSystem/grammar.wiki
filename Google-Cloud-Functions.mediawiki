@@ -159,7 +159,7 @@ def hello_http(request):
 Untuk jalankan dengan [[Requests|https://2.python-requests.org/en/master/]] dapat diakukan dengan:
 
 * clone [[sumber|https://github.com/psf/requests]] dan masukkan file disitu atau 
-* masukkan [[versinya|https://pypi.org/project/requests/]] saja di file <code>requirements.txt</code> sbb:
+* buat file dengan nama <code>requirements.txt</code> lalu masukkan [[versinya|https://pypi.org/project/requests/]]:
 ```
 # Function dependencies, for example:
 # package>=version
