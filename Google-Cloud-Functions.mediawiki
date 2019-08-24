@@ -17,6 +17,7 @@ Menggunakan Repositori Sumber Cloud Anda dapat menggunakan Fungsi Cloud langsung
 $ gcloud functions deploy FUNCTION_NAME --runtime nodejs8 --trigger-http
 $ gcloud functions call FUNCTION_NAME --data '{"name":"Keyboard Cat"}'
 ```
+====Fungsi====
 Contoh dalam python untuk [[triggering|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Codefresh#triggering]]:
 ```
 from flask import escape
@@ -42,10 +43,8 @@ def hello_http(request):
         name = 'World'
     return 'Hello {}!'.format(escape(name))
 ```
-Actifkan via Http Post
-```
-curl -X POST "https://YOUR_REGION-YOUR_PROJECT_ID.cloudfunctions.net/FUNCTION_NAME" -H "Content-Type:application/json" --data '{"name":"Keyboard Cat"}'
-```
+
+====Trigger====
 Contoh [[Docker Webhook|https://docs.docker.com/docker-hub/webhooks/#example-webhook-payload]] Post format:
 ```
 {
@@ -90,6 +89,11 @@ Hello https://registry.hub.docker.com/u/svendowideit/testhook/hook/2141b5bi5i5b0
 Kita ubah </code>['callback_url']</code> di fungsi dengan </code>['repository']['name']</code> maka respon dari request ini:
 ```
 Hello testhook!
+```
+====Http Post====
+Actifkan via Http Post
+```
+curl -X POST "https://YOUR_REGION-YOUR_PROJECT_ID.cloudfunctions.net/FUNCTION_NAME" -H "Content-Type:application/json" --data '{"name":"Keyboard Cat"}'
 ```
 ==''Referensi''==
 * [[Cloud Functions for Firebase|https://firebase.google.com/docs/functions]]
