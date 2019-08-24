@@ -101,7 +101,7 @@ Hello testhook!
 
 ===Callback===
 ====Validate====
-Untuk [[memvalidasi panggilan balik}https://docs.docker.com/docker-hub/webhooks/#validating-a-webhook-callback]] dalam Docker webhook, Anda harus melakukan hal berikut:
+Untuk [[memvalidasi panggilan balik|https://docs.docker.com/docker-hub/webhooks/#validating-a-webhook-callback]] dalam Docker webhook, Anda harus melakukan hal berikut:
 
 * Ambil nilai callback_url di payload JSON permintaan.
 * Kirim permintaan POST ke URL ini yang berisi badan JSON yang valid.
