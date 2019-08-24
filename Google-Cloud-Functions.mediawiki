@@ -98,7 +98,7 @@ Jika kita kirim request ini maka responnya:
 ```
 Hello World!
 ```
-Kita ubah <code>'name'</code> di [[Google-Cloud-Functions#fungsi|Fungsi]] dengan </code>'callback_url'</code> maka respon dari request ini:
+Kita ubah <code>'name'</code> di [[Google-Cloud-Functions#source|Source]] dengan </code>'callback_url'</code> maka respon dari request ini:
 ```
 Hello https://registry.hub.docker.com/u/svendowideit/testhook/hook/2141b5bi5i5b02bec211i4eeih0242eg11000a/!
 ```
@@ -122,16 +122,37 @@ Untuk [[memvalidasi panggilan balik|https://docs.docker.com/docker-hub/webhooks/
   "target_url": "http://ci.acme.com/results/afd339c1c3d27"
 }
 ```
-Dengan menggunakan [[program python: request|https://stackoverflow.com/a/31764155/4058484]] dapat kita post seperti [[Google-Cloud-Functions#Trigger|trigger curl]] sbb:
+Dengan menggunakan [[program python: request|https://stackoverflow.com/a/31764155/4058484]] ubah [[Google-Cloud-Functions#source|Source]] seperti [[Google-Cloud-Functions#Trigger|trigger curl]] sbb:
 ```
-headers = {}
-payload = {
-  "state": "success",
-  "description": "387 tests PASSED",
-  "context": "Continuous integration by Acme CI",
-  "target_url": "http://ci.acme.com/results/afd339c1c3d27"
-}
-res = requests.post(callback_url, data=payload, headers=headers)
+from flask import escape
+import requests
+
+def hello_http(request):
+    """HTTP Cloud Function.
+    Args:
+        request (flask.Request): The request object.
+        <http://flask.pocoo.org/docs/1.0/api/#flask.Request>
+    Returns:
+        The response text, or any set of values that can be turned into a
+        Response object using `make_response`
+        <http://flask.pocoo.org/docs/1.0/api/#flask.Flask.make_response>.
+    """
+    request_json = request.get_json(silent=True)
+    request_args = request.args
+
+    if request_json and 'name' in request_json:
+        callback_url = request_json['callback_url']
+    elif request_args and 'name' in request_args:
+        callback_url = request_args['callback_url']
+
+    headers = {}
+    payload = {
+      "state": "success",
+      "description": "387 tests PASSED",
+      "context": "Continuous integration by Acme CI",
+      "target_url": "http://ci.acme.com/results/afd339c1c3d27"
+    }
+    res = requests.post(callback_url, data=payload, headers=headers)
 ```
 ==''Referensi''==
 * [[Cloud Functions for Firebase|https://firebase.google.com/docs/functions]]
