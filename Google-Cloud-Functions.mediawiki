@@ -156,7 +156,7 @@ def hello_http(request):
     res = requests.post(callback_url, data=payload, headers=headers)
 ```
 ====Deploy====
-Untuk jalankan dengan [[Requests|https://2.python-requests.org/en/master/]] dapat diakukan dengan:
+Untuk jalankan dengan [[Requests|https://2.python-requests.org/en/master/]] dapat diakukan dengan salah satu dari cara berikut:
 
 * clone [[sumber|https://github.com/psf/requests]] dan masukkan file disitu atau 
 * buat file dengan nama <code>requirements.txt</code> lalu masukkan [[versinya|https://pypi.org/project/requests/]]:
