@@ -86,7 +86,7 @@ Kita ubah <code>'name'</code> di [[Google-Cloud-Functions#fungsi|Fungsi]] dengan
 ```
 Hello https://registry.hub.docker.com/u/svendowideit/testhook/hook/2141b5bi5i5b02bec211i4eeih0242eg11000a/!
 ```
-Kita ubah </code>['callback_url']</code> di [[Google-Cloud-Functions#fungsi|Fungsi]] dengan </code>['repository']['name']</code> maka respon dari request ini:
+Ubah lagi </code>['callback_url']</code> dengan </code>['repository']['name']</code> maka respon dari request ini:
 ```
 Hello testhook!
 ```
