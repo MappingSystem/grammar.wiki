@@ -172,7 +172,7 @@ requests>=2.22.0
 [[<img src=https://user-images.githubusercontent.com/36441664/63639256-40cef600-c6bb-11e9-9ef6-91e1da1db8d5.png>|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
 
 ===Integrasi===
-
+Senjutnya kita akan integrasikan dengan [[Apa-Itu-Codefresh#triggering|Codefresh]] ke pipeline di Codefresh.
 
 ==''Referensi''==
 * [[Cloud Functions for Firebase|https://firebase.google.com/docs/functions]]
