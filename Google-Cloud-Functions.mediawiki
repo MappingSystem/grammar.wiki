@@ -98,5 +98,20 @@ Ubah lagi </code>['callback_url']</code> dengan </code>['repository']['name']</c
 ```
 Hello testhook!
 ```
+
+===Callback===
+====Validate====
+Untuk [[memvalidasi panggilan balik}https://docs.docker.com/docker-hub/webhooks/#validating-a-webhook-callback]] dalam Docker webhook, Anda harus melakukan hal berikut:
+
+* Ambil nilai callback_url di payload JSON permintaan.
+* Kirim permintaan POST ke URL ini yang berisi badan JSON yang valid.
+```
+{
+  "state": "success",
+  "description": "387 tests PASSED",
+  "context": "Continuous integration by Acme CI",
+  "target_url": "http://ci.acme.com/results/afd339c1c3d27"
+}
+```
 ==''Referensi''==
 * [[Cloud Functions for Firebase|https://firebase.google.com/docs/functions]]
