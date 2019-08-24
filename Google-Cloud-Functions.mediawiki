@@ -254,7 +254,7 @@ def http_callback(request):
 
 ==Pengembangan==
 ===Aplikasi===
-Contoh di atas bisa dilakukan untuk banyak kepentingan lain. Pustaka dengan program bantu seperti Request secara default sudah masuk dalam [[Pipfile|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/Pipfile#L51]].
+Contoh di atas bisa dilakukan untuk banyak kepentingan lain. Pustaka dengan program bantu seperti Request secara default sudah masuk dalam [[Pipfile|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/Pipfile#L51]] sehinnga akan selalu tersedia via [[requirements.txt|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/requirements.txt]].
 
 ==''Referensi''==
 * [[Cloud Functions for Firebase|https://firebase.google.com/docs/functions]]
