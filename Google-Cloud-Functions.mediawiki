@@ -160,7 +160,7 @@ Untuk jalankan dengan [[Requests|https://2.python-requests.org/en/master/]] dapa
 
 * clone [[sumber|https://github.com/psf/requests]] dan masukkan [[Google-Cloud-Functions#Respon|respon]] dengan nama file <code>main.yml</code> disitu atau 
 * cukup masukkan [[versinya|https://pypi.org/project/requests/]] saja di file lain dengan nama <code>requirements.txt</code> 
-* edit file <code>requirements.txt</code> di [[console|https://console.cloud.google.com/functions/list]] sbb:
+* masukkan [[Google-Cloud-Functions#Respon|respon]] ke file <code>main.yml</code> di [[console|https://console.cloud.google.com/functions/list]] dan edit file <code>requirements.txt</code> sbb:
 ```
 # Function dependencies, for example:
 # package>=version
