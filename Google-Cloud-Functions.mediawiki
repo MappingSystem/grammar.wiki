@@ -156,7 +156,10 @@ def hello_http(request):
     res = requests.post(callback_url, data=payload, headers=headers)
 ```
 ====Deploy====
-Jalankan [[Requests|https://2.python-requests.org/en/master/]] dengan [[clone sumber|https://github.com/psf/requests]] atau masukkan [[versinya|https://pypi.org/project/requests/]] saja di file <code>requirements.txt</code> sbb:
+Untuk jalankan dengan [[Requests|https://2.python-requests.org/en/master/]] dapat diakukan dengan:
+
+* clone [[sumber|https://github.com/psf/requests]] dan masukkan file disitu atau 
+* masukkan [[versinya|https://pypi.org/project/requests/]] saja di file <code>requirements.txt</code> sbb:
 ```
 # Function dependencies, for example:
 # package>=version
