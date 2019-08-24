@@ -251,5 +251,10 @@ def http_callback(request):
 
 [[<img src=https://docs.docker.com/docker-hub/images/webhooks-submenu.png>|https://docs.docker.com/docker-hub/webhooks/#example-webhook-payload]]
 
+
+==Pengembangan==
+===Aplikasi===
+Contoh di atas bisa dilakukan untuk banyak kepentingan lain. Pustaka dengan program bantu seperti Request secara default sudah masuk dalam [[Pipfile|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/Pipfile#L51]].
+
 ==''Referensi''==
 * [[Cloud Functions for Firebase|https://firebase.google.com/docs/functions]]
