@@ -125,13 +125,13 @@ Untuk [[memvalidasi panggilan balik|https://docs.docker.com/docker-hub/webhooks/
 Dengan menggunakan [[program python: request|https://stackoverflow.com/a/31764155/4058484]] dapat kita post seperti [[Google-Cloud-Functions#Trigger|trigger curl]] sbb:
 ```
 headers = {}
-url     = callback_url
-payload =   "state": "success",
+payload = {
+  "state": "success",
   "description": "387 tests PASSED",
   "context": "Continuous integration by Acme CI",
   "target_url": "http://ci.acme.com/results/afd339c1c3d27"
 }
-res = requests.post(url, data=payload, headers=headers)
+res = requests.post(callback_url, data=payload, headers=headers)
 ```
 ==''Referensi''==
 * [[Cloud Functions for Firebase|https://firebase.google.com/docs/functions]]
