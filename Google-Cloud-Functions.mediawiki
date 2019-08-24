@@ -17,6 +17,12 @@ Menggunakan Repositori Sumber Cloud Anda dapat menggunakan Fungsi Cloud langsung
 $ gcloud functions deploy FUNCTION_NAME --runtime nodejs8 --trigger-http
 $ gcloud functions call FUNCTION_NAME --data '{"name":"Keyboard Cat"}'
 ```
+
+Cara actifkan via Http Post:
+```
+curl -X POST "https://YOUR_REGION-YOUR_PROJECT_ID.cloudfunctions.net/FUNCTION_NAME" -H "Content-Type:application/json" --data '{"name":"Keyboard Cat"}'
+```
+
 ====Fungsi====
 Contoh dalam python untuk [[triggering|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Codefresh#triggering]]:
 ```
@@ -93,10 +99,5 @@ Hello testhook!
 Anda dapat melakukan test ini di [[Console Cloud Function|https://console.cloud.google.com/functions/list]]
 [[<img src=https://user-images.githubusercontent.com/36441664/63634654-b4551100-c683-11e9-8a37-d82c482ef54e.png>|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
 
-====Http Post====
-Actifkan via Http Post
-```
-curl -X POST "https://YOUR_REGION-YOUR_PROJECT_ID.cloudfunctions.net/FUNCTION_NAME" -H "Content-Type:application/json" --data '{"name":"Keyboard Cat"}'
-```
 ==''Referensi''==
 * [[Cloud Functions for Firebase|https://firebase.google.com/docs/functions]]
