@@ -146,13 +146,13 @@ def hello_http(request):
     elif request_args and 'name' in request_args:
         callback_url = request_args['callback_url']
 
-    headers = {}
     payload = {
       "state": "success",
       "description": "387 tests PASSED",
       "context": "Continuous integration by Acme CI",
       "target_url": "http://ci.acme.com/results/afd339c1c3d27"
     }
+    headers = {}
     res = requests.post(callback_url, data=payload, headers=headers)
 ```
 ====Deploy====
