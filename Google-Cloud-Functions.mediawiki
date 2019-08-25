@@ -188,35 +188,11 @@ curl 'https://g.codefresh.io/api/builds/5b1a78d1bdbf074c8a9b3458' \
 ```
 from flask import escape
 import requests
-
-def http_trigger(request):
-    """HTTP Cloud Function.
-    Args:
-        request (flask.Request): The request object.
-        <http://flask.pocoo.org/docs/1.0/api/#flask.Request>
-    Returns:
-        The response text, or any set of values that can be turned into a
-        Response object using `make_response`
-        <http://flask.pocoo.org/docs/1.0/api/#flask.Flask.make_response>.
-    """
-    headers = {
-      "content-type:application/json; charset=utf-8",
-      "Authorization: your_key_here"
-    }
-    payload = {
-      "serviceId":"5b1a78d1bdbf074c8a9b3458",
-      "type":"build",
-      "repoOwner":"kostis-codefresh",
-      "branch":"master",
-      "repoName":"nestjs-example",
-      "variables":{"sample-var1":"sample1","SAMPLE_VAR2":"SAMPLE2"}
-    }
-    target_url = 'https://g.codefresh.io/api/builds/5b1a78d1bdbf074c8a9b3458'
-    res = requests.post(url=target_url, data=payload, headers=headers)
-    return 'Send with payload data to: {}!'.format(escape(target_url))
+import json
+import os
 
     
-def http_callback(request):
+def http_callback(event):
     """HTTP Cloud Function.
     Args:
         request (flask.Request): The request object.
@@ -229,22 +205,39 @@ def http_callback(request):
     headers = {}
     payload = {
       "state": "success",
-      "description": "387 tests PASSED",
-      "context": "Continuous integration by Acme CI",
+      "description": "image PASSED",
+      "context": "Continuous integration by Codefresh",
       "target_url": "https://g.codefresh.io/api/builds/5b1a78d1bdbf074c8a9b3458"
     }
-    request_args = request.args
-    request_json = request.get_json(silent=True)
 
-    if request_json and 'callback_url' in request_json:
-        callback_url = request_json['callback_url']
-    elif request_args and 'callback_url' in request_args:
-        callback_url = request_args['callback_url']
-    else:
-        callback_url = 'World'
-    res = requests.post(url=callback_url, data=payload, headers=headers)
-    return 'Send the payload data to: {}!'.format(escape(callback_url))
+    event_json = event.get_json(silent=True)
+    if event_json and 'callback_url' in event_json:
+        callback_url = event_json['callback_url']
+        r = requests.post(url=callback_url, data=payload, headers=headers)
+        return http_trigger(event_json)
 
+
+def http_trigger(event_json):
+    """HTTP Cloud Function.
+    Args:
+        Requests is an elegant and simple HTTP library for Python, built for human beings..
+        <https://requests.readthedocs.io/en/latest/#requests-http-for-humans>
+    Returns:
+        Example - Triggering pipelines
+        You can also pass extra environment variables using an array
+        <https://codefresh.io/docs/docs/integrations/codefresh-api/#example---triggering-pipelines>.
+    """
+    headers = {
+      "content-type": "application/json; charset=utf-8",
+      "Authorization": "{}".format(escape(os.environ.get("CF_API_KEY")))
+    }
+    payload = {
+      "serviceId": os.environ.get("CF_SERVICE_ID"),
+      "variables": {"JSON_DATA": json.dumps(event_json)}
+    }
+    url = "https://g.codefresh.io/api/builds/" + os.environ.get("CF_SERVICE_ID")
+    r = requests.post(url, data=json.dumps(payload), headers=headers)
+    return str(r.status_code)
 ```
 
 ====Webhook====
