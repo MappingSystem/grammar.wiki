@@ -247,10 +247,10 @@ def http_trigger(event_json):
 
 ==Pengembangan==
 ===Aplikasi===
-Contoh di atas bisa dilakukan untuk banyak kepentingan lain. Pustaka dengan program bantu seperti [[Google-Cloud-Functions#respon|Request]] secara default sudah termasuk dalam file [[Pipfile|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/Pipfile#L51]] sehingga akan selalu tersedia dalam pengoperasian via [[requirements.txt|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/requirements.txt]].
+Contoh di atas bisa dilakukan untuk banyak kepentingan lain. Pustaka program bantu seperti [[Google-Cloud-Functions#respon|Request]] secara default sudah termasuk dalam file [[Pipfile|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/Pipfile#L51]] sehingga akan selalu tersedia dalam pengoperasian via [[requirements.txt|https://github.com/MarketLeader/Tutorial-Buka-Toko/blob/master/requirements.txt]].
 
 ===Clustering===
-Untuk skala yang lebih tinggi dimana diperlukan lingkungan yang menunjang kluster tanpa perlu menyediakan server maka Anda bisa pakai [[Cloud Run|https://cloud.google.com/run/]] yang memungkinkan Anda untuk menjalankan kontainer stateless di lingkungan yang dikelola sepenuhnya atau di cluster GKE Anda sendiri.
+Untuk skala yang lebih tinggi dimana diperlukan lingkungan yang menunjang kluster tanpa perlu menyediakan server maka Anda bisa pakai [[Cloud Run|https://cloud.google.com/run/]]. Memungkinkan Anda untuk menjalankan kontainer stateless di lingkungan yang dikelola sepenuhnya atau di cluster GKE Anda sendiri.
 
 ==''Referensi''==
 * [[Cloud Functions for Firebase|https://firebase.google.com/docs/functions]]
