@@ -50,7 +50,7 @@ Dari segi keamanan [[Forrester Wave ™ Research|https://forrester.com]] menyebu
 
 Laporan tersebut mengevaluasi kemampuan dan fitur keamanan asli penyedia cloud publik, seperti enkripsi, identitas dan manajemen akses (IAM) dan keamanan beban kerja. 
 
-[[<img src=https://raw.githubusercontent.com/gregsramblings/google-cloud-4-words/master/DarkPoster-lowres.png>|https://raw.githubusercontent.com/gregsramblings/google-cloud-4-words/master/DarkPoster-lowres.png]]
+[[<img src=https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png>|https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png]]
 
 Dari tujuh vendor: Alibaba, Amazon Web Services (AWS), CenturyLink, Google, IBM, Microsoft, and Rackspace, [[Google Cloud|https://id.wikipedia.org/wiki/Google_Cloud_Platform]] mendapat nilai tertinggi dalam kategori Strategi.
 
