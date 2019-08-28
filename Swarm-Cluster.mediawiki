@@ -180,3 +180,5 @@ docker stack deploy --compose-file docker-stack.yml vote
 ```
 $ kubectl create namespace vote
 ```
+==''Referensi''==
+* [[How to disable docker swarm mode?|https://stackoverflow.com/questions/46929965/how-to-disable-docker-swarm-mode]]
