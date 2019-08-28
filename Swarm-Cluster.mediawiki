@@ -176,6 +176,7 @@ docker stack deploy --compose-file docker-stack.yml vote
 ```
 
 ====Kubernetes Engine====
+* [[Set Kubernetes Cluster configuration manually|https://codefresh.io/docs/docs/deploy-to-kubernetes/add-kubernetes-cluster/#get-cluster-configuration-manually]]
 ```
 $ kubectl create namespace vote
 ```
