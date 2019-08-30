@@ -390,3 +390,6 @@ Catatan untuk Koneksi dengan Cloud Storage (GCR):
 * Jika ingin agar bucket yang dipasang berperilaku mirip dengan disk yang persisten, Anda dapat menggunakan ''[[FUSE|https://cloud.google.com/storage/docs/gcs-fuse]]''. Tersedia gratis, tetapi penyimpanan, I/O, dll mengikuti [[App-Engine#Penyimpanan|Harga Storage]].
 
 * Selain komunikasi antara layanan di cloud, kita juga bisa gunakan buket untuk pasang ''[[Kontainer Openshif|https://docs.openshift.com/container-platform/3.11/install_config/configuring_gce.html#configuring-gce-storage_configuring-for-GCE]]'' dari ''[[Ansible|https://www.ansible.com/]]'' yang juga tersedia secara ''[[open source|https://github.com/ansible/ansible]]''.
+
+==''Referensi''==
+* [[GCP: assign/remove ephemeral IP to an existing instance|https://stackoverflow.com/a/47537412/4058484]]
