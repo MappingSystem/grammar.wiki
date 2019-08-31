@@ -249,3 +249,4 @@ curl 'https://g.codefresh.io/api/builds/5b1a78d1bdbf074c8a9b3458' \
 ```
 
 ==''Referensi''==
+* [[Use parallel steps in your Codefresh pipelines|https://codefresh.io/codefresh-news/parallel-pipelines/]]
