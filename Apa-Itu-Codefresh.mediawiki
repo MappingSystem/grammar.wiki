@@ -23,6 +23,8 @@ step-id:
     - command
   fail-fast: false # default true
 ```
+[[<img src=https://codefresh.io/wp-content/uploads/2019/04/pipeline-graph.png>|https://codefresh.io/codefresh-news/parallel-pipelines/]]
+
 ====Invite====
 
 ===Registry===
