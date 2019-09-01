@@ -6,7 +6,11 @@ __TOC__
 * [[Triggering Codefresh pipeline with DockerHub push|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/dockerhub-triggers/triggering-codefresh-pipeline-with-dockerhub-push]]
 [[<img src=https://camo.githubusercontent.com/71d430b68664a927065f7dc3f7ac0f8578c26ed7/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f302a693778386f775f49505f596b3046787a2e706e67>|https://wideops.com/introducing-automated-deployment-to-kubernetes-and-google-container-engine-with-codefresh/]]
 ===Akun===
-====Step====
+====Invite====
+
+===Format===
+====Pipeline====
+
 Codefresh bekerja berdasarkan [[step|https://github.com/codefresh-io/yaml-examples/wiki/Description-step-of-yml]] (langkah) dan [[type|https://codefresh.io/docs/docs/codefresh-yaml/steps/]] yang diformasikan kedalam [[Yml format|https://id.wikipedia.org/wiki/YAML]]. Setiap step dapat dijelaskan sbb:
 ```
 step-id:
@@ -23,11 +27,9 @@ step-id:
     - command
   fail-fast: false # default true
 ```
-====Multi====
+====Multi Step====
 Saluran pipa Anda tidak perlu dimulai dan diakhiri dalam satu langkah. Anda dapat [[menjalankan langkah-langkah paralel|https://codefresh.io/codefresh-news/parallel-pipelines/]] dalam pipa Codefresh. Anda dapat memiliki langkah "mulai" sebanyak yang Anda inginkan dan langkah "berakhir" sebanyak mungkin.<br><br>
 [[<img src=https://codefresh.io/wp-content/uploads/2019/04/pipeline-graph.png>|https://codefresh.io/codefresh-news/parallel-pipelines/]]
-
-====Invite====
 
 ===Registry===
 [[<img src=https://codefresh.io/docs/images/artifacts/cfcr/codefresh-registry-list.png>|https://codefresh.io/docs/docs/docker-registries/codefresh-registry/]]
