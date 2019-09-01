@@ -23,6 +23,8 @@ step-id:
     - command
   fail-fast: false # default true
 ```
+==Multi==
+Anda dapat memiliki langkah "mulai" sebanyak yang Anda inginkan dan langkah "berakhir" sebanyak mungkin. Saluran pipa Anda tidak perlu dimulai dan diakhiri dalam satu langkah.
 [[<img src=https://codefresh.io/wp-content/uploads/2019/04/pipeline-graph.png>|https://codefresh.io/codefresh-news/parallel-pipelines/]]
 
 ====Invite====
