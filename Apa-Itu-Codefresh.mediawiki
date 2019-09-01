@@ -1,4 +1,4 @@
-[[Codefresh|https://g.codefresh.io/signup?ref=ByhLQyoQ4]] adalah salah satu ''[[layanan CI/CD|https://en.wikipedia.org/wiki/CI/CD]]'' untuk aplikasi berbasis [[Apa-itu-Docker|Docker]]. Secara instan membangun, menguji, dan menggunakan gambar Docker.
+[[Codefresh|https://g.codefresh.io/signup?ref=ByhLQyoQ4]] adalah salah satu ''[[layanan CI/CD|https://en.wikipedia.org/wiki/CI/CD]]'' untuk aplikasi berbasis [[Apa-itu-Docker|Docker]]. Secara instan membangun, menguji, dan menggunakan gambar aplikasi umum di ''[[Apa-Itu-Kubernetes|Kubernetes]]''.
 
 __TOC__
 ==Arsitektur==
