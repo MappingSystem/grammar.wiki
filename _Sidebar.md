@@ -33,6 +33,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
     * [[Compute Engine]]
         * [[Private IP]]
         * [[Metadata]]
+        * [[CPU Bursting]]
     * [[Kubernetes Engine]]
 * [[Pasang Aplikasi]]
     * [[Instalasi di PC]]
