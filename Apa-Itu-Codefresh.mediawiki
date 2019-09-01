@@ -7,7 +7,7 @@ __TOC__
 [[<img src=https://camo.githubusercontent.com/71d430b68664a927065f7dc3f7ac0f8578c26ed7/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f302a693778386f775f49505f596b3046787a2e706e67>|https://wideops.com/introducing-automated-deployment-to-kubernetes-and-google-container-engine-with-codefresh/]]
 ===Akun===
 ====Step====
-Codefresh bekerja berdasarkan [[step|https://github.com/codefresh-io/yaml-examples/wiki/Description-step-of-yml]] (langkah) yang diformasikan kedalam [[Yml format|https://id.wikipedia.org/wiki/YAML]]. Setiap step dapat dijelaskan sbb:
+Codefresh bekerja berdasarkan [[step|https://github.com/codefresh-io/yaml-examples/wiki/Description-step-of-yml]] (langkah) dan [[type|https://codefresh.io/docs/docs/codefresh-yaml/steps/]] yang diformasikan kedalam [[Yml format|https://id.wikipedia.org/wiki/YAML]]. Setiap step dapat dijelaskan sbb:
 ```
 step-id:
   description: [Free-text description]
@@ -24,7 +24,7 @@ step-id:
   fail-fast: false # default true
 ```
 ====Multi====
-Anda dapat menjalankan langkah-langkah paralel dalam pipa Codefresh. Anda dapat memiliki langkah "mulai" sebanyak yang Anda inginkan dan langkah "berakhir" sebanyak mungkin. Saluran pipa Anda tidak perlu dimulai dan diakhiri dalam satu langkah.
+Saluran pipa Anda tidak perlu dimulai dan diakhiri dalam satu langkah. Anda dapat [[menjalankan langkah-langkah paralel|https://codefresh.io/codefresh-news/parallel-pipelines/]] dalam pipa Codefresh. Anda dapat memiliki langkah "mulai" sebanyak yang Anda inginkan dan langkah "berakhir" sebanyak mungkin.<br><br>
 [[<img src=https://codefresh.io/wp-content/uploads/2019/04/pipeline-graph.png>|https://codefresh.io/codefresh-news/parallel-pipelines/]]
 
 ====Invite====
@@ -254,3 +254,4 @@ curl 'https://g.codefresh.io/api/builds/5b1a78d1bdbf074c8a9b3458' \
 
 ==''Referensi''==
 * [[Use parallel steps in your Codefresh pipelines|https://codefresh.io/codefresh-news/parallel-pipelines/]]
+* [[Advanced Workflows with Parallel steps|https://codefresh.io/docs/docs/codefresh-yaml/advanced-workflows/]]
