@@ -39,7 +39,7 @@ $ cloud-build-local --config=[CONFIG FILE] \
   [SOURCE_CODE]
 ```
 ====Go CD====
-
+GoCD adalah alat open-source yang digunakan dalam pengembangan perangkat lunak untuk membantu tim dan organisasi mengotomatiskan pengiriman perangkat lunak yang berkelanjutan. Ini mendukung otomatisasi seluruh proses build-test-release dari kode check-in hingga penyebaran.
 [[<img src=https://docs.gocd.org/current/images/home-image1.svg>|https://docs.gocd.org/current/]]
 
 ====Strider CD====
