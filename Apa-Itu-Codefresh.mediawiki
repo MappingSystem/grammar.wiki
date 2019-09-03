@@ -7,6 +7,15 @@ __TOC__
 [[<img src=https://camo.githubusercontent.com/71d430b68664a927065f7dc3f7ac0f8578c26ed7/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f302a693778386f775f49505f596b3046787a2e706e67>|https://wideops.com/introducing-automated-deployment-to-kubernetes-and-google-container-engine-with-codefresh/]]
 ===Akun===
 ====Invite====
+====Internal====
+====External====
+
+===Integrasi===
+====Layanan====
+[[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595807/image20.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
+====GCP Billing====
+Billing juga dapat diintegrasikan via [[Google Marketplace|https://console.cloud.google.com/marketplace/details/codefresh-gke/codefresh?filter=category:developer-tools]]
+
 
 ===Format===
 ====Pipeline====
@@ -30,17 +39,6 @@ step-id:
 ====Multi Step====
 Saluran pipa Anda tidak perlu dimulai dan diakhiri dalam satu langkah. Anda dapat [[menjalankan langkah-langkah paralel|https://codefresh.io/codefresh-news/parallel-pipelines/]] dalam pipa Codefresh. Anda dapat memiliki langkah "mulai" sebanyak yang Anda inginkan dan langkah "berakhir" sebanyak mungkin.<br><br>
 [[<img src=https://codefresh.io/wp-content/uploads/2019/04/pipeline-graph.png>|https://codefresh.io/codefresh-news/parallel-pipelines/]]
-
-===Registry===
-[[<img src=https://codefresh.io/docs/images/artifacts/cfcr/codefresh-registry-list.png>|https://codefresh.io/docs/docs/docker-registries/codefresh-registry/]]
-====Internal====
-====External====
-
-===Integrasi===
-====Layanan====
-[[<img src=https://res.cloudinary.com/snyk/image/upload/v1541595807/image20.png>|https://snyk.io/blog/codefresh-snyk-ship-fast-and-securely/]]
-====GCP Billing====
-Billing juga dapat diintegrasikan via [[Google Marketplace|https://console.cloud.google.com/marketplace/details/codefresh-gke/codefresh?filter=category:developer-tools]]
 
 ==Konfigurasi==
 * [[Codefresh YAML|https://codefresh.io/docs/docs/codefresh-yaml/what-is-the-codefresh-yaml/]]
@@ -137,6 +135,9 @@ steps:
       - ls -l /codefresh/volume
       - cat /codefresh/volume/test_result.txt 
 ```
+====Registry====
+[[<img src=https://codefresh.io/docs/images/artifacts/cfcr/codefresh-registry-list.png>|https://codefresh.io/docs/docs/docker-registries/codefresh-registry/]]
+
 ===Compose===
 
 [[<img src=https://codefresh.io/docs/images/getting-started/quick-start-ci/docker-pushing.png>|https://codefresh.io/docs/]]
