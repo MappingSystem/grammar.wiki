@@ -38,6 +38,9 @@ $ cloud-build-local --config=[CONFIG FILE] \
   --push \
   [SOURCE_CODE]
 ```
+====Go CD====
+
+[[<img src=https://docs.gocd.org/current/images/home-image1.svg>|https://docs.gocd.org/current/]]
 
 ====Strider CD====
 [[Strider|https://github.com/Strider-CD/strider]] adalah platform Open Source Continuous Deployment / Continuous Integration. Ditulis dalam Node.JS/JavaScript dan menggunakan MongoDB. Diterbitkan di bawah lisensi BSD.
