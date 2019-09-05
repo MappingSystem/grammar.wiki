@@ -169,13 +169,6 @@ lrwxrwxrwx 1 Chetabahana None 18 Apr 14 14:23 Google -> /cygdrive/d/Google
 ```
 
 ==Settings==
-===Bash===
-* [[Mapping Windows accounts to POSIX|https://stackoverflow.com/a/32973565/4058484]]
-```
-'\r': command not found
-```
-[[<img src=https://i.stack.imgur.com/6r9g6.jpg>|https://stackoverflow.com/a/54878123/4058484]]
-
 ===Default===
 * [[Mapping Windows accounts to POSIX|http://www.cygwin.com/cygwin-ug-net/ntsec.html#ntsec-mapping]]
 ```
