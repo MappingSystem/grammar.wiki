@@ -33,7 +33,6 @@ $ gcloud projects add-iam-policy-binding $PROJECT --member=serviceAccount:$MEMBE
 
 ===Konfigurasi===
 * ''[[Konfigurasi build|https://cloud.google.com/cloud-build/docs/build-config]]'' yg dapat ditrigger via ''[[manual|https://cloud.google.com/cloud-build/docs/running-builds/start-build-manually]]'' dan ''[[otomatis|https://cloud.google.com/cloud-build/docs/running-builds/automate-builds]]''.
-* Setelan dengan [[Ekspresi global|https://en.wikipedia.org/wiki/Glob_(programming]] memiliki lebih banyak opsi. Dapat dilakukan juga di [[Apa-Itu-Codefresh|Codefresh]] lihat [[di dokumentasi|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/#using-the-modified-files-field-to-constrain-triggers-to-specific-folderfiles]].
 ```
 steps:
 - name: string
@@ -66,6 +65,10 @@ images:
 - [string, string, ...]
 artifacts: object (Artifacts)
 ```
+
+Catatan:
+* Setelan dengan [[Ekspresi global|https://en.wikipedia.org/wiki/Glob_(programming]] memiliki lebih banyak opsi. Dapat dilakukan juga di [[Apa-Itu-Codefresh|Codefresh]] lihat [[di dokumentasi|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/#using-the-modified-files-field-to-constrain-triggers-to-specific-folderfiles]].
+
 ===Official Builders===
 [[Official builders|https://github.com/GoogleCloudPlatform/cloud-builders]] tersedia di [[gcr.io/cloud-builders/|https://console.cloud.google.com/gcr/images/cloud-builders/GLOBAL]] meliputi:
 
