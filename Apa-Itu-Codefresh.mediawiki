@@ -140,7 +140,7 @@ steps:
 
 ===Compose===
 
-[[<img src=https://codefresh.io/docs/images/getting-started/quick-start-ci/docker-pushing.png>|https://codefresh.io/docs/]]
+[[<img src=https://codefresh.io/wp-content/uploads/2016/04/envi.comp_-2.png>|https://codefresh.io/codefresh-news/new-feature-composition-environment-variables/]]
 
 ====Compute====
 * [[Docker Swarm on Google Cloud Platform|https://engineering.galleon.ph/posts/docker-swarm-gcp/]]
