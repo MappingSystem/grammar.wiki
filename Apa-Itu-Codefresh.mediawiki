@@ -20,7 +20,7 @@ Billing juga dapat diintegrasikan via [[Google Marketplace|https://console.cloud
 ===Format===
 ====Pipeline====
 
-Codefresh bekerja berdasarkan [[step|https://github.com/codefresh-io/yaml-examples/wiki/Description-step-of-yml]] (langkah) dan [[type|https://codefresh.io/docs/docs/codefresh-yaml/steps/]] yang diformasikan kedalam [[Yml format|https://id.wikipedia.org/wiki/YAML]]. Setiap step dapat dijelaskan sbb:
+Codefresh bekerja berdasarkan [[step|https://github.com/codefresh-io/yaml-examples/wiki/Description-step-of-yml]] (langkah) dan [[type|https://codefresh.io/docs/docs/codefresh-yaml/steps/]] yang diformasikan kedalam [[Yml format|https://id.wikipedia.org/wiki/YAML]] seperti [[contoh² di github|https://github.com/codefresh-io/yaml-examples]]. Setiap step dapat dijelaskan sbb:
 ```
 step-id:
   description: [Free-text description]
