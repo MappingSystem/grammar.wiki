@@ -25,7 +25,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
 * [[Perangkat]]
     * [[Local PC]]
         * [[Cygwin]]
-        * [[Notepad++]]
+        * [Notepad++](Notepad--)
         * [[Git for Windows]]
         * [[Google Cloud SDK]]
     * [[App Engine]]
@@ -34,7 +34,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Private IP]]
         * [[Metadata]]
         * [[CPU Bursting]]
-        * [Custom Image](Notepad--)
+        * [Custom Image]
     * [[Kubernetes Engine]]
 * [[Pasang Aplikasi]]
     * [[Instalasi di PC]]
