@@ -6,4 +6,4 @@ Layanan penskalaan otomatis menggunakan instance dinamis yang dibuat berdasarkan
 ====Penskalaan Dasar====
 Layanan dengan penskalaan dasar menggunakan instance dinamis. Setiap instance dibuat ketika aplikasi menerima permintaan. Mesin virtual akan ditolak ketika aplikasi menjadi diam. Penskalaan dasar ideal untuk pekerjaan yang berselang atau didorong oleh aktivitas pengguna.
 
-[[<img src=https://i.imgur.com/BuJIZka.png?1>|https://translate.google.co.id/translate?hl=id&sl=auto&tl=id&u=https%3A%2F%2Fcloud.google.com%2Fappengine%2Fdocs%2Fstandard%2Fpython%2Fh]]
+[[<img src=https://i.imgur.com/BuJIZka.png?1>|https://cloud.google.com/appengine/docs/standard/python/how-instances-are-managed]]
