@@ -270,4 +270,5 @@ basic_scaling:
 
 ```
 ==''Referensi''==
+* [[Understand how celery works by building a clone|https://www.komu.engineer/blogs/celery-clone/understand-how-celery-works]]
 * [[Run Celery on Kubernetes of Google Cloud Container Service|https://esciencegroup.com/2016/08/18/kubernetes-and-the-google-cloud-container-service-fun-with-pods-of-celery/]]
