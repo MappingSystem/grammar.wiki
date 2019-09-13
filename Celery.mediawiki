@@ -270,4 +270,4 @@ basic_scaling:
 
 ```
 ==''Referensi''==
-* [[Run Celery: Kubernetes on Google Cloud Container Service|https://esciencegroup.com/2016/08/18/kubernetes-and-the-google-cloud-container-service-fun-with-pods-of-celery/]]
+* [[Run Celery on Kubernetes of Google Cloud Container Service|https://esciencegroup.com/2016/08/18/kubernetes-and-the-google-cloud-container-service-fun-with-pods-of-celery/]]
