@@ -1,1 +1,1 @@
-[[<img src=https://imgur.com/BuJIZka>|https://translate.google.co.id/translate?hl=id&sl=auto&tl=id&u=https%3A%2F%2Fcloud.google.com%2Fappengine%2Fdocs%2Fstandard%2Fpython%2Fh]]
+[[<img src=https://i.imgur.com/BuJIZka.png?1>|https://translate.google.co.id/translate?hl=id&sl=auto&tl=id&u=https%3A%2F%2Fcloud.google.com%2Fappengine%2Fdocs%2Fstandard%2Fpython%2Fh]]
