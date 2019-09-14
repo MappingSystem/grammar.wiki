@@ -1,3 +1,5 @@
+Seperti halnya dengan [[GitHub Actions|https://github.com/chetabahana/chetabahana.github.io/wiki/Akun-GitHub-Actions]] dan [[Apa-Itu-Codefresh|Codefresh]] maka Google juga menawarkan layanan CI/CD.
+
 __TOC__
 
 ==Fiture==
