@@ -1,4 +1,4 @@
-Seperti halnya dengan [[GitHub Actions|https://github.com/chetabahana/chetabahana.github.io/wiki/Akun-GitHub-Actions]] dan [[Apa-Itu-Codefresh|Codefresh]] maka Google juga menawarkan layanan CI/CD.
+Seperti halnya dengan [[GitHub Actions|https://github.com/chetabahana/chetabahana.github.io/wiki/Akun-GitHub-Actions]] dan [[Apa-Itu-Codefresh|Codefresh]] maka Proyek ini juga meggunakam layanan CI/CD dari [[Google Cloud Builders|https://cloud.google.com/cloud-build/]].
 
 __TOC__
 
