@@ -67,7 +67,14 @@ artifacts: object (Artifacts)
 ```
 
 Catatan:
-* Setelan dengan [[Ekspresi global|https://en.wikipedia.org/wiki/Glob_(programming]] memiliki lebih banyak opsi. Dapat dilakukan juga di [[Apa-Itu-Codefresh|Codefresh]] lihat [[di dokumentasi|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/#using-the-modified-files-field-to-constrain-triggers-to-specific-folderfiles]].
+* Setelan dengan [[Ekspresi global|https://en.wikipedia.org/wiki/Glob_(programming]] memiliki lebih banyak opsi. 
+* Dapat dilakukan juga di [[Apa-Itu-Codefresh|Codefresh]] lihat [[di dokumentasi|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/#using-the-modified-files-field-to-constrain-triggers-to-specific-folderfiles]].
+
+Cohtoh, untuk trigger build terhadap semua perubahan kecuali file di folder <code>.git</code>, <code>.github</code>, <code>.google</code> pakai syntax berikut:
+
+```
+{[!.g]*,[!.g]*/**}
+```
 
 ===Official Builders===
 [[Official builders|https://github.com/GoogleCloudPlatform/cloud-builders]] tersedia di [[gcr.io/cloud-builders/|https://console.cloud.google.com/gcr/images/cloud-builders/GLOBAL]] meliputi:
