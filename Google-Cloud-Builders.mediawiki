@@ -70,7 +70,7 @@ Catatan:
 * Setelan dengan [[Ekspresi global|https://en.wikipedia.org/wiki/Glob_(programming]] memiliki lebih banyak opsi. 
 * Dapat dilakukan juga di [[Apa-Itu-Codefresh|Codefresh]] lihat [[di dokumentasi|https://codefresh.io/docs/docs/configure-ci-cd-pipeline/triggers/git-triggers/#using-the-modified-files-field-to-constrain-triggers-to-specific-folderfiles]].
 
-Cohtoh, untuk trigger build terhadap semua perubahan kecuali file di folder <code>.git</code>, <code>.github</code>, <code>.google</code> tapi jangan masukan folder system <code>.</code> dan <code>..</code> bisa pakai syntax berikut:
+Misal untuk trigger terhadap semua perubahan kecuali di folder <code>.git</code>, <code>.github</code>, <code>.google</code> tapi jangan masukan folder system <code>.</code> dan <code>..</code> bisa pakai syntax berikut:
 
 ```
 {[!.g]*,[!.g]*/**}
