@@ -2,6 +2,6 @@
 
 __TOC__
 ==Referensi==
+* [[Reference for cron.yaml|https://cloud.google.com/appengine/docs/standard/python/config/cronref]]
+* [[Scheduling Jobs with cron.yaml|https://cloud.google.com/appengine/docs/standard/python3/scheduling-jobs-with-cron-yaml]]
 * [[Google App engine needs periodic restarting|https://stackoverflow.com/a/35290296/4058484]]
-* [[cron.yaml|https://cloud.google.com/appengine/docs/standard/python/config/cronref]]
-* [[Quota: Implementing Cron and Task|https://www.igorkromin.net/index.php/2018/03/22/the-right-way-of-implementing-cron-and-task-queues-on-google-app-engine/]]
