@@ -29,6 +29,8 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
         * [[Git for Windows]]
         * [[Google Cloud SDK]]
     * [[App Engine]]
+        * [[Task]]
+        * [[Cron]]
         * [[Class]]
         * [[Quota]]
     * [[Compute Engine]]
