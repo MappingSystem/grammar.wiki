@@ -1,17 +1,18 @@
 __TOC__
-====Penskalaan manual====
+==Penskalaan
+===Manual====
 Sebuah layanan dengan penskalaan manual menggunakan instance resident yang terus menerus menjalankan jumlah instance yang ditentukan terlepas dari level beban. Ini memungkinkan tugas-tugas seperti inisialisasi kompleks dan aplikasi yang bergantung pada status memori seiring waktu.
-====Penskalaan otomatis====
+===Otomatis===
 Layanan penskalaan otomatis menggunakan instance dinamis yang dibuat berdasarkan tingkat permintaan, latensi respons, dan metrik aplikasi lainnya. Namun, jika Anda menentukan jumlah instance idle minimum, jumlah instance tertentu dijalankan sebagai instance resident sementara instances tambahan apa pun adalah dinamis.
-====Penskalaan Dasar====
-Layanan dengan penskalaan dasar menggunakan instance dinamis. Setiap instance dibuat ketika aplikasi menerima permintaan. Mesin virtual akan ditolak ketika aplikasi menjadi diam. Penskalaan dasar ideal untuk pekerjaan yang berselang atau didorong oleh aktivitas pengguna.
+===Basic===
+Layanan dengan penskalaan basic menggunakan instance dinamis. Setiap instance dibuat ketika aplikasi menerima permintaan. Mesin virtual akan ditolak ketika aplikasi menjadi diam. Penskalaan basic ideal untuk pekerjaan yang berselang atau didorong oleh aktivitas pengguna.
 
 [[<img src=https://i.imgur.com/BuJIZka.png?1>|https://cloud.google.com/appengine/docs/standard/python/how-instances-are-managed]]
 
 
 ==Instance==
+===Memory===
 
-
-==Setelan==
+===Setelan===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/65078210-c9913700-d9c6-11e9-9041-e6ef9e355484.png>|https://console.cloud.google.com/appengine/instances?project=chetabahana&serviceId=saleor&versionId=production&instancesTablesize=20&duration=P30D&graph=AE_MEMORY_USAGE]]
