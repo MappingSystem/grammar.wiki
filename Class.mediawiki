@@ -12,6 +12,7 @@ Layanan dengan penskalaan basic menggunakan instance dinamis. Setiap instance di
 
 ==Instance==
 ===Memory===
+[[<img src=https://user-images.githubusercontent.com/36441664/65078966-63a5af00-d9c8-11e9-831d-746ad6d85253.png>|https://cloud.google.com/appengine/docs/standard/]]
 
 ===Setelan===
 
