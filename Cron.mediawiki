@@ -1,6 +1,8 @@
-
-
 __TOC__
+
+https://cloud.google.com/appengine/docs/standard/python/config/cronref#syntax
+https://console.cloud.google.com/appengine/cronjobs
+
 ==Referensi==
 * [[Reference for cron.yaml|https://cloud.google.com/appengine/docs/standard/python/config/cronref]]
 * [[Scheduling Jobs with cron.yaml|https://cloud.google.com/appengine/docs/standard/python3/scheduling-jobs-with-cron-yaml]]
