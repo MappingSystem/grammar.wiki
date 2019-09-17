@@ -39,6 +39,8 @@ handlers:
   redirect_http_response_code: 301
 ```
 ====Celery====
+* [[App Engine instance not starting with basic scaling|https://stackoverflow.com/questions/38005333/app-engine-instance-not-starting-with-basic-scaling-but-works-with-auto-scaling]]
+
 ```
 env: standard
 service: celery
