@@ -18,10 +18,13 @@ Layanan penskalaan otomatis menggunakan instance dinamis yang dibuat berdasarkan
 [[<img src=https://user-images.githubusercontent.com/36441664/65078966-63a5af00-d9c8-11e9-831d-746ad6d85253.png>|https://cloud.google.com/appengine/docs/standard/]]
 
 ===Instance===
-* [[Instance Tabel Size|https://console.cloud.google.com/appengine/instances?project=chetabahana&serviceId=saleor&versionId=production&instancesTablesize=20&duration=P30D&graph=AE_MEMORY_USAGE]]
+* [[App Engine instance not starting with basic scaling|https://stackoverflow.com/questions/38005333/app-engine-instance-not-starting-with-basic-scaling-but-works-with-auto-scaling]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/65078210-c9913700-d9c6-11e9-9041-e6ef9e355484.png>|https://user-images.githubusercontent.com/36441664/65078210-c9913700-d9c6-11e9-9041-e6ef9e355484.png]]
 
 ====Saleor====
+* [[Console - Saleor Instance Tabel Size|https://console.cloud.google.com/appengine/instances?project=chetabahana&serviceId=saleor&versionId=production&instancesTablesize=20&duration=P30D&graph=AE_MEMORY_USAGE]]
+
 ```
 env: standard
 service: saleor
@@ -39,7 +42,7 @@ handlers:
   redirect_http_response_code: 301
 ```
 ====Celery====
-* [[App Engine instance not starting with basic scaling|https://stackoverflow.com/questions/38005333/app-engine-instance-not-starting-with-basic-scaling-but-works-with-auto-scaling]]
+* [[Console - Celery Instance Tabel Size|https://console.cloud.google.com/appengine/instances?project=chetabahana&serviceId=celery&versionId=dev-v2&instancesTablesize=20&duration=P30D&graph=AE_MEMORY_USAGE]]
 
 ```
 env: standard
