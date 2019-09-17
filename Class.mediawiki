@@ -19,6 +19,7 @@ Layanan penskalaan otomatis menggunakan instance dinamis yang dibuat berdasarkan
 * [[Instance Tabel Size|https://console.cloud.google.com/appengine/instances?project=chetabahana&serviceId=saleor&versionId=production&instancesTablesize=20&duration=P30D&graph=AE_MEMORY_USAGE]]
 [[<img src=https://user-images.githubusercontent.com/36441664/65078210-c9913700-d9c6-11e9-9041-e6ef9e355484.png>|https://user-images.githubusercontent.com/36441664/65078210-c9913700-d9c6-11e9-9041-e6ef9e355484.png]]
 
+====Saleor====
 ```
 env: standard
 service: saleor
@@ -35,4 +36,5 @@ handlers:
   secure: always
   redirect_http_response_code: 301
 ```
+====Celery====
 
