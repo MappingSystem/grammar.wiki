@@ -12,6 +12,8 @@ Layanan penskalaan otomatis menggunakan instance dinamis yang dibuat berdasarkan
 
 
 ==Penyelelan==
+* [[Settings in the app.yaml - Python3|https://cloud.google.com/appengine/docs/standard/python3/config/appref]]
+
 ===Memory===
 [[<img src=https://user-images.githubusercontent.com/36441664/65078966-63a5af00-d9c8-11e9-831d-746ad6d85253.png>|https://cloud.google.com/appengine/docs/standard/]]
 
