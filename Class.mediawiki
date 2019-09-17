@@ -11,7 +11,7 @@ Layanan penskalaan otomatis menggunakan instance dinamis yang dibuat berdasarkan
 [[<img src=https://i.imgur.com/BuJIZka.png?1>|https://cloud.google.com/appengine/docs/standard/python/how-instances-are-managed]]
 
 
-==Instance==
+==Penyelelan==
 ===Memory===
 [[<img src=https://user-images.githubusercontent.com/36441664/65078966-63a5af00-d9c8-11e9-831d-746ad6d85253.png>|https://cloud.google.com/appengine/docs/standard/]]
 
