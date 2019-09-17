@@ -14,6 +14,9 @@ GAE sedia bahasa populer seperti Java, PHP, Node.js, Python, C #, .Net, Ruby dan
 [[<img src=https://cloud.google.com/images/appengine/modern-web-applications.svg>|https://cloud.google.com/appengine/]]
 [[<https://cloud.google.com/images/appengine/scalable-mobile-backends.svg>|https://cloud.google.com/solutions/mobile/mobile-app-backend-services/]]
 
+==Jenis==
+[[<img src=https://user-images.githubusercontent.com/36441664/65002820-bd9e6a00-d91f-11e9-9837-71e06335bab8.png>|https://cloud.google.com/appengine/docs/python/]]
+
 GAE memberikan dua jenis layanan yaitu ''[[Standard|https://cloud.google.com/appengine/docs/standard/]]'' dan ''[[Flexible|https://cloud.google.com/appengine/docs/flexible/]]''. Kedua lingkungan menyediakan Anda dengan infrastruktur penerapan, penyajian, dan penskalaan App Engine. 
 
 ''[[Perbedaan utama|https://cloud.google.com/appengine/docs/the-appengine-environments#comparing_high-level_features]]'' adalah cara lingkungan menjalankan aplikasi Anda, bagaimana aplikasi Anda mengakses layanan eksternal, bagaimana Anda menjalankan aplikasi Anda secara lokal, dan bagaimana skala aplikasi Anda. 
