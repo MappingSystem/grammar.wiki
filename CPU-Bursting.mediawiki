@@ -3,6 +3,7 @@
 __TOC__
 
 [[<img src=https://user-images.githubusercontent.com/36441664/64082422-f4c62600-cd38-11e9-8838-95d7673cb64e.png>|https://cloud.google.com/compute/docs/machine-types#sharedcore]]
+https://user-images.githubusercontent.com/36441664/65305179-b770ed80-dbac-11e9-92b9-e88d58d26cd4.png
 
 ==Referensi==
 * [[Shared-core machine types|https://cloud.google.com/compute/docs/machine-types#sharedcore]]
