@@ -100,7 +100,8 @@ Kasus yang Anda tanyakan akan diberi konfirmasi tentang rekam kasus dan berapa l
 
 [[<img src=https://user-images.githubusercontent.com/36441664/65305573-bee4c680-dbad-11e9-85b3-4d504a47080f.png>|https://support.google.com/cloud/contact/cloud_platform_billing?hl=en]]
 
-===Planning===
+==Planning==
+===Free Trial===
 Berikutnya akan kita ulas cara memasang ''[[Aplikasi Saleor|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Saleor]]'' dengan opsi seperti berikut:
 
 * Opsi 1: Pasang Aplikasi di GAE Flexible dengan Opsi Database diterapkan di GCE.
@@ -110,6 +111,7 @@ Berikutnya akan kita ulas cara memasang ''[[Aplikasi Saleor|https://github.com/M
 
 Untuk mengenal sistem secara keseluruhan maka dalam masa ''[[Free Trial|https://cloud.google.com/free/docs/gcp-free-tier#free-trial]]'' Anda bisa lakukan tes running GAE baik type standard maupun flexible berikut semua opsi database. Sebelum kredit atau masanya habis sebaiknya semua mesin disesuaikan dengan budget Anda. 
 
+===Extend===
 <br>Dilain pihak jika bisnis Anda berkembang besar maka opsi di atas juga akan mengalami kerentanan sehingga perlu ditingkatkan guna melayani beban layanan tinggi dengan cara:
 
 * Pasang aplikasi kedalam Cluster di GKE 
