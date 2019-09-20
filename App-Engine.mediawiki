@@ -88,7 +88,7 @@ Untuk Aplikasi Saleor opsi penyimpanan dilakukan di ''[[Amazon S3|https://saleor
 
 ==Billing==
 Karena semua opsi bisa dilakukan maka Anda bisa mulai bekerja dengan budget minim sekalipun. Namun tentu saja akan ada konsekuensi terhadap kerentanan layanan. 
-
+===Status===
 Actual total biaya harian bisa Anda cek di ''Status Penagihan'' via ''[[Dasbor Aplikasi|https://console.cloud.google.com/appengine]]''. Namun dikarenakan oleh cara penghitungan perkiraannya, jumlah biaya resource individual mungkin tidak sama persis dengan jumlah total yang ditampilkan.
 
 ===Support===
