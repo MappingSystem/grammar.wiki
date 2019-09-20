@@ -92,7 +92,11 @@ Karena semua opsi bisa dilakukan maka Anda bisa mulai bekerja dengan budget mini
 Actual total biaya harian bisa Anda cek di ''Status Penagihan'' via ''[[Dasbor Aplikasi|https://console.cloud.google.com/appengine]]''. Namun dikarenakan oleh cara penghitungan perkiraannya, jumlah biaya resource individual mungkin tidak sama persis dengan jumlah total yang ditampilkan.
 
 ===Support===
+Jika ada hal yang Anda ingin tanyakan tentang hal layanan anada bisa kontak ke [[Support|https://support.google.com/cloud/contact/cloud_platform_billing?hl=en]]:
+
 [[<img src=https://user-images.githubusercontent.com/36441664/65305277-f2732100-dbac-11e9-88a8-ec75265bc086.png>|https://support.google.com/cloud/contact/cloud_platform_billing?hl=en]]
+
+Kasus yang Anda tanyakan akan diberi konfirmasi tentang rekam kasus dan berapa lama waktu yang diperlukan:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/65305573-bee4c680-dbad-11e9-85b3-4d504a47080f.png>|https://support.google.com/cloud/contact/cloud_platform_billing?hl=en]]
 
