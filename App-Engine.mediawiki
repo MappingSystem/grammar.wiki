@@ -42,7 +42,7 @@ Alih-alih, identifikasi bagian-bagian aplikasi Anda yang membutuhkan lebih banya
 Setelah Anda mengidentifikasi bagian-bagian ini dari aplikasi Anda, buat layanan App Engine kecil yang menggunakan lingkungan fleksibel untuk menangani hanya bagian-bagian itu. Layanan Anda yang ada yang berjalan di lingkungan standar dapat memanggil layanan lain menggunakan HTTP, Cloud Tasks (beta), atau Cloud Pub / Sub.
 Untuk detilnya bisa Anda disimak ''[[disini|https://cloud.google.com/appengine/docs/flexible/python/flexible-for-standard-users]]''.
 
-==Billing Items==
+==Items==
 Sebelum memasang aplikasi sebaiknya Anda pelajari terlebih dahulu tentang biaya penagihan (billing). Billing bisa diestimasi via ''[[Google Cloud Pricing Calculator|https://cloud.google.com/products/calculator/]]'' sbb: 
 
 ===Instance===
@@ -86,11 +86,17 @@ Untuk Aplikasi Saleor opsi penyimpanan dilakukan di ''[[Amazon S3|https://saleor
 * [[Penggunaan operasi|https://cloud.google.com/storage/pricing#operations-pricing]]: melakukan tindakan dalam Penyimpanan Cloud.
 * [[Biaya pengambilan dan penghapusan awal|https://cloud.google.com/storage/pricing#archival-pricing]]: hanya berlaku untuk data yang disimpan di kelas Penyimpanan Nearline atau Coldline Storage.
 
-==Status Penagihan==
+==Billing==
 Karena semua opsi bisa dilakukan maka Anda bisa mulai bekerja dengan budget minim sekalipun. Namun tentu saja akan ada konsekuensi terhadap kerentanan layanan. 
 
 Actual total biaya harian bisa Anda cek di ''Status Penagihan'' via ''[[Dasbor Aplikasi|https://console.cloud.google.com/appengine]]''. Namun dikarenakan oleh cara penghitungan perkiraannya, jumlah biaya resource individual mungkin tidak sama persis dengan jumlah total yang ditampilkan.
 
+===Support===
+[[<img src=https://user-images.githubusercontent.com/36441664/65305277-f2732100-dbac-11e9-88a8-ec75265bc086.png>|https://support.google.com/cloud/contact/cloud_platform_billing?hl=en]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/65305573-bee4c680-dbad-11e9-85b3-4d504a47080f.png>|https://support.google.com/cloud/contact/cloud_platform_billing?hl=en]]
+
+===Planning===
 Berikutnya akan kita ulas cara memasang ''[[Aplikasi Saleor|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Saleor]]'' dengan opsi seperti berikut:
 
 * Opsi 1: Pasang Aplikasi di GAE Flexible dengan Opsi Database diterapkan di GCE.
@@ -107,3 +113,4 @@ Untuk mengenal sistem secara keseluruhan maka dalam masa ''[[Free Trial|https://
 * Atur beban dengan Load Balancing 
 
 Ada banyak cara lain untuk optimalkan biaya bisa dipertimbangkan, bahkan Anda juga ''[[bisa berkontribusi|https://cloud.google.com/community/tutorials/write]]''. Kita akan ulas secara mendetil di ''[[Optimasi Biaya|https://github.com/MarketLeader/Toko-Chetabahana/wiki/Optimasi-Biaya]]'' pada sesi terakhir. 
+
