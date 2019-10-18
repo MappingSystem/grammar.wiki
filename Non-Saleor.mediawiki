@@ -22,7 +22,7 @@ Gagasan utama yang berdiri di belakang memiliki aplikasi terpisah untuk bagian K
 
 
 ====Client====
-* [[Cannot find module '@deity/eslint-config-falcon|https://github.com/deity-io/falcon/issues/343#issuecomment-542189213]]
+* [[Cannot find module '@deity/eslint-config-falcon|https://github.com/deity-io/falcon/issues/343]]
 
 * Anda dapat menetapkan persyaratan server khusus untuk instance Falcon Server, tetapi menjaga instance server Falcon Client lebih "ringan"
 * Anda dapat memiliki beberapa instance Klien Falcon (didistribusikan secara geografis) yang terhubung ke aplikasi Falcon Server tunggal
