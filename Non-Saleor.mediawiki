@@ -3,7 +3,7 @@ Untuk tampilan aplikasi diluar Saleor kita pakai ''[[DEITY Falcon|https://github
 __TOC__
 
 ==Fitur==
-
+* [[Demo|https://demo.deity.io/]]
 Prinsipnya hampir sama yaitu merupakan pustaka agnostik platform, berdiri sendiri tetapi modular untuk digunakan dengan mudah membangun situs web PWA yang terpisah.
 
 [[<img src=https://falcon.deity.io/docs/assets/falcon-schema.png>|https://falcon.deity.io/docs/getting-started/intro]]
