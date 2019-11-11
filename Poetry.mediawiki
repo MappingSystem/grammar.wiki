@@ -3,9 +3,9 @@ https://docs.saleor.io/docs/next/advanced/managing-dependencies/#poetry
 https://poetry.eustace.io/docs/cli/
 
 ```sh
-poetry export -f requirements.txt -o requirements.txt
-cat requirements.txt
+$ poetry export -f requirements.txt -o requirements.txt
+$ cat requirements.txt
 
-poetry export -f requirements.txt -o requirements_dev.txt --dev
-cat requirements_dev.txt
+$ poetry export -f requirements.txt -o requirements_dev.txt --dev
+$ cat requirements_dev.txt
 ```
