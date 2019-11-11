@@ -84,6 +84,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
    * [[Setel Lingkungan]]
         * [[Travis]]
         * [[Pipenv]]
+        * [[Poetry]]
         * [[Firewall]]
         * [[Jaringan]]
         * [[Non Root]]
