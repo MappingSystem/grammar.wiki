@@ -1,1 +1,3 @@
 https://docs.saleor.io/docs/next/advanced/managing-dependencies/#poetry
+
+https://poetry.eustace.io/docs/cli/
