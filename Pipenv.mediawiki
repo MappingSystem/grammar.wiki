@@ -79,3 +79,4 @@ else
     git_push
 fi
 ```
+Contoh output: [[Python package / build (3.x)|https://github.com/chetabahana/saleor/commit/21a9faee0c97cd48701eec0dd5c04a631331d565/checks?check_suite_id=227483072]]
