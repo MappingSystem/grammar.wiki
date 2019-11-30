@@ -19,7 +19,7 @@ Menggunakan Repositori Sumber Cloud Anda dapat menggunakan Fungsi Cloud langsung
 * [[Requests: HTTP for Humans™|https://requests.readthedocs.io/en/latest/#requests-http-for-humans]]
 
 Cloud Function disediakan dalam [[Node.js, Python, and Go|https://cloud.google.com/functions/docs/writing/]]. Untuk Java 
-sampai tulisan ini dibuat masih status [[Alpha|https://docs.google.com/forms/d/e/1FAIpQLScC98jGi7CfG0n3UYlj7Xad8XScvZC8-BBOg7Pk3uSZx_2cdQ/viewform]].
+sampai tulisan ini dibuat masih status [[Alpha|https://docs.google.com/forms/d/e/1FAIpQLScC98jGi7CfG0n3UYlj7Xad8XScvZC8-BBOg7Pk3uSZx_2cdQ/viewform]]. Namun untuk custom function bisa gunakan [[Java Library|https://developers.google.com/api-client-library/java/apis/cloudfunctions/v1]].
 
 ===Listener===
 Salah satu implementasi [[Cloud Function|https://cloud.google.com/functions/docs/calling/http]] di projeck ini adalah untuk merespon [[Docker Webhook|https://docs.docker.com/docker-hub/webhooks/]]. 
