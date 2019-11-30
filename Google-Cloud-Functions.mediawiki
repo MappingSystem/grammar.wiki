@@ -254,3 +254,5 @@ Untuk skala yang lebih tinggi dimana diperlukan lingkungan yang menunjang kluste
 
 ==''Referensi''==
 * [[Cloud Functions for Firebase|https://firebase.google.com/docs/functions]]
+* [[How to write cloud functions in java|https://stackoverflow.com/a/55822614/4058484]]
+* [[Google Cloud - API Client Libraries Java|https://developers.google.com/api-client-library/java/google-api-java-client/dev-guide]]
