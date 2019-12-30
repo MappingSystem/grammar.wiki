@@ -10,7 +10,7 @@ __TOC__
 * Running Web: https://www.prettygreen.com/
 * Tryout di: [[CircleCI|https://github.com/mirumee/saleor/wiki/Demo-deployment]]. Gratis ''[[1 Container|https://circleci.com/pricing]]'', ''[[1 Projek|https://github.com/mirumee/saleor/search?q=CircleCI&unscoped_q=CircleCI]]'', ''[[1 Image|https://cloud.docker.com/repository/docker/chetabahana/saleor]]'' 
 
-[[<img src=https://www.prdistribution.com/assets/uploads/submissions/5d0a53740ee7b0c849bf998ec5abadf7953d9d87.jpg>|https://www.prdistribution.com/assets/uploads/submissions/5d0a53740ee7b0c849bf998ec5abadf7953d9d87.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71596570-65a80e00-2b72-11ea-9039-65a1d296cced.png>|https://github.com/mirumee/saleor]]
 
 ===Python===
 [[Python|https://id.wikipedia.org/wiki/Python_(bahasa_pemrograman)]] adalah ''[[Bahasa Pemrograman - Open Source |https://github.com/python/cpython]]'' yang interpretatif multiguna dengan filosofi perancangan yang berfokus pada tingkat keterbacaan kode.
