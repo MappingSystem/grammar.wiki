@@ -102,7 +102,7 @@ Berdasarkan <code>products/models/base.py</code> and <code>images.py</code> dan 
 ===Data Model===
 Data Model dapat dibuat dengan [[django-extensions|http://django-extensions.readthedocs.io/en/latest/graph_models.html]]
 
-[[<img src=https://i.stack.imgur.com/a45YV.jpg>|https://i.stack.imgur.com/a45YV.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71596076-bf0f3d80-2b70-11ea-84bb-a10164f0c3ba.png>|https://i.stack.imgur.com/a45YV.jpg]]
 
 ===Dokumentasi===
 [[Dokumentasi|https://docs.getsaleor.com/en/latest/]] bisa di download [[disini|https://readthedocs.org/projects/saleor/downloads/]]
