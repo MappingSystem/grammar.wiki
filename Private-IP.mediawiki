@@ -93,7 +93,7 @@ Konektor Cloud IAP meneruskan permintaan ke backend lokal Anda setelah dikerahka
 ==VPC connector==
 * [[Connecting to a VPC network|https://cloud.google.com/appengine/docs/standard/python/connecting-vpc]]
 
-Mulai [[9 April 2019|https://cloud.google.com/appengine/docs/standard/python/release-notes#april_9_2019]], Anda dapat menggunakan [[konektor VPC tanpa server|https://cloud.google.com/appengine/docs/standard/python/connecting-vpc]] untuk koneksi ke sumber daya internal di jaringan VPC Anda di Google Cloud Platform, seperti Compute Engine Mesin virtual VM, mesin Cloud Memorystore, dll ''dengan alamat IP internal''.
+Mulai [[9 April 2019|https://cloud.google.com/appengine/docs/standard/python/release-notes#april_9_2019]], Anda dapat menggunakan [[konektor VPC tanpa server|https://cloud.google.com/vpc/docs/configure-serverless-vpc-access?hl=id]] untuk koneksi ke sumber daya internal di jaringan VPC Anda di Google Cloud Platform, seperti Compute Engine Mesin virtual VM, mesin Cloud Memorystore, dll ''dengan alamat IP internal''.
 
 [[<img src=https://cloud.google.com/vpc/images/serverless-vpc-access.svg>|https://cloud.google.com/vpc/docs/configure-serverless-vpc-access]]
 
