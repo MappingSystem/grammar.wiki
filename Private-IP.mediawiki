@@ -99,6 +99,8 @@ Mulai [[9 April 2019|https://cloud.google.com/appengine/docs/standard/python/rel
 
 Akses VPC Tanpa Server dihargai sebagai berikut. Harga dapat berubah (dan mungkin meningkat) saat Serverless VPC Access dalam versi beta atau Ketersediaan Umum.
 
+[[https://user-images.githubusercontent.com/36441664/81759457-ff9fa000-94ee-11ea-8ce3-aa57562d465a.jpg]]
+
 ===VPC Network===
 * [[Virtual Private Cloud (VPC) network overview|https://cloud.google.com/vpc/docs/vpc]]
 * [[Using VPC networks|https://cloud.google.com/vpc/docs/using-vpc]]
