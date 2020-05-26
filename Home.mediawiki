@@ -59,8 +59,9 @@ Dari tujuh vendor: Alibaba, Amazon Web Services (AWS), CenturyLink, Google, IBM,
 
 Berita baiknya dari ratusan negara di dunia ini, ''[[GCP memilih Jakarta sebagai cabang ke-8|https://m.detik.com/inet/business/d-4242136/google-buka-cloud-region-di-indonesia-apa-itu]]'' setelah Mumbai, Singapura, Taiwan, Sydney, Tokyo, Osaka dan Hong Kong. Jadi kita akan diuntungkan, berupa tingkat latency rendah dan kinerja tinggi dalam penggunaan dan data berbasis cloud
 
-GCP enggan menyebutkan jumlah pelanggan mereka di Indonesia, namun mereka menyebutkan nama Blue Bird Group, CT Corp, Sale Stock, Go-Jek, Emtek, Tokopedia, dan Traveloka.
+[[<img src=https://user-images.githubusercontent.com/36441664/82875112-2a630d00-9f61-11ea-946c-254f87819294.jpg>|https://cloudonair.withgoogle.com/]]
 
+GCP enggan menyebutkan jumlah pelanggan mereka di Indonesia, namun mereka menyebutkan nama Blue Bird Group, CT Corp, Sale Stock, Go-Jek, Emtek, Tokopedia, dan Traveloka.
 
 Anda bisa pelajari cara mendesain, mengembangkan, dan men-deploy aplikasi menggunakan layanan [[Google Cloud Platform|https://cloudonair.withgoogle.com/]] untuk membuat aplikasi berbasis cloud yang aman, scalable, dan cerdas.
 
