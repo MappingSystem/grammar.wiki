@@ -38,6 +38,7 @@ Dari sumber yang didapat ternyata Saleor belum dikonfigurasi sepenuhnya untuk Li
 
 
 ===Kenapa Google Cloud===
+
 Dari semua [[jenis server|https://en.wikipedia.org/wiki/Server_(computing)]] yang disewakan ke publik maka jenis yang bisa kita tempatkan aplikasi yang sudah dikonfigurasi dalam kontainer adalah ''Cloud Computing''. Istilah populernya ''[[CLOUD|https://en.wikipedia.org/wiki/Cloud_computing]]''.
 
 Dari berbagai tempat penginangan server yang menyediakan ''[[sumber daya cloud|https://en.wikipedia.org/wiki/Category:Cloud_computing_providers]]'' kita akan pilih provider yang paling banyak diminati publik. Cara simpel adalah dengan melihat ke ''[[tag populer stackoferflow|https://stackoverflow.com/tags?tab=popular]]'', tempat dimana orang² yang bergelut di dunia pemrograman berinteraksi. 
@@ -59,6 +60,9 @@ Dari tujuh vendor: Alibaba, Amazon Web Services (AWS), CenturyLink, Google, IBM,
 Berita baiknya dari ratusan negara di dunia ini, ''[[GCP memilih Jakarta sebagai cabang ke-8|https://m.detik.com/inet/business/d-4242136/google-buka-cloud-region-di-indonesia-apa-itu]]'' setelah Mumbai, Singapura, Taiwan, Sydney, Tokyo, Osaka dan Hong Kong. Jadi kita akan diuntungkan, berupa tingkat latency rendah dan kinerja tinggi dalam penggunaan dan data berbasis cloud
 
 GCP enggan menyebutkan jumlah pelanggan mereka di Indonesia, namun mereka menyebutkan nama Blue Bird Group, CT Corp, Sale Stock, Go-Jek, Emtek, Tokopedia, dan Traveloka.
+
+
+Anda bisa pelajari cara mendesain, mengembangkan, dan men-deploy aplikasi menggunakan layanan [[Google Cloud Platform|https://cloudonair.withgoogle.com/]] untuk membuat aplikasi berbasis cloud yang aman, scalable, dan cerdas.
 
 ==Cara Instalasi==
 Ada begitu banyak cara yang diuraikan untuk memasang Saleor ke dalam kontainer ke Kebernetes. 
