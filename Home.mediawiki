@@ -2,6 +2,8 @@ Setelah Anda mendapat gambaran tentang ''[[Konsep Dasar|https://github.com/Marke
 
 __TOC__
 ==Metoda Pemilihan==
+[[https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png]]
+
 Di sesi ini kita akan bahas secara detil bagaimana caranya agar kita mempersiapkan apa saja yang dibutuhkan untuk menjalankan bisnis eCommerce.
 
 Sebelum kita melangkah lebih jauh kita perlu pertimbangkan segala hal segi baik biaya, waktu dan tenaga. Hal yang paling penting selayaknya orang yang akan terjun ke dunia bisnis adalah memilih jenis dan metoda apa yang akan kita jalankan.
