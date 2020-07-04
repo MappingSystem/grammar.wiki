@@ -56,15 +56,17 @@ Laporan tersebut mengevaluasi kemampuan dan fitur keamanan asli penyedia cloud p
 
 Dari tujuh vendor: Alibaba, Amazon Web Services (AWS), CenturyLink, Google, IBM, Microsoft, and Rackspace, [[Google Cloud|https://id.wikipedia.org/wiki/Google_Cloud_Platform]] mendapat nilai tertinggi dalam kategori Strategi.
 
-[[<img src=https://cloud.google.com/images/locations/regions.png>|https://cloud.google.com/about/locations/?region=asia-pacific#meet-our-network]]
-
 Berikut ini [[analisa dan tabel perbandingan|https://raw.githubusercontent.com/MarketLeader/Toko-Chetabahana/master/docs/cloud/analysis/cloud-computing.pdf]] sebagai ilustrasi.
 
 [[<img src=https://raw.githubusercontent.com/MarketLeader/Toko-Chetabahana/master/docs/cloud/analysis/cloud-computing-7.jpg>|https://raw.githubusercontent.com/MarketLeader/Toko-Chetabahana/master/docs/cloud/analysis/cloud-computing-7.jpg]]
 
-Berita baiknya dari ratusan negara di dunia ini, ''[[GCP memilih Jakarta sebagai cabang ke-8|https://m.detik.com/inet/business/d-4242136/google-buka-cloud-region-di-indonesia-apa-itu]]'' setelah Mumbai, Singapura, Taiwan, Sydney, Tokyo, Osaka dan Hong Kong. Jadi kita akan diuntungkan, berupa tingkat latency rendah dan kinerja tinggi dalam penggunaan dan data berbasis cloud
+Berita baiknya dari ratusan negara di dunia ini, ''[[GCP memilih Jakarta sebagai cabang ke-8|https://m.detik.com/inet/business/d-4242136/google-buka-cloud-region-di-indonesia-apa-itu]]'' setelah Mumbai, Singapura, Taiwan, Sydney, Tokyo, Osaka dan Hong Kong. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/82875112-2a630d00-9f61-11ea-946c-254f87819294.jpg>|https://amp.kompas.com/tekno/read/2020/03/04/18054197/server-cloud-google-di-indonesia-bakal-ditempatkan-di-3-zona]]
+
+Jadi kita akan diuntungkan, berupa tingkat latency rendah dan kinerja tinggi dalam penggunaan dan data berbasis cloud
+
+[[<img src=https://cloud.google.com/images/locations/regions.png>|https://cloud.google.com/about/locations/?region=asia-pacific#meet-our-network]]
 
 GCP enggan menyebutkan jumlah pelanggan mereka di Indonesia, namun mereka menyebutkan nama Blue Bird Group, CT Corp, Sale Stock, Go-Jek, Emtek, Tokopedia, dan Traveloka.
 
