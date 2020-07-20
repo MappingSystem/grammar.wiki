@@ -15,7 +15,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-
 * [Google AdWords API](https://github.com/MarketLeader/Google-AdWords-API/wiki)
 * [Optimasi Chetabahana](https://github.com/MarketLeader/Toko-Chetabahana/wiki)
 
-### Daftar Isi
+### [[Daftar Isi|https://github.com/chetabahana/chetabahana.github.io/wiki/%23]] ![Chetabahana Project](https://avatars1.githubusercontent.com/u/36441664?f=1&v=3&s=20)
 * [[Beranda|Home]]
     * [[Apa Itu Saleor]]
     * [[Apa itu Docker]]
