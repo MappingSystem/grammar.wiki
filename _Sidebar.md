@@ -1,18 +1,19 @@
 # Tutorial
-You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Project-Tutorial)**   
-      
-[![Chetabahana Project](https://chetabahana.github.io/logo.png)](https://chetabahana.github.io/)    
-## Navigasi
+You are on the **[[wiki|Home]]** of our **repo**
+
+[![Chetabahana Project](https://chetabahana.github.io/logo.png?f=1)](https://chetabahana.github.io/)    
+
+## [Mapping](Mapping#penelusuran)
 * [Site](https://chetabahana.github.io)
 * [Project](https://github.com/MarketLeader)
 * [Pratinjau](https://marketleader.github.io/)
 * [Skema Kerja](https://github.com/chetabahana/chetabahana.github.io/wiki)
 * [Konsep Dasar](https://github.com/MarketLeader/marketleader.github.io/wiki)
 * [Project Tutorial](https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki)
-* [Google Sites API](https://github.com/MarketLeader/Google-Sites-API/wiki)
+* [Cloud Site API](https://github.com/MarketLeader/Cloud-Site-API/wiki)
+* [Google Ads API](https://github.com/MarketLeader/Google-Ads-API/wiki)
+* [Cloud Tasks API](https://github.com/MarketLeader/Cloud-Tasks-API/wiki)
 * [Google Trends API](https://github.com/MarketLeader/Google-Trends-API/wiki)
-* [Google Content API](https://github.com/MarketLeader/Google-Content-API/wiki)
-* [Google AdWords API](https://github.com/MarketLeader/Google-AdWords-API/wiki)
 * [Optimasi Chetabahana](https://github.com/MarketLeader/Toko-Chetabahana/wiki)
 
 ### [[Daftar Isi|https://github.com/chetabahana/chetabahana.github.io/wiki/%23]] ![Chetabahana Project](https://avatars1.githubusercontent.com/u/36441664?f=1&v=3&s=20)
