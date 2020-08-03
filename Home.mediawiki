@@ -2,7 +2,7 @@ Setelah Anda mendapat gambaran tentang ''[[Konsep Dasar|https://github.com/Marke
 
 __TOC__
 ==Metoda Pemilihan==
-[[https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Package]]
 
 Di sesi ini kita akan bahas secara detil bagaimana caranya agar kita mempersiapkan apa saja yang dibutuhkan untuk menjalankan bisnis eCommerce.
 
