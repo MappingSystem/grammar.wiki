@@ -85,9 +85,6 @@ hyperopt() {
          https://api.github.com/repos/$TARGET_REPOSITORY/actions/variables/PARAMS_JSON \
         -d "$(jq -n '{name:"PARAMS_JSON", value:$value}' --arg value "$(cat "$STRATEGY")")"
 
-      python user_data/ft_client/test_client/app.py output.txt
-      cat user_data/ft_client/test_client/results/output.txt
-
       curl -s -X POST \
         -H "Authorization: Bearer ${BEARER}" \
         -H "Content-Type: application/json" \
@@ -204,8 +201,18 @@ else
   echo "SCORE: $OLD_SCORE"
 
   echo -e "\n$hr\nRUN HYPEROPT\n$hr"
-  #Ref: https://www.freqtrade.io/en/stable/hyperopt/#solving-a-mystery
-  freqtrade hyperopt --help && freqtrade list-hyperoptloss && hyperopt $ID
+  #Ref: https://www.freqtrade.io/en/stable/hyperopt
+  freqtrade hyperopt --help && freqtrade list-hyperoptloss
+  python user_data/ft_client/test_client/app.py output.txt
+  cat user_data/ft_client/test_client/results/output.txt
+ 
+  curl -s -X POST \
+    -H "Authorization: Bearer ${BEARER}" \
+    -H "Content-Type: application/json" \
+    https://us-central1-feedmapping.cloudfunctions.net/function \
+    --data @${STRATEGY} | jq '.'
+
+  hyperopt $ID
 
   #echo -e "\n$hr\nANALYSIS\n$hr"
   #freqtrade backtesting-analysis --help
@@ -222,11 +229,6 @@ else
 
   echo -e "\n$hr\nAI TRADES\n$hr"
   freqtrade trade --help
-
-  #sed -i "s|your_exchange_key|$ACCESS_API|g" config.json
-  #sed -i "s|your_exchange_secret|$ACCESS_KEY|g" config.json
-  #sed -i "s|your_telegram_chat_id|$MESSAGE_API|g" config.json
-  #sed -i "s|your_telegram_token|$MESSAGE_TOKEN|g" config.json
 
   echo "Starting freqtrade trade..."
   #freqtrade trade --freqaimodel LightGBMRegressor
@@ -248,16 +250,21 @@ else
   #freqtrade plot-dataframe
   #freqtrade plot-profit --timerange="$TB"
 
-  rm -rf *.json freqtrade_pid.txt freqtrade.log
-  rm -rf /home/runner/user_data/build_helpers /home/runner/user_data/hyperopt*
-
   git config --global user.name eq19
   git config --global user.email eq19@users.noreply.github.com
+
+  rm -rf *.json freqtrade_pid.txt freqtrade.log /tmp/wiki /tmp/dummy
+  rm -rf /home/runner/user_data/build_helpers /home/runner/user_data/hyperopt*
   git clone https://eq19:$GH_TOKEN@github.com/$TARGET_REPOSITORY.wiki.git /tmp/wiki
 
+  if [[ ! -d /tmp/wiki/_user ]]; then
+    git clone https://eq19:$GH_TOKEN@github.com/eq19/eq19.wiki.git /tmp/dummy
+    rm -rf /tmp/wiki/* /tmp/dummy/.git && mv -f /tmp/dummy/* /tmp/wiki/
+  fi
+  
   cd /tmp/wiki
   rm -rf _user && mv -f /home/runner/user_data _user
   find _user/strategies -mindepth 1 -type d -exec rm -rf {} +
   git add . && git commit --allow-empty -m "update params" && git push
-  
+
 fi
